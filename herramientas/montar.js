@@ -1,5 +1,5 @@
 // Convierte preguntas/*.txt y las plantillas de esta carpeta en los archivos banco-mas-*.js, banco-5anos.js y banco-2eso.js.
-// Uso: node herramientas/montar.js   (desde la raíz del repositorio)
+// Uso: node herramientas/montar.js && node herramientas/empaquetar.js   (desde la raíz del repositorio)
 // Importante: las preguntas nuevas van siempre al final de cada lista, porque el progreso guardado usa la posición.
 const fs = require('fs'), path = require('path'), raiz = path.join(__dirname, '..');
 const NIVELES = {
@@ -34,5 +34,5 @@ const linea = q => '  ' + JSON.stringify(q).replace(/"((?:[^"\\]|\\.)*)"(:)?/g, 
 const AVISO = '// Archivo generado con herramientas/montar.js a partir de preguntas/ y de las plantillas. No editar a mano.\n';
 for (const [e, f] of [['infantil', 'banco-mas-infantil'], ['infantil5', 'banco-5anos'], ['primaria', 'banco-mas-primaria'], ['eso', 'banco-mas-eso'], ['eso2', 'banco-2eso']]) {
   const as = Object.entries(B[e]).map(([a, ns]) => `${a}: [${Array.from(ns, (q = [], n) => ENTERAS[e] ? `{ nombre: '${e === 'eso2' ? NIVELES[a][n] : '5 años'}', q: [\n${q.map(linea).join(',\n')}\n]}` : `[\n${q.map(linea).join(',\n')}\n]`).join(', ')}]`).join(',\n');
-  fs.writeFileSync(`${raiz}/${f}.js`, AVISO + (ENTERAS[e] ? `BANCO.${e} = {\n${as}\n};\n` : `ampliar('${e}', {\n${as}\n});\n`));
+  fs.writeFileSync(`${raiz}/bancos/${f}.js`, AVISO + (ENTERAS[e] ? `BANCO.${e} = {\n${as}\n};\n` : `ampliar('${e}', {\n${as}\n});\n`));
 }

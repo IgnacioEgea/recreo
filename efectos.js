@@ -24,8 +24,7 @@ const EFECTOS = (() => {
   let mx = 0, pedido = 0;
   const mover = () => { pedido = 0; fondo.style.setProperty('--mx', mx.toFixed(3)); fondo.style.setProperty('--sy', Math.min(scrollY, 600)); };
   const pedir = () => { if (!calma.matches) pedido ||= requestAnimationFrame(mover); };
-  if (matchMedia('(hover:hover)').matches) addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; pedir(); }, { passive: true });
-  addEventListener('scroll', pedir, { passive: true });
+  if (matchMedia('(hover:hover)').matches) { addEventListener('scroll', pedir, { passive: true }); addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; pedir(); }, { passive: true }); }
 
   // ---------- Confeti ----------
   const COLORES = ['#ffd034', '#f2643d', '#38b35a', '#ff8fc0', '#7fd6f7', '#fff'];

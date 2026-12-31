@@ -26,3 +26,7 @@ Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real
 - Matemáticas: [IES Bajo Cinca, Aragón](https://iesbajocinca.catedu.es/wp-content/uploads/sites/248/2026/01/25_26_programacion_matematicas_2_eso_resumida.pdf)
 - Lengua: [IES Prado de Santo Domingo, Madrid](https://site.educa.madrid.org/ies.pradodesantodomingo.alcorcon//wp-content/uploads/ies.pradodesantodomingo.alcorcon/2025/11/LC_2ESO.pdf)
 - Inglés: [IES La Canuela, Castilla-La Mancha](https://ies-lacanuela.centros.castillalamancha.es/sites/ies-lacanuela.centros.castillalamancha.es/files/descargas/2024_25_ingles_2o_eso.pdf) (solo contenidos generales)
+
+## Reparto de Primaria por cursos
+
+El currículo estatal fija los saberes de Primaria por ciclos de dos cursos, no curso a curso. La separación entre 1º y 2º, 3º y 4º, 5º y 6º (`reparto.js`) es propia y orientativa: lo más sencillo o lo que suele darse antes va al primer curso. En Historia, 3º se queda con la Prehistoria, el tiempo y la vida cotidiana; 4º con Egipto, Grecia, Roma y la Edad Media; 5º con la Edad Media y el inicio de la Moderna; y 6º con las Edades Moderna y Contemporánea.

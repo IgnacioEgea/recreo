@@ -1,0 +1,19 @@
+// Prepara lo que descarga el navegador: un archivo de preguntas por curso (datos/*.js) y la lista de archivos del modo sin conexión (sw.js).
+// Uso: node herramientas/empaquetar.js   (siempre antes de publicar, también si solo cambia el código o el estilo)
+const fs = require('fs'), { raiz, BANCO, cursoDe } = require('./leer-bancos.js');
+const cursos = {};
+for (const e in BANCO) for (const a in BANCO[e]) BANCO[e][a].forEach((n, i) => n.q.forEach((q, j) => {
+  const c = e === 'primaria' ? cursoDe(['p-' + a, i, j]) : e, nivel = (((cursos[c] ||= { e, m: {} }).m[a] ||= {})[i] ||= { nombre: n.nombre, q: {} });
+  nivel.q[j] = q;
+}));
+fs.mkdirSync(raiz + 'datos', { recursive: true });
+for (const c in cursos) {
+  const { e, m } = cursos[c], completo = e !== 'primaria';
+  for (const a in m) for (const i in m[a]) if (completo) m[a][i].q = Object.values(m[a][i].q); else delete m[a][i].nombre;
+  fs.writeFileSync(`${raiz}datos/${c}.js`, `// Generado con herramientas/empaquetar.js\nllenar('${e}', ${JSON.stringify(m)});\n`);
+}
+const BASE = ['index.html', 'style.css', ...fs.readFileSync(raiz + 'index.html', 'utf8').match(/[\w-]+\.js(?=")/g), 'fuentes/baloo-2.woff2', 'fuentes/nunito.woff2', 'icono.svg', 'icono-192.png', 'recreo.webmanifest'];
+const DATOS = [...Object.keys(cursos).map(c => `datos/${c}.js`), 'mapas.js'];
+const h = require('crypto').createHash('sha256'); for (const f of [...BASE, ...DATOS]) h.update(f).update(fs.readFileSync(raiz + f));
+fs.writeFileSync(raiz + 'sw.js', fs.readFileSync(raiz + 'herramientas/sw-modelo.js', 'utf8').replace('VERSION', h.digest('hex').slice(0, 12)).replace('/*BASE*/', JSON.stringify(BASE.map(f => f === 'index.html' ? './' : f))));
+console.log(Object.entries(cursos).map(([c, { m }]) => c + ': ' + Object.values(m).flatMap(Object.values).reduce((s, n) => s + Object.keys(n.q).length, 0)).join('\n'));

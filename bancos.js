@@ -1,13 +1,8 @@
-// Las preguntas se descargan por etapas, solo cuando hacen falta. El orden de cada lista importa.
-const BANCO = {}, ampliar = (etapa, mas) => { for (const a in mas) mas[a].forEach((q, i) => BANCO[etapa][a][i].q.push(...q)); };
-const GRUPOS = {
-  infantil: ['banco-infantil', 'banco-mas-infantil'],
-  infantil5: ['banco-5anos'],
-  primaria: ['mapas', 'banco-primaria', 'banco-primaria2', 'banco-primaria3', 'banco-mas-primaria'],
-  eso: ['mapas', 'banco-eso', 'banco-eso2', 'banco-mas-eso'],
-  eso2: ['mapas', 'banco-2eso']
-};
-const listas = {}, archivos = {};
-const bajar = f => archivos[f] ||= new Promise((si, no) => { const s = document.createElement('script'); s.src = f + '.js'; s.async = false; s.onload = si; s.onerror = () => { delete archivos[f]; s.remove(); no(Error(f)); }; document.head.append(s); });
-// Si algo falla, la siguiente vez se vuelve a pedir solo lo que faltó, en el mismo orden.
-const cargar = e => listas[e] ? Promise.resolve() : cargar[e] ||= (async () => { for (const f of GRUPOS[e]) await bajar(f); listas[e] = true; })().finally(() => delete cargar[e]);
+// Las preguntas se descargan por cursos (datos/*.js), solo cuando hacen falta.
+const BANCO = {}, listas = {}, archivos = {};
+// BANCO.primaria se va rellenando: cada curso trae solo sus preguntas, cada una en su posición original.
+const llenar = (e, m) => { for (const a in m) for (const n in m[a]) { const d = ((BANCO[e] ||= {})[a] ||= [])[n] ||= { nombre: m[a][n].nombre, q: [] }; Object.assign(d.q, m[a][n].q); } };
+const bajar = f => archivos[f] ||= new Promise((si, no) => { const s = document.createElement('script'); s.src = f + '.js'; s.onload = si; s.onerror = () => { delete archivos[f]; s.remove(); no(Error(f)); }; document.head.append(s); });
+const cargar = c => listas[c] ? Promise.resolve() : bajar('datos/' + c).then(() => { listas[c] = true; });
+// Curso de una pregunta. id = [clave, nivel, posición]; en Primaria los bancos van por parejas de cursos y REPARTO los separa.
+const cursoDe = ([k, n, i]) => k.startsWith('p-') ? 'p' + (n * 2 + (REPARTO[k.slice(2)][n].has(+i) ? 2 : 1)) : k.startsWith('i-') ? 'infantil' : k.startsWith('j-') ? 'infantil5' : k.startsWith('s-') ? 'eso2' : 'eso';
