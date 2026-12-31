@@ -5,16 +5,17 @@ const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const barajar = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const estrellasDe = n => n === 10 ? 3 : n >= 8 ? 2 : n >= MINIMO ? 1 : 0;
 
-const ETAPAS = { infantil: '4 años', primaria: 'Primaria', eso: '1º ESO', eso2: '2º ESO' };
+const ETAPAS = { infantil: '4 años', infantil5: '5 años', primaria: 'Primaria', eso: '1º ESO', eso2: '2º ESO' };
 const NOMBRES = { naturales: 'Naturales', lengua: 'Lengua', mates: 'Matemáticas', ingles: 'Inglés', geografia: 'Geografía', historia: 'Historia' };
 const ASIG = Object.keys(NOMBRES);
 // Infantil tiene sus propias zonas, con un solo nivel, y partidas de 5 preguntas que se juegan sin leer.
 const ZONAS = { animales: ['Animales', 'vaca'], contar: ['Contar', 'varios:3:estrella'], formas: ['Colores y formas', 'globo:#d6263b'], palabras: ['Palabras', 'tambor'], cuerpo: ['Yo y mi día', 'nina'], ingles: ['Inglés', 'pato'] };
-const nombreDe = (e, a) => e === 'infantil' ? ZONAS[a][0] : e === 'eso2' && a === 'naturales' ? 'Física y Química' : NOMBRES[a];
-const esMini = k => k.startsWith('i-');
-// Clave de una asignatura al guardar: 'naturales' en ESO, 's-naturales' en 2º de ESO, 'p-naturales' en Primaria, 'i-contar' en Infantil.
-const clave = (e, a) => ({ primaria: 'p-', infantil: 'i-', eso2: 's-' }[e] || '') + a;
-const deClave = k => k.startsWith('p-') ? ['primaria', k.slice(2)] : esMini(k) ? ['infantil', k.slice(2)] : k.startsWith('s-') ? ['eso2', k.slice(2)] : ['eso', k];
+const sinLeer = e => e.startsWith('infantil');
+const nombreDe = (e, a) => sinLeer(e) ? (e === 'infantil5' && a === 'palabras' ? 'Letras y palabras' : ZONAS[a][0]) : e === 'eso2' && a === 'naturales' ? 'Física y Química' : NOMBRES[a];
+const esMini = k => /^[ij]-/.test(k);
+// Clave de una asignatura al guardar: 'naturales' en ESO, 's-naturales' en 2º de ESO, 'p-naturales' en Primaria, 'i-contar' en 4 años y 'j-contar' en 5 años.
+const clave = (e, a) => ({ primaria: 'p-', infantil: 'i-', infantil5: 'j-', eso2: 's-' }[e] || '') + a;
+const deClave = k => k.startsWith('p-') ? ['primaria', k.slice(2)] : esMini(k) ? [k[0] === 'i' ? 'infantil' : 'infantil5', k.slice(2)] : k.startsWith('s-') ? ['eso2', k.slice(2)] : ['eso', k];
 const leer = (k, n, i) => { const [e, a] = deClave(k), q = BANCO[e]?.[a]?.[n]?.q[i]; return q && { p: q[0], o: q[1], x: q[2], bien: 0, ...q[3] }; };
 
 // ---------- Datos guardados en el navegador ----------
@@ -39,7 +40,7 @@ const LOGROS = [
   ['perfecto', 'Nivel perfecto', 'Consigue 3 estrellas en un nivel', () => Object.values(yo.niveles).some(v => v.mejor === 10)],
   ['mejora', 'A la segunda', 'Repite un nivel y mejora tu resultado', () => Object.values(yo.niveles).some(v => v.mejoro)],
   ['repaso', 'Borrón y cuenta nueva', 'Corrige 10 fallos en el repaso', () => yo.repasadas >= 10],
-  ['todas', 'Mochila llena', 'Prueba las 6 asignaturas', () => [ASIG, Object.keys(ZONAS)].some((l, i) => l.every(a => (i ? ['i-'] : ['', 'p-', 's-']).some(p => yo.asig[p + a])))],
+  ['todas', 'Mochila llena', 'Prueba las 6 asignaturas', () => [ASIG, Object.keys(ZONAS)].some((l, i) => l.every(a => (i ? ['i-', 'j-'] : ['', 'p-', 's-']).some(p => yo.asig[p + a])))],
   ['asignatura', 'Asignatura completa', 'Supera los 3 niveles de una asignatura', () => Object.keys(yo.asig).some(k => superados(k) === 3)],
   ['naturales', 'Naturalista', 'Supera los 3 niveles de Naturales o de Física y Química', () => ['', 'p-', 's-'].some(p => superados(p + 'naturales') === 3)],
   ['curso', 'Fin de curso', 'Supera los 18 niveles de una etapa', () => Object.keys(ETAPAS).some(e => ASIG.every(a => superados(clave(e, a)) === 3))],
@@ -98,11 +99,11 @@ const PANTALLAS = {
       <div><button class="boton" type="submit">${yo.nombre ? 'Guardar' : 'Salir al patio'}</button></div></form>`);
   },
   inicio() {
-    const f = fallosDe(yo.etapa).length, mini = yo.etapa === 'infantil';
+    const f = fallosDe(yo.etapa).length, mini = sinLeer(yo.etapa);
     const sinVoz = !hayVoz || (speechSynthesis.getVoices().length && !speechSynthesis.getVoices().some(v => v.lang.startsWith('es')));
     const zona = (a, dibujo, nombre, est) => `<button class="zona" data-asig="${a}">${dibujo}<span class="pie">${nombre}${est}</span></button>`;
     pintar(`<div class="tope"><h1>¿A qué jugamos, ${esc(yo.nombre)}?</h1>${etapas()}</div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : yo.sonido ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
-      ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), n, tres(estrellasDe(nivelDe(clave('infantil', a), 0).mejor)))).join('')
+      ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), nombreDe(yo.etapa, a), tres(estrellasDe(nivelDe(clave(yo.etapa, a), 0).mejor)))).join('')
       : ASIG.map(a => { const h = superados(clave(yo.etapa, a)); return zona(a, ESCENAS[a], nombreDe(yo.etapa, a), `<span class="est" role="img" aria-label="${h} de 3 niveles superados">${h}/3</span>`); }).join('')}</div>
       ${f ? `<div class="repaso"><div><h2>Repasa tus fallos</h2><p>${f === 1 ? 'Tienes 1 pregunta' : `Tienes ${f} preguntas`} para volver a intentar.</p></div><button class="boton" data-repaso="1">Repasar</button></div>` : ''}`);
   },
@@ -115,8 +116,8 @@ const PANTALLAS = {
   },
   jugar() { pregunta(); },
   perfil() {
-    const mini = yo.etapa === 'infantil';
-    const filas = (mini ? Object.keys(ZONAS) : ASIG).map(a => { const v = (mini ? ['infantil'] : ['primaria', 'eso', 'eso2']).map(e => yo.asig[clave(e, a)] || [0, 0]); return [mini ? ZONAS[a][0] : NOMBRES[a], v.reduce((s, x) => s + x[0], 0), v.reduce((s, x) => s + x[1], 0)]; });
+    const mini = sinLeer(yo.etapa);
+    const filas = (mini ? Object.keys(ZONAS) : ASIG).map(a => { const v = (mini ? ['infantil', 'infantil5'] : ['primaria', 'eso', 'eso2']).map(e => yo.asig[clave(e, a)] || [0, 0]); return [mini ? ZONAS[a][0] : NOMBRES[a], v.reduce((s, x) => s + x[0], 0), v.reduce((s, x) => s + x[1], 0)]; });
     pintar(`<div class="quien">${cara(yo.avatar)}<div><h1>${esc(yo.nombre)}</h1><button class="salir" data-ir="entrada">Cambiar personaje o apodo</button></div></div>
       <div class="cifras"><div><b>${tiempo(yo.segundos)}</b>jugando</div><div><b>${hechos()}</b>niveles superados</div><div><b>${estrellas()}</b>estrellas</div><div><b>${yo.mejorRacha}</b>mejor racha</div></div>
       <h2>Aciertos por asignatura</h2><div class="asigs">${filas.map(([a, b, t]) => { const pc = t ? Math.round(100 * b / t) : 0; return `<div><b>${a}</b><div class="barra" style="display:block"><i style="width:${pc}%"></i></div><span>${t ? pc + '\u00a0%' : '–'}<small> ${t ? `(${b} de ${t})` : 'sin jugar'}</small></span></div>`; }).join('')}</div>
@@ -139,7 +140,7 @@ const empezar = n => {
   const ids = barajar([...q.keys()]).sort((a, b) => (v[a] || 0) - (v[b] || 0)).slice(0, esMini(k) ? 5 : 10);
   nueva(nombreDe(yo.etapa, actual) + (esMini(k) ? '' : ': ' + nombre), barajar(ids).map(i => [k, n, i]), { k, nivel: n });
 };
-const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, yo.etapa === 'infantil' ? 5 : 10); if (ids.length) nueva('Repaso de fallos', ids, { repaso: true }); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); guardar(); ir('inicio'); } };
+const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, sinLeer(yo.etapa) ? 5 : 10); if (ids.length) nueva('Repaso de fallos', ids, { repaso: true }); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); guardar(); ir('inicio'); } };
 
 const pregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id), bien = q.bien, d = partida.dada, mini = esMini(it.id[0]), peque = mini || (it.id[0].startsWith('p-') && it.id[1] === 0);
@@ -189,7 +190,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
   if (d.ir) ir(d.ir);
-  else if (d.asig) { actual = d.asig; if (yo.etapa === 'infantil') empezar(0); else ir('asignatura'); }
+  else if (d.asig) { actual = d.asig; if (sinLeer(yo.etapa)) empezar(0); else ir('asignatura'); }
   else if (d.nivel) empezar(+d.nivel);
   else if (d.repaso) repasar();
   else if (d.op) responder(+d.op);

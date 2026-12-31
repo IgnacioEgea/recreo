@@ -4,6 +4,11 @@ Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real
 ## Infantil, 4 años
 - [Criterios y saberes de 4 años, CEIP Juan Ramón Jiménez, Andalucía](https://blogsaverroes.juntadeandalucia.es/ceipjuanramonjimenezviveros/files/2023/12/CRITERIOS-Y-SABERES-4-AÑOS.docx.pdf) y [programación de 4 años, CP Salvador de Madariaga, Madrid](https://site.educa.madrid.org/cp.salvadordemadariaga.daganzo//wp-content/uploads/cp.salvadordemadariaga.daganzo/2026/03/PROGRAMACION-4-anos-B-1-1.pdf): números hasta el 6, cuantificadores, formas, posiciones, rimas y primeros sonidos, emociones, higiene, seres vivos.
 
+## Infantil, 5 años
+- [Saberes lógico-matemáticos de 5 años, EEI Río Ebro, Motril](https://blogsaverroes.juntadeandalucia.es/eeirioebromotril/files/2024/09/tabla-de-saberes-5-anos-logicos-matematicos-1.pdf): números y ordinales del 1 al 10, esfera, cubo, cilindro, cono y pirámide, series de cuatro elementos.
+- [Objetivos de 5 años, CEIP Miraflores, Monachil](https://blogsaverroes.juntadeandalucia.es/ceipmirafloresmonachil/files/2018/10/OBJETIVOS-5-AÑOS.pdf): primeras sumas y restas, sonidos y letras, lectura de palabras sencillas, lateralidad, sentidos. Es anterior a la LOMLOE.
+- [Criterios y saberes de 5 años, CEIP Juan Ramón Jiménez, Andalucía](https://blogsaverroes.juntadeandalucia.es/ceipjuanramonjimenezviveros/files/2023/12/CRITERIOS-DE-EVALUACIÓN-Y-SABERES.-I5AÑOS-1.docx.pdf) y [criterios de 5 años, CEIP Torreblanca, Comunitat Valenciana](https://portal.edu.gva.es/ceiptorreblanca/wp-content/uploads/sites/1253/2025/11/5-ANOS-CRITERIOS-DE-EVALUACION-TRIMESTRES-Espanyol.pdf): seres vivos, emociones, rutinas, doble y mitad, inglés oral.
+
 ## Primaria (nivel 1 = primer ciclo, nivel 2 = segundo, nivel 3 = tercero)
 - Conocimiento del Medio: [INTEF, saberes de Primaria](https://descargas.intef.es/form_red/contenidos_moodle/saberes_primaria.pdf), [Generalitat Valenciana](https://portal.edu.gva.es/noucurriculum/wp-content/uploads/sites/1918/2023/02/Conocimiento-del-Medio-Natural-Social-y-Cultural.pdf)
 - Matemáticas: [CEIP Beato Juan de Ávila, Andalucía](https://blogsaverroes.juntadeandalucia.es/ceip-beato-juan-de-avila/files/2025/02/MATEMATICAS-PRIMARIA.pdf) (primer y segundo ciclo), [Generalitat Valenciana](https://portal.edu.gva.es/noucurriculum/wp-content/uploads/sites/1918/2023/02/Matematicas.pdf) (tercer ciclo)

@@ -1,0 +1,428 @@
+# 5 años. pregunta | correcta otra otra | lo que se dice al responder | dibujo de arriba (opcional)
+## animales
+¿Qué animal tiene plumas? | gallina gato rana | La gallina es un ave y tiene plumas.
+¿Qué animal tiene escamas y aletas? | pez perro pajaro | El pez tiene escamas y aletas.
+¿Qué animal tiene el cuerpo cubierto de pelo? | gato pez gallina | El gato tiene pelo.
+¿Cuál de estos es un insecto? | mariposa pajaro rana | La mariposa es un insecto: tiene seis patas.
+¿Cuál de estos es un ave? | pato mariposa perro | El pato es un ave: tiene plumas y pico.
+¿Qué animal nace de un huevo? | gallina vaca perro | Las gallinas nacen de huevos.
+¿Qué animal nace de la barriga de su madre? | gato pato tortuga | El gato nace de la barriga de su madre.
+¿Qué animal toma leche de su madre al nacer? | oveja gallina pez | La oveja es un mamífero: de pequeña toma leche.
+¿Qué animal nace de un huevo y lleva caparazón? | tortuga vaca gato | Las tortugas nacen de huevos.
+¿Qué animal fue primero un renacuajo? | rana pajaro caballo | El renacuajo crece y se convierte en rana.
+¿Qué animal fue primero una oruga? | mariposa arana pez | La oruga se convierte en mariposa.
+¿De quién es cría el ternero? | vaca oveja caballo | El ternero es la cría de la vaca.
+¿De quién es cría el potro? | caballo vaca cerdo | El potro es la cría del caballo.
+¿De quién es cría el cordero? | oveja cerdo gallina | El cordero es la cría de la oveja.
+¿De quién es cría el pollito? | gallina pato gato | El pollito es la cría de la gallina.
+¿De quién es cría el patito? | pato gallina cerdo | El patito es la cría del pato.
+¿De quién es cría el lechón? | cerdo oveja vaca | El lechón es la cría del cerdo.
+¿De quién es cría el gatito? | gato perro leon | El gatito es la cría del gato.
+¿Quién vive en la colmena? | abeja arana mariposa | Las abejas viven en la colmena.
+¿Quién vive en el establo? | caballo leon pez | El caballo vive en el establo.
+¿Quién vive en el gallinero? | gallina perro pez | Las gallinas viven en el gallinero.
+¿Quién vive en la pecera? | pez gato pajaro | El pez vive en la pecera.
+¿Quién vive en la charca? | rana leon caballo | La rana vive en la charca.
+¿Qué animal es salvaje? | elefante perro gallina | El elefante es un animal salvaje.
+¿Qué animal es doméstico, vive con las personas? | perro leon elefante | El perro es un animal doméstico.
+¿Qué animal come carne? | leon oveja caballo | El león es carnívoro: come carne.
+¿Qué animal solo come plantas? | vaca leon arana | La vaca es herbívora: come plantas.
+¿Qué animal caza moscas con la lengua? | rana vaca pato | La rana tiene una lengua larga y pegajosa.
+¿Qué animal chupa el néctar con una trompita enrollada? | mariposa perro gallina | La mariposa bebe el néctar de las flores.
+¿Qué animal bebe con su trompa? | elefante caballo gato | El elefante coge el agua con la trompa.
+¿Qué animal repta? | serpiente gallina gato | Reptar es arrastrarse por el suelo.
+¿Qué animal galopa? | caballo tortuga pez | El caballo galopa.
+¿Qué animal salta con sus patas de atrás? | rana serpiente pez | La rana da grandes saltos.
+¿Qué animal vuela y no es un ave? | abeja pajaro gallina | La abeja vuela, pero es un insecto.
+¿Qué ave casi no vuela y vive en la granja? | gallina pajaro mariposa | La gallina solo da vuelos muy cortos.
+¿Quién tiene más patas? | arana abeja perro | La araña tiene ocho, la abeja seis y el perro cuatro.
+¿Quién tiene menos patas? | pajaro gato abeja | El pájaro tiene dos patas.
+¿Quién no tiene huesos? | arana perro pajaro | La araña no tiene huesos por dentro.
+¿Qué animal es más pesado? | elefante caballo gato | El elefante es el más pesado.
+¿Qué animal es más ligero? | mariposa cerdo oveja | La mariposa casi no pesa.
+¿Qué animal es más lento? | tortuga perro caballo | La tortuga es muy lenta.
+¿Qué animal relincha? | caballo gato oveja | El caballo relincha.
+¿Qué animal muge? | vaca oveja perro | La vaca muge.
+¿Qué animal maúlla? | gato perro leon | El gato maúlla.
+¿Qué animal ladra? | perro gato vaca | El perro ladra.
+¿Qué animal bala? | oveja vaca cerdo | La oveja bala: beee.
+¿Qué animal ruge? | leon gato cerdo | El león ruge.
+¿Qué animal gruñe y se revuelca en el barro? | cerdo gallina gato | El cerdo gruñe.
+¿Qué animal cacarea? | gallina pato oveja | La gallina cacarea.
+¿Qué animal croa? | rana pez perro | La rana croa.
+¿Qué animal zumba? | abeja gato rana | La abeja zumba.
+¿De qué animal sale la lana de tu gorro? | oveja perro gallina | La lana sale de la oveja. | gorro
+¿Qué animal nos da la leche para hacer queso? | vaca cerdo caballo | Con la leche de vaca se hace queso. | leche
+¿Qué animal puso este huevo que comemos? | gallina oveja vaca | Lo puso una gallina. | huevo
+¿Quién fabrica la miel que tomamos? | abeja mariposa arana | Las abejas fabrican la miel.
+¿Qué es un ser vivo? | flor llave coche | La flor nace, crece y muere: es un ser vivo.
+¿Qué cosa no está viva? | pelota arbol gato | La pelota no nace ni crece.
+¿Qué necesita agua para vivir? | planta silla libro | La planta necesita agua.
+¿Qué necesita comer para vivir? | perro tren campana | El perro come para vivir.
+¿Qué cosa puede crecer? | bebe zapato mesa | El bebé crece.
+¿Qué necesitan las plantas además de agua y tierra? | sol helado movil | Las plantas necesitan la luz del sol.
+Plantas una semilla y la riegas. ¿Qué sale? | planta huevo coche | De la semilla sale una planta.
+¿Qué crece después en un manzano, cuando se va la flor? | cont:1:manzana huevo pan | De la flor sale la manzana. | flor
+¿Qué planta vive donde casi no llueve? | cactus seta flor | El cactus guarda agua dentro.
+¿Qué planta es la más alta? | arbol flor seta | El árbol es la más alta.
+¿Qué sale en el bosque cuando llueve y tiene sombrero? | seta cactus sol | La seta. No es una planta: es un hongo.
+¿Qué verdura crece bajo la tierra? | zanahoria platano pan | La zanahoria es una raíz.
+¿En qué dibujo se caen las hojas del árbol? | otono nieve playa | En otoño caen las hojas.
+En primavera, ¿qué sale en los jardines? | flor nieve otono | En primavera salen las flores.
+¿Quién ayuda a las flores llevando el polen? | abeja gato pez | Las abejas llevan el polen de flor en flor.
+¿Qué animal ya no existe? | dino vaca elefante | Los dinosaurios gigantes se extinguieron.
+¿Cómo cuidamos al perro? Toca lo que necesita beber. | vasoLleno helado jabon | El perro necesita agua limpia. | perro
+¿Qué cuidamos en el campo y no arrancamos? | flor pelota zapato | Miramos las flores sin arrancarlas.
+Adivina: tejo una red sin ser pescador. | arana pez gato | ¡Es la araña!
+Adivina: de pequeña fui oruga y ahora tengo alas de colores. | mariposa pajaro abeja | ¡Es la mariposa!
+Adivina: soy el rey de la selva y tengo melena. | leon perro caballo | ¡Es el león!
+Adivina: no tengo patas, no tengo alas y saco la lengua. | serpiente rana gato | ¡Es la serpiente!
+Adivina: te llevo en mi lomo y como zanahorias. | caballo pez gallina | ¡Es el caballo!
+Adivina: soy amigo de los niños, muevo el rabo y guardo la casa. | perro gallina pez | ¡Es el perro!
+Adivina: tengo pico plano y patas para nadar. | pato gallina gato | ¡Es el pato!
+Adivina: me crecen hojas, doy sombra y no me muevo del sitio. | arbol caballo coche | ¡Es el árbol!
+¿Quién canta por la mañana en los árboles? | pajaro pez cerdo | Los pájaros cantan.
+¿Qué animal es más grande que un caballo? | elefante gallina perro | El elefante es más grande.
+¿Qué animal es más pequeño que un pájaro? | abeja vaca leon | La abeja es muy pequeña.
+## formas
+¿Qué cuerpo es como una pelota? | cuerpo:esfera cuerpo:cubo cuerpo:cono | Se llama esfera.
+¿Qué cuerpo es como un dado? | cuerpo:cubo cuerpo:esfera cuerpo:cilindro | Se llama cubo.
+¿Qué cuerpo es como una lata? | cuerpo:cilindro cuerpo:cubo cuerpo:cono | Se llama cilindro.
+¿Qué cuerpo es como un cucurucho? | cuerpo:cono cuerpo:cubo cuerpo:esfera | Se llama cono.
+¿Qué cuerpo es como las pirámides de Egipto? | cuerpo:piramide cuerpo:esfera cuerpo:cilindro | Se llama pirámide. | piramides
+Toca la esfera. | cuerpo:esfera cuerpo:cilindro cuerpo:piramide | Esta es la esfera.
+Toca el cubo. | cuerpo:cubo cuerpo:cono cuerpo:esfera | Este es el cubo.
+Toca el cilindro. | cuerpo:cilindro cuerpo:esfera cuerpo:cubo | Este es el cilindro.
+Toca el cono. | cuerpo:cono cuerpo:cilindro cuerpo:cubo | Este es el cono.
+Toca la pirámide. | cuerpo:piramide cuerpo:cubo cuerpo:cilindro | Esta es la pirámide.
+¿Qué cuerpo rueda hacia cualquier lado? | cuerpo:esfera cuerpo:cubo cuerpo:piramide | La esfera rueda siempre.
+¿Qué cuerpo no rueda? | cuerpo:cubo cuerpo:esfera cuerpo:cilindro | El cubo no rueda.
+¿Con qué cuerpo haces mejor una torre alta? | cuerpo:cubo cuerpo:esfera cuerpo:cono | Los cubos se apilan muy bien. | torre:4
+Mira la pelota. ¿Qué cuerpo se le parece? | cuerpo:esfera cuerpo:cubo cuerpo:cono | La pelota es una esfera. | pelota
+Mira el tambor. ¿Qué cuerpo se le parece? | cuerpo:cilindro cuerpo:esfera cuerpo:piramide | El tambor es un cilindro. | tambor
+Mira el helado. ¿A qué cuerpo se parece el cucurucho? | cuerpo:cono cuerpo:cubo cuerpo:cilindro | El cucurucho es un cono. | helado
+Toca el pentágono, que tiene cinco lados. | fig:5 fig:4 fig:3 | El pentágono tiene cinco lados.
+Toca el hexágono, que tiene seis lados. | fig:6 fig:3 fig:4 | El hexágono tiene seis lados.
+¿Qué figura tiene todos los lados iguales y cuatro puntas? | fig:4 rectangulo fig:3 | Es el cuadrado.
+¿Qué figura tiene dos lados largos y dos cortos? | rectangulo fig:4 fig:0 | Es el rectángulo.
+¿Qué figura tiene más lados? | fig:6 fig:4 fig:3 | El hexágono tiene seis lados.
+¿Qué figura tiene menos lados? | fig:3 fig:4 fig:5 | El triángulo tiene tres lados.
+¿Qué figura está hecha con una línea curva? | fig:0 fig:3 fig:4 | El círculo es una línea curva cerrada.
+Si juntas dos cuadrados iguales, ¿qué figura sale? | rectangulo fig:0 fig:3 | Sale un rectángulo.
+Si doblas un cuadrado juntando dos puntas contrarias, ¿qué sale? | fig:3 fig:0 fig:5 | Sale un triángulo.
+¿Qué figura ves en una rueda? | fig:0 fig:4 fig:3 | La rueda es un círculo. | rueda
+¿Qué figura ves en el tejado de esta casa? | fig:3 fig:0 fig:6 | El tejado es como un triángulo. | casa
+¿Qué figura se parece a un libro cerrado? | rectangulo fig:0 fig:3 | El libro es un rectángulo. | libro
+Las celdas de las abejas tienen seis lados. ¿Qué figura es? | fig:6 fig:0 fig:3 | Las celdas son hexágonos. | abeja
+Círculo, triángulo, círculo, triángulo. ¿Qué va ahora? | fig:0 fig:3 fig:4 | Ahora va el círculo. | fila:0:3:0:3
+Cuadrado, círculo, cuadrado, círculo. ¿Qué va ahora? | fig:4 fig:0 fig:3 | Ahora va el cuadrado. | fila:4:0:4:0
+Triángulo, cuadrado, triángulo, cuadrado. ¿Qué va ahora? | fig:3 fig:4 fig:0 | Ahora va el triángulo. | fila:3:4:3:4
+Círculo, triángulo, cuadrado, círculo. ¿Qué va ahora? | fig:3 fig:0 fig:4 | Ahora va el triángulo. | fila:0:3:4:0
+Cuadrado, triángulo, círculo, cuadrado. ¿Qué va ahora? | fig:3 fig:4 fig:0 | Ahora va el triángulo. | fila:4:3:0:4
+Círculo, círculo, cuadrado, círculo. ¿Qué va ahora? | fig:0 fig:4 fig:3 | Ahora va otro círculo. | fila:0:0:4:0
+Triángulo, círculo, círculo, triángulo. ¿Qué va ahora? | fig:0 fig:3 fig:4 | Ahora va el círculo. | fila:3:0:0:3
+Rojo, azul, verde, rojo. ¿Qué color va ahora? | globo:#1f56c9 globo:#d6263b globo:#ffd034 | Ahora va el azul. | serie:#d6263b:#1f56c9:#38b35a:#d6263b
+Amarillo, morado, rosa, amarillo. ¿Qué color va ahora? | globo:#8a4fd0 globo:#ffd034 globo:#38b35a | Ahora va el morado. | serie:#ffd034:#8a4fd0:#ff8fc0:#ffd034
+Verde, verde, rojo, verde. ¿Qué color va ahora? | globo:#38b35a globo:#d6263b globo:#1f56c9 | Ahora va otro verde. | serie:#38b35a:#38b35a:#d6263b:#38b35a
+Azul, naranja, naranja, azul. ¿Qué color va ahora? | globo:#f58a1f globo:#1f56c9 globo:#38b35a | Ahora va el naranja. | serie:#1f56c9:#f58a1f:#f58a1f:#1f56c9
+Negro, blanco, negro, blanco. ¿Qué color va ahora? | globo:#1a1a1a globo:#ffffff globo:#d6263b | Ahora va el negro. | serie:#1a1a1a:#ffffff:#1a1a1a:#ffffff
+Morado, amarillo, morado, amarillo. ¿Qué color va ahora? | globo:#8a4fd0 globo:#ffd034 globo:#1f56c9 | Ahora va el morado. | serie:#8a4fd0:#ffd034:#8a4fd0:#ffd034
+¿Qué flecha señala hacia arriba? | flecha:arriba flecha:abajo flecha:derecha | Esta va hacia arriba.
+¿Qué flecha señala hacia abajo? | flecha:abajo flecha:arriba flecha:izquierda | Esta va hacia abajo.
+¿Qué flecha señala hacia la derecha? | flecha:derecha flecha:izquierda flecha:arriba | Esta va hacia la derecha.
+¿Qué flecha señala hacia la izquierda? | flecha:izquierda flecha:derecha flecha:abajo | Esta va hacia la izquierda.
+El avión despega. ¿Hacia dónde va? | flecha:arriba flecha:abajo flecha:izquierda | El avión sube. | avion
+Llueve. ¿Hacia dónde caen las gotas? | flecha:abajo flecha:arriba flecha:derecha | Las gotas caen hacia abajo. | lluvia
+Mira la flecha. ¿Cuál señala al otro lado? | flecha:izquierda flecha:derecha flecha:arriba | Derecha e izquierda son lados contrarios. | flecha:derecha
+¿Qué cinta es la más larga? | cinta:10 cinta:6 cinta:3 | Esta es la más larga.
+¿Qué cinta es la más corta? | cinta:3 cinta:6 cinta:10 | Esta es la más corta.
+¿Qué cinta mide igual que la de arriba? | cinta:6 cinta:3 cinta:10 | Las dos miden igual. | cinta:6
+¿Qué cinta es más larga que la de arriba? | cinta:9 cinta:4 cinta:2 | Esta es más larga. | cinta:5
+¿Qué cinta es más corta que la de arriba? | cinta:3 cinta:8 cinta:10 | Esta es más corta. | cinta:6
+¿Qué torre es más alta que la de arriba? | torre:5 torre:2 torre:1 | Esta es más alta. | torre:3
+¿Qué torre es más baja que la de arriba? | torre:2 torre:4 torre:5 | Esta es más baja. | torre:3
+Ordena de pequeña a grande. ¿Qué pelota va la última? | tam:84 tam:50 tam:26 | La última es la más grande.
+Ordena de grande a pequeña. ¿Qué pelota va la última? | tam:26 tam:50 tam:84 | La última es la más pequeña.
+¿Qué pesa más? | coche libro lapiz | El coche pesa mucho más.
+¿Qué pesa menos? | lapiz silla bici | El lápiz pesa muy poco.
+¿En qué vaso cabe más agua todavía? | vasoVacio vasoMedio vasoLleno | En el vacío cabe más.
+¿Qué vaso tiene más agua? | vasoLleno vasoMedio vasoVacio | El que está lleno.
+Lleno, medio lleno… ¿cuál sigue? | vasoVacio vasoLleno vasoMedio | El vacío: cada vez hay menos agua.
+¿Qué color sale al mezclar azul y rojo? | globo:#8a4fd0 globo:#f58a1f globo:#38b35a | Sale morado. | mezcla:#1f56c9:#d6263b
+¿Qué color sale al mezclar amarillo y rojo? | globo:#f58a1f globo:#8a4fd0 globo:#38b35a | Sale naranja. | mezcla:#ffd034:#d6263b
+¿Qué color sale al mezclar blanco y rojo? | globo:#ff8fc0 globo:#8a4fd0 globo:#f58a1f | Sale rosa. | mezcla:#ffffff:#d6263b
+¿Qué color sale al mezclar amarillo y azul? | globo:#38b35a globo:#8a4fd0 globo:#f58a1f | Sale verde. | mezcla:#ffd034:#1f56c9
+¿Cuál no es un cuerpo que ruede? | cuerpo:piramide cuerpo:esfera cuerpo:cilindro | La pirámide no rueda.
+¿Dónde ha rodado la pelota? Está bajo la mesa. | pos:debajo pos:sobre pos:lado | La pelota está debajo de la mesa.
+La pelota no está encima ni debajo de la mesa. ¿Dónde está? | pos:lado pos:sobre pos:debajo | Está al lado.
+La pelota no está dentro de la caja ni encima. ¿Dónde está? | pos:fuera pos:dentro pos:encima | Está fuera.
+¿Qué reloj marca las tres en punto? La aguja pequeña señala el tres. | reloj:3:0 reloj:6:0 reloj:9:0 | Son las tres en punto.
+¿Qué reloj marca las seis en punto? La aguja pequeña señala el seis. | reloj:6:0 reloj:2:0 reloj:10:0 | Son las seis en punto.
+¿Qué moneda es la de dos euros? Tiene un dos. | moneda:2 moneda:1 rueda | Esta es la moneda de dos euros.
+¿Dónde está pintado medio círculo? | frac:1:2 frac:1:4 frac:2:3 | Está pintada la mitad.
+¿Qué tiene forma de triángulo? | montana libro pelota | La montaña termina en punta como un triángulo.
+¿Qué dibujo no es azul, ni rojo, ni verde? | globo:#ffd034 globo:#d6263b globo:#38b35a | Es el amarillo.
+Es redonda y es roja. ¿Qué es? | pelota sol libro | Es la pelota roja.
+Es amarillo y no se come. ¿Qué es? | sol platano rana | Es el sol.
+Es verde y salta. ¿Qué es? | rana cactus platano | Es la rana.
+Es largo, amarillo y se come. ¿Qué es? | platano sol pan | Es el plátano.
+## palabras
+Toca la letra A, de abeja. | letra:A letra:O letra:M | Esta es la A. | abeja
+Toca la letra E, de elefante. | letra:E letra:A letra:S | Esta es la E. | elefante
+Toca la letra I, de iglú. | letra:I letra:U letra:L | Esta es la I.
+Toca la letra O, de oveja. | letra:O letra:E letra:T | Esta es la O. | oveja
+Toca la letra U, de uva. | letra:U letra:I letra:P | Esta es la U.
+Toca la letra M, de mano. | letra:M letra:S letra:P | Esta es la M. | mano
+Toca la letra P, de pato. | letra:P letra:L letra:T | Esta es la P. | pato
+Toca la letra S, de sol. | letra:S letra:N letra:M | Esta es la S. | sol
+Toca la letra L, de luna. | letra:L letra:T letra:F | Esta es la L. | lunaLlena
+Toca la letra T, de tren. | letra:T letra:D letra:L | Esta es la T. | tren
+Toca la letra N, de nube. | letra:N letra:R letra:S | Esta es la N.
+Toca la letra F, de flor. | letra:F letra:P letra:M | Esta es la F. | flor
+Toca la letra G, de gato. | letra:G letra:S letra:T | Esta es la G. | gato
+Toca la letra C, de casa. | letra:C letra:F letra:L | Esta es la C. | casa
+Toca la letra V, de vaca. | letra:V letra:L letra:M | Esta es la V. | vaca
+¿Con qué letra empieza «mesa»? | letra:M letra:A letra:T | Mmm-esa: empieza por M. | mesa
+¿Con qué letra empieza «pelota»? | letra:P letra:S letra:L | P-elota: empieza por P. | pelota
+¿Con qué letra empieza «libro»? | letra:L letra:M letra:O | L-ibro: empieza por L. | libro
+¿Con qué letra empieza «silla»? | letra:S letra:L letra:P | S-illa: empieza por S. | silla
+¿Con qué letra empieza «tortuga»? | letra:T letra:N letra:A | T-ortuga: empieza por T. | tortuga
+¿Con qué letra empieza «rana»? | letra:R letra:N letra:S | R-ana: empieza por R. | rana
+¿Con qué letra empieza «dado»? | letra:D letra:T letra:O | D-ado: empieza por D.
+¿Con qué vocal empieza «avión»? | letra:A letra:E letra:O | Avión empieza por A. | avion
+¿Con qué vocal empieza «oreja»? | letra:O letra:A letra:U | Oreja empieza por O. | oreja
+¿Con qué vocal termina «perro»? | letra:O letra:A letra:E | Perro termina en O. | perro
+¿Con qué vocal termina «vaca»? | letra:A letra:E letra:O | Vaca termina en A. | vaca
+¿Con qué vocal termina «leche»? | letra:E letra:O letra:I | Leche termina en E. | leche
+¿Cuál es una vocal? | letra:E letra:M letra:S | Las vocales son A, E, I, O, U.
+¿Cuál no es una vocal? | letra:P letra:A letra:I | La P no es una vocal. Las vocales son A, E, I, O, U.
+Lee la palabra: S, O, L. ¿Qué dibujo es? | sol lunaLlena casa | Pone sol. | palabra:SOL
+Lee la palabra: P, A, N. ¿Qué dibujo es? | pan pez mano | Pone pan. | palabra:PAN
+Lee la palabra: P, E, Z. ¿Qué dibujo es? | pez pan pato | Pone pez. | palabra:PEZ
+Mira la palabra de arriba. Empieza por M. ¿Qué dibujo es? | mano pelota sol | Pone mano. | palabra:MANO
+Mira la palabra de arriba. Empieza por G. ¿Qué dibujo es? | gato vaca oveja | Pone gato. | palabra:GATO
+Mira la palabra de arriba. Empieza por V. ¿Qué dibujo es? | vaca rana libro | Pone vaca. | palabra:VACA
+¿Dónde pone «sol»? | palabra:SOL palabra:PAN palabra:GATO | Aquí pone sol. | sol
+¿Dónde pone «pan»? | palabra:PAN palabra:SOL palabra:MESA | Aquí pone pan. | pan
+¿Dónde pone «gato»? | palabra:GATO palabra:SOL palabra:PELOTA | Aquí pone gato. | gato
+¿Dónde pone «oso»? Empieza y termina por O. | palabra:OSO palabra:MESA palabra:PAN | Aquí pone oso.
+¿Dónde pone «mamá»? | palabra:MAMÁ palabra:LUNA palabra:PEZ | Aquí pone mamá.
+¿Dónde pone «luna»? | palabra:LUNA palabra:PATO palabra:MESA | Aquí pone luna. | lunaLlena
+¿Qué palabra es la más larga? | palabra:MARIPOSA palabra:SOL palabra:GATO | Mariposa tiene muchas letras.
+¿Qué palabra es la más corta? | palabra:PEZ palabra:TORTUGA palabra:CASTILLO | Pez es la más corta.
+Da palmadas: ga-to. ¿Cuántas son? Toca el número. | num:2 num:1 num:4 | Ga-to: dos palmadas. | gato
+Da palmadas: sol. ¿Cuántas son? Toca el número. | num:1 num:2 num:3 | Sol: una palmada. | sol
+Da palmadas: pe-lo-ta. ¿Cuántas son? Toca el número. | num:3 num:2 num:5 | Pe-lo-ta: tres palmadas. | pelota
+Da palmadas: ma-ri-po-sa. ¿Cuántas son? Toca el número. | num:4 num:2 num:3 | Ma-ri-po-sa: cuatro palmadas. | mariposa
+Da palmadas: ca-sa. ¿Cuántas son? Toca el número. | num:2 num:3 num:1 | Ca-sa: dos palmadas. | casa
+Da palmadas: tor-tu-ga. ¿Cuántas son? Toca el número. | num:3 num:1 num:4 | Tor-tu-ga: tres palmadas. | tortuga
+¿Qué dibujo empieza por «pa»? | pato mesa libro | Pa-to empieza por pa.
+¿Qué dibujo empieza por «ca»? | caballo pelota sol | Ca-ba-llo empieza por ca.
+¿Qué dibujo empieza por «le»? | leon gato tambor | Le-ón empieza por le.
+¿Qué dibujo empieza por «me»? | mesa mano silla | Me-sa empieza por me.
+¿Qué dibujo empieza por «ga»? | gallina rana coche | Ga-lli-na empieza por ga.
+¿Qué dibujo termina en «ta»? | pelota gato casa | Pe-lo-ta termina en ta.
+¿Qué dibujo termina en «to»? | zapato mesa tren | Za-pa-to termina en to.
+¿Qué dibujo rima con «ratón»? | avion gato mesa | Ratón y avión riman.
+¿Qué dibujo rima con «botella»? | varios:1:estrella pan coche | Botella y estrella riman.
+¿Qué dibujo rima con «pino»? | molino mano vaca | Pino y molino riman.
+¿Qué dibujo rima con «limón»? | leon mesa sol | Limón y león riman.
+¿Qué dibujo rima con «cepillo»? | castillo cama pez | Cepillo y castillo riman.
+¿Qué dibujo rima con «ventana»? | cont:1:manzana pan coche | Ventana y manzana riman.
+¿Qué es lo contrario de «lleno»? | vasoVacio vasoLleno pan | Lo contrario de lleno es vacío. | vasoLleno
+¿Qué es lo contrario de «día»? Toca la noche. | lunaLlena sol flor | Día y noche son contrarios. | sol
+Está caliente. ¿Qué dibujo es lo contrario? | cubito fuego sol | El hielo está frío. | fuego
+Lo contrario de triste es alegre. ¿Cuál es? | emo:alegre emo:miedo emo:enfadado | Esta cara está alegre. | emo:triste
+¿Cuál es una fruta? | platano tijeras silla | El plátano es una fruta.
+¿Cuál es un juguete? | pelota jabon pan | La pelota es para jugar.
+¿Cuál es un mueble? | silla platano gato | La silla es un mueble.
+¿Cuál es un instrumento de música? | guitarra tijeras libro | La guitarra suena.
+¿Cuál es una prenda de ropa? | camiseta mesa pan | La camiseta es ropa.
+¿Cuál es un medio de transporte? | autobus cama arbol | El autobús nos lleva.
+Silla, mesa, cama… ¿Cuál no es un mueble? | perro silla mesa | El perro es un animal.
+¿Cuál no es ropa? | helado gorro camiseta | El helado se come.
+¿Dónde trabaja la maestra? | colegio hospital castillo | La maestra trabaja en el colegio.
+En el cuento, ¿qué perdió Cenicienta al salir del baile? | zapato gorro llave | Perdió un zapato de cristal.
+En el cuento, ¿qué fruta comió Blancanieves? | cont:1:manzana platano zanahoria | Comió una manzana envenenada.
+En el cuento, ¿dónde vivían los tres cerditos? | casa castillo cueva | Cada uno hizo una casa.
+En el cuento, ¿qué creció con las habichuelas mágicas? | planta coche libro | Creció una planta enorme hasta el cielo.
+El niño lee un ___. ¿Qué falta? | libro pan gato | El niño lee un libro.
+La niña bebe ___. ¿Qué falta? | leche silla tren | La niña bebe leche.
+Abro la puerta con la ___. ¿Qué falta? | llave cama nariz | Abro la puerta con la llave.
+¿Qué usamos para escribir nuestro nombre? | lapiz jabon tijeras | Escribimos con el lápiz.
+¿Qué abrimos por la primera página? | libro pelota movil | El libro tiene páginas.
+Adivina: tengo agujas y no coso, tengo números y no cuento. | reloj:10:10 lapiz tijeras | ¡Es el reloj!
+Adivina: tengo teclas o botones, sueno y hablas conmigo. | movil campana pan | ¡Es el teléfono!
+Adivina: tengo cuerdas y no ato nada. Hago música. | guitarra tambor zapato | ¡Es la guitarra!
+Adivina: entro seca y salgo mojada, doy espuma y me gasto. | jabon pan libro | ¡Es la pastilla de jabón!
+Adivina: soy un palito con punta y dejo mi huella en el papel. | lapiz llave vela | ¡Es el lápiz!
+Adivina: cuanto más me quemo, más bajita me quedo. | vela arbol silla | ¡Es la vela!
+## cuerpo
+La lengua nota los sabores. ¿Qué puedes saborear? | helado campana lunaLlena | El helado se saborea con la lengua.
+El sentido de la vista está en… | ojo oreja mano | Vemos con los ojos.
+El sentido del oído está en… | oreja nariz ojo | Oímos con los oídos.
+El sentido del olfato está en… | nariz mano oreja | Olemos con la nariz.
+El sentido del tacto lo usamos mucho con… | mano nariz ojo | Tocamos con las manos.
+¿De qué tenemos solo una en la cara? | nariz ojo oreja | Tenemos una nariz, dos ojos y dos orejas.
+¿Qué órgano mueve la sangre? | corazon ojo mano | El corazón mueve la sangre.
+¿Qué late más deprisa cuando corres? | corazon nariz oreja | El corazón late más deprisa.
+¿Qué parte del cuerpo tiene cinco dedos? | mano oreja nariz | La mano tiene cinco dedos.
+Cierra los ojos. ¿Qué sentido te dice que suena una campana? | oreja ojo nariz | Lo oyes con los oídos. | campana
+¿Con qué sabes de qué color es el globo? | ojo oreja mano | El color se ve con los ojos. | globo:#d6263b
+¿Con qué sabes que una flor huele bien? | nariz ojo oreja | Se huele con la nariz. | flor
+¿Con qué notas que el hielo está frío? | mano oreja nariz | Lo notas al tocarlo. | cubito
+Estoy muy enfadado. ¿Qué cara tengo? | emo:enfadado emo:alegre emo:triste | Respiro despacio y cuento hasta diez.
+Mi equipo ha ganado y me felicitan. ¿Qué cara pongo? | emo:alegre emo:triste emo:miedo | Estoy orgulloso y contento.
+He perdido mi peluche. ¿Qué cara pongo? | emo:triste emo:alegre emo:enfadado | Estoy triste. Puedo pedir ayuda para buscarlo.
+Está muy oscuro y no veo nada. ¿Qué cara pongo? | emo:miedo emo:alegre emo:enfadado | Tengo miedo. Puedo encender una luz.
+Alguien ha roto mi dibujo a propósito. ¿Qué cara pongo? | emo:enfadado emo:alegre emo:miedo | Me enfado. Le digo que no me ha gustado.
+Un amigo me invita a su cumpleaños. ¿Qué cara pongo? | emo:alegre emo:enfadado emo:triste | Estoy contento.
+¿Quién necesita que le pregunten «qué te pasa»? | emo:triste emo:alegre pelota | Está triste y le ayuda hablar.
+¿Quién necesita calmarse y respirar hondo? | emo:enfadado emo:alegre emo:triste | Está enfadado. Respirar hondo ayuda.
+Le doy las gracias a mi amiga. ¿Qué cara pone? | emo:alegre emo:triste emo:miedo | A todos nos gusta que nos den las gracias.
+Un niño se ha caído y se ha hecho daño. ¿Qué cara tiene? | emo:triste emo:alegre emo:enfadado | Le duele. Le ayudamos a levantarse.
+¿Qué haces primero al levantarte? Toca de dónde sales. | cama colegio playa | Primero sales de la cama.
+¿Qué te pones antes de los zapatos y sobre el cuerpo? | camiseta casco paraguas | Primero la camiseta.
+¿Qué te pones al final para salir a la calle? | zapato cama jabon | Los zapatos van al final.
+Por la mañana desayunas y luego vas al… | colegio cama lunaLlena | Vas al colegio.
+Ya es de noche. ¿Qué toca ahora? | cama colegio playa | Toca dormir.
+¿Qué haces justo antes de irte a dormir? Toca lo que usas. | cepillo pelota mochila | Nos cepillamos los dientes.
+Vienes del parque con las manos sucias. ¿Qué usas? | jabon helado gorro | Agua y jabón.
+¿Qué necesitas cuando te vas a bañar? | jabon libro llave | El jabón limpia la piel.
+¿Qué comida es mejor para merendar todos los días? | platano helado zapato | La fruta es muy sana.
+¿Qué comida tomamos solo de vez en cuando? | helado zanahoria pan | El helado tiene mucho azúcar.
+¿Qué bebida es la mejor para la sed? | vasoLleno helado vasoVacio | El agua es la mejor bebida.
+¿Qué alimento ayuda a tener los huesos fuertes? | leche helado zapato | La leche tiene calcio.
+¿Qué alimento viene de una planta? | zanahoria huevo leche | La zanahoria crece en la tierra.
+¿Qué alimento viene de un animal? | huevo platano pan | El huevo lo pone la gallina.
+¿Con qué se hace una tortilla? | huevo libro jabon | Con huevo.
+¿Qué te pones para montar en bici? | casco corona bombero | El casco te protege. | bici
+¿Qué tiene tres luces y ordena el tráfico? | semaforo tren cama | El semáforo. Con el rojo esperamos.
+Vas a cruzar la calle. ¿Qué miras? | semaforo helado arbol | Miramos el semáforo y damos la mano a un mayor.
+Hay fuego. ¿Quién viene a apagarlo? | bombero corona gorro | Vienen los bomberos. | fuego
+¿Adónde te llevan si te rompes un brazo? | hospital teatro playa | Al hospital.
+¿Qué no debes encender tú solo? | fuego libro pelota | El fuego es peligroso.
+¿Qué usas con cuidado para recortar? | tijeras pan cama | Las tijeras se cogen por el mango.
+¿Dónde te sientas en el coche? Toca el coche. | coche playa mesa | Detrás, en tu sillita y con cinturón.
+Hoy es verano y hace calor. ¿Adónde vamos? | playa nieve colegio | A la playa.
+Hoy es invierno y hace mucho frío. ¿Qué vemos en la montaña? | nieve flor playa | Hay nieve.
+¿Qué dibujo es del otoño? | otono playa nieve | Caen las hojas.
+¿Qué dibujo es del verano? | playa nieve otono | En verano vamos a la playa.
+¿Qué dibujo es del invierno? | nieve playa flor | En invierno nieva.
+¿Qué te pones en verano? | camiseta gorro paraguas | Una camiseta de manga corta.
+¿Qué te pones en invierno en la cabeza? | gorro corona casco | Un gorro de lana.
+Ha salido el sol después de llover. ¿Qué cierras? | paraguas libro cama | Cierras el paraguas. | sol
+¿Qué hay en el cielo cuando es de noche? | lunaLlena sol arbol | La luna y las estrellas.
+¿Quién nació hace más años? | abuela nina bebe | La abuela nació antes.
+¿Quién nació hace menos tiempo? | bebe nina abuela | El bebé acaba de nacer.
+Primero fui un bebé. ¿Qué soy ahora? | nina bebe abuela | Ahora soy una niña. | bebe
+Seré mayor y tendré nietos. ¿Quién seré? | abuela bebe nina | Seré abuela. | nina
+¿Quién es la madre de tu padre? | abuela nina bebe | Es tu abuela.
+¿Dónde trabaja la médica? | hospital castillo colegio | En el hospital.
+¿Dónde trabaja el actor? | teatro hospital playa | En el teatro.
+¿Qué conduce el granjero? | tractor avion velero | Conduce el tractor.
+¿Qué pilota la piloto? | avion tractor bici | Pilota el avión.
+¿Qué reparte el cartero? | carta pan leche | Reparte cartas.
+¿Qué hace la panadera? | pan zapato libro | Hace pan.
+¿Qué usa el pintor o la pintora para dibujar antes de pintar? | lapiz llave jabon | Usa el lápiz.
+¿A qué contenedor va una caja de cartón? | contenedor:azul contenedor:amarillo contenedor:verde | El cartón va al azul.
+¿A qué contenedor va una botella de vidrio? | contenedor:verde contenedor:azul contenedor:amarillo | El vidrio va al verde.
+¿A qué contenedor va un brik de leche? | contenedor:amarillo contenedor:azul contenedor:verde | Los briks van al amarillo. | leche
+¿Qué apagas cuando te vas del cuarto? | bombilla cama silla | Apagas la luz para ahorrar.
+¿Qué no hay que malgastar? Toca lo que sale del grifo. | gota pelota zapato | El agua es un tesoro.
+Un amigo se ha olvidado el almuerzo. ¿Qué le puedes dar? | platano zapato llave | Compartes tu fruta.
+Has tirado los juguetes al suelo. ¿Qué recoges? | pelota arbol sol | Recogemos cuando acabamos de jugar.
+Hay un bebé dormido. ¿Qué no tocamos ahora? | tambor cama libro | El tambor hace mucho ruido. | bebe
+Es la hora del cuento. ¿Qué cogemos? | libro tambor pelota | Cogemos un libro.
+¿Dónde pedimos silencio porque hay enfermos? | hospital playa ciudad | En el hospital hablamos bajito.
+¿Dónde vemos una obra con la abuela? | teatro hospital mesa | En el teatro.
+¿Dónde hay muchos edificios, coches y tiendas? | ciudad playa montana | En la ciudad.
+¿Qué transporte usamos para ir a un país muy lejano? | avion bici tractor | El avión.
+¿Qué guardas en la mochila para el cole? | libro cama arbol | El libro. | mochila
+Te has puesto malito y tienes fiebre. ¿Dónde descansas? | cama playa coche | En la cama.
+## ingles
+Orange | globo:#f58a1f globo:#ff8fc0 globo:#7a4a22 | «Orange» es naranja.
+Purple | globo:#8a4fd0 globo:#1a1a1a globo:#ff8fc0 | «Purple» es morado.
+Seven | num:7 num:6 num:9 | «Seven» es siete.
+Eight | num:8 num:3 num:10 | «Eight» es ocho.
+Nine | num:9 num:7 num:5 | «Nine» es nueve.
+Ten | num:10 num:8 num:2 | «Ten» es diez.
+Six | num:6 num:7 num:9 | «Six» es seis.
+A red ball | pelota globo:#1f56c9 sol | «A red ball» es una pelota roja.
+A yellow banana | platano zanahoria cont:1:manzana | «A yellow banana» es un plátano amarillo.
+A blue balloon | globo:#1f56c9 globo:#d6263b globo:#ffd034 | «A blue balloon» es un globo azul.
+A green balloon | globo:#38b35a globo:#ff8fc0 globo:#1f56c9 | «A green balloon» es un globo verde.
+A pink pig | cerdo vaca pato | «A pink pig» es un cerdo rosa.
+A green frog | rana leon cerdo | «A green frog» es una rana verde.
+A grey elephant | elefante cerdo rana | «A grey elephant» es un elefante gris.
+Two apples | grupo:2:manzana grupo:5:manzana grupo:8:manzana | «Two apples» son dos manzanas.
+Three fish | grupo:3:pez grupo:1:pez grupo:7:pez | «Three fish» son tres peces.
+Five flowers | grupo:5:flor grupo:2:flor grupo:9:flor | «Five flowers» son cinco flores.
+Six stars | grupo:6:estrella grupo:3:estrella grupo:1:estrella | «Six stars» son seis estrellas.
+Seven apples | grupo:7:manzana grupo:4:manzana grupo:10:manzana | «Seven apples» son siete manzanas.
+Ten fish | grupo:10:pez grupo:6:pez grupo:3:pez | «Ten fish» son diez peces.
+I can fly | pajaro gato cerdo | «I can fly» es puedo volar.
+I can swim | pez gallina gato | «I can swim» es puedo nadar.
+I can jump | rana pez arbol | «I can jump» es puedo saltar.
+I say moo | vaca pato perro | La vaca dice «moo» en inglés.
+I say meow | gato oveja vaca | El gato dice «meow».
+I say woof | perro gato pato | En inglés el perro dice «woof».
+I say quack | pato perro vaca | En inglés el pato dice «quack».
+I say oink | cerdo gallina gato | El cerdo dice «oink».
+I say baa | oveja cerdo perro | En inglés la oveja dice «baa».
+I'm happy | emo:alegre emo:triste emo:miedo | «I'm happy» es estoy contento.
+I'm sad | emo:triste emo:alegre emo:enfadado | «I'm sad» es estoy triste.
+I'm angry | emo:enfadado emo:alegre emo:triste | «I'm angry» es estoy enfadado.
+I'm scared | emo:miedo emo:enfadado emo:alegre | «I'm scared» es tengo miedo.
+I'm hungry | pan cama gorro | «I'm hungry» es tengo hambre.
+I'm thirsty | vasoLleno zapato libro | «I'm thirsty» es tengo sed.
+I'm sleepy | cama pelota pan | «I'm sleepy» es tengo sueño.
+I'm cold | gorro helado playa | «I'm cold» es tengo frío.
+It's sunny | sol lluvia nieve | «It's sunny» es hace sol.
+It's raining | lluvia sol playa | «It's raining» es está lloviendo.
+It's snowing | nieve sol lluvia | «It's snowing» es está nevando.
+Good morning | sol lunaLlena vela | «Good morning» es buenos días.
+Good night | lunaLlena sol playa | «Good night» es buenas noches.
+Open the door | llave pan gorro | «Open the door» es abre la puerta.
+Wash your hands | jabon libro pelota | «Wash your hands» es lávate las manos.
+Brush your teeth | cepillo jabon zapato | «Brush your teeth» es cepíllate los dientes.
+Read a book | libro pelota pan | «Read a book» es lee un libro.
+Play with the ball | pelota libro cama | «Play with the ball» es juega con la pelota.
+Go to bed | cama mesa colegio | «Go to bed» es vete a la cama.
+Go to school | colegio playa cama | «Go to school» es ve al colegio.
+Put on your shoes | zapato gorro camiseta | «Put on your shoes» es ponte los zapatos.
+Put on your hat | gorro zapato mochila | «Put on your hat» es ponte el gorro.
+Touch your nose | nariz ojo mano | «Touch your nose» es tócate la nariz.
+Touch your ear | oreja nariz ojo | «Touch your ear» es tócate la oreja.
+In the box | pos:dentro pos:fuera pos:encima | «In the box» es dentro de la caja.
+On the table | pos:sobre pos:debajo pos:lado | «On the table» es encima de la mesa.
+Under the table | pos:debajo pos:sobre pos:lado | «Under the table» es debajo de la mesa.
+Big ball | tam:84 tam:50 tam:26 | «Big» es grande.
+Small ball | tam:26 tam:50 tam:84 | «Small» es pequeño.
+Up | flecha:arriba flecha:abajo flecha:derecha | «Up» es arriba.
+Down | flecha:abajo flecha:arriba flecha:izquierda | «Down» es abajo.
+Left | flecha:izquierda flecha:derecha flecha:arriba | «Left» es izquierda.
+Right | flecha:derecha flecha:izquierda flecha:abajo | «Right» es derecha.
+Rectangle | rectangulo fig:0 fig:3 | «Rectangle» es rectángulo.
+Star | varios:1:estrella varios:1:flor varios:1:pez | «Star» es estrella.
+Tortoise | tortuga serpiente rana | «Tortoise» es tortuga de tierra.
+Hospital | hospital colegio casa | «Hospital» se escribe igual en los dos idiomas.
+House | casa colegio tren | «House» es casa.
+Mountain | montana playa ciudad | «Mountain» es montaña.
+City | ciudad playa montana | «City» es ciudad.
+Fire | fuego nieve gota | «Fire» es fuego.
+Ice | cubito fuego pan | «Ice» es hielo.
+Clock | reloj:4:0 libro silla | «Clock» es reloj.
+Phone | movil libro llave | «Phone» es teléfono.
+Letter | carta libro lapiz | «Letter» es carta, y también letra.
+Crown | corona gorro casco | «Crown» es corona.
+Candle | vela bombilla llave | «Candle» es vela.
+Soap | jabon cepillo pan | «Soap» es jabón.
+Toothbrush | cepillo lapiz jabon | «Toothbrush» es cepillo de dientes.
+Heart | corazon mano ojo | «Heart» es corazón.
+Mushroom | seta flor arbol | «Mushroom» es seta.
+Plant | planta silla piramides | «Plant» es planta.
+Autumn | otono playa nieve | «Autumn» es otoño.
+Winter | nieve playa flor | «Winter» es invierno.
+Summer | playa nieve otono | «Summer» es verano.
+Spring | flor nieve otono | «Spring» es primavera.
