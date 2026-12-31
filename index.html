@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Recreo</title>
 <meta name="claude:search" content="Juego educativo en español para niños de 4 y 5 años, Primaria, 1º y 2º de ESO. Tiene menú principal, elección de curso (4 y 5 años, de 1º a 6º de Primaria, 1º y 2º de ESO) y menú de progreso con estrellas y materias dominadas. Se elige un personaje y un curso, se entra en una de las seis asignaturas y se superan niveles de 10 preguntas con texto, dibujos, mapas, gráficas y frases para completar. Los de 4 años juegan sin leer, tocando dibujos. Lee las preguntas en voz alta, permite repasar los fallos y tiene estrellas, perfil y logros. Aspecto de patio de colegio con una rayuela pintada. Parecido a un trivial o quiz escolar.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Aprende jugando: niveles cortos de preguntas para niños de 4 y 5 años, de 1º a 6º de Primaria, 1º y 2º de ESO.">
 <meta name="theme-color" content="#1847aa">
 <meta property="og:title" content="Recreo">
@@ -15,12 +15,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-192.png">
+<meta name="apple-mobile-web-app-title" content="Recreo">
+<meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="recreo.webmanifest">
 <link rel="preload" href="fuentes/baloo-2.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header id="cabecera"></header>
+<section id="panel" aria-label="Sonido y volumen" hidden></section>
 <main id="pantalla" tabindex="-1"></main>
 <div id="aviso" role="status" aria-live="polite"></div>
 <script defer src="dibujos.js"></script>
@@ -28,6 +31,7 @@
 <script defer src="dibujos3.js"></script>
 <script defer src="dibujos4.js"></script>
 <script defer src="dibujos5.js"></script>
+<script defer src="dibujos6.js"></script>
 <script defer src="reparto.js"></script>
 <script defer src="bancos.js"></script>
 <script defer src="efectos.js"></script>

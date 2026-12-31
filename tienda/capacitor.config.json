@@ -1,0 +1,8 @@
+{
+  "appId": "io.github.ignacioegea.recreo",
+  "appName": "Recreo",
+  "webDir": "www",
+  "backgroundColor": "#1f56c9",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" }
+}

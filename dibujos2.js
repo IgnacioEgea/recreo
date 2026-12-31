@@ -75,8 +75,8 @@ globalThis.FIGURAS = PARAM;
 DIBUJOS.mundoEcuador = null;
 globalThis.verDibujo = k => {
   if (k === 'mundoEcuador') return svg(320, 200, PARAM.mundo()[1] + `<path d="${MAPAS.ecuador}" fill="none" stroke="#d6263b" stroke-width="3" stroke-dasharray="8 5"/>`, 'Mapa del mundo con el ecuador marcado en rojo');
-  if (DIBUJOS[k]) return svg(320, 200, DIBUJOS[k][1], DIBUJOS[k][0]);
-  const [t, ...a] = k.split(':'), [alt, c] = PARAM[t](...a); return svg(320, 200, c, alt);
+  if (DIBUJOS[k]) return svg(320, 200, pulir(k, DIBUJOS[k][1]), DIBUJOS[k][0]);
+  const [t, ...a] = k.split(':'), [alt, c] = PARAM[t](...a); return svg(320, 200, pulir(k, c), alt);
 };
 
 // ---------- Escenas grandes del menú (600 x 400) ----------

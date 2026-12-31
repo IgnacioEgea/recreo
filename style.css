@@ -3,7 +3,7 @@
 /* Un patio pintado: azul de pista, líneas blancas, naranja y amarillo. */
 :root{color-scheme:light;--pista:#1f56c9;--pista2:#1847aa;--tinta:#10214a;--papel:#fff;--linea:#fff;--naranja:#f2643d;--sol:#ffd034;--bien:#137a4b;--mal:#c22f3b}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
+html{height:100%}body{min-height:100vh;min-height:100dvh}
 body{margin:0;background:var(--pista);color:var(--linea);font:500 17px/1.5 Nunito,"Trebuchet MS",sans-serif;overflow-x:clip;display:flex;flex-direction:column}
 h1,h2,h3,button,.num{font-family:"Baloo 2","Trebuchet MS",sans-serif;line-height:1.1;margin:0}
 h1{font-size:clamp(32px,5.5vw,50px);font-weight:800}h2{font-size:24px}h3{font-size:19px}
@@ -151,11 +151,11 @@ header .yo{padding:2px 14px 2px 6px;border-radius:24px}
 
 /* ---------- Fondo en capas ---------- */
 #fondo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% 0,#2b68e4,transparent 70%)}
-.tizas{position:absolute;top:104px;bottom:calc(var(--alto) + 6px);width:calc((100vw - 1080px)/2 - 24px);display:none;flex-direction:column;justify-content:space-evenly;opacity:.2;--alto:clamp(130px,24vh,220px)}
+.tizas{position:absolute;top:104px;bottom:calc(var(--alto) + 6px);width:calc((100vw - 1080px*var(--z))/2 - 24px);display:none;flex-direction:column;justify-content:space-evenly;opacity:.2;--alto:clamp(130px,24vh,220px)}
 .tizas svg{width:min(100%,150px);height:auto;flex:none}.izq{left:12px;transform:translate(calc(var(--mx,0)*-14px))}.der{right:12px;transform:translate(calc(var(--mx,0)*-14px))}
 .tizas svg:nth-child(odd){align-self:flex-start}.tizas svg:nth-child(even){align-self:flex-end}.der svg:nth-child(odd){align-self:flex-end}.der svg:nth-child(even){align-self:flex-start}
 /* Solo hay dibujos de tiza donde caben enteros: en los márgenes de las pantallas anchas. */
-@media(min-width:1320px) and (min-height:560px){.tizas{display:flex}}@media(max-height:800px){.tizas svg:nth-child(2){display:none}}
+@media(min-width:1320px) and (min-height:560px){.tizas{display:flex}}@media(min-height:940px) and (max-width:1500px),(min-height:1000px) and (max-width:1650px){.tizas{display:none}}@media(max-height:800px){.tizas svg:nth-child(2){display:none}}
 .paisaje{--h:clamp(130px,24vh,220px);position:absolute;left:0;right:0;bottom:0;height:var(--h)}
 .colina{position:absolute;bottom:0;left:-40px;width:calc(100% + 80px);height:100%}.lejos{transform:translate(calc(var(--mx,0)*-26px))}
 .cerca{position:absolute;inset:0;transform:translate(calc(var(--mx,0)*-40px))}
@@ -235,7 +235,7 @@ header .in{gap:8px;padding:8px 12px}header .marca{font-size:24px}header .yo{padd
 @media(max-width:560px){.tope{gap:10px 12px}.tope h1{font-size:25px}.tope .salir{padding-inline:14px}}
 
 /* Las ilustraciones se ven siempre enteras. */
-.portada{width:100%;max-width:max(300px,calc(66vh*1.300));justify-self:center}.portada svg{height:auto!important}
+.portada{width:100%;max-width:max(300px,calc(66vh*1.3/var(--z)));justify-self:center}.portada svg{height:auto!important}
 .dentro{align-items:start}.dentro>svg{height:auto;min-height:0;aspect-ratio:3/2}
 .zona>svg{height:auto;aspect-ratio:3/2}
 .son.apagado{background:#fff}
@@ -245,3 +245,54 @@ header .in{gap:8px;padding:8px 12px}header .marca{font-size:24px}header .yo{padd
 .app details{background:var(--pista2);border-radius:16px;padding:12px 18px}.app summary{font-weight:800;cursor:pointer;min-height:28px}
 .app>.salir{justify-self:start}.ficha-app img{flex:none}
 @media(max-width:560px){.tope{gap:10px 9px}.tope h1{font-size:22px}.tope .salir{padding-inline:11px;font-size:16px}}
+
+/* ---------- Panel de sonido ---------- */
+#panel{position:absolute;z-index:8;right:max(12px,calc((100vw - 1080px*var(--z))/2 + 16px));top:calc(74px*var(--z) + env(safe-area-inset-top));width:min(340px,calc(100vw - 24px));background:#fff;color:var(--tinta);border-radius:22px;padding:18px 20px 20px;box-shadow:0 7px 0 #a9bbe6,0 20px 40px rgba(6,18,58,.45);display:grid;gap:14px}
+#panel[hidden]{display:none}#panel p{font-size:15px}#panel .boton{font-size:18px;padding:9px 18px}
+.mando span{display:flex;justify-content:space-between;font:700 18px "Baloo 2",sans-serif}
+.mando input{-webkit-appearance:none;appearance:none;width:100%;max-width:none;height:44px;padding:0;margin:0;background:none;cursor:pointer;touch-action:pan-y}
+.mando input::-webkit-slider-runnable-track{height:16px;border-radius:9px;background:linear-gradient(90deg,#ffc21a var(--v),#d5dff6 var(--v));box-shadow:inset 0 2px 3px rgba(6,18,58,.25)}
+.mando input::-moz-range-track{height:16px;border-radius:9px;background:#d5dff6}.mando input::-moz-range-progress{height:16px;border-radius:9px;background:#ffc21a}
+.mando input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-9px;border-radius:50%;background:linear-gradient(#fff,#e2eafb);border:4px solid var(--pista);box-shadow:0 3px 0 #11347f}
+.mando input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--pista)}
+#panel.mudo .mando{opacity:.5}
+
+/* ---------- Tabletas y pantallas grandes ---------- */
+:root{--z:1}
+@media(min-width:700px) and (min-height:940px){:root{--z:1.15}}
+@media(min-width:1000px) and (min-height:1000px){:root{--z:1.25}}
+@media(min-width:1700px) and (min-height:1000px){:root{--z:1.35}}
+@media(min-width:2400px) and (min-height:1200px){:root{--z:1.5}}
+header .in,main,#panel{zoom:var(--z)}
+#panel{right:max(12px,calc((100vw/var(--z) - 1080px)/2 + 16px));top:74px}
+/* Muescas y bordes redondeados de móviles y tabletas */
+header{padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(40px,env(safe-area-inset-bottom));display:flex;flex-direction:column}
+main>*{flex:none;width:100%}main>.salir,main>.etapas{width:max-content;max-width:100%}
+.menu,.juego,.fin,.entrada,.dentro{margin-block:auto}
+@media(orientation:portrait) and (min-width:561px){
+.menu{grid-template-columns:minmax(0,1fr);gap:22px;max-width:660px;margin-inline:auto}.portada{max-width:min(100%,calc(32vh*1.3/var(--z)));margin-inline:auto}
+.dentro{grid-template-columns:minmax(0,1fr);gap:22px;max-width:660px;margin-inline:auto}.dentro>svg{max-height:calc(34vh/var(--z));aspect-ratio:auto}
+.patio{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lamina{max-width:560px}.lamina svg{max-height:calc(32vh/var(--z))}.rayuela{max-width:540px;margin-bottom:14px}
+.mini .ops{gap:16px}}
+/* En horizontal, el dibujo va a un lado y las respuestas al otro para no tener que desplazarse. */
+@media(orientation:landscape) and (min-width:640px){
+main{padding-top:14px;padding-bottom:18px}
+.juego{max-width:1000px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 16px;align-items:center}
+.juego .arriba{display:contents}.juego .salir{grid-area:1/1}.juego .arriba>span{grid-area:1/3;max-width:200px;text-align:right;line-height:1.2}
+.juego .rayuela{grid-area:1/2;margin:0 auto;height:78px;width:auto;max-width:100%}.juego .carta{grid-column:1/-1;padding:18px 24px}
+.con-lamina{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px;align-items:start;grid-template-rows:auto auto 1fr}
+.con-lamina .titulo{grid-column:1/-1}.con-lamina .lamina{grid-area:2/1/4/2;margin:0;max-width:none;width:100%}.con-lamina .lamina svg{height:auto;max-height:calc(100vh/var(--z) - 270px)}
+.con-lamina .ops{grid-column:2;margin:0}.con-lamina .ops:not(.cortas){grid-template-columns:minmax(0,1fr);gap:11px}.con-lamina .ops .op{min-height:56px}
+.con-lamina .expl{grid-column:2;margin:4px 0 0;padding-top:12px;grid-template-columns:minmax(0,1fr) auto}
+.ops.imgs svg{max-height:none}}
+/* Móvil en horizontal: durante la partida se esconde la cabecera para ganar altura. */
+@media(orientation:landscape) and (max-height:500px){
+.jugando header{display:none}main{padding-top:8px;padding-bottom:10px}
+.juego{gap:6px 12px}.juego .rayuela{height:52px}.juego .carta{padding:12px 16px}.carta h2,.peque .carta h2{font-size:21px}.op,.peque .op{font-size:17px;padding:7px 12px}
+.con-lamina .ops .op{min-height:44px}.con-lamina .ops:not(.cortas){gap:9px}.con-lamina .lamina svg{max-height:calc(100vh - 150px)}
+.mini .ops{max-width:640px;margin-inline:auto}.mini .voz{width:52px;height:52px}.voz{width:44px;height:44px}.expl .boton{padding:8px 18px}}
+@media(orientation:landscape) and (min-width:640px) and (max-width:760px){.menu{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
+#panel{max-height:calc(100vh/var(--z) - 92px);overflow:auto;overscroll-behavior:contain}
+@media(max-height:500px){#panel{top:66px;max-height:calc(100vh - 76px);gap:6px;padding:12px 18px}}

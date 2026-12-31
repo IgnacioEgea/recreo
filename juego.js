@@ -42,6 +42,8 @@ yo.asig ||= yo.respuestas ? { naturales: [yo.aciertos, yo.respuestas] } : {};
 for (const a of ASIG) for (const n of [0, 1, 2]) { const k = `p-${a}-${n}`, v = yo.niveles[k]; if (v) { yo.vistas[`p-${a}/${n}`] ||= v.veces ? Array(10).fill(1) : []; yo.niveles[`p${n * 2 + 1}-${a}-0`] ||= v; delete yo.niveles[k]; } }
 if (!CURSOS[yo.etapa]) yo.etapa = '';
 const fallosDe = e => yo.fallos.filter(f => cursoDe(f.split('/')) === e);
+// Volumen de 0 a 100 de cada cosa. yo.sonido es el interruptor general: si está apagado no suena nada.
+yo.vol = { musica: yo.musica ? 60 : 0, efectos: 80, voz: 100, ...yo.vol };
 const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(yo)); } catch {} };
 const nivelDe = (k, n) => yo.niveles[k + '-' + n] || { mejor: 0, veces: 0 };
 const superados = (e, a) => Array.from({ length: cuantos(e) }, (_, n) => nivelDe(clave(e, a), n).mejor >= MINIMO).filter(Boolean).length;
@@ -85,10 +87,13 @@ for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => ultimoToqu
 setInterval(() => { if (partida && ruta === 'jugar' && !document.hidden && Date.now() - ultimoToque < 120000) { yo.segundos++; if (yo.segundos % 5 === 0) guardar(); } }, 1000);
 
 // ---------- Sonido y voz ----------
-const sonar = notas => { if (yo.sonido) try { EFECTOS.tocar(notas); } catch {} };
+const sonar = notas => { if (yo.sonido && yo.vol.efectos) try { EFECTOS.tocar(notas); } catch {} };
+const volumenes = () => EFECTOS.volumenes(yo.vol.musica / 100, yo.vol.efectos / 100);
+volumenes();
 const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const hablaSola = () => yo.sonido && hayVoz && yo.vol.voz > 0;
 const callar = () => { if (hayVoz) speechSynthesis.cancel(); };
-const decir = (t, l) => { const u = new SpeechSynthesisUtterance(t); u.lang = l; u.rate = .9; const v = speechSynthesis.getVoices(); u.voice = v.find(x => x.lang.replace('_', '-') === l) || v.find(x => x.lang.startsWith(l.slice(0, 2))) || null; speechSynthesis.speak(u); };
+const decir = (t, l) => { const u = new SpeechSynthesisUtterance(t); u.lang = l; u.rate = .9; u.volume = (yo.vol.voz || 100) / 100; const v = speechSynthesis.getVoices(); u.voice = v.find(x => x.lang.replace('_', '-') === l) || v.find(x => x.lang.startsWith(l.slice(0, 2))) || null; speechSynthesis.speak(u); };
 const leerPregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id); callar();
   if (esMini(it.id[0])) { // se lee sola: la pregunta y, al responder, la explicación
@@ -103,7 +108,8 @@ const leerPregunta = () => {
 };
 
 let aviso = null; // permiso del navegador para instalar la app, si lo ofrece
-const esApp = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const esTienda = !!window.Capacitor?.isNativePlatform?.(); // versión de Google Play o App Store
+const esApp = () => esTienda || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 const instalar = async () => { const a = aviso; aviso = null; if (!a) return ir('app'); a.prompt(); await a.userChoice.catch(() => {}); if (ruta === 'menu' || ruta === 'app') PANTALLAS[ruta](); };
 
 // ---------- Pantallas ----------
@@ -111,13 +117,21 @@ const I_VOZ = svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${T}"/><path d="M
 // Encendido: icono blanco. Apagado: botón blanco con el icono tachado en rojo.
 const TACHA = '<path d="M3.500 3.500l17 17" stroke="#fff" stroke-width="6"/><path d="M3.500 3.500l17 17" stroke="#c22f3b" stroke-width="2.800" stroke-linecap="round"/>';
 const iSon = si => svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${si ? '#fff' : T}"/><path d="M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13" fill="none" stroke="${si ? '#fff' : T}" stroke-width="2" stroke-linecap="round"/>${si ? '' : TACHA}`);
-const iMus = si => svg(24, 24, `<path d="M9 18V6l10-2v11" fill="none" stroke="${si ? '#fff' : T}" stroke-width="2.200" stroke-linejoin="round"/><g fill="${si ? '#fff' : T}"><circle cx="6.500" cy="18" r="2.800"/><circle cx="16.500" cy="15.500" r="2.800"/></g>${si ? '' : TACHA}`);
 // El altavoz manda sobre todo: si está apagado no suena nada, tampoco la música.
-const hayMusica = () => yo.sonido && yo.musica;
+const hayMusica = () => yo.sonido && yo.vol.musica > 0;
+const MANDOS = { musica: 'Música', efectos: 'Sonidos', voz: 'Voz que lee' };
+const panel = $('#panel');
+const verPanel = () => {
+  panel.innerHTML = `<h2>Sonido</h2><button class="boton${yo.sonido ? ' blanco' : ''}" id="silencio" aria-pressed="${!yo.sonido}">${yo.sonido ? 'Silenciar todo' : 'Activar el sonido'}</button>
+    ${Object.entries(MANDOS).map(([k, n]) => `<label class="mando"><span>${n}<output>${yo.vol[k]}</output></span><input type="range" min="0" max="100" step="5" value="${yo.vol[k]}" data-vol="${k}" style="--v:${yo.vol[k]}%"></label>`).join('')}
+    ${/iPhone|iPad|Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1 ? '<p>Si no se oye nada, revisa que el iPad o el iPhone no esté en modo silencio.</p>' : ''}`;
+  panel.classList.toggle('mudo', !yo.sonido);
+};
+const abrirPanel = si => { panel.hidden = !si; $('#sonido')?.setAttribute('aria-expanded', si); if (si) { verPanel(); $('#silencio').focus({ preventScroll: true }); } };
 const tres = n => `<span class="tres" role="img" aria-label="${n} de 3 estrellas">${[1, 2, 3].map(i => estrella(i <= n)).join('')}</span>`;
 const tiempo = s => s < 60 ? s + ' s' : s < 3600 ? Math.floor(s / 60) + ' min' : Math.floor(s / 3600) + ' h ' + Math.floor(s % 3600 / 60) + ' min';
-let cabAntes; const cabecera = () => { const h = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button><button class="son${hayMusica() ? '' : ' apagado'}" id="musica" aria-pressed="${hayMusica()}" aria-label="Música" title="${hayMusica() ? 'Quitar la música' : 'Poner la música'}">${iMus(hayMusica())}</button><button class="son${yo.sonido ? '' : ' apagado'}" id="sonido" aria-pressed="${yo.sonido}" aria-label="Sonido" title="${yo.sonido ? 'Silenciar todo' : 'Activar el sonido'}">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi progreso">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; if (h !== cabAntes) $('#cabecera').innerHTML = cabAntes = h; };
-const pintar = html => { pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
+let cabAntes; const cabecera = () => { const h = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button><button class="son${yo.sonido ? '' : ' apagado'}" id="sonido" aria-expanded="${!panel.hidden}" aria-controls="panel" aria-label="Sonido y volumen" title="Sonido y volumen">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi progreso">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; if (h !== cabAntes) $('#cabecera').innerHTML = cabAntes = h; };
+const pintar = html => { document.body.classList.toggle('jugando', ruta === 'jugar'); pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
 const I_ATRAS = svg(24, 24, '<path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>');
 const icono = d => svg(24, 24, `<g fill="none" stroke="${T}" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round">${d}</g>`);
@@ -173,7 +187,7 @@ const PANTALLAS = {
     const f = fallosDe(yo.etapa).length, mini = sinLeer(yo.etapa);
     const sinVoz = !hayVoz || (speechSynthesis.getVoices().length && !speechSynthesis.getVoices().some(v => v.lang.startsWith('es')));
     const zona = (a, dibujo, nombre, est) => `<button class="zona" data-asig="${a}">${dibujo}<span class="pie">${nombre}${est}</span></button>`;
-    pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>${CURSOS[yo.etapa][2]}</h1><button class="salir" data-ir="cursos" aria-label="Cambiar de curso">Cambiar</button></div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : yo.sonido ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
+    pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>${CURSOS[yo.etapa][2]}</h1><button class="salir" data-ir="cursos" aria-label="Cambiar de curso">Cambiar</button></div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : hablaSola() ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido y la voz arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
       ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), nombreDe(yo.etapa, a), tres(estrellasDe(nivelDe(clave(yo.etapa, a), 0).mejor)))).join('')
       : ASIG.map(a => { const h = superados(yo.etapa, a); return zona(a, ESCENAS[a], nombreDe(yo.etapa, a), `<span class="est" role="img" aria-label="${h} de 3 niveles superados">${h}/3</span>`); }).join('')}</div>
       ${f ? `<div class="repaso"><div><h2>Repasa tus fallos</h2><p>${f === 1 ? 'Tienes 1 pregunta' : `Tienes ${f} preguntas`} para volver a intentar.</p></div><button class="boton" data-repaso="1">Repasar</button></div>` : ''}`);
@@ -205,7 +219,7 @@ const PANTALLAS = {
       <div class="cifras"><div><b>${estrellas()}</b>${estrellas() === 1 ? 'estrella' : 'estrellas'}</div><div><b>${dominadas()}</b>${dominadas() === 1 ? 'materia dominada' : 'materias dominadas'}</div><div><b>${hechos()}</b>${hechos() === 1 ? 'nivel superado' : 'niveles superados'}</div><div><b>${yo.respuestas ? pc + '\u00a0%' : '–'}</b>de aciertos</div><div><b>${yo.mejorRacha}</b>mejor racha</div><div><b>${tiempo(yo.segundos)}</b>jugando</div></div>
       <div class="etapas" role="group" aria-label="Qué ver">${tab('materias', 'Materias')}${tab('cursos', 'Cursos')}${tab('logros', 'Logros')}</div>
       <div class="vista">${VISTAS[vista]()}</div>
-      <p class="nota">Tu progreso se guarda solo en este navegador. Los mapas usan datos del <a style="color:inherit" href="https://www.ign.es">Instituto Geográfico Nacional</a> (CC BY 4.0) y de Natural Earth.</p>`);
+      <p class="nota">Tu progreso se guarda solo en este dispositivo. Los mapas usan datos del ${esTienda ? 'Instituto Geográfico Nacional' : '<a style="color:inherit" href="https://www.ign.es">Instituto Geográfico Nacional</a>'} (CC BY 4.0) y de Natural Earth. <a style="color:inherit" href="privacidad.html">Privacidad</a></p>`);
   }
 };
 // Los mapas pesan más que todo lo demás junto, así que solo se bajan con las preguntas que los usan.
@@ -218,7 +232,7 @@ const esperar = (promesa, f) => {
 const conPreguntas = f => listas[yo.etapa] ? f() : esperar(cargar(yo.etapa), f);
 const conMapas = (ids, f) => typeof MAPAS === 'undefined' && ids.some(conMapa) ? esperar(bajar('mapas'), f) : f();
 // Cada pantalla se apunta en el historial para que el botón «atrás» del móvil vuelva a la anterior y no cierre el juego.
-const ir = (r, apuntar = true) => { callar(); if (apuntar) try { history[ruta === r && r !== 'jugar' ? 'replaceState' : 'pushState']({ r }, ''); } catch {} if (r !== 'jugar') partida = null; ruta = r; PANTALLAS[r](); };
+const ir = (r, apuntar = true) => { callar(); if (apuntar) try { history[ruta === r && r !== 'jugar' ? 'replaceState' : 'pushState']({ r }, ''); } catch {} if (r !== 'jugar') partida = null; ruta = r; if (!panel.hidden) abrirPanel(false); PANTALLAS[r](); };
 addEventListener('popstate', e => { let r = e.state?.r; if (r === 'jugar') r = 'asignatura'; if (!PANTALLAS[r]) r = 'menu'; if (r === 'asignatura' && (!listas[yo.etapa] || sinLeer(yo.etapa))) r = 'patio'; ir(yo.nombre ? r : 'entrada', false); });
 
 // ---------- Partida ----------
@@ -244,7 +258,7 @@ const corregir = q => {
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
   const h = $('.hueco'); if (h) h.textContent = q.o?.[q.bien] ?? '';
   $('.juego').classList.remove('nueva'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
-  if (esMini(partida.items[i].id[0]) && yo.sonido && hayVoz) leerPregunta();
+  if (esMini(partida.items[i].id[0]) && hablaSola()) leerPregunta();
 };
 const pregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id), bien = q.bien, cortas = q.o && q.o.every(o => o.length < 9), d = partida.dada, mini = esMini(it.id[0]), peque = mini || (it.id[0].startsWith('p-') && it.id[1] === 0);
@@ -252,14 +266,14 @@ const pregunta = () => {
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
   pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${rayuela()}
-    <div class="carta"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${verDibujo(q.img)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
+    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${verDibujo(q.img)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
     <div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>
     ${d === null ? '' : explicacion(q)}</div></div>`);
   if (d === null && partida.i && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
     const g = $('.ficha'), hasta = g.style.transform, [c, f] = CASILLAS[partida.i - 1];
     g.style.transition = 'none'; g.style.transform = `translate(${c * 50 + 10}px,${f * 50 + 6}px)`; g.getBoundingClientRect(); g.style.transition = ''; g.style.transform = hasta; $('.salto').classList.add('ya');
   }
-  if (mini && yo.sonido && hayVoz) leerPregunta();
+  if (mini && hablaSola()) leerPregunta();
 };
 const responder = k => {
   if (!partida || partida.dada !== null) return;
@@ -270,7 +284,7 @@ const responder = k => {
   if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) yo.repasadas++; yo.fallos = yo.fallos.filter(x => x !== f); }
   else { yo.racha = 0; if (!yo.fallos.includes(f)) yo.fallos.push(f); }
   callar(); guardar(); sonar(ok ? [[523, 0, .14], [784, .1, .24]] : esMini(id[0]) ? [] : [[233, 0, .22]]); corregir(q);
-  if (!(esMini(id[0]) && yo.sonido && hayVoz)) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x;
+  if (!(esMini(id[0]) && hablaSola())) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x;
   const s = $('#seguir'); s.focus({ preventScroll: true }); s.scrollIntoView({ block: 'nearest' });
   if (ok) EFECTOS.estallar($('.op.ok'), yo.racha > 4 ? 44 : 24);
 };
@@ -288,7 +302,7 @@ const seguir = () => {
   if (e > 0) EFECTOS.fiesta();
   if (e || nuevos.length) sonar([[523, 0, .16], [659, .12, .16], [784, .24, .16], [1047, .36, .4]]);
   const cab = `<div class="fin"><div style="width:120px">${cara(yo.avatar)}</div><h1>${c} de ${total}</h1>`;
-  if (mini && yo.sonido && hayVoz) decir(c ? `¡Muy bien! Has acertado ${c} de ${total}.` : '¡Muy bien! Vamos a jugar otra vez.', 'es-ES');
+  if (mini && hablaSola()) decir(c ? `¡Muy bien! Has acertado ${c} de ${total}.` : '¡Muy bien! Vamos a jugar otra vez.', 'es-ES');
   if (repaso) { const f = fallosDe(yo.etapa).length; pintar(cab + `<p>${f ? `Te ${f === 1 ? 'queda 1 pregunta' : `quedan ${f} preguntas`} por repasar.` : 'Ya no te queda ningún fallo por repasar.'}</p>${premios(nuevos)}<div class="fila">${f ? '<button class="boton" data-repaso="1">Seguir repasando</button>' : ''}<button class="boton blanco" data-ir="patio">Volver al patio</button></div></div>`); return; }
   if (mini) { pintar(cab + `${tres(e)}${gana}${premios(nuevos)}<div class="fila"><button class="boton" data-nivel="0">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otro juego</button></div></div>`); return; }
   const hay = n < 2 && abierto(k, n + 1);
@@ -298,7 +312,8 @@ const seguir = () => {
 
 // ---------- Eventos ----------
 document.addEventListener('click', e => {
-  if (hayMusica() && !e.target.closest('.son')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
+  if (!panel.hidden && !e.target.closest('#panel,#sonido')) abrirPanel(false);
+  if (hayMusica() && !e.target.closest('.son,#panel')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
   if (d.ir) { if (d.ir === 'perfil') { visto = yo.etapa; vista = 'materias'; } ir(d.ir); }
@@ -308,14 +323,23 @@ document.addEventListener('click', e => {
   else if (d.op) responder(+d.op);
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
-  else if (b.id === 'musica') { if (hayMusica()) yo.musica = false; else yo.musica = yo.sonido = true; guardar(); EFECTOS.musica(hayMusica()); cabecera(); $('#musica').focus(); }
-  else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); cabecera(); $('#sonido').focus(); sonar([[523, 0, .14]]); }
+  else if (b.id === 'sonido') abrirPanel(panel.hidden);
+  else if (b.id === 'silencio') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); cabecera(); abrirPanel(true); sonar([[523, 0, .14]]); }
   else if (b.id === 'instalar') instalar();
   else if (d.etapa) { yo.etapa = d.etapa; guardar(); ir('patio'); }
   else if (d.vista) { vista = d.vista; const y = scrollY; PANTALLAS.perfil(); scrollTo(0, y); $(`[data-vista=${vista}]`).focus({ preventScroll: true }); }
   else if (d.ver) { visto = d.ver; vista = 'materias'; PANTALLAS.perfil(); $('.vista').scrollIntoView({ block: 'nearest' }); }
   else if (d.avatar) document.querySelectorAll('[data-avatar]').forEach(x => x.setAttribute('aria-pressed', x === b));
 });
+// Reguladores: el cambio se oye mientras se mueve. Mover uno con todo silenciado vuelve a encender el sonido.
+document.addEventListener('input', e => {
+  const k = e.target.dataset?.vol; if (!k) return;
+  yo.vol[k] = +e.target.value; e.target.style.setProperty('--v', yo.vol[k] + '%'); e.target.closest('.mando').querySelector('output').textContent = yo.vol[k];
+  if (!yo.sonido) { yo.sonido = true; cabecera(); panel.classList.remove('mudo'); const b = $('#silencio'); b.textContent = 'Silenciar todo'; b.classList.add('blanco'); b.setAttribute('aria-pressed', false); }
+  volumenes(); EFECTOS.musica(hayMusica());
+});
+document.addEventListener('change', e => { const k = e.target.dataset?.vol; if (!k) return; guardar(); if (k === 'efectos') sonar([[523, 0, .14], [784, .1, .24]]); if (k === 'voz' && hayVoz) { callar(); if (yo.vol.voz) decir('Así se oye mi voz.', 'es-ES'); } });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { abrirPanel(false); $('#sonido')?.focus(); } });
 document.addEventListener('submit', e => { e.preventDefault(); yo.avatar = $('.avatares [aria-pressed=true]').dataset.avatar; yo.nombre = $('#apodo').value.trim() || NOMBRES_CARA[yo.avatar]; guardar(); ir(yo.etapa ? 'menu' : 'cursos'); });
 addEventListener('keydown', e => { if (ruta === 'jugar' && /^[1-4]$/.test(e.key) && !e.repeat) document.querySelectorAll('.op')[e.key - 1]?.click(); });
 if (hayVoz) speechSynthesis.getVoices(); // algunas máquinas cargan las voces tarde
@@ -332,8 +356,8 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; if
 addEventListener('appinstalled', () => { aviso = null; bajarTodo(); if (ruta === 'app') ir('menu'); });
 // La app guarda todos los cursos para poder jugar sin conexión.
 const bajarTodo = async () => { try { await navigator.serviceWorker.ready; for (const f of [...Object.keys(CURSOS).map(c => 'datos/' + c), 'mapas']) await fetch(f + '.js'); } catch {} };
-if (esApp() && 'serviceWorker' in navigator) addEventListener('load', () => setTimeout(bajarTodo, 3000));
-if ('serviceWorker' in navigator && self === top && /^https?:$/.test(location.protocol)) {
+if (!esTienda && esApp() && 'serviceWorker' in navigator) addEventListener('load', () => setTimeout(bajarTodo, 3000));
+if (!esTienda && 'serviceWorker' in navigator && self === top && /^https?:$/.test(location.protocol)) {
   const habia = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (!habia) return; if (ruta === 'menu') location.reload(); else hayVersion = true; });
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));

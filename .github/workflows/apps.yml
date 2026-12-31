@@ -1,0 +1,50 @@
+# Compila las apps de Android y de iPhone/iPad y comprueba que arrancan. No publica nada en las tiendas.
+name: Apps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tienda/**', '.github/workflows/apps.yml']
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults: { run: { working-directory: tienda } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci && npm run preparar
+      - run: |
+          cd android && chmod +x gradlew
+          ./gradlew assembleDebug bundleRelease --no-daemon 2>&1 | tee /tmp/gradle.txt || { echo "::error::$(grep -A12 'went wrong' /tmp/gradle.txt | head -c 1500 | tr '\n' ' ')"; exit 1; }
+        shell: bash -eo pipefail {0}
+      - uses: actions/upload-artifact@v4
+        with: { name: recreo-android-prueba, path: tienda/android/app/build/outputs/apk/debug/app-debug.apk }
+      - uses: actions/upload-artifact@v4
+        with: { name: recreo-google-play-sin-firmar, path: tienda/android/app/build/outputs/bundle/release/app-release.aab }
+      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Arrancar en una tableta simulada
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_tablet
+          working-directory: tienda
+          script: bash probar-android.sh
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    defaults: { run: { working-directory: tienda } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm ci && npm run preparar
+      - name: Compilar y arrancar en un iPad simulado
+        run: bash probar-ios.sh
