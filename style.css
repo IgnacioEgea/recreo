@@ -38,11 +38,10 @@ input{font:700 18px Nunito,sans-serif;width:100%;max-width:340px;height:52px;bor
 .avatares svg{width:100%}
 @media(max-width:560px){.avatares{grid-template-columns:repeat(3,minmax(0,1fr))}.avatares svg{max-width:92px;margin:auto}}
 
-.patio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;background:#fff;border:5px solid #fff;margin-top:20px}
+.patio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.2vw,24px);margin-top:20px}
 .zona{display:flex;flex-direction:column;background:#fff;color:var(--tinta);overflow:hidden}
 .zona svg{width:100%;height:clamp(130px,23vw,230px)}
 .zona .pie{display:flex;justify-content:space-between;align-items:center;gap:4px 10px;flex-wrap:wrap;padding:8px 14px 6px;width:100%;font-size:clamp(19px,2.6vw,25px);font-weight:800}
-.zona:hover .pie{background:var(--sol)}.zona:focus-visible{outline-offset:-6px;border-radius:0}
 @media(max-width:700px){.patio{grid-template-columns:repeat(2,minmax(0,1fr))}.zona svg{height:clamp(120px,34vw,210px)}}
 .etapas{display:flex;gap:6px;background:var(--pista2);padding:6px;border-radius:16px;width:max-content;max-width:100%}
 .etapas button{padding:8px 20px 6px;border-radius:11px;font-size:19px}.etapas [aria-pressed=true]{background:#fff;color:var(--tinta)}
@@ -107,8 +106,80 @@ input{font:700 18px Nunito,sans-serif;width:100%;max-width:340px;height:52px;bor
 /* Infantil: tres dibujos grandes, sin números ni rojos. */
 .adulto{margin-top:14px;font-size:17px}
 .mini .ops{grid-template-columns:repeat(3,minmax(0,1fr))}.mini .op kbd{display:none}.mini .op.img svg{height:auto}
-.mini .op.no{background:#e6edfc;border-color:#7f9ce0;opacity:.55}.mini .op.no .marca-r{display:none}.mini .op.ok{border-width:7px;padding:4px}
+.mini .op.no{--borde:#7f9ce0;background:#e6edfc;border-color:#7f9ce0;opacity:.55}.mini .op.no .marca-r{display:none}.mini .op.ok{border-width:7px;padding:4px}
 .mini .rayuela{max-width:290px}.mini .voz{width:68px;height:68px;background:var(--sol)}.mini .voz svg{width:38px}
 .zona .tres{gap:1px}.zona .tres svg{width:24px;height:auto}
 @media(max-width:560px){.mini .ops{grid-template-columns:repeat(4,minmax(0,1fr))}.mini .op{grid-column:span 2}.mini .op:last-child{grid-column:2/span 2}
 .etapas{width:100%;gap:2px;padding:5px;justify-content:space-between}.etapas button{padding:9px 7px 7px;font-size:17px;white-space:nowrap}}
+
+/* ---------- Botones en capas: cara, canto y sombra. Al tocar se hunden. ---------- */
+button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+.boton,.op,.zona,.nivel,.salir,.voz,.son,header .yo,.etapas button,.avatares button{transition:transform .12s,box-shadow .12s,background-color .15s}
+.boton,.op,.zona,.nivel{--canto:6px;--borde:#c99500;box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 var(--canto) 0 var(--borde),0 calc(var(--canto) + 5px) 12px rgba(6,18,58,.28)}
+.boton{background:linear-gradient(#ffe06f,#ffd034 55%,#ffc21a);border-radius:16px;padding:13px 28px}
+.boton.blanco{--borde:#a9bbe6;background:linear-gradient(#fff,#e9effc)}
+.zona{--borde:#a9bbe6;border:5px solid #fff;border-radius:24px;position:relative}
+.zona svg{border-radius:18px 18px 0 0}.zona .tres svg,.zona .est svg{border-radius:0}
+.zona>svg{transition:transform .35s cubic-bezier(.3,1.4,.6,1)}
+.zona::after{content:"";position:absolute;inset:0 0 auto;height:46%;background:linear-gradient(rgba(255,255,255,.28),transparent);pointer-events:none}
+.zona .pie{position:relative;background:#fff}
+.nivel{--borde:#a9bbe6;border-radius:20px;background:linear-gradient(#fff,#eef3fe)}
+.nivel .num{background:linear-gradient(#ff8a63,#f2643d);border-radius:14px;box-shadow:inset 0 2px 0 rgba(255,255,255,.5),0 4px 0 #b8401d}
+.nivel:disabled{box-shadow:none}.nivel:disabled .num{box-shadow:none}
+.op{--canto:5px;--borde:#7f9ce0;background:linear-gradient(#fff,#e2eafb)}
+.op:disabled{--canto:2px}
+.op.ok{--borde:var(--bien);background:linear-gradient(#e6fbf0,#c4eed8)}.op.no{--borde:var(--mal);background:linear-gradient(#fdeaec,#f8d0d4)}
+.op kbd{box-shadow:0 2px 0 #b9c7e8}
+.boton:active,.op:enabled:active,.zona:active,.nivel:enabled:active{transform:translateY(calc(var(--canto) - 1px));box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 1px 0 var(--borde),0 3px 5px rgba(6,18,58,.3)}
+.salir,.son,header .yo{background:rgba(255,255,255,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 0 #11347f;border-radius:14px}
+.salir{text-decoration:none;padding:9px 18px;font-size:17px}
+header .yo{padding:2px 14px 2px 6px;border-radius:24px}
+.voz{box-shadow:inset 0 2px 0 #fff,0 4px 0 #a9bbe6}.mini .voz{box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 5px 0 #c99500}
+.salir:active,.son:active,header .yo:active,.voz:active{transform:translateY(3px);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.etapas{box-shadow:inset 0 3px 6px rgba(6,18,58,.4)}
+.etapas [aria-pressed=true]{background:linear-gradient(#fff,#e9effc);box-shadow:0 3px 0 #a9bbe6}.etapas button:active{transform:scale(.95)}
+.avatares button[aria-pressed=true]{box-shadow:0 5px 0 #c99500;transform:translateY(-3px)}
+.carta{box-shadow:0 7px 0 #a9bbe6,0 18px 34px rgba(6,18,58,.32)}
+.repaso{border:2px solid rgba(255,255,255,.25);box-shadow:0 5px 0 #11347f}.nuevo{box-shadow:0 5px 0 #a9bbe6}
+.dentro>svg{border-radius:24px;box-shadow:0 7px 0 #a9bbe6}
+@media(hover:hover){
+.boton:hover:not(:active),.nivel:enabled:hover:not(:active),.op:enabled:hover:not(:active){transform:translateY(-2px);--canto:8px}
+.op:enabled:hover:not(:active){--canto:7px}
+.zona:hover:not(:active){transform:translateY(-5px) rotate(-.6deg);--canto:11px}.zona:hover>svg{transform:scale(1.05)}
+.salir:hover,.son:hover,header .yo:hover,.etapas [aria-pressed=false]:hover{background:rgba(255,255,255,.26)}}
+@media(hover:none){.op kbd{display:none}}
+.cargando,.cargando button{cursor:progress}.cargando .zona{opacity:.75}
+.fallo{background:#fff;color:var(--tinta);border-radius:14px;padding:12px 18px;margin-bottom:16px}
+
+/* ---------- Fondo en capas ---------- */
+#fondo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% 0,#2b68e4,transparent 70%)}
+.capa{position:absolute;will-change:transform}
+.tizas{inset:-5%;opacity:.13;transform:translate(calc(var(--mx,0)*-14px),calc(var(--sy,0)*-.05px))}.tizas svg{width:100%;height:100%}
+.lejos,.cerca{left:-4%;right:-4%;bottom:-24px}.capa:not(.tizas) svg{width:100%;height:clamp(130px,24vh,220px)}
+.lejos{transform:translate(calc(var(--mx,0)*-26px),calc(var(--sy,0)*.02px))}.cerca{transform:translate(calc(var(--mx,0)*-54px),calc(var(--sy,0)*.05px))}
+#confeti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+
+/* ---------- Movimiento ---------- */
+@keyframes entra{from{opacity:0;transform:translateY(16px)}}
+@keyframes bota{40%{transform:scale(1.05)}70%{transform:scale(.98)}}
+@keyframes tiembla{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+@keyframes estrella{from{transform:scale(0) rotate(-120deg)}65%{transform:scale(1.25) rotate(8deg)}}
+@keyframes salto{45%{transform:translateY(-26px)}}
+@keyframes flota{50%{transform:translateY(-9px) rotate(2deg)}}
+@media(prefers-reduced-motion:no-preference){
+.zona,.nivel,.nuevo{animation:entra .4s backwards cubic-bezier(.3,1.3,.6,1)}
+.zona:nth-child(2),.nivel:nth-child(2){animation-delay:.05s}.zona:nth-child(3),.nivel:nth-child(3){animation-delay:.1s}.zona:nth-child(4){animation-delay:.15s}.zona:nth-child(5){animation-delay:.2s}.zona:nth-child(6){animation-delay:.25s}
+.nueva .carta{animation:entra .3s backwards ease-out}
+.op.ok{animation:bota .4s}.op.no{animation:tiembla .4s}.mini .op.no{animation:none}
+.salto.ya{animation:salto .35s ease-out}
+.fin .tres svg{animation:estrella .55s backwards cubic-bezier(.3,1.3,.6,1)}.fin .tres svg:nth-child(2){animation-delay:.25s}.fin .tres svg:nth-child(3){animation-delay:.5s}
+.fin>div:first-child{animation:flota 2.6s infinite ease-in-out}}
+
+/* ---------- Pantallas pequeñas ---------- */
+@media(max-width:560px){.ops.cortas{grid-template-columns:repeat(2,minmax(0,1fr))}.ops.cortas .op{padding:12px;gap:9px}.ops.cortas .marca-r{display:none}
+.etapas button{font-size:clamp(13.500px,4.600vw,17px);padding-inline:clamp(4px,1.900vw,7px)}
+.zona{border-width:4px;border-radius:20px}.zona svg{border-radius:15px 15px 0 0}
+header .in{gap:8px;padding:8px 12px}header .marca{font-size:24px}header .yo{padding:2px 5px}header .yo span{display:none}
+.nivel{gap:4px 14px}.nivel .num{grid-row:span 2}.nivel .tres svg{width:24px}.expl .boton{width:100%}}
+@media(max-height:480px) and (orientation:landscape){header .in{padding-block:2px}main{padding-top:10px}.rayuela{max-width:330px;margin-bottom:10px}.lamina svg{max-height:170px}}
+.mini .op.no{--borde:#7f9ce0;background:#e6edfc}

@@ -1,6 +1,8 @@
 // Comprueba todas las preguntas: cantidades, repetidas, opciones, explicación y dibujos. Uso: node herramientas/validar.js
 const vm = require('vm'), fs = require('fs'), raiz = require('path').join(__dirname, '..') + '/', c = vm.createContext({});
-for (const m of fs.readFileSync(raiz + 'index.html', 'utf8').matchAll(/<script(?: src="([^"]+)")?>([\s\S]*?)<\/script>/g)) if (m[1] !== 'juego.js') vm.runInContext(m[1] ? fs.readFileSync(raiz + m[1], 'utf8') : m[2], c);
+const ejecutar = f => vm.runInContext(fs.readFileSync(raiz + f + '.js', 'utf8'), c);
+['dibujos', 'dibujos2', 'dibujos3', 'dibujos4', 'dibujos5', 'bancos'].forEach(ejecutar);
+new Set(Object.values(vm.runInContext('GRUPOS', c)).flat()).forEach(ejecutar);
 const { BANCO, verDibujo } = vm.runInContext('({ BANCO, verDibujo })', c), R = [], N = {}, P = [];
 const pal = s => new Set(s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ ]/g, ' ').split(/\s+/).filter(w => w.length > 3 || /\d/.test(w)));
 let larga = 0, tot = 0;

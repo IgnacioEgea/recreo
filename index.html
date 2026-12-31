@@ -16,30 +16,20 @@
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-192.png">
 <link rel="manifest" href="recreo.webmanifest">
+<link rel="preload" href="fuentes/baloo-2.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header id="cabecera"></header>
 <main id="pantalla" tabindex="-1"></main>
 <div id="aviso" role="status" aria-live="polite"></div>
-<script src="dibujos.js"></script>
-<script src="mapas.js"></script>
-<script src="dibujos2.js"></script>
-<script src="dibujos3.js"></script>
-<script src="dibujos4.js"></script>
-<script src="dibujos5.js"></script>
-<script>const BANCO = {}, ampliar = (etapa, mas) => { for (const a in mas) mas[a].forEach((q, i) => BANCO[etapa][a][i].q.push(...q)); };</script>
-<script src="banco-primaria.js"></script>
-<script src="banco-eso.js"></script>
-<script src="banco-primaria2.js"></script>
-<script src="banco-eso2.js"></script>
-<script src="banco-primaria3.js"></script>
-<script src="banco-infantil.js"></script>
-<script src="banco-mas-infantil.js"></script>
-<script src="banco-5anos.js"></script>
-<script src="banco-mas-primaria.js"></script>
-<script src="banco-mas-eso.js"></script>
-<script src="banco-2eso.js"></script>
-<script src="juego.js"></script>
+<script defer src="dibujos.js"></script>
+<script defer src="dibujos2.js"></script>
+<script defer src="dibujos3.js"></script>
+<script defer src="dibujos4.js"></script>
+<script defer src="dibujos5.js"></script>
+<script defer src="bancos.js"></script>
+<script defer src="efectos.js"></script>
+<script defer src="juego.js"></script>
 </body>
 </html>

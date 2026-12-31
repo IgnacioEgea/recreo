@@ -19,9 +19,10 @@ const deClave = k => k.startsWith('p-') ? ['primaria', k.slice(2)] : esMini(k) ?
 const leer = (k, n, i) => { const [e, a] = deClave(k), q = BANCO[e]?.[a]?.[n]?.q[i]; return q && { p: q[0], o: q[1], x: q[2], bien: 0, ...q[3] }; };
 
 // ---------- Datos guardados en el navegador ----------
-let yo = { nombre: '', avatar: 'zorro', etapa: '', sonido: true, segundos: 0, aciertos: 0, respuestas: 0, racha: 0, mejorRacha: 0, partidas: 0, repasadas: 0, niveles: {}, logros: [], fallos: [], vistas: {}, asig: null };
+let yo = { nombre: '', avatar: 'zorro', etapa: '', sonido: true, musica: null, segundos: 0, aciertos: 0, respuestas: 0, racha: 0, mejorRacha: 0, partidas: 0, repasadas: 0, niveles: {}, logros: [], fallos: [], vistas: {}, asig: null };
 try { yo = { ...yo, ...JSON.parse(localStorage.getItem(CLAVE) || '{}') }; } catch {}
 if (yo.nombre && !yo.etapa) yo.etapa = 'eso'; // partidas de la primera versión, que solo tenía Naturales de ESO
+yo.musica ??= yo.sonido; // quien ya tenía el juego en silencio sigue en silencio
 yo.asig ||= yo.respuestas ? { naturales: [yo.aciertos, yo.respuestas] } : {};
 const fallosDe = e => yo.fallos.filter(f => deClave(f.split('/')[0])[0] === e);
 const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(yo)); } catch {} };
@@ -56,14 +57,7 @@ for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => ultimoToqu
 setInterval(() => { if (partida && ruta === 'jugar' && !document.hidden && Date.now() - ultimoToque < 120000) { yo.segundos++; if (yo.segundos % 5 === 0) guardar(); } }, 1000);
 
 // ---------- Sonido y voz ----------
-let audio;
-const sonar = notas => {
-  if (!yo.sonido) return;
-  try {
-    audio ||= new AudioContext(); audio.resume?.();
-    notas.forEach(([f, t, d]) => { const o = audio.createOscillator(), g = audio.createGain(), i = audio.currentTime + t; o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(.0001, i); g.gain.exponentialRampToValueAtTime(.16, i + .02); g.gain.exponentialRampToValueAtTime(.0001, i + d); o.connect(g).connect(audio.destination); o.start(i); o.stop(i + d + .02); });
-  } catch {}
-};
+const sonar = notas => { if (yo.sonido) try { EFECTOS.tocar(notas); } catch {} };
 const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const callar = () => { if (hayVoz) speechSynthesis.cancel(); };
 const decir = (t, l) => { const u = new SpeechSynthesisUtterance(t); u.lang = l; u.rate = .9; const v = speechSynthesis.getVoices(); u.voice = v.find(x => x.lang.replace('_', '-') === l) || v.find(x => x.lang.startsWith(l.slice(0, 2))) || null; speechSynthesis.speak(u); };
@@ -83,9 +77,10 @@ const leerPregunta = () => {
 // ---------- Pantallas ----------
 const I_VOZ = svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${T}"/><path d="M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13" fill="none" stroke="${T}" stroke-width="2" stroke-linecap="round"/>`);
 const iSon = si => svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="#fff"/><path d="${si ? 'M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13' : 'M16 9l6 6M22 9l-6 6'}" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>`);
+const iMus = si => svg(24, 24, `<path d="M9 18V6l10-2v11" fill="none" stroke="#fff" stroke-width="2.200" stroke-linejoin="round"/><circle cx="6.500" cy="18" r="2.800" fill="#fff"/><circle cx="16.500" cy="15.500" r="2.800" fill="#fff"/>${si ? '' : '<path d="M3 3l18 18" stroke="#1847aa" stroke-width="5"/><path d="M3 3l18 18" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/>'}`);
 const tres = n => `<span class="tres" role="img" aria-label="${n} de 3 estrellas">${[1, 2, 3].map(i => estrella(i <= n)).join('')}</span>`;
 const tiempo = s => s < 60 ? s + ' s' : s < 3600 ? Math.floor(s / 60) + ' min' : Math.floor(s / 3600) + ' h ' + Math.floor(s % 3600 / 60) + ' min';
-const cabecera = () => { $('#cabecera').innerHTML = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="inicio" aria-label="Recreo, ir al menú">Recreo</button><button class="son" id="sonido" aria-pressed="${yo.sonido}" aria-label="Sonidos">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi perfil">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; };
+const cabecera = () => { $('#cabecera').innerHTML = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="inicio" aria-label="Recreo, ir al menú">Recreo</button><button class="son" id="musica" aria-pressed="${yo.musica}" aria-label="Música">${iMus(yo.musica)}</button><button class="son" id="sonido" aria-pressed="${yo.sonido}" aria-label="Sonidos">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi perfil">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; };
 const pintar = html => { pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const etapas = () => `<div class="etapas" role="group" aria-label="Etapa">${Object.entries(ETAPAS).map(([k, n]) => `<button type="button" data-etapa="${k}" aria-pressed="${k === yo.etapa}">${n}</button>`).join('')}</div>`;
 
@@ -99,6 +94,7 @@ const PANTALLAS = {
       <div><button class="boton" type="submit">${yo.nombre ? 'Guardar' : 'Salir al patio'}</button></div></form>`);
   },
   inicio() {
+    cargar(yo.etapa).catch(() => {});
     const f = fallosDe(yo.etapa).length, mini = sinLeer(yo.etapa);
     const sinVoz = !hayVoz || (speechSynthesis.getVoices().length && !speechSynthesis.getVoices().some(v => v.lang.startsWith('es')));
     const zona = (a, dibujo, nombre, est) => `<button class="zona" data-asig="${a}">${dibujo}<span class="pie">${nombre}${est}</span></button>`;
@@ -125,12 +121,18 @@ const PANTALLAS = {
       <p>Tu progreso se guarda solo en este navegador. Los mapas usan datos del <a style="color:inherit" href="https://www.ign.es">Instituto Geográfico Nacional</a> (CC BY 4.0) y de Natural Earth.</p>`);
   }
 };
+// Espera a que estén las preguntas de la etapa. Casi siempre ya lo están, porque se piden al abrir el menú.
+const conPreguntas = f => {
+  if (listas[yo.etapa]) return f();
+  const e = yo.etapa; document.body.classList.add('cargando');
+  cargar(e).then(() => { if (yo.etapa === e) f(); }, () => { $('#aviso').textContent = 'No se han podido cargar las preguntas.'; if (!$('.fallo')) pantalla.insertAdjacentHTML('afterbegin', '<p class="fallo">No se han podido cargar las preguntas. Comprueba la conexión y vuelve a tocar.</p>'); }).finally(() => document.body.classList.remove('cargando'));
+};
 const ir = r => { callar(); if (r !== 'jugar') partida = null; ruta = r; PANTALLAS[r](); };
 
 // ---------- Partida ----------
 // partida.items = [{ id: [clave, nivel, pregunta], orden: [...] }]
 const CASILLAS = [[0, .5], [1, .5], [2, .5], [3, 0], [3, 1], [4, .5], [5, 0], [5, 1], [6, .5], [7, .5]];
-const rayuela = () => svg(esMini(partida.items[0].id[0]) ? 212 : 412, 104, CASILLAS.slice(0, partida.items.length).map(([c, f], i) => { const r = partida.res[i], x = 6 + c * 50, y = 2 + f * 50; return `<rect x="${x}" y="${y}" width="50" height="50" fill="${r === true ? '#ffd034' : r === false ? '#f2643d' : '#1847aa'}" stroke="#fff" stroke-width="4"/><text x="${x + 25}" y="${y + 34}" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="25" fill="${r === undefined ? '#fff' : T}">${i + 1}</text>`; }).join('') + `<g class="ficha" style="transform:translate(${CASILLAS[partida.i][0] * 50 + 10}px,${CASILLAS[partida.i][1] * 50 + 6}px)"><g transform="scale(.42)">${CARAS[yo.avatar]}</g></g>`, `Pregunta ${partida.i + 1} de ${partida.items.length}`).replace('<svg', '<svg class="rayuela"');
+const rayuela = () => svg(esMini(partida.items[0].id[0]) ? 212 : 412, 104, CASILLAS.slice(0, partida.items.length).map(([c, f], i) => { const r = partida.res[i], x = 6 + c * 50, y = 2 + f * 50; return `<rect x="${x}" y="${y}" width="50" height="50" fill="${r === true ? '#ffd034' : r === false ? '#f2643d' : '#1847aa'}" stroke="#fff" stroke-width="4"/><text x="${x + 25}" y="${y + 34}" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="25" fill="${r === undefined ? '#fff' : T}">${i + 1}</text>`; }).join('') + `<g class="ficha" style="transform:translate(${CASILLAS[partida.i][0] * 50 + 10}px,${CASILLAS[partida.i][1] * 50 + 6}px)"><g class="salto"><g transform="scale(.42)">${CARAS[yo.avatar]}</g></g></g>`, `Pregunta ${partida.i + 1} de ${partida.items.length}`).replace('<svg', '<svg class="rayuela"');
 const item = id => { const q = leer(...id), n = [...(q.o || q.imgs).keys()]; return { id, orden: q.orden ? n : barajar(n) }; };
 const nueva = (titulo, ids, extra) => { partida = { titulo, i: 0, res: [], dada: null, items: ids.map(item), ...extra }; ir('jugar'); };
 // yo.vistas['clave/nivel'][i] = veces que ha salido la pregunta i. Quien jugó antes de esto ya vio las 10 primeras.
@@ -143,14 +145,18 @@ const empezar = n => {
 const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, sinLeer(yo.etapa) ? 5 : 10); if (ids.length) nueva('Repaso de fallos', ids, { repaso: true }); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); guardar(); ir('inicio'); } };
 
 const pregunta = () => {
-  const it = partida.items[partida.i], q = leer(...it.id), bien = q.bien, d = partida.dada, mini = esMini(it.id[0]), peque = mini || (it.id[0].startsWith('p-') && it.id[1] === 0);
+  const it = partida.items[partida.i], q = leer(...it.id), bien = q.bien, cortas = q.o && q.o.every(o => o.length < 9), d = partida.dada, mini = esMini(it.id[0]), peque = mini || (it.id[0].startsWith('p-') && it.id[1] === 0);
   const marca = k => d === null ? '' : k === bien ? '<span class="marca-r">Correcta</span>' : k === d ? '<span class="marca-r">Tu respuesta</span>' : '';
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
-  pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.repaso || mini ? 'inicio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${rayuela()}
+  pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.repaso || mini ? 'inicio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${rayuela()}
     <div class="carta"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${verDibujo(q.img)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
-    <div class="ops${q.imgs ? ' imgs' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>
-    ${d === null ? '' : `<div class="expl"><div><b>${d === bien ? '¡Bien!' : mini ? 'Mira, es este' : 'Casi'}</b>${esc(q.x)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : 'Ver resultado'}</button></div>`}</div></div>`);
+    <div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>
+    ${d === null ? '' : `<div class="expl"><div><b>${d === bien ? (yo.racha > 2 && !mini ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : 'Casi'}</b>${esc(q.x)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : 'Ver resultado'}</button></div>`}</div></div>`);
+  if (d === null && partida.i && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
+    const g = $('.ficha'), hasta = g.style.transform, [c, f] = CASILLAS[partida.i - 1];
+    g.style.transition = 'none'; g.style.transform = `translate(${c * 50 + 10}px,${f * 50 + 6}px)`; g.getBoundingClientRect(); g.style.transition = ''; g.style.transform = hasta; $('.salto').classList.add('ya');
+  }
   if (mini && yo.sonido && hayVoz) leerPregunta();
 };
 const responder = k => {
@@ -164,6 +170,7 @@ const responder = k => {
   callar(); guardar(); sonar(ok ? [[523, 0, .14], [784, .1, .24]] : esMini(id[0]) ? [] : [[233, 0, .22]]); pregunta();
   if (!(esMini(id[0]) && yo.sonido && hayVoz)) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x;
   const s = $('#seguir'); s.focus({ preventScroll: true }); s.scrollIntoView({ block: 'nearest' });
+  if (ok) EFECTOS.estallar($('.op.ok'), yo.racha > 4 ? 44 : 24);
 };
 const premios = l => l.map(l => `<div class="nuevo">${medalla(true)}<div><b>Logro: ${l[1]}</b><br>${l[2]}</div></div>`).join('');
 const seguir = () => {
@@ -175,6 +182,7 @@ const seguir = () => {
   if (!repaso) { const a = nivelDe(k, n); yo.niveles[k + '-' + n] = { mejor: Math.max(a.mejor, nota), veces: a.veces + 1, mejoro: a.mejoro || (a.veces > 0 && nota > a.mejor) }; e = estrellasDe(nota); }
   yo.partidas++;
   const nuevos = revisarLogros(); guardar(); partida = null; ruta = 'fin';
+  if (e > 0) EFECTOS.fiesta();
   if (e || nuevos.length) sonar([[523, 0, .16], [659, .12, .16], [784, .24, .16], [1047, .36, .4]]);
   const cab = `<div class="fin"><div style="width:120px">${cara(yo.avatar)}</div><h1>${c} de ${total}</h1>`;
   if (mini && yo.sonido && hayVoz) decir(c ? `¡Muy bien! Has acertado ${c} de ${total}.` : '¡Muy bien! Vamos a jugar otra vez.', 'es-ES');
@@ -187,15 +195,17 @@ const seguir = () => {
 
 // ---------- Eventos ----------
 document.addEventListener('click', e => {
+  if (yo.musica && !e.target.closest('#musica')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
   if (d.ir) ir(d.ir);
-  else if (d.asig) { actual = d.asig; if (sinLeer(yo.etapa)) empezar(0); else ir('asignatura'); }
-  else if (d.nivel) empezar(+d.nivel);
-  else if (d.repaso) repasar();
+  else if (d.asig) conPreguntas(() => { actual = d.asig; if (sinLeer(yo.etapa)) empezar(0); else ir('asignatura'); });
+  else if (d.nivel) conPreguntas(() => empezar(+d.nivel));
+  else if (d.repaso) conPreguntas(repasar);
   else if (d.op) responder(+d.op);
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
+  else if (b.id === 'musica') { yo.musica = !yo.musica; guardar(); EFECTOS.musica(yo.musica); cabecera(); $('#musica').focus(); }
   else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); cabecera(); $('#sonido').focus(); sonar([[523, 0, .14]]); }
   else if (d.etapa) { yo.etapa = d.etapa; if (ruta === 'entrada') document.querySelectorAll('[data-etapa]').forEach(x => x.setAttribute('aria-pressed', x === b)); else { guardar(); ir('inicio'); $(`[data-etapa=${d.etapa}]`).focus(); } }
   else if (d.avatar) document.querySelectorAll('[data-avatar]').forEach(x => x.setAttribute('aria-pressed', x === b));
@@ -205,7 +215,10 @@ addEventListener('keydown', e => { if (ruta === 'jugar' && /^[1-4]$/.test(e.key)
 if (hayVoz) speechSynthesis.getVoices(); // algunas máquinas cargan las voces tarde
 
 // Si la página se actualiza a mitad de un nivel, se recupera la partida.
-const arrancar = d => { if (yo.nombre && d?.partida?.items?.every(i => leer(...i.id))) { partida = d.partida; actual = d.actual || actual; ruta = 'jugar'; pregunta(); } else ir(yo.nombre ? 'inicio' : 'entrada'); };
+const arrancar = async d => {
+  if (yo.nombre && d?.partida) await cargar(yo.etapa).catch(() => {});
+  if (yo.nombre && d?.partida?.items?.every(i => leer(...i.id))) { partida = d.partida; actual = d.actual || actual; ruta = 'jugar'; pregunta(); } else ir(yo.nombre ? 'inicio' : 'entrada');
+};
 const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ partida, actual }));
 hot?.ready ? hot.ready(arrancar) : arrancar(hot?.data);
