@@ -67,7 +67,7 @@ const EFECTOS = (() => {
   const programar = () => {
     if (audio.state !== 'running') return;
     // Baja mucho mientras el juego lee en voz alta.
-    volumen.gain.setTargetAtTime(vMus * (window.speechSynthesis?.speaking ? .18 : 1), audio.currentTime, .15);
+    volumen.gain.setTargetAtTime(vMus * (HABLA.hablando() ? .18 : 1), audio.currentTime, .15);
     if (sig < audio.currentTime) sig = audio.currentTime + .08;
     for (; sig < audio.currentTime + .5; sig += PASO, paso = (paso + 1) % VOZ.length) {
       const s = paso % 8, b = BAJO[paso >> 3], v = VOZ[paso];
@@ -85,5 +85,5 @@ const EFECTOS = (() => {
   const tocar = notas => { if (oir()) notas.forEach(([f, t, d]) => nota(f, audio.currentTime + t, d, vEf, 'triangle', audio.destination)); };
   // De 0 a 1. La curva hace que cada paso del regulador se note igual.
   const volumenes = (m, ef) => { vMus = .86 * m ** 1.5; vEf = Math.max(.0002, .225 * ef ** 1.5); if (suena) volumen.gain.setTargetAtTime(vMus, audio.currentTime, .05); };
-  return { volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get audio() { return audio; } };
+  return { oir, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get audio() { return audio; } };
 })();

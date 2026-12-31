@@ -1,10 +1,12 @@
 // Modo sin conexión. Generado con herramientas/empaquetar.js a partir de herramientas/sw-modelo.js.
 // Cada versión guarda su propia copia completa, así que nunca se mezclan archivos de versiones distintas.
-const CAJA = 'recreo-VERSION', BASE = /*BASE*/;
+const CAJA = 'recreo-VERSION', VOCES = 'recreo-voces', BASE = /*BASE*/;
 self.addEventListener('install', e => e.waitUntil(caches.open(CAJA).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
-self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('recreo-') && k !== CAJA).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('recreo-') && k !== CAJA && k !== VOCES).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  // Las frases grabadas no cambian nunca (cada texto tiene su archivo), así que se guardan aparte al oírlas y sirven para todas las versiones.
+  if (u.pathname.endsWith('.mp3')) return e.respondWith(caches.open(VOCES).then(async c => { const g = await c.match(e.request); if (g) return g; const r = await fetch(e.request); if (r.status === 200) c.put(e.request, r.clone()); return r; }));
   const clave = e.request.mode === 'navigate' && u.pathname === new URL('./', location).pathname ? './' : e.request;
   e.respondWith(caches.open(CAJA).then(async c => {
     const g = await c.match(clave, { ignoreSearch: true }); if (g) return g;

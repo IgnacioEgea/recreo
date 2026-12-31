@@ -8,11 +8,14 @@ Juego educativo desde los 4 años hasta 2º de ESO. Web estática, sin instalaci
 - `node herramientas/empaquetar.js`: **siempre antes de publicar**, aunque solo cambie el código. Genera `datos/*.js` (un archivo por curso, lo que descarga el navegador) y `sw.js` (juego sin conexión).
 - Añade siempre al final de cada lista y no borres ni reordenes: el progreso guarda la posición de cada pregunta.
 - `CURRICULO.md`: de dónde sale el temario.
-- `dibujos.js`, `dibujos2.js`, `dibujos3.js`, `dibujos4.js` y `dibujos5.js`: ilustraciones propias en SVG, figuras con parámetros (`reloj:3:30`, `frac:3:4`, `ccaa:Galicia`) y escenas del menú.
+- `dibujos.js`, `dibujos2.js`, `dibujos3.js`, `dibujos4.js`, `dibujos5.js`, `dibujos6.js` y `dibujos7.js`: ilustraciones propias en SVG, figuras con parámetros (`reloj:3:30`, `frac:3:4`, `ccaa:Galicia`) y escenas del menú.
 - `mapas.js`: trazados generados. España: Instituto Geográfico Nacional (CC BY 4.0) vía es-atlas. Mundo, Europa y ríos: Natural Earth (dominio público).
 - `bancos.js`: descarga las preguntas del curso elegido cuando hacen falta. `mapas.js` solo se baja si la partida tiene mapas.
 - `recreo.webmanifest`, `icono-*.png` y `captura-*.png`: app instalable desde el navegador (botón «Descargar la app» del menú). Con la app instalada se guardan todos los cursos para jugar sin conexión.
 - `efectos.js`: fondo en capas, confeti y música (melodía propia creada con Web Audio, sin archivos). Respeta la opción de reducir movimiento.
+- `explica/*.txt`: la segunda explicación de cada pregunta de Primaria y ESO, una línea `número|texto`. `nombres.js`: cómo se llama cada dibujo («la vaca»), para decir al niño qué ha tocado.
+- `lectura.js`: qué se lee en voz alta en cada momento. `voz.js`: lo dice con las frases grabadas de `voces/` (mujer y hombre) o, si falta alguna, con la voz del dispositivo. Para grabar más: `herramientas/voces/LEEME.md`.
+- `carrera.js`: el final de cada nivel, con el avatar saltando por casillas hasta la meta.
 - `juego.js`: menú, partidas, repaso de fallos, voz, sonidos, perfil y logros. El progreso va en localStorage (`recreo-v1`); no cambies las claves.
 
 ## Apps para las tiendas

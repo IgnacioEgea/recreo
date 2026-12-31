@@ -96,17 +96,13 @@ const hablaSola = () => yo.sonido && hayVoz && yo.vol.voz > 0;
 const callar = () => HABLA.callar();
 const decir = (t, l) => HABLA.decir(t, l, yo.voz, (yo.vol.voz || 100) / 100);
 const leerPregunta = () => {
-  const it = partida.items[partida.i], q = leer(...it.id); callar();
-  if (esMini(it.id[0])) { // se lee sola: la pregunta y, al responder, la explicación
-    if (partida.dada === null) { if (q.en) { decir('Toca', 'es-ES'); decir(q.en, 'en-GB'); } else decir(q.p, 'es-ES'); }
-    else { decir(partida.dada === q.bien ? '¡Muy bien!' : tocado(q) ? `Casi. Has tocado ${tocado(q)}. Mira, es este.` : 'Casi. Mira, es este.', 'es-ES'); q.en ? decir(q.en, 'en-GB') : decir(q.x, 'es-ES'); }
-    return;
-  }
-  if (partida.dada !== null) { decir(q.x, 'es-ES'); if (q.m) decir(q.m, 'es-ES'); return; } // después de responder se lee la explicación
-  if (q.en) return decir(q.en, 'en-GB');
-  if (/^(«[^»]*[a-z]|One)/.test(q.p) && deClave(it.id[0])[1] === 'ingles') return decir(q.p.replace('___', '...'), 'en-GB'); // frases en inglés con hueco
-  decir(q.p.replace('___', ', hueco, '), 'es-ES');
-  if (q.o && deClave(it.id[0])[1] !== 'ingles') it.orden.forEach(k => decir(q.o[k], 'es-ES'));
+  const it = partida.items[partida.i], q = leer(...it.id), mini = esMini(it.id[0]), d = partida.dada, si = { mini, ingles: deClave(it.id[0])[1] === 'ingles', orden: it.orden }; callar();
+  (d === null ? LECTURA.antes(q, si) : LECTURA.despues(q, { mini, acierto: d === q.bien, nombre: tocado(q) })).forEach(f => decir(...f));
+};
+// Mientras el niño piensa, se descarga lo que puede oír después.
+const prepararVoz = () => {
+  const it = partida.items[partida.i], sig = partida.items[partida.i + 1], q = leer(...it.id), s = sig && leer(...sig.id);
+  HABLA.preparar([...LECTURA.despues(q, { mini: true, acierto: true }), ...(q.imgs || []).map((k, i) => i === q.bien ? ['', ''] : [LECTURA.casi(nombrar(k)), 'es-ES']), ...(s ? LECTURA.antes(s, { mini: true }) : [])], yo.voz);
 };
 
 let aviso = null; // permiso del navegador para instalar la app, si lo ofrece
@@ -293,7 +289,7 @@ const pregunta = () => {
     const g = $('.ficha'), hasta = g.style.transform, [c, f] = CASILLAS[partida.i - 1];
     g.style.transition = 'none'; g.style.transform = `translate(${c * 50 + 10}px,${f * 50 + 6}px)`; g.getBoundingClientRect(); g.style.transition = ''; g.style.transform = hasta; $('.salto').classList.add('ya');
   }
-  if (mini && hablaSola()) leerPregunta();
+  if (mini && hablaSola()) { leerPregunta(); if (d === null) prepararVoz(); }
 };
 const responder = k => {
   if (!partida || partida.dada !== null) return;
@@ -370,7 +366,7 @@ document.addEventListener('input', e => {
   yo.vol[k] = +e.target.value; yo.sonido = true; verMesa();
   volumenes(); EFECTOS.musica(hayMusica());
 });
-const probarVoz = () => { callar(); if (hayVoz && yo.vol.voz) decir(`¡Hola${yo.nombre ? ', ' + yo.nombre : ''}! Vamos a aprender jugando.`, 'es-ES'); };
+const probarVoz = () => { callar(); if (hayVoz && yo.vol.voz) decir(LECTURA.SALUDO, 'es-ES'); };
 document.addEventListener('change', e => { const k = e.target.dataset?.vol; if (!k) return; guardar(); if (k === 'efectos') sonar([[523, 0, .14], [784, .1, .24]]); if (k === 'voz') probarVoz(); });
 document.addEventListener('submit', e => { e.preventDefault(); yo.avatar = $('.avatares [aria-pressed=true]').dataset.avatar; yo.nombre = $('#apodo').value.trim() || NOMBRES_CARA[yo.avatar]; guardar(); ir(yo.etapa ? 'menu' : 'cursos'); });
 addEventListener('keydown', e => { if (ruta === 'jugar' && /^[1-4]$/.test(e.key) && !e.repeat) document.querySelectorAll('.op')[e.key - 1]?.click(); });
