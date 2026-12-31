@@ -14,3 +14,7 @@ Juego educativo desde los 4 años hasta 2º de ESO. Web estática, sin instalaci
 - `recreo.webmanifest`, `icono-*.png` y `captura-*.png`: app instalable desde el navegador (botón «Descargar la app» del menú). Con la app instalada se guardan todos los cursos para jugar sin conexión.
 - `efectos.js`: fondo en capas, confeti y música (melodía propia creada con Web Audio, sin archivos). Respeta la opción de reducir movimiento.
 - `juego.js`: menú, partidas, repaso de fallos, voz, sonidos, perfil y logros. El progreso va en localStorage (`recreo-v1`); no cambies las claves.
+
+## Apps para las tiendas
+
+`tienda/` tiene los proyectos de Android y de iPhone/iPad, los textos y las capturas. Los pasos están en `tienda/GUIA.md`. GitHub Actions (`.github/workflows/apps.yml`) compila las dos apps y comprueba que arrancan; no publica nada.

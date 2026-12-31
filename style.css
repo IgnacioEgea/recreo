@@ -284,7 +284,7 @@ main{padding-top:14px;padding-bottom:18px}
 .juego .rayuela{grid-area:1/2;margin:0 auto;height:78px;width:auto;max-width:100%}.juego .carta{grid-column:1/-1;padding:18px 24px}
 .con-lamina{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px;align-items:start;grid-template-rows:auto auto 1fr}
 .con-lamina .titulo{grid-column:1/-1}.con-lamina .lamina{grid-area:2/1/4/2;margin:0;max-width:none;width:100%}.con-lamina .lamina svg{height:auto;max-height:calc(100vh/var(--z) - 270px)}
-.con-lamina .ops{grid-column:2;margin:0}.con-lamina .ops:not(.cortas){grid-template-columns:minmax(0,1fr);gap:11px}.con-lamina .ops .op{min-height:56px}
+.con-lamina .ops{grid-column:2;margin:0}.con-lamina .ops:not(.cortas):not(.imgs){grid-template-columns:minmax(0,1fr);gap:11px}.con-lamina .ops .op{min-height:56px}
 .con-lamina .expl{grid-column:2;margin:4px 0 0;padding-top:12px;grid-template-columns:minmax(0,1fr) auto}
 .ops.imgs svg{max-height:none}}
 /* Móvil en horizontal: durante la partida se esconde la cabecera para ganar altura. */
@@ -292,7 +292,7 @@ main{padding-top:14px;padding-bottom:18px}
 .jugando header{display:none}main{padding-top:8px;padding-bottom:10px}
 .juego{gap:6px 12px}.juego .rayuela{height:52px}.juego .carta{padding:12px 16px}.carta h2,.peque .carta h2{font-size:21px}.op,.peque .op{font-size:17px;padding:7px 12px}
 .con-lamina .ops .op{min-height:44px}.con-lamina .ops:not(.cortas){gap:9px}.con-lamina .lamina svg{max-height:calc(100vh - 150px)}
-.mini .ops{max-width:640px;margin-inline:auto}.mini .voz{width:52px;height:52px}.voz{width:44px;height:44px}.expl .boton{padding:8px 18px}}
+body .carta:not(.con-lamina)>.ops.imgs{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.carta .ops:not(.imgs):not(.cortas){gap:9px 12px}.op{min-height:44px}.expl{margin-top:10px;padding-top:8px}.mini .ops{max-width:640px;margin-inline:auto}.mini .voz{width:52px;height:52px}.voz{width:44px;height:44px}.expl .boton{padding:8px 18px}}
 @media(orientation:landscape) and (min-width:640px) and (max-width:760px){.menu{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}}
 #panel{max-height:calc(100vh/var(--z) - 92px);overflow:auto;overscroll-behavior:contain}
 @media(max-height:500px){#panel{top:66px;max-height:calc(100vh - 76px);gap:6px;padding:12px 18px}}
