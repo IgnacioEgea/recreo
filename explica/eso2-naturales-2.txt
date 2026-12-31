@@ -1,0 +1,28 @@
+0|El newton mide fuerza y el amperio, corriente eléctrica. Una caloría son 4,18 julios.
+1|Cuando decimos «gastar energía», en realidad se transforma en otra menos útil, como el calor.
+2|Truco: «cine» viene de movimiento. Si la velocidad se duplica, esta energía se multiplica por cuatro.
+3|En una montaña rusa se va convirtiendo una en otra: arriba potencial, abajo cinética.
+4|La nuclear está en el núcleo de los átomos. Tu cuerpo transforma la de la comida en movimiento y calor.
+5|El panel solar hace lo contrario: de luminosa a eléctrica.
+6|El panel solar usa la luz. En la central hidráulica es el agua la que mueve el generador.
+7|El viento, el Sol y las mareas no se agotan por usarlos.
+8|El carbón y el petróleo se queman en las térmicas. El problema de las nucleares son sus residuos.
+9|La temperatura es una medida; el calor, energía que pasa. El hielo no «da frío»: toma calor de tu mano.
+10|Para pasar de Celsius a kelvin se suma 273. −273 °C es el cero absoluto, lo más frío posible.
+11|La convección necesita que el material se mueva, como en un líquido. Por eso el mango es de madera o plástico.
+12|Entre el Sol y la Tierra no hay aire, así que no puede llegar por conducción ni por convección.
+13|Por eso los radiadores van abajo: el aire caliente sube y calienta toda la habitación.
+14|Sus partículas se agitan y ocupan más espacio, pero son las mismas. Por eso funciona el termómetro.
+15|Los metales son buenos conductores. La ropa abriga porque atrapa aire.
+16|En las películas del espacio se oyen explosiones, pero en realidad habría silencio.
+17|300.000 km/s es la velocidad de la luz. En el agua el sonido va más deprisa: a unos 1.500 m/s.
+18|Se forman a la vez. Cuenta los segundos y divide entre 3: esos son los kilómetros.
+19|La refracción es cambiar de dirección al entrar en otro medio. Los murciélagos usan el eco para orientarse.
+20|En la reflexión la luz rebota, como en un espejo. El lápiz está entero: es la luz la que se desvía.
+21|La potencia se mide en vatios. Truco: la tensión empuja y la intensidad es la corriente que pasa.
+22|48 sale al multiplicar. Comprueba con V = I × R: 3 × 4 = 12.
+23|En casa los aparatos van en paralelo: si se funde una bombilla, las demás siguen encendidas.
+24|En los otros tres casos la sustancia es la misma: vidrio, agua y azúcar. Pregunta: ¿ha aparecido algo nuevo?
+25|El catalizador acelera la reacción sin gastarse. En la ecuación, los reactivos van antes de la flecha.
+26|Nada desaparece: los mismos átomos se colocan de otra manera.
+27|Si falta oxígeno se produce monóxido de carbono, muy tóxico. Por eso hay que ventilar.

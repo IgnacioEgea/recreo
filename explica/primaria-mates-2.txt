@@ -1,0 +1,84 @@
+0|29 sale al sumar. Otro truco: 25 × 2 = 50, y 50 × 2 = 100.
+1|Tener más cifras no significa ser mayor. Pon ceros: 3,500, 3,450, 3,050 y 3,405.
+2|3/8 es la parte sin pintar. Abajo va el total de partes, no las blancas.
+3|16 es el perímetro. El área es lo que hay dentro, y se mide en cuadraditos.
+4|300 es el doble. La mitad es dividir entre 2.
+5|El agudo es más cerrado, el obtuso más abierto y el llano, una línea recta.
+6|215 sale si crees que una hora tiene 100 minutos. Tiene 60.
+7|El porcentaje es una parte de 100. 50 de cada 100 es la mitad.
+8|Truco: suma las cifras. 2 + 7 = 9, que está en la tabla del 3, así que 27 también.
+9|Truco: de 6,50 a 7 faltan 0,50, y de 7 a 10, 3. En total, 3,50.
+10|No se suman los de abajo. 2/6 sería menos que 1/2, y no tiene sentido si estás sumando.
+11|18 es la suma: falta dividir. La media siempre queda entre el menor y el mayor.
+12|Para pasar de ml a l se divide entre 1.000. 25 litros serían más que un cubo lleno.
+13|0,12 es menos que 0,7, así que no puede ser. Diez décimas hacen una unidad.
+14|11 es solo sumar base y altura. El área se da en metros cuadrados.
+15|Un divisor divide exacto. 24 : 5, 24 : 7 y 24 : 9 no dan exacto.
+16|1 de 6 es la probabilidad de un número en un dado. La moneda tiene 2 caras.
+17|30.000 es multiplicar por 10. Al dividir, el resultado es más pequeño.
+18|35 es la suma y 5, el menor. Truco: la moda es «lo que más se lleva».
+19|9 sale al sumar. Cada centímetro vale 5 km: 5, 10, 15, 20.
+20|Truco: 125 × 2 = 250, × 4 = 500, × 8 = 1.000.
+21|Truco: multiplicar por 25 es como hacerlo por 100 y dividir entre 4: 3.600 : 4 = 900.
+22|Truco: 48 × 10 = 480, y otros 48, 528.
+23|Truco: 15 × 10 = 150, y 15 × 2 = 30. En total, 180.
+24|Truco: multiplicar por 5 es hacerlo por 10 y sacar la mitad: 2.400 : 2.
+25|12 × 12 es un cuadrado perfecto, como 10 × 10 = 100 u 11 × 11 = 121.
+26|En 100 caben 4 veces 25, y en 500, 5 × 4 = 20.
+27|63 : 7 = 9, y añadimos el cero: 90.
+28|Truco: la mitad, tres veces: 500, 250, 125.
+29|0,5 + 0,7 son 12 décimas: escribes 2 y te llevas 1 unidad.
+30|Pon un cero para igualar: 0,80 + 0,45 = 1,25. Las comas van una debajo de otra.
+31|Pon un cero para igualar: 3,25 + 4,50 = 7,75.
+32|Escribe 6,0 − 2,4. Si te sale 4,6, te has olvidado de la que te llevabas.
+33|Truco: resta primero 3,5, quedan 2, y luego 0,3 más.
+34|Escribe 10,00 − 0,25. Es como quitar 25 céntimos a 10 euros.
+35|Truco: el 10 % es dividir entre 10.
+36|El 25 % es la cuarta parte: 80 : 4.
+37|El 20 % es el doble del 10 %: 4,5 × 2 = 9.
+38|El 75 % son tres cuartas partes: 40 : 4 = 10, y 10 × 3 = 30.
+39|El 5 % es la mitad del 10 %: la mitad de 20 es 10.
+40|El denominador no se suma: siguen siendo quintos, como 1 manzana + 3 manzanas.
+41|El denominador no se suma: 2 séptimos más 3 séptimos son 5 séptimos.
+42|1/3 es lo mismo que 2/6. Así, 2/6 + 1/6 = 3/6, que es la mitad.
+43|1/2 es lo mismo que 4/8. Así, 4/8 + 3/8 = 7/8.
+44|5 es solo un cuarto. Divide entre el de abajo y multiplica por el de arriba.
+45|7 es solo un quinto. Divide entre el de abajo y multiplica por el de arriba.
+46|5 es solo un sexto. Divide entre el de abajo y multiplica por el de arriba.
+47|5 es solo un décimo. Divide entre el de abajo y multiplica por el de arriba.
+48|2/3 es lo que queda sin pintar. El 3 de abajo es el total.
+49|5/8 es lo que queda sin pintar. Abajo va siempre el total.
+50|2/6 es lo que queda sin pintar. 4/6 también se puede escribir 2/3.
+51|3/10 es lo que queda sin pintar. 7/10 es lo mismo que 0,7.
+52|30 es el perímetro y 15, la suma de base y altura.
+53|34 es el perímetro y 17, la suma de base y altura.
+54|36 es el perímetro y 18, la suma de base y altura.
+55|40 es el rectángulo entero. El triángulo es justo la mitad.
+56|48 es el rectángulo entero. El triángulo es justo la mitad.
+57|Compáralo con la esquina de un folio, que mide 90°. Este es más cerrado.
+58|Compáralo con la esquina de un folio, que mide 90°. Este es más abierto.
+59|Es como un abanico abierto del todo: queda una línea recta.
+60|5 es el número del medio, que se llama mediana. No siempre coincide con la media.
+61|Hay 4 números, así que se divide entre 4. 40 es solo la suma.
+62|El 4 es también la moda, porque se repite. Aquí coinciden.
+63|Al multiplicar por 1.000, la coma se mueve tres lugares a la derecha.
+64|Un kilo son 1.000 g, así que 0,75 kilos tiene que ser menos de 1.000.
+65|Es un poco más de un metro, así que un poco más de 100 cm.
+66|1 hora, 60; 2 horas, 120; 3 horas, 180. No se multiplica por 100.
+67|Di la tabla del 7: 28, 35, 42, 49, 56. Los otros se quedan entre medias.
+68|Truco: haz la mitad dos veces. La mitad de 28 es 14, y la de 14, 7. Es exacto.
+69|Truco: suma las cifras. 6 + 3 = 9. Si suman 9, es múltiplo de 9.
+70|40 también está en las dos tablas, pero 20 es el más pequeño. El 2 es divisor, no múltiplo.
+71|48 también vale, pero 24 es el menor. Tabla del 8: 8, 16, 24.
+72|8 € es lo que te rebajan, no lo que pagas. Falta restarlo.
+73|Son más personas, así que tiene que ser más arroz. No se suman 2 gramos, sino 2 raciones.
+74|90 km en cada hora. 45 sale al dividir: sería en media hora.
+75|Arriba van los casos buenos (1) y abajo, todos los posibles (6).
+76|24 sale si restas primero. Sin paréntesis, multiplicar y dividir van antes que sumar y restar.
+77|8 es 4 × 2. El 2 pequeño dice cuántas veces se multiplica el 4 por sí mismo.
+78|9 es 3 × 3, 15 es 3 × 5 y 21 es 3 × 7: no son primos.
+79|3 es la mitad. El radio va del centro al borde, y el diámetro cruza todo el círculo.
+80|Pon ceros: 0,700, 0,650, 0,070 y 0,507. Más cifras no es más valor.
+81|250.000 son doscientos cincuenta mil. Un millón lleva seis ceros.
+82|En los negativos es al revés: el 6 es mayor que el 2, pero −6 es menor que −2.
+83|Dobla un papel cuadrado: por cada eje, las dos mitades coinciden.

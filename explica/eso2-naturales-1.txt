@@ -1,0 +1,28 @@
+0|En un tren estás quieto respecto al asiento, pero en movimiento respecto a la vía.
+1|El desplazamiento es la línea recta entre el inicio y el final. Si das una vuelta a la pista, vale cero.
+2|Mira la unidad: km/h son kilómetros divididos entre horas.
+3|600 sale al multiplicar. Piensa: si en 2 horas hace 300, en una hace la mitad.
+4|0,2 sale al dividir al revés. Usain Bolt corre a más de 10 m/s de media.
+5|En una hora hay 3.600 s: 10 × 3.600 = 36.000 m, que son 36 km.
+6|259 sale al multiplicar. Truco: en m/s el número siempre es más pequeño que en km/h.
+7|Si aumentara o disminuyera habría aceleración. «Uniforme» significa que no cambia.
+8|Un coche rápido a velocidad constante no tiene aceleración. Frenar también es acelerar, con signo negativo.
+9|Cada segundo gana 4 m/s: 4, 8, 12, 16 y 20.
+10|El julio mide energía, el vatio potencia y el kilogramo, masa.
+11|El cronómetro mide tiempo y el barómetro, presión. Cuanto más tiras, más se alarga el muelle.
+12|Aplastar una lata es deformar, y chutar un balón, cambiar su movimiento.
+13|Para caer hace falta una fuerza: el peso. Y si ya se movía, seguiría igual, en línea recta.
+14|Con el mismo empujón, un carro vacío sale más deprisa que uno lleno. El tamaño no cuenta, sino la masa.
+15|20 sale al multiplicar. Comprueba: 2 kg × 5 m/s² = 10 N.
+16|También explica el cohete: expulsa gas hacia abajo y el gas lo empuja hacia arriba.
+17|La inercia haría que siguiera rodando. La gravedad tira hacia abajo, no hacia atrás.
+18|El coche frena, pero tu cuerpo «quiere» seguir a la misma velocidad. Por eso también hay que atar las cosas.
+19|La masa es la cantidad de materia: se mide en kilos y es la misma en todas partes. El peso, en newtons.
+20|Tu masa no cambia. Si pesas 480 N aquí, allí pesarías unos 80 N.
+21|10 kg es su masa. Para calcular rápido se usa 10 en vez de 9,8: unos 100 N.
+22|Frota un globo con lana y acércalo a papelitos: verás la atracción entre cargas.
+23|Truco: iguales se repelen, distintos se atraen. Igual que con las cargas eléctricas.
+24|La brújula funciona igual lejos del hielo. El campo se debe al hierro fundido del núcleo.
+25|Las raquetas de nieve hacen lo contrario: reparten el peso para no hundirse.
+26|La palanca gira sobre un punto y la polea usa una cuerda. Con la rampa recorres más, pero empujas menos.
+27|Es más cómodo tirar hacia abajo que hacia arriba. Con varias poleas, además, haces menos fuerza.

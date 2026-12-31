@@ -1,0 +1,79 @@
+0|Truco: ponte con el brazo derecho hacia donde sale el Sol. Delante tienes el norte.
+1|Barcelona, Sevilla y Valencia son ciudades muy grandes, pero el Gobierno está en Madrid.
+2|La desembocadura es el final, y la orilla es el borde del río.
+3|Las Cíes están en Galicia y las Azores son de Portugal: las dos, en el Atlántico.
+4|Truco: mira el mapa de la península. Portugal queda a la izquierda, que es el oeste.
+5|El rey es el jefe del Estado. El alcalde se ocupa de las calles, los parques y la basura de su pueblo.
+6|La llanura es un terreno plano y la playa es la orilla del mar. La península tiene agua por todas partes menos una.
+7|Funciona en cualquier sitio, incluso de noche o con nubes, cuando no se ve el Sol.
+8|Vender y dar clase son servicios, y fabricar coches es industria.
+9|Galicia está en el noroeste, Asturias en el norte y Cataluña en el noreste.
+10|El oeste es donde se pone. Truco: el Sol «es-te» que sale.
+11|El valle es la zona baja que hay entre montañas.
+12|La cordillera es un conjunto de montañas y el acantilado, una pared de roca junto al mar.
+13|Las Baleares, las Medas y las Columbretes están en el Mediterráneo.
+14|Italia y Suiza están más lejos, al otro lado de los Alpes. No tienen frontera con España.
+15|La brújula señala el norte y la báscula pesa. Truco: «termo» significa calor.
+16|El pescador y la agricultora obtienen productos de la naturaleza, y el minero, minerales.
+17|Aragón está en el noreste, Madrid en el centro y Murcia en el sureste.
+18|El agua del lago y la del charco está quieta. La del río corre.
+19|«Terráqueo» viene de tierra y agua: ahí ves los continentes y los océanos.
+20|Si fuera plana, los barcos que se alejan no desaparecerían poco a poco por el horizonte.
+21|Por eso desde el espacio la Tierra se ve azul.
+22|El 7 es el número de continentes si contamos América en dos partes y la Antártida.
+23|El valle es hundido, la llanura es plana y la bahía es una entrada del mar en la tierra.
+24|La cima es lo más alto, y el cabo es un trozo de tierra que entra en el mar.
+25|La meseta es una llanura elevada y la península está rodeada de agua menos por un lado.
+26|En la cima o cerca de ella es donde suele nacer.
+27|En el delta, un río deposita arena y barro al llegar al mar, como el Ebro.
+28|Los demás son paisajes naturales, aunque también tenemos que cuidarlos.
+29|Los lagos los forma la naturaleza. El embalse necesita una presa, un muro que frena el río.
+30|Cuando hay un escape de agua en casa, se le llama a él.
+31|La pesca nos da pescado y la minería, minerales.
+32|La agricultura cultiva plantas y la ganadería cría animales de granja.
+33|De la mina salen minerales y en el puerto atracan barcos.
+34|El juguete y la máquina ya están fabricados: son productos elaborados.
+35|Antes de que existiera, la gente cambiaba unas cosas por otras. Se llamaba trueque.
+36|Pedirlo prestado obliga a devolverlo. Si guardas un poco cada semana, llegarás a tu meta.
+37|El supermercado vende comida y el hospital cura. Las calles son de todos.
+38|Las normas no son para fastidiar: imagina un partido sin reglas.
+39|El «Ceda el paso» es un triángulo boca abajo: se deja pasar, pero no siempre hay que parar.
+40|El gorro y la capucha abrigan, pero no protegen si te caes.
+41|La mediana separa los dos sentidos de la carretera. Es peligroso caminar por ahí.
+42|17 son las comunidades autónomas y 27, los países de la Unión Europea.
+43|Juan Carlos I es su padre, y reinó antes que él. Alfonso XIII era su bisabuelo.
+44|Hay banderas parecidas: la de Suecia es azul y amarilla, y la de Andalucía, verde y blanca.
+45|El Pacífico está al otro lado de América, y el Índico, entre África, Asia y Oceanía.
+46|El Mediterráneo está al este y al sur. El mar Rojo está entre África y Asia.
+47|El Teide mide 3.715 metros. En Mallorca, Madrid y Sevilla no hay volcanes así.
+48|El calendario dice el día, y el diccionario, el significado de las palabras.
+49|La veleta gira y señala. Para saber la fuerza del viento se usa el anemómetro.
+50|Un desierto es un lugar muy seco. El Sáhara, en África, es el más famoso.
+51|En el ecuador hace calor todo el año, y en la sabana también.
+52|El plano muestra un sitio pequeño, como una ciudad. El mapa, uno grande, como un país.
+53|Truco: en los mapas, el norte está arriba, el sur abajo, el este a la derecha y el oeste a la izquierda.
+54|Londres es la capital del Reino Unido y Roma, la de Italia. Lyon es otra ciudad francesa.
+55|Atenas es la capital de Grecia. Milán y Venecia son ciudades italianas, pero no la capital.
+56|Está tan cerca que desde Tarifa se ve: solo hay unos 14 kilómetros.
+57|Los Sanfermines son en Pamplona, la Feria de Abril en Sevilla y la Tomatina en Buñol.
+58|Las Fallas son en marzo, y el Carnaval, en febrero o marzo.
+59|La sardana es de Cataluña, la muñeira de Galicia y la jota, de Aragón y otras zonas.
+60|La muñeira es de Galicia y el chotis, de Madrid.
+61|La guitarra y el violín tienen cuerdas, y el piano, teclas.
+62|De menor a mayor: aldea, pueblo, ciudad.
+63|El metro va bajo tierra para no encontrarse con los coches, y así no se queda en atascos.
+64|En la estación paran los trenes y en la parada, los autobuses.
+65|Conoce la historia de los lugares y muchas veces habla varios idiomas.
+66|Tu nombre, tu dirección, tu colegio y tus fotos son datos privados.
+67|Tu nombre y tu cumpleaños los sabe mucha gente, y 1234 es la primera que se prueba.
+68|El barrio es una parte de la ciudad y el país reúne todos los municipios.
+69|Las medicinas están en la farmacia. Para llevarte libros solo necesitas un carné.
+70|El de interior está lejos del mar, y el de montaña tiene cimas y valles.
+71|Si el agua la rodea por todos lados menos por uno, es una península.
+72|En primavera salen hojas nuevas, y en invierno los árboles ya están sin ellas.
+73|Europa y Oceanía son de los más pequeños. África es el segundo o el tercero, según se cuente América.
+74|El coche, el avión y el camión echan gases por el tubo de escape o los motores.
+75|Las montañas se pintan de marrón y las tierras bajas, de verde.
+76|Cuanto más oscuro es el marrón, más alta es la montaña.
+77|Canarias son otras islas, en el Atlántico. Murcia y Galicia están en la península.
+78|«Tri» significa tres, como en triángulo y triciclo.

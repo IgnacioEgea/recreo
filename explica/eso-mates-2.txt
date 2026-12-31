@@ -1,0 +1,28 @@
+0|«Penta» son 5, «hexa» 6 y «octo», 8. Cuenta los lados marcando uno como inicio.
+1|360° es lo que suman los de un cuadrilátero. Recorta las tres esquinas y júntalas: forman una línea recta.
+2|El recto es la esquina de un folio. Este es más abierto que esa esquina.
+3|20 es el perímetro. El área son los cuadrados de dentro: 4 filas de 6.
+4|19 sale si sumas en vez de restar. Compruébalo: 5 + 7 = 12.
+5|Perímetro es el borde, en cm; área es la superficie, en cm².
+6|x + 2 es «un número más dos», x² «el cuadrado» y x : 2, «la mitad».
+7|Mide el borde de una lata con una cuerda: cabe algo más de tres veces su diámetro.
+8|15 sale al restar 3. Como el 3 multiplica, pasa dividiendo. Prueba: 3 × 6 = 18.
+9|«Equi» es igual y «látero», lado. El rectángulo se llama así por su ángulo de 90°.
+10|60 es el rectángulo entero. El triángulo ocupa la mitad.
+11|Comprueba el salto entre varios números: 7 − 3, 11 − 7 y 15 − 11 dan 4.
+12|5 sale si sumas 1 en vez de restarlo. Prueba: 2 × 4 + 1 = 9.
+13|34 es poner las cifras juntas y 7, sumarlas. Entre número y letra hay una multiplicación escondida.
+14|30 es la suma. La media no tiene por qué ser uno de los datos.
+15|9 es el del medio sin ordenar. Primero hay que ordenar siempre. 5,4 es la media.
+16|(2, 3) es otro punto: el orden importa. Truco: primero caminas y luego subes.
+17|145 sería el suplementario, lo que falta para 180.
+18|8 son los vértices y 12, las aristas. Piensa en un dado: del 1 al 6.
+19|1 cm³ es 1 ml. Por eso un litro son 1.000 ml.
+20|Haz lo contrario y al revés: primero quita lo que suma y luego lo que multiplica. Prueba: 25 + 7 = 32.
+21|21 es 3x, no x. Falta el último paso. Prueba: 3 × 7 + 4 = 25.
+22|110 es la suma de los dos que conoces. Falta restarla de 180.
+23|El acutángulo tiene los tres ángulos agudos y el obtusángulo, uno mayor de 90°.
+24|78,5 es el área en cm² y 15,7, media circunferencia.
+25|9 es el área de una cara y 54, la de las seis caras juntas. El volumen es lo que cabe dentro.
+26|6 es el que más se acerca a la media y 9, el mayor. La moda se busca contando repeticiones.
+27|12a sale si multiplicas. Es como 4 manzanas + 3 manzanas: 7 manzanas, no manzanas al cuadrado.

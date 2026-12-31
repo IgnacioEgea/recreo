@@ -1,0 +1,84 @@
+0|Los que comen otros animales son carnívoros, y los que comen de todo, omnívoros.
+1|El orden es: huevo, oruga, crisálida y mariposa. De los renacuajos salen las ranas.
+2|La nieve también es agua congelada. Con calor, el sólido pasa a líquido, y eso se llama fusión.
+3|El estómago digiere la comida, los pulmones toman aire y el cerebro da las órdenes.
+4|Truco: cuenta las patas. Seis patas, insecto; ocho patas, arácnido.
+5|Marte y Júpiter son otros planetas, y la Luna es un satélite que gira alrededor de la Tierra.
+6|La madera, el plástico y el papel no son metales, así que el imán no los atrae.
+7|Piensa en el azul como el color del papel y el cartón: cajas, periódicos y folios.
+8|El águila es un ave, la tortuga un reptil y el salmón un pez. Los tres nacen de huevos.
+9|Los riñones limpian la sangre, el estómago digiere y los huesos sostienen el cuerpo.
+10|Las plantas son verdes y usan la luz. Las setas crecen en la sombra y se alimentan de restos.
+11|Por eso los cables son de cobre por dentro y de plástico por fuera: el plástico nos protege.
+12|El pez, el gato y la serpiente sí tienen columna vertebral: son vertebrados.
+13|Una polea es una rueda con cuerda, y un tornillo se enrosca. El balancín sube y baja sobre un punto.
+14|Los pulmones toman el oxígeno del aire. Las branquias lo toman del agua.
+15|El camino es: boca, esófago, estómago e intestino. El corazón y los pulmones no hacen la digestión.
+16|El imán solo atraería trozos de hierro. La arena no pasa por los agujeritos del papel de filtro.
+17|El mármol y el granito pesan mucho y no tienen agujeros. La arcilla es blanda y se moldea.
+18|El magnetismo solo actúa sobre algunos metales. La gravedad actúa sobre todas las cosas.
+19|«Ovíparo» viene de huevo. El perro, la vaca y el caballo son vivíparos.
+20|La rana es un anfibio, el pez es un pez y el murciélago es un mamífero.
+21|El murciélago vuela, pero es mamífero. La mariposa y la abeja son insectos. Lo que define a un ave son las plumas.
+22|El pelo es de los mamíferos, las escamas y aletas de los peces y las ocho patas de las arañas.
+23|Mira una hormiga: tiene tres pares de patas, 3 × 2 = 6.
+24|La vaca, la oveja y el caballo comen hierba: son herbívoros.
+25|«Omni» quiere decir todo. La vaca y la oveja solo comen plantas, y el león solo carne.
+26|El clima es el tiempo que suele hacer en un lugar. El hábitat es la casa natural de cada animal.
+27|La oruga será mariposa. La rana empieza en el agua, con cola y sin patas.
+28|La flor sirve para reproducirse, la hoja fabrica el alimento y el fruto guarda las semillas.
+29|El tallo es como una tubería: por dentro sube el agua desde la raíz.
+30|Abre una manzana y busca las pepitas: son sus semillas.
+31|«Perenne» significa que dura siempre. «Caduca» significa que se cae.
+32|En el desierto casi no llueve, el océano es agua salada y la charca es agua dulce y pequeña.
+33|La rosa, el trigo y el musgo necesitan mucha más agua y se secarían allí.
+34|El corazón bombea la sangre, el estómago digiere y el pulmón respira.
+35|Sin articulaciones seríamos rígidos como un palo. Las venas llevan sangre, no unen huesos.
+36|Filtrar la sangre es cosa de los riñones, y digerir, del estómago y los intestinos.
+37|Cuéntalos en tu cara y en tus manos: ojos, oídos, nariz, lengua y piel.
+38|La vista está en los ojos, el gusto en la lengua y el olfato en la nariz.
+39|Prueba a comer con la nariz tapada: casi no notarás a qué sabe.
+40|El caramelo, el refresco y las patatas fritas llenan, pero casi no tienen calcio.
+41|Puedes repartirlas: una en el desayuno, dos en la comida, una en la merienda y otra en la cena.
+42|Los restos de comida se quedan entre los dientes y alimentan a las bacterias. El más importante es el cepillado de la noche.
+43|Al principio no duele, por eso hay que ir al dentista a revisar los dientes.
+44|Las muelas del juicio salen de mayor, y los colmillos son un tipo de diente.
+45|El agua y las sales las toma la planta del suelo por la raíz. La luz la da el Sol.
+46|Sólido, como el hielo; líquido, como el agua del vaso; gaseoso, como el vapor.
+47|Evaporarse es lo contrario: pasa con calor. En el congelador hace frío, unos 18 grados bajo cero.
+48|El agua no desaparece: pasa al aire en forma de vapor, aunque no la veamos.
+49|El petróleo sirve para fabricar plásticos y telas artificiales, como el poliéster.
+50|El plástico, el vidrio y el cemento se fabrican en industrias a partir de otras materias.
+51|La madera, el cartón y el hierro son opacos: no dejan pasar la luz.
+52|El vidrio, la piedra y el ladrillo son rígidos: si intentas doblarlos, se rompen.
+53|La piedra, la moneda y la llave se hunden porque pesan mucho para el espacio que ocupan.
+54|El viento mueve los veleros, los pedales mueven las bicis y el Sol da energía a las placas solares.
+55|La linterna y el tostador usan electricidad, y el coche usa combustible o batería.
+56|Encender la tele o dejar la nevera abierta gasta más energía, justo lo contrario.
+57|El agua ayuda a que la corriente pase a tu cuerpo. Sécate siempre antes de enchufar algo.
+58|Una cuesta suave cuesta menos esfuerzo que subir el peso de golpe.
+59|El cuchillo es una cuña y el tornillo es otra máquina simple, un plano inclinado enrollado.
+60|La luz recorre 300.000 km en un segundo. El sonido, solo unos 340 metros.
+61|Pon la mano delante de una lámpara: la luz no pasa y la sombra tiene la forma de tu mano.
+62|El silbato, la campanilla y el grillo hacen sonidos agudos, como la voz de un niño pequeño.
+63|Las galaxias son conjuntos enormes de estrellas. Nuestro Sistema Solar está dentro de una, la Vía Láctea.
+64|En un día la Tierra gira sobre sí misma. Para rodear el Sol necesita 365 días.
+65|La Luna no es una estrella, porque no tiene luz propia: refleja la del Sol.
+66|Parecen de algodón, pero si entras en una nube te mojas, como cuando hay niebla.
+67|Dentro de la Tierra hace tanto calor que la roca se funde. Al salir se llama lava.
+68|El granito y el mármol son duros y rayarían la pizarra. El carbón deja marca negra.
+69|Una sola pila puede estropear miles de litros de agua. Hay cajas para dejarlas en muchas tiendas.
+70|Usar un bote de mermelada para guardar lápices es reutilizar.
+71|Truco: el amarillo es para lo que envuelve la comida y la bebida, salvo el vidrio y el cartón.
+72|El canguro vive en Australia, el oso polar en el Ártico y el tigre en Asia.
+73|Al ir de flor en flor se les pega el polen. Así las plantas pueden dar frutos y semillas.
+74|Ejemplo: la hierba la come el conejo y al conejo se lo come el zorro.
+75|La tierra y el aire de la boca tienen microbios que pueden infectar la herida.
+76|El 999 es de Reino Unido y el 911 de Estados Unidos. Aquí basta con recordar 1, 1, 2.
+77|La gallina, el perro y la oveja siguen activos en invierno, porque las personas les dan comida.
+78|«Vivíparo» viene de nacer vivo. Los herbívoros se llaman así por lo que comen, no por cómo nacen.
+79|El caracol tiene concha, pero por fuera. La medusa y el gusano son blandos y no tienen huesos.
+80|Para medir usamos la regla, y para pesar, la balanza.
+81|El metro mide la longitud, el reloj el tiempo y el termómetro la temperatura.
+82|La brújula señala el norte y la lupa aumenta lo pequeño. Ninguna mide el tiempo.
+83|Prueba en un vaso: aunque lo remuevas, al rato el aceite vuelve a subir.

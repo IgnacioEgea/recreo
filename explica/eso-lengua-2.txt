@@ -1,0 +1,28 @@
+0|El autor es la persona real que escribe. En «Manolito Gafotas», por ejemplo, el narrador es el propio niño.
+1|Lope escribió teatro, Lorca es del siglo XX y Gloria Fuertes, una poeta madrileña contemporánea.
+2|El párrafo es de la prosa. La rima es la repetición de sonidos al final de los versos.
+3|Sin el «como», «tus ojos son dos estrellas» sería una metáfora. La hipérbole exagera.
+4|Busca el verbo: ¿puede cantar el viento de verdad? Como no puede, el autor lo trata como a una persona.
+5|La novela y la biografía se escriben para leerse. En el teatro no suele haber narrador.
+6|El narrativo cuenta hechos y el descriptivo dice cómo es algo. Otras instrucciones: las reglas de un juego.
+7|La leyenda mezcla realidad y fantasía sobre un lugar, y no tiene por qué enseñar una lección.
+8|Preguntar «¿quién?» ayuda, pero la prueba segura es cambiar de singular a plural y ver qué cambia con el verbo.
+9|«Un helado» es solo una parte: el complemento directo. Quita el sujeto y todo lo demás es predicado.
+10|En la asonante solo coinciden las vocales: luna y pluma, u-a.
+11|«Octo» significa ocho. El de 11 sílabas es el endecasílabo, el de los sonetos.
+12|El lírico es la poesía y el dramático, el teatro.
+13|Lope es del Siglo de Oro, y Lorca y Machado, del siglo XX. Bécquer es del Romanticismo.
+14|El diálogo reproduce una conversación y la argumentación defiende una opinión con razones.
+15|«Saludo, cuerpo y despedida» son las partes de una carta. El nudo es la parte más larga.
+16|«Lucía» es el sujeto y «lee», el núcleo del predicado. Si se cambia por lo, la, los o las, es directo.
+17|El estribillo se repite en las canciones, y los capítulos dividen las novelas.
+18|Las otras son coloquiales: sirven con amigos, pero no en una carta al director del instituto.
+19|El ensayo expone ideas y el reportaje informa sobre un tema real.
+20|El capítulo es a la novela lo que la estrofa al poema: una parte con cierta unidad.
+21|Delibes escribió «El camino» y Machado, «Campos de Castilla». El Nobel fue de Literatura.
+22|La biografía cuenta una vida real y la crónica, hechos en el orden en que pasaron.
+23|En la consonante también coincidirían las consonantes, como «casa» y «pasa».
+24|Alberti y Miguel Hernández también son poetas del siglo XX. Bécquer es anterior.
+25|«Auto» significa «uno mismo». El guionista escribe para el cine o la televisión.
+26|En un mensaje de móvil: tú eres el emisor, tu amiga el receptor, el móvil el canal y el español el código.
+27|Cooficial quiere decir que se puede usar en la escuela, en los juzgados y en el ayuntamiento, junto al castellano.

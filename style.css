@@ -321,3 +321,9 @@ header .marca{margin-right:0}header .in>.est{margin-left:auto}
 .llega .cuerpo{animation:salto .7s 6 ease-in-out}.casi .cuerpo{animation:bota 1.4s infinite}}
 @media(prefers-reduced-motion:reduce){.pisada .hito{display:none}}
 @media(orientation:landscape) and (max-height:900px){.carrera>svg{max-height:calc(46vh/var(--z));width:auto;max-width:100%;margin:auto}}
+/* La explicación al responder: por qué es esa y cómo recordarlo. */
+.expl p{margin:0}.recuerda{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start}.recuerda svg{width:26px;height:26px}
+.expl .recuerda{margin-top:8px;background:#fff6d6;color:var(--tinta);border-radius:14px;padding:9px 13px;line-height:1.35}.aprender .recuerda{margin:6px 0 0}.aprender li .recuerda span{font-weight:400}
+/* En vertical, al responder se encoge el dibujo para que la explicación quepa sin bajar. */
+@media(orientation:portrait){.vista-r .lamina svg{max-height:21vh}.vista-r .rayuela{height:72px}}
+.expl{scroll-margin:90px 0 16px}

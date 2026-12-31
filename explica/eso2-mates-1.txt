@@ -1,0 +1,28 @@
+0|Al pasar un término al otro lado cambia de signo: 4x − 2x = 11 − 3. Prueba: 16 + 3 = 19 y 8 + 11 = 19.
+1|El −5 pasa sumando: 15 + 5 = 20. Prueba: 35 − 5 = 30 y 15 + 15 = 30.
+2|x es 1x, así que 5x − x = 4x. Prueba: 20 + 2 = 22 y 4 + 18 = 22.
+3|12 € es lo que te rebajan. 40 € sale si restas 20 euros en vez del 20 %.
+4|28 € es el descuento. Truco: 10 % son 8 €; el 35 %, tres veces y media: 28 €.
+5|El 5 es el coeficiente. Si hay varias letras, se suman sus exponentes.
+6|El 2 es el grado. El signo forma parte del coeficiente.
+7|Los exponentes no se suman al sumar: 3 cuadrados + 5 cuadrados son 8 cuadrados.
+8|8x sale si sumas los números. Aquí se multiplica: x · x² = x³.
+9|3x + 4 sale si olvidas el segundo término. Prueba con x = 1: 3 × 5 = 15 y 3 + 12 = 15.
+10|Compruébalo multiplicando: 3 × 2x = 6x y 3 × 3 = 9. 6 no divide a 9.
+11|x² + 9 olvida el doble producto. Prueba con x = 1: 4² = 16 y 1 + 6 + 9 = 16.
+12|El +5x y el −5x se anulan. Por eso no aparece ninguna x suelta.
+13|x² − 4 es (x + 2)(x − 2). El último término siempre es positivo, porque es un cuadrado.
+14|33 sale si haces (2 × 3)². El exponente solo afecta a la x.
+15|(−1)² es 1, positivo. Y 2 × (−1) es −2. Usa paréntesis al sustituir negativos.
+16|Solo 7 es olvidarse de una. Las ecuaciones de segundo grado pueden tener dos soluciones.
+17|Con −2 y −3 el término del medio sería +5x. Prueba con x = 2: 4 − 10 + 6 = 0.
+18|6 y 4 suman 10, pero su diferencia es 2. La solución tiene que cumplir las dos ecuaciones.
+19|2 sale si divides. Lo que divide pasa multiplicando. Prueba: 18 : 3 = 6.
+20|11 es el del medio. Prueba: 10 + 11 + 12 = 33.
+21|3(x − 5) sería «el triple de la diferencia». El orden de las palabras importa.
+22|Menos obreros, más días: el resultado debe ser mayor que 10. En la directa sería al revés.
+23|Halla primero el precio de uno: 12 : 8 = 1,50. Después, 1,50 × 5.
+24|30 € es una parte. El reparto es 30 y 90, que suman 120.
+25|10 son euros, no porcentaje, y 16 % sale si divides entre 60. Se compara siempre con el precio inicial.
+26|También puedes simplificar: 9/12 = 3/4, y se ve que x es 3.
+27|Truco: 1 cm son 50.000 cm, es decir, 500 m. Cuatro veces, 2.000 m.

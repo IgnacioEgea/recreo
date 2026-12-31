@@ -1,0 +1,28 @@
+0|Una medusa no tiene huesos ni sangre, y una seta no tiene hojas, pero las dos están vivas.
+1|El pez respira siempre por branquias, y la serpiente es un reptil: tiene escamas secas.
+2|La digestión es de los animales, germinar es brotar la semilla y la polinización lleva el polen.
+3|El tiburón es un pez, el pingüino un ave y el cocodrilo, un reptil. Nadar no decide el grupo.
+4|Los crustáceos, como el cangrejo, suelen tener 10 y los miriápodos, como el ciempiés, muchísimas.
+5|La flor, el árbol y el cactus son plantas: sus partes verdes hacen la fotosíntesis.
+6|La serpiente no tiene patas, la rana no tiene pelo y la trucha no tiene pulmones, y los tres lo son.
+7|En general, cuanto más grande es el animal, más dura el embarazo.
+8|La animal no tiene pared y su forma es más irregular. La bacteriana no tiene núcleo.
+9|Las plantas son productoras y los herbívoros y depredadores, consumidores.
+10|La membrana rodea la célula y la pared solo la tienen las vegetales, los hongos y las bacterias.
+11|Truco: «pro» es antes. Las procariotas son más antiguas y sencillas.
+12|El núcleo, la membrana y el citoplasma están en las dos.
+13|Las bacterias son moneras. Las algas parecen plantas, pero no tienen raíz, tallo ni hojas.
+14|«Nacer, crecer y morir» son etapas de la vida, no funciones. Dormir no lo hacen todos los seres vivos.
+15|El trigo sí tiene flores, aunque pequeñas, y el pino, semillas dentro de las piñas.
+16|El género se escribe con mayúscula y la especie, con minúscula. Los neandertales eran del mismo género.
+17|El zorro, la encina y la bacteria están vivos: son factores bióticos. La «a» del principio significa «sin».
+18|En el parasitismo uno gana y otro pierde, como la garrapata. En la competencia, los dos salen perjudicados.
+19|La rana es un anfibio de piel húmeda, y el pájaro, un ave con plumas.
+20|El cloroplasto fabrica alimento y la mitocondria lo aprovecha. Es como la central eléctrica de la célula.
+21|El telescopio mira lejos y el periscopio, por encima del agua. «Micro» significa pequeño.
+22|Los artrópodos tienen patas articuladas y los anélidos, el cuerpo en anillos, como la lombriz.
+23|Después llega la fecundación y se forman la semilla y el fruto.
+24|«Bio» es vida y «diversidad», variedad. Un bosque con muchas especies resiste mejor los cambios.
+25|Los antibióticos matan bacterias, pero no virus. Por eso no curan la gripe.
+26|El carnívoro que se lo come es el consumidor secundario, y la planta, el productor.
+27|El ornitorrinco es una excepción curiosa: pone huevos, pero da leche, así que es mamífero.

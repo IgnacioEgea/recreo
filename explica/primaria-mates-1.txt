@@ -1,0 +1,84 @@
+0|13 es sumar 7 + 6. Multiplicar es repetir: 6 veces 7.
+1|Si te sale 75, te has olvidado de la que te llevabas. Compruébalo: 65 + 35 = 100.
+2|El número de abajo dice en cuántas partes se divide, y el de arriba, cuántas se pintan.
+3|16 es restar 20 − 4. Repartir es dividir.
+4|Fíjate en la aguja corta: ya ha pasado del 7, pero no ha llegado al 8.
+5|Hexágono son 6 y octógono, 8. En Estados Unidos hay un edificio famoso con 5 lados: el Pentágono.
+6|Truco: «centi» quiere decir la centésima parte. Mira una regla: 100 rayas largas hacen un metro.
+7|Empieza siempre por la derecha: unidades, decenas, centenas.
+8|Si tienes 9 cajas vacías, tienes 0 cosas. El 9 saldría al multiplicar por 1.
+9|Si restas, te salen las 3, que es antes de empezar. El tiempo avanza: hay que sumar.
+10|Truco: multiplicar por 4 es hacer el doble dos veces.
+11|24 son las horas de un día. Una hora no tiene 100 minutos, aunque un euro sí tenga 100 céntimos.
+12|Truco: «kilo» quiere decir mil. También en kilómetro: 1.000 metros.
+13|9 es el área, 3 × 3. El perímetro es dar la vuelta por el borde.
+14|1/3 es la parte blanca. Lee bien la pregunta: se pide lo pintado.
+15|XI es 11: la I detrás suma. Delante resta y detrás suma.
+16|25 + 25 son 50, así que con un cero más, 500.
+17|Compruébalo: 3,20 + 1,80 = 5. Si te sale 2,20, te has olvidado de la que te llevabas.
+18|Un número par sí puede salir: 2, 4 o 6. Imposible es lo que no puede pasar nunca.
+19|Las líneas de una cuadrícula que se cruzan son perpendiculares.
+20|Truco: 6 × 4 = 24, y el doble es 48. O dilo en verso: «6 por 8, 48».
+21|Truco: 10 × 7 = 70, y quitas un 7: 63.
+22|Truco: 8 × 4 = 32, y el doble son 64.
+23|La tabla del 5 siempre acaba en 0 o en 5. 5 × 10 = 50, y quitas 5.
+24|Truco: 7 + 7 = 14, y otros 7, 21.
+25|Truco: 6 × 5 = 30, y otros 6, 36.
+26|Truco: 4 × 10 = 40, y quitas 4: 36.
+27|Dividir es preguntar: ¿cuántas veces cabe el 6 en 24? Cuenta: 6, 12, 18, 24.
+28|En la tabla del 9, las cifras siempre suman 9: 4 + 5 = 9.
+29|Truco fácil de recordar: 5, 6, 7, 8. 56 es 7 × 8.
+30|Cuenta de tres en tres hasta 27, o piensa en la tabla del 3.
+31|Truco: la mitad de 36 es 18, y la mitad de 18 es 9.
+32|Suma por partes: 4 + 2 = 6, 3 + 5 = 8 y queda el 1. Si te sale 86, te has olvidado de la centena.
+33|Truco: 75 + 25 = 100. Entonces 200 + 100 + 100 = 400.
+34|6 decenas más 4 son 10 decenas: se escribe 0 y te llevas una centena.
+35|Truco: suma 100 y quita 10. 350 + 100 = 450, menos 10, 440.
+36|Truco: quita primero 100, quedan 400, y luego 20.
+37|Truco: quita primero 40, quedan 200, y luego 20 más.
+38|Truco: quita primero 40, quedan 340, y luego 5 más.
+39|Es el número justo anterior. Al sumar 1 se completa el millar.
+40|En un cuarto habría 4 partes. Aquí solo hay 2 iguales.
+41|Dos tercios sería si hubiera 2 pintadas. Cuenta primero todas las partes y luego las pintadas.
+42|Un cuarto es justo lo que queda sin pintar.
+43|Un quinto sería si hubiera solo 1 pintada. Las 5 partes van abajo en la fracción.
+44|La aguja corta está entre la 1 y las 2. Todavía no han dado las 2.
+45|Un cuarto de hora son 15 minutos, porque 60 : 4 = 15.
+46|Faltan 15 minutos para la hora siguiente. La aguja corta casi ha llegado al 6.
+47|Cada número vale 5 minutos: 4 × 5 = 20.
+48|El 8 son las centenas y el 0, las decenas. El punto separa los millares.
+49|El 6 son los millares. Cuenta tres lugares desde la derecha.
+50|El 7 son las centenas y el 1, las decenas. Las unidades son la última cifra.
+51|30 saldría al multiplicar por 10. Un metro es más o menos un paso largo.
+52|400 g es menos que un kilo, así que no puede ser. Piensa si la respuesta tiene sentido.
+53|«Kilo» quiere decir mil. Son unos 25 minutos andando.
+54|1 litro son 100 centilitros. Una lata de refresco tiene 33.
+55|10 es solo la mitad, un largo y un ancho. 24 es el área: 6 × 4.
+56|7 es solo la mitad y 10 es el área. Hay que dar la vuelta completa.
+57|12 es solo la mitad y 27 es el área. Hay que dar la vuelta completa.
+58|Las celdas de un panal de abejas tienen esa forma.
+59|La señal de STOP tiene esa forma. El pulpo, «octopus» en inglés, tiene 8 brazos.
+60|«Tri» significa tres, como en triciclo.
+61|IV es 4, porque la I va delante. Aquí va detrás, así que suma: 5 + 1.
+62|10 + 1 + 1. Son las horas del reloj a mediodía.
+63|Por partes: X es 10 e IV es 4. No se escribe XIIII, porque no se repite cuatro veces.
+64|Dos X: 10 + 10. El siglo XX fue el siglo veinte.
+65|13 sale al sumar 6 + 7. Como cada caja tiene los mismos, se multiplica.
+66|28 sale al restar. Hacer grupos iguales es dividir. Comprueba: 8 × 4 = 32.
+67|195 sale al sumar. «Te faltan» quiere decir restar.
+68|Son dos pasos: primero los cuadernos y luego el boli. 6 € es olvidarse del boli.
+69|3 son las que recibe cada uno: 5 × 3 = 15. De 15 a 17 van 2.
+70|Truco: de 10:15 a 10:30 van 15, a 10:45 otros 15 y a 11:00 otros 15.
+71|Mira solo la última cifra: 7, 1 y 3 son impares.
+72|Mira solo la última cifra: 0, 4 y 2 son pares.
+73|Por partes: el doble de 30 es 60, y el doble de 5, 10. En total, 70.
+74|24 es el doble. Triple es tres veces.
+75|Si la última cifra es 5 o más, se sube a la decena siguiente.
+76|La semana tiene 7 días, no 5: el sábado y el domingo también cuentan.
+77|Por eso 50 céntimos son medio euro.
+78|12 son las horas que marca el reloj de agujas, pero hay 12 de día y 12 de noche.
+79|El cono acaba en punta, la esfera es una pelota y el cubo tiene caras planas.
+80|La pirámide acaba en punta. Cuenta las caras de un dado: van del 1 al 6.
+81|El obtuso es más abierto que el recto, y el llano es una línea recta.
+82|El 6 sale en un dado. La moneda solo tiene dos caras.
+83|Hay 9 de 10. La azul es posible, pero menos probable, y la verde es imposible.

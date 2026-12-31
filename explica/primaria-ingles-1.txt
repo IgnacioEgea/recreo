@@ -1,0 +1,61 @@
+1|Mira la aguja corta: señala el 4. «O'clock» solo se usa en las horas en punto.
+2|I am, you are, he is. Cada persona tiene su forma, igual que en español yo soy, tú eres.
+3|Los siete días: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+4|Casa es «house», velero «sailing boat» y molino, «windmill».
+5|Cuenta con tu mano: one, two, three, four, five. Las dos manos juntas son «ten».
+6|Las fresas, «strawberries», y los tomates son rojos, y las naranjas son de color naranja.
+7|Se usa para presentarte. Contesta tú: «My name is…» y tu nombre.
+8|«On» es encima, «in» es dentro y «under», debajo.
+9|«Hat» es gorro: va en la cabeza. «Gloves» va en las manos y «scarf», en el cuello.
+12|Truco: las que acaban en -teen van del 13 al 19, y las que acaban en -ty son decenas.
+14|Con sonido de consonante se usa «a»: a banana. «Two» es dos, y aquí solo hay una.
+15|«Rainy» es lluvioso, «snowy» nevado y «cloudy», nublado. Muchas acaban en -y.
+17|«Are» se usa con varios: the cats are black. «Am» solo va con «I».
+18|En clase también oirás «close the door», «read aloud» y «sit down».
+19|Si la pregunta empieza por «Can», se contesta con «can». «Do» es para «Do you…?».
+36|Al revés: Sunday, Saturday, Friday. Los dos primeros son el «weekend», fin de semana.
+37|Tuesday es martes, Thursday jueves y Friday viernes. Todos los días acaban en -day y van con mayúscula.
+38|«Twenty» es 20 y «two», 2. Las tres empiezan por tw-.
+39|Las que acaban en -teen son del 13 al 19: fourteen, fifteen, sixteen.
+40|«Twelve» es 12 y «two», 2. Las decenas acaban en -ty.
+41|«Plus» es más. «Twelve» es 12, «nine» 9 y «ten» 10.
+42|«Seven» es 7, «nine» 9 y «six» 6. Cuenta con los dedos en inglés.
+46|Médico es «doctor», bombera «firefighter» y cocinero «cook».
+47|Pie es «foot», cabeza «head» y brazo «arm».
+48|Boca es «mouth» y nariz, «nose». Truco: con «ear» oyes.
+49|Mano es «hand», pelo «hair» y pierna «leg».
+50|Mano es «hand», rodilla «knee» y dedo «finger».
+51|«Am» solo va con «I» e «is», con he, she, it.
+52|«She» es una sola persona. «Are» va con you, we y they.
+53|«We» es nosotros: somos varios, así que va «are».
+54|«Has got» es solo para he, she, it: she has got a dog.
+55|«Has got» va siempre junto. «Go» y «goes» son del verbo ir.
+56|«Doesn't» va con he, she, it. «Isn't» y «aren't» son del verbo «be».
+57|El verbo de la pregunta es el de la respuesta: Do you…? I do. Can you…? I can.
+58|Pregunta con «is», respuesta con «is». «Aren't» sería para varios: they aren't.
+59|«Fly» es volar, «read» leer y «run», correr.
+60|«Fly» es volar, «sing» cantar y «drive», conducir. ¡Un perro no puede!
+61|«Who» es quién, «where» dónde y «when», cuándo.
+62|«How many» es cuántos, «how tall» cómo de alto y «how long», cuánto dura.
+63|La respuesta da la pista: «I'm fine» es estoy bien. «Who are you?» sería ¿quién eres?
+64|La respuesta es un mes, así que se pregunta por el momento. «Where» es dónde.
+65|cat, cats; book, books. El -es es solo para algunas terminaciones.
+66|Igual que bus, buses; fox, foxes; dish, dishes. Así se puede pronunciar.
+67|«Good morning» es por la mañana y «good afternoon», por la tarde.
+68|«Good evening» es para saludar al anochecer y «goodbye», para despedirse.
+69|«Sorry» es perdón y «welcome», bienvenido. Se pone al final: «Water, please».
+70|«Please» es para pedir y «hello», para saludar.
+71|«Sit» es sentarse y «down», abajo. Con «up», arriba, sería levantarse.
+72|Leer es «read», dibujar «draw» y correr «run».
+74|Verde sale de azul y amarillo, y morado, de rojo y azul.
+76|«Sunny» es soleado, «hot» caluroso y «windy», con viento.
+77|«On» es encima, «under» debajo y «next to», al lado de.
+78|«Under» es debajo, «in» dentro y «behind», detrás.
+79|La aguja larga está en el 12: es la hora en punto, «o'clock».
+80|«Half» es mitad y «past», pasado: media hora pasada de las dos.
+81|Salón es «living room». Truco: «chicken» es pollo, no cocina.
+82|Cocina es «kitchen», garaje «garage» y salón «living room».
+87|«Listen» es escuchar, «read» leer y «eat», comer. La tele se mira: watch.
+88|«Drink» es beber, «wear» llevar puesto y «sing», cantar.
+91|Año Nuevo es «New Year» y Semana Santa, «Easter».
+92|«Good luck!» es ¡suerte! y «see you soon!», ¡hasta pronto!

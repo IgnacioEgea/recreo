@@ -1,0 +1,83 @@
+0|«Piedra» es un nombre, «bonito» un adjetivo y «cinco» un número. Truco: ¿puedo decir «yo salto»?
+1|«Perro» es el nombre, «es» el verbo y «el» el artículo.
+2|«Triste» es lo contrario: un antónimo. Los sinónimos se pueden cambiar sin que varíe la frase.
+3|Las palabras que acaban en -allo se escriben con ll: caballo, gallo, tallo.
+4|Cuenta con palmadas: cada golpe de voz es una sílaba y lleva al menos una vocal.
+5|Mira la primera letra de cada palabra: á, b, c. Si es la misma, miras la segunda.
+6|Los signos ¡ ! son para exclamar, las comillas « » para citar y los paréntesis para aclarar algo.
+7|Busca la pista de tiempo: ayer va con pasado, hoy con presente y mañana con futuro.
+8|«Pantalón» y «pantera» empiezan igual, pero no tienen que ver con el pan. El significado es lo que cuenta.
+9|Con las demás letras se pone n: canta, manzana, enfado. ¡Y también con v: invierno!
+10|«Ciudad», «río» y «niña» sirven para muchas. «Sevilla» es el nombre de una sola ciudad.
+11|Pasa lo mismo con «el águila» y «el hacha». En plural vuelve «las»: las aguas.
+12|«Casona» es grande, un aumentativo. «Casero» es quien alquila la casa o lo hecho en casa.
+13|En español se ponen dos: uno boca abajo al empezar y otro al acabar.
+14|«Gi» suena «ji», como en «girasol». Por eso «gitarra» sonaría «jitarra».
+15|«Pero» sirve para oponer: es tarde, pero no tengo sueño. «Ni» une cosas que se niegan.
+16|«Fuimos», «íbamos» y «hemos ido» hablan de algo que ya pasó.
+17|La receta empieza con los ingredientes y la noticia, con un titular.
+18|Igual que emperador y emperatriz. En otras basta con añadir -a: profesor, profesora.
+19|Di la palabra exagerando cada sílaba: CAmisa, caMIsa, camiSA. Solo una suena natural.
+20|Truco: pregúntale al verbo «¿quién ladra?». La respuesta es el sujeto.
+21|Quita el sujeto y lo que queda es el predicado. Siempre contiene el verbo.
+22|Árbol, hoja y rama nombran una sola cosa. Otros colectivos son «rebaño», «equipo» y «enjambre».
+23|En vez de repetir «Lucía», decimos «ella». Casa es un nombre y correr, un verbo.
+24|Mesa es un nombre, saltar un verbo y ellos un pronombre. Prueba: «la manta es suave».
+25|Cambia «los niños» por «ellos» y sale solo: ellos juegan.
+26|Cantar, tienda y mundo llevan n porque después no va ni b ni p.
+27|Ventana, manta y punto llevan n porque después va una t.
+28|La ç no se usa hoy en castellano. La z va con a, o, u: zapato, zorro, zumo.
+29|Con a, o, u ponemos z; con e, i ponemos c: cereza tiene las dos.
+30|Pasa con todas las que acaban en z: luz, luces; feliz, felices; nariz, narices.
+31|Además conserva la tilde: lápiz, lápices. Otras iguales son pez, peces y cruz, cruces.
+32|«Gi» y «ji» suenan igual, así que hay que recordarla: jirafa y jinete van con j.
+33|«Ge, gi» suenan como «je, ji». Delante de a siempre suena suave: ga.
+34|La m solo va delante de p y b. Aquí detrás va una d, así que ponemos n.
+35|Ojo, oso y uva empiezan por vocal y no llevan h. ¡No confundas «hoja» con «ojo»!
+36|Antes del último elemento no ponemos coma, sino «y».
+37|Después de una coma se sigue en minúscula, y los verbos no llevan mayúscula por serlo.
+38|El editor publica el libro y el lector lo lee.
+39|La noticia, la receta y la carta van escritas en prosa, en líneas seguidas.
+40|El cuento narra una historia y la carta es un mensaje para alguien.
+41|«Querido amigo» empieza una carta, «Ingredientes» una receta y «Última hora» una noticia.
+42|En las adivinanzas, la solución se esconde a veces partida entre dos palabras.
+43|Los refranes suelen rimar: madruga y ayuda comparten la u y la a.
+44|La pista es la rima: «tarde» y «nunca» son ideas opuestas que se comparan.
+45|El refrán entero dice «En abril, aguas mil», y rima en -il.
+46|Las nubes no tienen sentimientos. Las gotas nos recuerdan a las lágrimas.
+47|El latín es la lengua de los romanos y el morse usa puntos y rayas.
+48|La lengua de signos se hace con las manos y es para personas sordas.
+49|Lapicero y pintura son derivadas: tienen una raíz y una terminación.
+50|«Abridor» solo lleva una palabra, «abrir», y una terminación. Otra compuesta es «paraguas».
+51|«Bota» y «bruja» van después, porque la o y la r van detrás de la a.
+52|El pasado sería «fuimos al río» y el presente, «vamos al río».
+53|En futuro sería «comeré sopa» y en presente, «como sopa».
+54|«Saltando» es el gerundio y «saltaré», el futuro. El infinitivo es el que buscas en el diccionario.
+55|Yo leo, tú lees, él lee, nosotros leemos, vosotros leéis, ellos leen.
+56|Con «tú», el verbo casi siempre acaba en s: corres, cantas, vives.
+57|Las que llevan ¡ ! son exclamativas y las que no llevan nada, enunciativas.
+58|«Hoy hace frío» solo informa. Con ¡ ! se nota la emoción.
+59|Busca palabras como no, nunca, nada o nadie.
+60|«Largo» va con «corto» y «gordo» con «delgado».
+61|«Atrevido» significa casi lo mismo que «valiente»: es su sinónimo.
+62|La rueda es una parte del coche y el avión es otro transporte.
+63|«Perrito» es pequeño. «Perruno» es lo relativo a los perros.
+64|«Martes» y «martillo» empiezan igual, pero no hablan del mar. Fíjate en el significado.
+65|«Flotador» viene de flotar y «flojo» no tiene que ver con las flores.
+66|El zorro y el sapo son animales, y la zanahoria, una hortaliza.
+67|Igual que panadero, zapatero, cartero o jardinero.
+68|Sol tiene una, me-sa tiene dos y ma-ri-po-sa tiene cuatro.
+69|Pa-to, va-ca y le-ón tienen dos.
+70|O-so, lu-na y ca-fé tienen dos.
+71|La tilde te lo chiva: está en la sílaba que suena más fuerte.
+72|Con a y o no hace falta la u: gato, goma. En «gigante» la g suena como j.
+73|En «guerra» y «guitarra» la u no suena, por eso no lleva puntitos.
+74|«Pero» suena suave. En «rosa» suena fuerte, pero al principio se escribe una sola r.
+75|Yogur, yema y mayo llevan y. Fíjate: muchas palabras que empiezan por «lluv-» o «llav-» van con ll.
+76|Lluvia, silla y llave llevan ll. Apunta las que dudes en tu cuaderno.
+77|B y v suenan igual. Barco, bebé y bota van con b.
+78|El protagonista es el principal. En Caperucita, el antagonista es el lobo.
+79|El autor escribe el libro. El narrador es la voz que cuenta la historia.
+80|Primero conocemos a los personajes, luego surge un problema y al final se resuelve.
+81|La moraleja es de las fábulas y los ingredientes, de las recetas.
+82|En «La liebre y la tortuga» aprendemos que no hay que confiarse.

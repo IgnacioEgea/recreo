@@ -1,0 +1,28 @@
+0|La gota y la ola son agua líquida, y el vapor, gas. Un sólido mantiene su forma.
+1|Congelar es de líquido a sólido y fundir, de sólido a líquido.
+2|El dióxido de carbono no llega al 0,05 %, aunque influye mucho en el clima. Casi no hay hidrógeno.
+3|En la evaporación el agua sube, en la condensación se forma la nube y en la infiltración entra en el suelo.
+4|El cuarzo tiene dureza 7 y el yeso, 2: se raya con la uña. Duro no es irrompible, sino difícil de rayar.
+5|El cráter es la boca, la chimenea el tubo y el cono, la montaña que se forma con la lava.
+6|Los mares y los océanos son agua salada: es la barra grande.
+7|Las sedimentarias nacen de restos acumulados y las metamórficas, de otras rocas con calor y presión.
+8|No la confundas con el efecto invernadero: el ozono filtra radiación y otros gases retienen calor.
+9|El oxígeno es lo que el motor consume. El ozono y el helio no son el gas principal del escape.
+10|Los aviones vuelan casi en su límite. La capa de ozono está en la siguiente, la estratosfera.
+11|Las magmáticas vienen del magma y las metamórficas, de otras rocas transformadas.
+12|Si llegara a fundirse y se enfriara, sería magmática. «Meta-morfosis» es cambio de forma.
+13|Se comprueba rayando un mineral con otro: el más duro raya al más blando.
+14|Fusión es de sólido a líquido y solidificación, de líquido a sólido.
+15|La sal hace que se congele a menos temperatura: por eso se echa en las carreteras cuando hiela.
+16|«Hidro» es agua, «atmo» vapor o aire, «geo» tierra y «bio», vida.
+17|Al quemarlos se libera más CO₂. Sin ningún efecto invernadero la Tierra estaría a unos −18 °C.
+18|El mármol y la pizarra son metamórficas y la caliza, sedimentaria.
+19|Es agua que se filtra de la lluvia. Si se saca más de la que entra, el acuífero se agota.
+20|El argón ronda el 1 %. El aire que soltamos todavía lleva un 16 % de oxígeno.
+21|El carbón se usa como combustible. El granito y el basalto se emplean en suelos y encimeras.
+22|El cuarzo se usa en los relojes, el yeso en paredes y la pirita parece oro, pero no lo es.
+23|El granito es una roca, y las rocas están hechas de minerales. La caliza y la arcilla no forman granos así.
+24|Sublimación es pasar de sólido a gas sin ser líquido, como el hielo seco.
+25|Los gases se mezclan con el agua de las nubes y forman ácidos. Puede caer lejos de donde se contaminó.
+26|Solo queda cerca del 3 % de agua dulce, y la mayor parte está helada: por eso hay que ahorrarla.
+27|Los restos quedan enterrados entre capas de barro y arena, y se conservan.

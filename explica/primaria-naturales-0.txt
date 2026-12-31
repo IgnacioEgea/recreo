@@ -1,0 +1,87 @@
+0|El perro corre, el pez nada y la serpiente se arrastra: ninguno de los tres tiene alas.
+1|Cada sentido tiene su parte: con los ojos vemos, con las orejas oímos y con las manos tocamos.
+2|La flor, la hoja y el fruto crecen fuera, donde les da la luz.
+3|Prueba a dejar una planta a oscuras o sin regar: en pocos días se pone amarilla y mustia.
+4|La gallina se sienta encima del huevo unos 21 días para darle calor hasta que nace el pollito.
+5|La casa, el libro y el autobús los hacen las personas. No nacen, no comen y no crecen.
+6|La Luna se ve de noche, pero no tiene luz propia: refleja la del Sol.
+7|Tocamos muchas cosas a lo largo del día. Si comemos sin lavarnos, la suciedad acaba en la boca.
+8|Fuera del agua no pueden respirar, por eso necesitan mares, ríos o lagos.
+9|Las ramas y las raíces siguen ahí todo el invierno. En primavera salen hojas nuevas.
+10|Truco: si te tapas las orejas, oyes mucho menos.
+11|La raíz y el tallo no llaman la atención. La flor sí: con su color y su olor avisa a los insectos.
+12|El gato tiene pelo, la serpiente tiene escamas y la rana tiene la piel lisa y húmeda.
+13|Los caramelos, los refrescos y las galletas llevan mucho azúcar. Mejor solo de vez en cuando.
+14|La flor, el perro y la mariposa sí están vivos: nacen, se alimentan, crecen y mueren.
+15|En invierno los días son cortos y el sol calienta menos. En verano pasa al revés.
+16|El papel, la lana y el barro no dejan ver a través de ellos.
+17|Las nubes grises van cargadas de gotas. Cuando pesan mucho, caen.
+18|Mientras duermes, el cuerpo descansa, crece y guarda lo que has aprendido.
+19|El plástico tarda muchísimos años en deshacerse. Si se recicla, sirve para hacer cosas nuevas.
+20|El pato, la abeja y la tortuga nacen de huevos y no dan leche.
+21|La mariposa también bebe néctar, pero no fabrica miel.
+22|Con la oreja oímos, con la mano tocamos y con la nariz olemos.
+23|El perro, la vaca y la oveja son domésticos: las personas los cuidan.
+24|Cuando tiene miedo, la tortuga mete dentro la cabeza y las patas.
+25|El pan se hace con harina y la leche viene de la vaca, así que no son frutas.
+26|La llave y las tijeras son de metal. El sol las calienta, pero no las derrite.
+27|Recuerda: verde para el vidrio, amarillo para los envases, azul para el papel y marrón para los restos de comida.
+28|Cuéntalas: 4 a un lado y 4 al otro, 4 + 4 = 8.
+29|La vela y el fuego dan luz porque algo se quema. El Sol la da él solo, sin enchufes.
+30|La gallina, la oveja y el gato respiran el aire y se ahogarían bajo el agua.
+31|El león, el elefante y la serpiente son animales salvajes.
+32|La vaca, el perro y la oveja son mamíferos: sus crías nacen de la barriga de la madre.
+33|La abeja tiene seis patas, el perro cuatro y la gallina dos.
+34|La rana y el gato tienen cuatro patas, y el pato dos.
+35|La trompa es una nariz muy larga unida al labio de arriba.
+36|A las ovejas les cortan la lana en primavera. No les duele: es como cortarse el pelo.
+37|El león come carne, y la araña y la serpiente cazan otros animales.
+38|Fíjate en los dientes: el león tiene colmillos para cazar. La vaca tiene muelas planas para masticar hierba.
+39|La mariposa tiene seis patas y alas. El pájaro también vuela, pero tiene plumas y dos patas.
+40|El renacuajo vive en el agua y tiene cola. Poco a poco le salen patas y la cola desaparece.
+41|La tela es pegajosa. La abeja, la mariposa y la rana no hacen telas.
+42|El pez y la serpiente tienen escamas, y la rana tiene la piel desnuda.
+43|La colmena es la casa de las abejas, y en la pecera viven los peces.
+44|En una colmena pueden vivir miles de abejas con una sola reina.
+45|Cordero es la cría de la oveja y pollito, la de la gallina.
+46|Ternero es la cría de la vaca y cachorro, la del perro.
+47|Lechón es la cría del cerdo y cordero, la de la oveja.
+48|Dentro de la semilla hay una planta diminuta que espera a tener agua para crecer.
+49|La flor y el cactus son plantas sin tronco de madera, y la seta es un hongo.
+50|Los pinchos son sus hojas. Así no pierde agua y nadie se lo come.
+51|La hoja y la flor son blandas y se arrancan con facilidad. El tronco aguanta el viento.
+52|Dentro del fruto están las semillas, de las que pueden salir plantas nuevas.
+53|El plátano crece en una planta alta. El pan se hace en el horno y el huevo lo pone la gallina.
+54|Tenemos tacto en toda la piel. Nos avisa para que apartemos la mano y no nos hagamos daño.
+55|Con los ojos ves el color rosa, pero solo al probarlo sabes a qué sabe.
+56|Cuenta 5 en una mano y sigue con la otra: 6, 7, 8, 9 y 10.
+57|El codo está en medio del brazo, la rodilla en medio de la pierna y el tobillo junto al pie.
+58|Toca tu rodilla: lo duro es hueso. La piel, la sangre y los músculos son blandos.
+59|Pon la mano en el pecho después de correr: notarás que late más deprisa.
+60|El jabón es para las manos y el cuerpo. Para los dientes, cepillo y pasta.
+61|Frota bien entre los dedos y cuenta hasta veinte antes de aclarar.
+62|El helado parece que refresca, pero tiene azúcar y no quita la sed como el agua.
+63|La leche viene de la vaca. El plátano y la zanahoria vienen de plantas.
+64|El huevo es de la gallina, el plátano es una fruta y el pan se hace con trigo.
+65|La harina se mezcla con agua, sal y levadura, y la masa se cuece en el horno.
+66|La fruta, la verdura y el agua sí son buenas todos los días.
+67|El sol fuerte quema la piel. Ponte la crema un rato antes de salir y repite después del baño.
+68|El orden es siempre el mismo: invierno, primavera, verano y otoño.
+69|En verano los días son más largos y el sol calienta durante más horas.
+70|La nieve es propia del invierno, la playa del verano y las flores de la primavera.
+71|El hielo es agua. Si lo dejas fuera del congelador, vuelve a ser agua líquida.
+72|El humo sale cuando algo se quema, justo lo contrario de enfriar.
+73|La nieve y el hielo están muy fríos y la flor no quema.
+74|El fuego, el sol y la llama de la vela dan calor.
+75|La piedra, el ladrillo y la llave son duros: aprietas y no cambian de forma.
+76|Si se moja, el papel se rompe. Por eso hay que cuidar los libros del agua.
+77|Una llave de papel o de tela se doblaría al girar en la cerradura.
+78|El verde es para el vidrio, el amarillo para los envases y el marrón para los restos de comida.
+79|La botella es de plástico, así que es un envase. El azul es solo para papel y cartón.
+80|Las cáscaras, los huesos y las sobras son restos orgánicos.
+81|Con el grifo abierto se van varios litros de agua limpia cada minuto.
+82|Los animales pueden comérsela y ponerse malos. Lleva siempre una bolsa para guardarla.
+83|Si lo tocamos o lo movemos, los padres pueden asustarse y abandonar a las crías.
+84|El Sol también es una estrella, pero está mucho más cerca y su luz tapa a las demás.
+85|La guitarra suena al pulsar sus cuerdas. El libro y la pelota no son instrumentos.
+86|Cuenta los segundos entre el relámpago y el trueno: cuantos más cuentes, más lejos está la tormenta.

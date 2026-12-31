@@ -1,0 +1,28 @@
+0|Abajo va el total, 4, y arriba lo pintado, 3. 4/3 sería más de una figura entera.
+1|En una fracción igual a 1/2, el de arriba es justo la mitad del de abajo.
+2|80 es el 100 % y 0,8, el 1 %. El 10 % es una de cada diez partes.
+3|3/8 sale si sumas también los denominadores. Son cuartos: 1 cuarto + 2 cuartos = 3 cuartos.
+4|5 € es el descuento, no el precio final. Atajo: pagas el 75 %, y 20 × 0,75 = 15.
+5|2/4 compara pintadas con no pintadas. Abajo va siempre el total.
+6|5 % es 0,05. Truco: 1 es el 100 %, así que 0,5 es la mitad.
+7|1/4 y 2/8 son iguales. Imagina una pizza: tres cuartos es casi entera.
+8|Dobla un folio por la mitad y otra vez por la mitad: sale una de cuatro partes.
+9|29 sale al sumar 5. Truco: calcula siempre primero lo que cuesta una.
+10|10 es solo un tercio. Divide entre 3 y multiplica por 2.
+11|2/5 sale si sumas arriba y abajo, y es menos que 1/2: no puede ser.
+12|6/9 y 4/6 son equivalentes, pero aún se pueden simplificar.
+13|Dividir entre una fracción es multiplicar por la inversa: 2/3 × 3/1 = 6/3 = 2.
+14|320 sería el doble de tiempo, 4 horas. A más tiempo, más kilómetros, en la misma proporción.
+15|60 sale si sumas 10 €. Es el 10 % de 50, no 10 euros. Atajo: 50 × 1,10.
+16|5 son los alumnos, no el porcentaje. Pasa a 100: 25 × 4 = 100 y 5 × 4 = 20.
+17|12 horas sería tardar más con más gente, y no tiene sentido. Pregúntate si debe subir o bajar.
+18|0,34 es poner las cifras tras la coma. La raya de la fracción significa dividir.
+19|Compruébalo: 15 × 12 = 180. En 10 meses solo tendrías 150 €.
+20|8 es solo un quinto. Divide entre el de abajo y multiplica por el de arriba.
+21|6 es solo un décimo. Hay que tomar siete partes.
+22|Truco: el 10 % es 7, y tres veces 7 son 21.
+23|Truco: el 10 % es 6 y el 5 %, 3. En total, 9.
+24|2/2 sale si restas arriba y abajo, y eso es 1 entero: imposible, si has quitado algo.
+25|Aquí no hace falta el mismo denominador: eso es solo para sumar y restar.
+26|4 % es confundir el denominador con el porcentaje. Un cuarto de 100 es 25.
+27|13 sale si sumas 4. Halla primero el precio de un kilo: 9 : 6 = 1,50.

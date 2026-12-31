@@ -1,0 +1,28 @@
+0|El color, el olor o la dureza dependen de la sustancia. El aire no tiene color, pero sí masa y volumen.
+1|El gramo es mil veces menor y el litro mide capacidad. Es la única unidad básica que lleva un prefijo.
+2|La hora y el minuto se usan a diario, pero en los problemas hay que pasarlos: 1 hora son 3.600 s.
+3|Fíjate en la unidad: g/cm³ es masa dividida entre volumen. La fórmula se ve en las unidades.
+4|0,5 sale si divides al revés. El agua tiene 1 g/cm³: lo que tiene menos, flota.
+5|El sólido tiene forma y volumen fijos, y el gas, ninguno de los dos.
+6|Por eso el olor de un perfume llega a toda la habitación.
+7|La masa no cambia: hay las mismas partículas, solo que más agitadas.
+8|La fusión pasa por líquido. El paso contrario, de gas a sólido, se llama sublimación inversa.
+9|Vaporización es de líquido a gas y solidificación, justo lo contrario de fusión.
+10|La energía que sigue llegando se usa en separar las partículas, no en calentar.
+11|Tapa una jeringuilla sin aguja y empuja: cuesta cada vez más. Hay los mismos choques en menos espacio.
+12|En la ensalada y en el granito se ven los trozos, y la arena se queda en el fondo.
+13|El aire, el vinagre y el agua con azúcar parecen una sola sustancia: son homogéneas.
+14|La disolución es el conjunto de los dos. El precipitado es el sólido que cae al fondo.
+15|La filtración no sirve: la sal disuelta es tan pequeña que atraviesa el filtro.
+16|Sirve para líquidos que no se mezclan y tienen distinta densidad: el aceite queda arriba.
+17|El alcohol hierve a 78 °C y el agua, a 100 °C: sale antes, y luego se enfría y se recoge.
+18|Cada método aprovecha una diferencia: tamaño, densidad, temperatura de ebullición o magnetismo.
+19|40 sale al multiplicar. La unidad g/L te dice qué hacer: gramos entre litros.
+20|El núcleo es diminuto: si el átomo fuera un estadio, sería como una canica en el centro.
+21|En un átomo neutro hay tantos electrones como protones, y las cargas se compensan.
+22|Es como el DNI del elemento: si cambia el número de protones, cambia el elemento.
+23|La S es el azufre. Los símbolos llevan la primera letra en mayúscula y la segunda en minúscula.
+24|Ir es el iridio y H, el hidrógeno. De «ferrum» vienen ferretería y ferrocarril.
+25|El número pequeño va detrás del átomo al que cuenta: H₂ son dos hidrógenos. H₂O₂ es el agua oxigenada.
+26|O₂ y N₂ tienen dos átomos, pero del mismo elemento: son sustancias simples.
+27|Dalton propuso una teoría atómica. Hoy la tabla se ordena por número atómico, no por masa.

@@ -1,0 +1,28 @@
+0|En España vive en ciudades más del 80 % de la población.
+1|La periferia, el extrarradio y los polígonos están en las afueras y son más modernos.
+2|En los cascos antiguos, el plano suele ser irregular, con calles torcidas.
+3|«Radio» y «centro» están en la propia palabra. Un ejemplo es Vitoria o el centro de París.
+4|Los municipios siguen teniendo su ayuntamiento, pero funcionan casi como una sola ciudad.
+5|«Megalo» es grande y «polis», ciudad. Es más que un área metropolitana: une varias.
+6|Los ensanches son barrios planificados del siglo XIX. En otros países se llaman «chabolas» o «villas miseria».
+7|Toledo y Ginebra son pequeñas. Otras gigantes son Delhi, Shanghái y São Paulo.
+8|En inglés se llama CBD. Allí están los rascacielos y el suelo más caro.
+9|La función es la actividad que más la caracteriza: Vigo es pesquera e industrial y Benidorm, turística.
+10|Con riego se cosecha más, pero se gasta mucha agua. El riego por goteo ayuda a ahorrarla.
+11|El tomate, el maíz, la patata y el cacao llegaron de América en el siglo XVI.
+12|Tiene más de 60 millones de olivos. En Lugo y Vizcaya llueve demasiado para este árbol.
+13|El que ocupa mucho terreno y produce poco por hectárea es el extensivo, como el cereal de secano.
+14|En la intensiva, los animales están en naves y comen pienso.
+15|La silvicultura cuida los bosques y la avicultura cría aves. «Acui» viene de agua.
+16|Aragón, La Rioja y Madrid no tienen mar. Una batea es una plataforma flotante con cuerdas.
+17|Sacar el mineral es primario, fabricar el coche secundario y venderlo, terciario.
+18|El turista no se lleva un objeto: paga por alojarse, comer, viajar y visitar.
+19|En 1950 el primero era la agricultura. Las máquinas y el turismo lo cambiaron todo.
+20|También produce atascos y enfermedades respiratorias.
+21|ODS significa Objetivos de Desarrollo Sostenible. Mira tu ciudad: ¿hay carril bici, parques y reciclaje?
+22|Por la mañana mucha gente sale a trabajar y vuelve por la noche a dormir: de ahí su nombre.
+23|El agua abundante y las parcelas pequeñas permitían vivir cerca de cada campo.
+24|«Común» quiere decir que las normas son las mismas para los países miembros.
+25|Derribarlo sería perder su historia. Suele incluir ascensores, aislamiento y zonas verdes.
+26|Suele empezar cuando el barrio se pone de moda y aumentan los pisos turísticos.
+27|Sin servicios la gente se va, y al irse cierran más servicios: es un círculo vicioso.

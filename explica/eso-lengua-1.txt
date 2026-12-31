@@ -1,0 +1,28 @@
+0|En la penúltima es llana y en la antepenúltima, esdrújula. Se cuenta siempre desde el final.
+1|La sílaba fuerte es «mión», así que la tilde no puede ir en la a.
+2|«Ventana» y «árbol» son llanas, y «reloj», aguda. Truco: si es esdrújula, no hay que dudar con la tilde.
+3|Las agudas y las llanas funcionan al revés: con n, s o vocal llevan tilde las agudas, y sin ellas, las llanas.
+4|Cada vocal abierta (a, e, o) forma su propia sílaba si va junto a otra abierta.
+5|Truco: si puedes decir «hacer», va con h y c. «Ase» viene de «asar».
+6|«Ha» va seguido de participio: ha venido. «Hay» indica existencia: hay pan. «¡Ah!» es una exclamación.
+7|Truco: si puedes cambiarlo por «yo», lleva tilde: «yo soy tu amigo». En «tu hermano» no se puede.
+8|La tilde va en la e, la vocal abierta del diptongo «ié». Sin tilde es relativo: «el amigo con quien juego».
+9|El diptongo une una vocal cerrada (i, u) y otra distinta. En «país» la í es tónica y rompe el diptongo.
+10|Truco: si detrás va un sustantivo, como «libro», no lleva tilde.
+11|En «aire», «ciudad» y «cuento» hay una i o una u átona que se pronuncia de un golpe con la otra vocal.
+12|En plural gana una sílaba, e-xá-me-nes, y pasa a ser esdrújula. Por eso ahí aparece la tilde.
+13|El punto y coma separa frases relacionadas y los puntos suspensivos dejan algo sin terminar.
+14|Nunca se dice «si tendría». Para algo imaginario se usa «si tuviera tiempo, iría».
+15|Prueba: si puedes decir «había comido», va con h. Delante de «las dos» va la preposición, sin h.
+16|Aprende las tres excepciones juntas: hervir, servir y vivir. El resto (recibir, subir, prohibir) va con b.
+17|«Por qué» pregunta, «porque» responde y «el porqué» es el motivo.
+18|En «agua» la u ya suena sin diéresis, porque va delante de a. En «guitarra» y «guerra» no suena.
+19|Por la regla general no la llevaría, porque es aguda acabada en z. La regla del hiato manda más.
+20|«Reloj» y «cantar» son agudas, y «pájaro», esdrújula.
+21|Otras: hueso, hueco, huerto, huella. La h no suena, pero el sonido «ue» inicial siempre la lleva.
+22|Lo mismo: actor y acción, director y dirección. Si la familia tiene t sola, solo una c: relato, relación.
+23|«Conducir» acaba en -cir. Con g: recoger, proteger, escoger.
+24|También se escriben con y: yema, mayo, y formas de verbos como «cayó» o «leyendo».
+25|«La sé» solo valdría si habláramos de algo femenino, como la lección. A Luis le gusta: a él.
+26|«Fe», «pan» y «sol» no tienen otra palabra igual con la que confundirse, así que no llevan tilde.
+27|«Vinistes» no existe: es «viniste», tú. «Vinieron» concuerda con «ellos».

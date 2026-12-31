@@ -1,0 +1,28 @@
+0|Extremadura y Murcia están a sus lados, y Castilla-La Mancha, justo encima.
+1|50 son las provincias. Algunas comunidades tienen una sola, como Asturias o Madrid.
+2|Los otros tres van hacia el oeste, al Atlántico. El Ebro va hacia el este.
+3|Cataluña queda al este y Navarra y La Rioja, al oeste.
+4|Los Alpes están en Francia, Suiza e Italia, y Sierra Nevada, en Andalucía.
+5|El Tajo pasa por Toledo, el Ebro por Zaragoza y el Miño, por Lugo y Ourense.
+6|Está en la esquina noroeste, encima de Portugal. Asturias queda a su derecha.
+7|En Lanzarote hay volcanes, como los de Timanfaya, pero son mucho más bajos.
+8|Castilla-La Mancha está al sur de Madrid, y esta, al norte.
+9|El Ebro mide unos 930 km. El Duero, casi 900.
+10|El Aneto, con 3.404 metros, es el más alto de los Pirineos.
+11|Cádiz, Huelva, Tarifa y Algeciras están en Andalucía, y Las Palmas y Arrecife, en Canarias.
+12|El Mediterráneo tiene verano seco. El subtropical es el de Canarias.
+13|Está en el oeste, pegada a Portugal, entre Castilla y León y Andalucía.
+14|Sierra Morena la limita por el sur y la cordillera Cantábrica, por el norte.
+15|El Duero va más al norte y el Miño, por Galicia. El Júcar desemboca en el Mediterráneo.
+16|Es alargada y sigue la costa este, debajo de Cataluña.
+17|Truco: los ríos que nacen cerca del Mediterráneo suelen ser cortos y van hacia él.
+18|Ordesa está en los Pirineos, el Teide en Tenerife y Timanfaya, en Lanzarote.
+19|La urbanización es el crecimiento de las ciudades: las dos cosas suelen ir unidas.
+20|Está entre Galicia, al oeste, y Cantabria, al este.
+21|La Rioja es más pequeña y está justo debajo. El País Vasco queda al oeste.
+22|Limita con Andalucía, Castilla-La Mancha y la Comunidad Valenciana.
+23|Las otras tres son Albacete, Ciudad Real y Guadalajara.
+24|El Segura desemboca más al sur, en Alicante. El Tajo va al Atlántico.
+25|En su último tramo hace de frontera con Portugal.
+26|El Mulhacén es el más alto de la península y el Aneto, de los Pirineos.
+27|El Turia pasaba por Valencia y el Pisuerga pasa por Valladolid.

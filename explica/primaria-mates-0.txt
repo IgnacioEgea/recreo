@@ -1,0 +1,90 @@
+0|Truco: tapa o tacha cada manzana al contarla. Así no cuentas ninguna dos veces ni te dejas otra.
+1|Cuidado: el 4 ya lo tienes. Empieza a contar en el 5.
+2|El cuadrado tiene 4 lados, y el círculo, ninguno. «Tri» significa tres.
+3|El signo − es quitar. Si te ha salido 13, has sumado en vez de restar.
+4|Cuando las unidades llegan a 9, sumamos una decena y volvemos a 0.
+5|Los demás dibujos tienen lados rectos y puntas. Pasa el dedo por el borde.
+6|Si las decenas son iguales, miras las unidades. Aquí 3 decenas ganan a 2 y a 1.
+7|La aguja corta dice la hora. Si miras la larga, te sale el 12, y ese es el error.
+8|«Le dan más» quiere decir sumar. Con 10 no basta: faltan 2.
+9|Mira cuánto sube de un número al siguiente y haz lo mismo con el último.
+10|El 48 está cerca, pero no llega: tiene 4 decenas.
+11|El 107 es ciento siete. Con una decena solo se escriben dos cifras.
+12|A las 5 y media la aguja corta está entre el 5 y el 6: ya ha pasado del 5, pero no ha llegado al 6.
+13|El triángulo tiene 3 y el pentágono, 5. Cuéntalos con el dedo, sin repetir.
+14|El número con la letra pequeña dice el puesto. Lee cuál lleva el 1.
+15|No se ponen las cifras juntas: 21 sería muchísimo más. Hay que sumar.
+16|La regla mide lo largo, el reloj el tiempo y el termómetro la temperatura.
+17|Pon el dedo en lo alto de cada barra y mira cuál llega más arriba.
+18|El 40 son las unidades. Las decenas son los grupos de 10.
+19|Si baja, restamos: 15 − 5 = 10. Si pones 20, vas hacia atrás.
+20|No te fíes del tamaño ni del sitio que ocupan: hay que contarlas.
+21|Mira el número de cada moneda. Contar cuántas monedas hay da 3, y no es eso.
+22|Con el de 20 te tendrían que devolver, y con el de 5 no te llega.
+23|El triángulo tiene 3 lados, el círculo ninguno y el pentágono 5.
+24|Para saber la hora, mira siempre primero la aguja corta.
+25|Junta los dos grupos y cuenta. 53 sería poner una cifra al lado de la otra.
+26|Todos empiezan en la misma línea, así que gana el que llega más lejos.
+27|El libro tiene caras planas y esquinas. Una esfera rueda hacia cualquier lado.
+28|Primero las decenas y luego las unidades: 2 y 4. Al revés sería 42.
+29|El gato pesa unos 4 kilos y el pato, 1 o 2. La abeja casi no pesa.
+30|Truco: 5 + 5 son 10, y uno menos, 9.
+31|Truco: pasa por el 10. 8 + 2 = 10, y quedan 3 más: 13.
+32|Es el doble de 7. Aprender los dobles ayuda a sumar más rápido.
+33|Suma solo las unidades: 2 + 6 = 8. La decena se queda igual.
+34|Compruébalo sumando: 5 + 3 = 8.
+35|Truco: ¿cuánto le falta a 6 para llegar a 10? 4.
+36|Quitas las 5 unidades y se queda la decena sola: 10.
+37|Es la mitad: 9 + 9 = 18.
+38|Es como 2 + 3 = 5, pero con decenas.
+39|Es como 4 + 2 = 6, pero con decenas.
+40|Es como 5 + 5 = 10, pero con decenas: 10 decenas son 100.
+41|Al llegar a 9 unidades, se completa otra decena: de 2 pasamos a 3.
+42|El 38 va antes, no después. Contamos hacia delante: 39… 40.
+43|Ya no caben más números de dos cifras, y por eso empieza el primero de tres.
+44|«Antes» es uno menos. El 21 va después.
+45|«Antes» es uno menos. El 51 va después y el 40 está diez más atrás.
+46|«Antes» es uno menos. El 72 va después.
+47|Señala cada manzana con el dedo: 1, 2, 3. El último número que dices es la respuesta.
+48|Señala cada manzana con el dedo: 1, 2, 3, 4. El último número es la respuesta.
+49|Cuéntalas de dos en dos: 2, 4, 6. Vas más rápido y te equivocas menos.
+50|Truco: empieza por el grupo grande. 6… 7, 8.
+51|Es un doble: 4 y 4. Imagina las patas de dos perros.
+52|Truco: 5 + 5 son 10, y uno más, 11.
+53|Truco: empieza por el grupo grande. 6… 7.
+54|El 51 sería 5 barras y 1 suelto. Las barras son las decenas y van delante.
+55|Si cuentas igual las barras y los sueltos te sale 5, pero cada barra vale 10.
+56|El 14 sería 1 barra y 4 sueltos. Fíjate en cuáles son las barras.
+57|Si la aguja larga está en el 12, es la hora en punto.
+58|Las agujas forman una línea recta. La corta, abajo en el 6, dice la hora.
+59|La corta está a la izquierda, en el 9. La larga, arriba en el 12, dice «en punto».
+60|No las confundas: están muy juntas, pero la corta es la que dice la hora.
+61|La aguja corta está entre el 3 y el 4, porque ya ha pasado media hora.
+62|La aguja corta está entre el 8 y el 9, porque ya ha pasado media hora.
+63|Son solo 2 monedas, pero cada una vale 2.
+64|Hay 3 monedas, pero una vale 2. Suma lo que valen, no cuántas hay.
+65|Cuenta de dos en dos: 2, 4, 6.
+66|Los billetes, de menor a mayor: 5, 10, 20 y 50. Mira siempre el número.
+67|El billete azul es de 20 y el rojizo, de 10. Mira siempre el número.
+68|El billete naranja es de 50. Es el que más vale de los cuatro.
+69|El cuadrado tiene 4 lados y el pentágono, 5.
+70|El triángulo, el cuadrado y el pentágono sí tienen puntas. Por eso las ruedas son redondas.
+71|El triángulo tiene 3 lados y el cuadrado, 4. «Penta» significa cinco.
+72|Fíjate: siempre acaban en 5 o en 0.
+73|Contamos decenas: una, dos, tres, cuatro.
+74|El 8 es par y no está en esta serie. Vamos saltando uno.
+75|«Se van» quiere decir restar. Si te sale 13, has sumado.
+76|«Cuántos más» se resuelve restando. 10 es lo que tienen entre los dos.
+77|«Suben» quiere decir sumar. Truco: 8 + 2 = 10, y 4 más, 14.
+78|El cambio es lo que pagas menos lo que cuesta.
+79|Cuenta de dos en dos, una vez por cada gato: 2, 4, 6.
+80|Cuenta de cuatro en cuatro: 4, 8.
+81|44 es escribir el número dos veces. El doble se calcula sumando.
+82|20 es el doble. La mitad es repartir en dos partes iguales.
+83|Cuenta de diez en diez, una vez por cada decena.
+84|El 64 es sesenta y cuatro. Lo que oyes primero, «cuarenta», se escribe primero.
+85|El 27 es veintisiete. Escucha primero la decena: «setenta».
+86|18 y 81 tienen las mismas cifras, pero el sitio importa.
+87|El reloj mide el tiempo y la báscula, el peso.
+88|Con 3 ruedas sería un triciclo. Dos bicis: 2, 4.
+89|La vaca, el caballo y el león son enormes. Una abeja se sostiene en una flor.

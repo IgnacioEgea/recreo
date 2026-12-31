@@ -1,0 +1,86 @@
+0|Truco: quien tiene más años nació antes. Un bebé acaba de llegar.
+1|El autobús, el avión y el semáforo funcionan con motor o electricidad, que son inventos más nuevos.
+2|Di los días seguidos: sábado, domingo, lunes, martes. Ayer es el que va justo antes.
+3|Los rascacielos y los hoteles se inventaron muchísimo después.
+4|No había enchufes ni calefacción. El fuego daba calor, luz y seguridad.
+5|Los astronautas viajan al espacio, y los dinosaurios desaparecieron mucho antes de que hubiera castillos.
+6|Cuéntalos con los dedos: lunes, martes, miércoles, jueves, viernes, sábado y domingo.
+7|Perros, caballos y gatos siguen viviendo hoy con nosotros.
+8|El libro es para leer y el paraguas, para la lluvia.
+9|7 son los días de la semana y 30, los días que tienen algunos meses.
+10|Los tíos son los hermanos de tus padres, y los primos, los hijos de tus tíos.
+11|El orden del día es: desayuno, comida, merienda y cena.
+12|La mañana es al empezar el día. El mediodía está entre la mañana y la tarde.
+13|El autobús y el avión llevan motor, y los motores aún no se habían inventado.
+14|Marzo va después de febrero, y diciembre es el último del año.
+15|La lluvia y las nubes no guardan recuerdos. Pide en casa que te enseñen fotos tuyas de bebé.
+16|Los castillos tienen menos de 1.500 años. Las pirámides ya eran viejísimas entonces.
+17|Las tijeras y los cuchillos son de metal o de plástico, y entonces no sabían fabricarlos.
+18|12 son los meses y 7, los días de la semana.
+19|La Navidad y el Carnaval los celebra mucha gente a la vez. El cumpleaños es solo tuyo.
+20|La bombilla, el móvil y el semáforo necesitan electricidad para dar luz.
+21|El móvil es más moderno: no tiene cable y cabe en el bolsillo.
+22|El elefante, la tortuga y el león viven hoy. Al dinosaurio solo lo vemos en museos y películas.
+23|Las tijeras y la llave son de metal, y la bombilla necesita electricidad.
+24|El móvil y el teléfono con cable son justo los inventos que llegaron después.
+25|El gorro abriga y el casco protege. La corona solo adornaba.
+26|El hacha de piedra es la más antigua, luego las pirámides y después el castillo.
+27|Los caballeros y los piratas vivieron muchísimo tiempo después.
+28|Es una rueda. Prueba a arrastrar una caja y luego a llevarla en un carrito: ¡qué diferencia!
+29|Los motores se inventaron mucho después. Si no soplaba el viento, había que remar.
+30|Repite la lista desde el lunes hasta llegar al martes y di el siguiente.
+31|El jueves va antes del viernes. El sábado empieza el fin de semana.
+32|Antes es hacia atrás: el viernes va después del jueves, no antes.
+33|El sábado y el domingo van al final: por eso se llaman fin de semana.
+34|Enero es el primero. Agosto y junio están en medio.
+35|Diciembre es el último. Marzo es el tercero y septiembre, el noveno.
+36|Enero es cuando se vuelve de las vacaciones de Navidad.
+37|El viernes fue ayer. Mañana es siempre el día siguiente.
+38|Por la tarde el sol va bajando, y por la noche ya no se ve.
+39|Por la mañana se desayuna. La cena es antes de ir a dormir.
+40|Cenar y acostarse van al final del día.
+41|¡Prueba a ponerte los calcetines encima de los zapatos! No funcionaría.
+42|Sin planta no hay fruto. Hay que regarla y tener paciencia.
+43|La niña tiene unos pocos años, y el bebé, meses.
+44|La niña nació antes que el bebé, y la abuela, mucho antes que los dos.
+45|El orden de la vida es: bebé, niño, joven, adulto y anciano.
+46|El móvil, el semáforo y el avión tienen cien años, más o menos, o menos.
+47|Las cartas, las velas y los castillos existen desde hace siglos.
+48|El tren tiene unos 200 años, el coche menos y el avión, algo más de 100.
+49|La corona era para los reyes, y el gorro no protege de los golpes.
+50|Los castillos los hicieron otras personas, miles de años después.
+51|No había grúas: movían las piedras entre muchos, con troncos y cuerdas.
+52|El hospital, el avión y el tren son modernos. Dentro de la cueva la pintura se ha conservado.
+53|Los dinosaurios ya no existían, y en España no había pingüinos ni jirafas.
+54|Los rotuladores y las ceras no existían. Mezclaban la tierra con agua o grasa.
+55|El plástico es un invento moderno. Usaban lo que daba la naturaleza.
+56|Las cerillas y los mecheros se inventaron miles de años después.
+57|Nadie pudo hacerles fotos: no había personas. Los huesos se convirtieron en piedra.
+58|El casco de bici y la gorra son de ahora. La corona era de oro y piedras preciosas.
+59|Una manta o un paraguas no paran un golpe de espada.
+60|Los lápices escriben, los globos vuelan y con la cuchara se come.
+61|Es un molino. Dentro, dos piedras muy grandes aplastan los granos.
+62|El teatro era para ver obras, el castillo es posterior y el dolmen es una tumba.
+63|La lavadora necesita electricidad y es un invento bastante moderno.
+64|Las tabletas, los móviles y los ordenadores no existían cuando tus bisabuelos eran niños.
+65|Las consolas y los móviles no existían. Pregunta en casa a qué jugaban de pequeños.
+66|En el supermercado se venden cosas nuevas. En el museo se guardan las antiguas.
+67|Mirar, preguntar y aprender sí se puede. ¡Para eso están los museos!
+68|El bebé acaba de nacer y los animales no pueden contarlo.
+69|El vídeo y el 3D llegaron todavía más tarde.
+70|Seis más uno son siete. Cuenta con los dedos: 6… ¡7!
+71|El Ratoncito Pérez viene cuando se cae un diente, no en una fecha fija.
+72|Los Reyes Magos vienen en enero. El Ratoncito viene cualquier noche.
+73|En Navidad se pone el árbol o el belén, y el Día del Libro se regalan libros.
+74|Se comen al ritmo del reloj. ¡Con cuidado y masticando bien!
+75|Ese día también se regalan rosas en algunos sitios, como en Cataluña.
+76|Lunes es un día, enero es un mes y la mañana es una parte del día.
+77|Orden: flor, fruto, el fruto madura y, si nadie lo coge, cae.
+78|Los faraones vivieron en Egipto mucho antes, y los astronautas, mucho después.
+79|El avión, el tren y el coche no se habían inventado. Tardó más de dos meses.
+80|Viajó en un cohete, el Apolo 11, con otros dos astronautas.
+81|La bici no tiene tanta fuerza, y el tren y el barco no van por el campo.
+82|«Ahora» es el presente, y «mañana», el futuro.
+83|Ayer ya pasó, hoy es ahora y mañana está por llegar.
+84|De menor a mayor: día, semana, mes, año.
+85|De menor a mayor: minuto, hora, día, semana.

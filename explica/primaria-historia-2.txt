@@ -1,0 +1,84 @@
+0|Truco: «Media» está en medio, entre la Antigua y la Moderna.
+1|La rueda y el barco son anteriores. Los primeros textos se escribieron en Mesopotamia, en tablillas de barro.
+2|Los romanos llegaron unos 900 años antes. Los griegos fundaron colonias en la costa, como Ampurias.
+3|El acueducto es romano, la Sagrada Familia está en Barcelona y la Torre Eiffel, en París.
+4|Truco: quita las dos últimas cifras y suma 1. De 1492 queda 14, y 14 + 1 = 15.
+5|Los faraones vivieron mucho antes y Napoleón, unos 300 años después.
+6|Las letras menores detrás suman: VI es 6, VII es 7 y VIII es 8.
+7|Velázquez es del siglo XVII y Goya, de los siglos XVIII y XIX. Dalí pintó los relojes blandos.
+8|1492 es la llegada a América, 1808 el inicio de la Guerra de la Independencia y 2002, el euro.
+9|La mezquita tiene arcos y un minarete, y el castillo, torres y murallas.
+10|Newton explicó la gravedad y Edison perfeccionó la bombilla. Antes los libros se copiaban a mano.
+11|Colón llegó a América y volvió, sin dar la vuelta. Marco Polo viajó a China por tierra.
+12|Las fábricas no existían aún. La sociedad se dividía en nobleza, clero y pueblo llano.
+13|El vapor empuja con mucha fuerza: míralo cuando levanta la tapa de una olla.
+14|1812 es la Constitución de Cádiz y 1978, la Constitución actual.
+15|Marie Curie fue científica y Rosalía de Castro, poeta. Clara lo defendió en las Cortes con un gran discurso.
+16|Barcelona, Bilbao y Burgos tienen catedrales. La Mezquita tiene más de 800 columnas.
+17|Pedro Duque fue el primer astronauta de nacionalidad española, y Einstein era físico.
+18|Truco: 476 cierra la Antigua, 1492 la Media y 1789 la Moderna.
+19|Picasso hizo su propia versión del cuadro en 1957, con 58 pinturas.
+20|1492 es el final de al-Ándalus. Entre las dos fechas pasaron casi 800 años.
+21|Granada fue capital de un reino musulmán y Madrid es capital desde 1561.
+22|Hispania es el nombre romano e Iberia, el que usaban los griegos.
+23|Toledo es famosa por esa mezcla: tiene iglesias, sinagogas y mezquitas.
+24|Duró siglos, con guerras y también largas épocas de paz y de comercio.
+25|Castilla nació después, como condado de León. Granada fue el último reino musulmán.
+26|«Cid» viene del árabe y significa «señor». Su historia se cuenta en el «Cantar de mio Cid».
+27|Los campesinos y artesanos trabajaban y pagaban impuestos: eran la mayoría.
+28|Gracias a sus copias conocemos muchos libros antiguos. Las decoraban con dibujos de colores.
+29|Las románicas son más bajas y oscuras. Las góticas tienen arcos en punta y mucha luz.
+30|La gripe española fue en 1918 y la covid-19 empezó en 2019. La peste la transmitían las pulgas de las ratas.
+31|476 es el comienzo de la Edad Media y 1789, el de la Contemporánea.
+32|Quería comprar especias y seda. Por ese error, a los americanos se les llamó «indios».
+33|Lisboa está en Portugal, y su rey no quiso apoyar el viaje.
+34|Los incas estaban en Perú. La capital azteca, Tenochtitlán, es hoy Ciudad de México.
+35|Los aztecas vivían en México. Truco: inca y Perú, azteca y México.
+36|El románico y el gótico son medievales, y el cubismo, del siglo XX. «Renacer» es volver a nacer.
+37|También fue inventor: dibujó máquinas para volar cuatro siglos antes del avión.
+38|Fernando VI es del siglo XVIII y Amadeo I, del XIX. Felipe II mandó construir El Escorial.
+39|La Generación del 98 es posterior, de finales del siglo XIX. «De Oro» porque fue el mejor momento.
+40|Bécquer es del siglo XIX y Lorca, del XX. En la obra, todo un pueblo se une contra un abuso.
+41|Los Austrias reinaron antes, y los Trastámara, antes que ellos. El rey actual es Borbón.
+42|Truco: ilustrar es dar luz. Por eso se llama también Siglo de las Luces.
+43|La Primera Guerra Mundial empezó en 1914. La Revolución acabó con el poder absoluto del rey.
+44|La guerra contra Estados Unidos fue en 1898. Aquí el pueblo luchó en grupos llamados guerrillas.
+45|El Greco es del siglo XVI, y Dalí y Miró, del XX. Está en el Museo del Prado.
+46|«Pepa» es como se llama a las mujeres de nombre Josefa, por San José.
+47|Jamaica era británica y Haití ya era independiente desde 1804.
+48|Allí había carbón, hierro y dinero para construir fábricas. A España llegó más tarde.
+49|Recorría unos 28 kilómetros, y a muchas personas les daba miedo ir tan deprisa.
+50|Leonardo vivió en el Renacimiento y Newton, en los siglos XVII y XVIII, antes de la electricidad en casa.
+51|En una república el jefe del Estado no es un rey, sino un presidente. La primera fue en 1873.
+52|Azaña fue presidente de la República y Suárez, el primer presidente elegido en democracia.
+53|Truco: transición quiere decir paso o cambio de una situación a otra.
+54|Felipe González ganó en 1982 y Aznar, en 1996. Juan Carlos I era el rey.
+55|1939-1945 es la Segunda y 1936-1939, la Guerra Civil española.
+56|Empezó cuando Alemania invadió Polonia. Truco: la Segunda va justo después de nuestra Guerra Civil.
+57|Malala es una joven pakistaní que defiende la educación de las niñas.
+58|También persiguieron a gitanos, personas con discapacidad y opositores.
+59|La Carta Magna es inglesa, de 1215, y el Tratado de Roma creó en 1957 la Comunidad Económica Europea.
+60|La Gran Muralla china y la de Ávila siguen en pie. El de Adriano lo hicieron los romanos en Britania.
+61|Luther King luchó en Estados Unidos y Gandhi, en la India.
+62|Lincoln acabó con la esclavitud un siglo antes. Obama fue el primer presidente negro.
+63|Napoleón fue un emperador francés y Bolívar luchó por la independencia de países de América.
+64|Sally Ride fue la primera estadounidense, en 1983, y Amelia Earhart fue aviadora.
+65|Tereshkova viajó al espacio y Frida Kahlo fue pintora.
+66|El lenguaje de programación Ada se llama así en su honor.
+67|Cleopatra fue reina de Egipto unos 400 años antes y Safo, una poeta griega.
+68|Pardo Bazán y Rosalía de Castro también eran gallegas, pero fueron escritoras.
+69|Su origen está en el norte de la India. Tardaron siglos en cruzar Asia y Europa.
+70|El 1 de mayo es el Día del Trabajo y el 25 de noviembre, contra la violencia hacia las mujeres.
+71|Truco: 8 de marzo, 8-M. El Día del Trabajo es el 1 de mayo.
+72|El Día de la Tierra es el 22 de abril, justo el día antes, y el de la Paz, el 30 de enero.
+73|En 1986 España entró en la Comunidad Europea. El euro existía ya en los bancos desde 1999.
+74|El franco era de Francia y la lira, de Italia: también cambiaron al euro.
+75|Madrid ha sido candidata varias veces, pero no los ha organizado. La mascota de 1992 era Cobi.
+76|Juan de Herrera hizo El Escorial, y Calatrava y Moneo son arquitectos actuales.
+77|Miró pintaba formas y estrellas de colores vivos, y Picasso inventó el cubismo.
+78|«Las meninas» es de Velázquez, «La maja vestida» de Goya y «El grito», de Munch.
+79|El atlas reúne mapas, el censo cuenta personas y el glosario explica palabras.
+80|Los siglos empiezan en 1, porque no hubo año 0. Por eso no empezó en 2000.
+81|Si solo quitas las dos últimas cifras te sale 16, y falta sumar 1.
+82|Si solo miras el 7 te equivocas. Los años 1 a 100 son el siglo I, así que siempre vamos uno por delante.
+83|El telégrafo es del siglo XIX y la radio, de principios del XX.

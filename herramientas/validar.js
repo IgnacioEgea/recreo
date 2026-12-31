@@ -1,11 +1,12 @@
 // Comprueba todas las preguntas: cantidades, repetidas, opciones, explicación y dibujos. Uso: node herramientas/validar.js
-const { BANCO, REPARTO, verDibujo } = require('./leer-bancos.js'), R = [], N = {}, P = [];
+const { BANCO, REPARTO, verDibujo, nombrar, avisos } = require('./leer-bancos.js'), R = avisos.map(a => 'SEGUNDA EXPLICACIÓN ' + a), N = {}, P = [];
 const pal = s => new Set(s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ ]/g, ' ').split(/\s+/).filter(w => w.length > 3 || /\d/.test(w)));
 let larga = 0, tot = 0;
 for (const e in BANCO) for (const a in BANCO[e]) { const vis = new Map(), prev = [];
   BANCO[e][a].forEach((n, i) => { N[`${e} ${i}`] = (N[`${e} ${i}`] || 0) + n.q.length; (N[e + ' por asignatura'] ||= {})[`${a} ${i}`] = n.q.length;
     n.q.forEach((q, j) => { const x = q[3] || {}, w = `${e}/${a}/${i}/${j} ${q[0]}`, ops = q[1] || x.imgs, buena = ops && ops[0], k = q[0] + (/bien escrita|debe llevar tilde|forma correcta|número es mayor|números es el m/.test(q[0]) ? buena : '') + (x.img || '') + (x.g ? JSON.stringify(x.g) : '');
       if (vis.has(k)) R.push(`REPETIDA ${w}  =  ${vis.get(k)}`); vis.set(k, w);
+      for (const d of x.imgs || []) if (!d.startsWith('cinta') && !/^\S+ \S/.test(nombrar(d))) R.push(`NOMBRE ${d} ${w}`);
       if (!q[2]) R.push('SIN EXPLICACIÓN ' + w);
       if (!ops || new Set(ops).size !== (e.startsWith('infantil') ? 3 : 4) || ops.length !== new Set(ops).size) R.push('OPCIONES ' + w);
       if (q[1]) { tot++; if (ops[0].length > Math.max(...ops.slice(1).map(s => s.length))) larga++; }

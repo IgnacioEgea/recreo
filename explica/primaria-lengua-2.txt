@@ -1,0 +1,87 @@
+0|Aguda: fuerte la última. Llana: la penúltima. Esdrújula: la antepenúltima.
+1|Las agudas llevan tilde si acaban en n, s o vocal. «Reloj» y «papel» son agudas, pero acaban en j y l.
+2|Pregunta «¿quién toca?». La guitarra es lo que se toca, no quien toca.
+3|Truco: «ahí hay un niño que dice ¡ay!».
+4|En presente sería «cantamos» y en pasado, «cantábamos» o «cantamos ayer».
+5|Las frases exageradas no se toman al pie de la letra. Nadie se muere por esperar la comida.
+6|Lunes, jirafa y tenedor solo tienen un significado. Otras polisémicas son «hoja», «gato» y «copa».
+7|El cuento es inventado, la receta da instrucciones y el poema expresa sentimientos.
+8|Otros ejemplos: desordenar, desatar, desmontar. «Prever» es ver antes.
+9|El narrador cuenta lo demás, sin raya. Así sabemos quién habla en cada momento.
+10|El verbo indica acción, el adverbio dice cómo, cuándo o dónde, y la preposición une palabras.
+11|Canción es aguda. Guitarra es llana, y tambor, aguda.
+12|«Comido» es el participio y «comiendo», el gerundio.
+13|Juego es yo, jugáis es vosotros y juegan es ellos.
+14|Las sinónimas significan lo mismo y las antónimas, lo contrario.
+15|El catalán se habla en Cataluña y Baleares, y el euskera, en el País Vasco y parte de Navarra.
+16|El pie de foto explica la imagen y la firma dice quién la escribió.
+17|Si dijera «la nieve es como una manta» sería una comparación. En la metáfora no aparece «como».
+18|Al leerla se nota una pausa después del nombre: Ana… ven aquí.
+19|En «enero» y «entero», -ero no es un sufijo: no viene de otra palabra.
+20|«El» es determinante y «negro», adjetivo: los dos acompañan a «gato».
+21|«Paella» es lo que comimos. Si cambias el verbo a «comieron», el sujeto pasa a ser «ellos».
+22|Ayer es de tiempo, muy es de cantidad y bien es de modo.
+23|«Y» es conjunción, «muy» adverbio y «yo» pronombre.
+24|«De» es preposición, «tan» adverbio y «mi» determinante posesivo.
+25|«Este» es demostrativo, «tres» numeral y «el» artículo.
+26|«Jugué» también es pasado, pero de algo acabado. Las formas en -aba y -ía son del imperfecto.
+27|Hay otros irregulares: escrito, visto, hecho, puesto, abierto.
+28|«Dormido» es el participio. Pasa igual en morir, muriendo.
+29|La primera es -ar, como cantar, y la tercera, -ir, como vivir. No existe la cuarta.
+30|Árbol y mesa son llanas, y pájaro es esdrújula.
+31|Café y camión son agudas, y teléfono es esdrújula.
+32|Las llanas llevan tilde si no acaban en n, s o vocal. Las otras tres son agudas y acaban en z o r.
+33|Cereza y limones son llanas acabadas en vocal y en s: no llevan tilde.
+34|En te-a-tro y pa-ís las vocales van en sílabas distintas: hay hiato.
+35|En puen-te, ai-re y nie-ve hay una vocal cerrada (i, u) junto a una abierta: es diptongo.
+36|«Ase» existe, pero es del verbo asar o asir: «que ase la carne».
+37|«A» sin h es preposición: voy a casa. Truco: si detrás va un participio, lleva h.
+38|«A ver» se escribe separado cuando se puede decir «a mirar». «Haber» es el verbo auxiliar.
+39|Muchas palabras empiezan por «exa-»: examen, exacto, exagerar.
+40|«Hierva» es de hervir: «espera a que hierva el agua». La planta va con b.
+41|«Ge» ya suena como «je», así que no necesita la u. «Gue» sonaría como en «guerra».
+42|Subir y bajar son antónimas. Pan y panadero son de la misma familia. Vaca y baca son homófonas.
+43|Igual que rehacer, reabrir y recolocar. «Antes» sería pre-, y «contra», anti-.
+44|Igual que incapaz, incómodo e injusto. Delante de p o b se convierte en im-: imposible.
+45|Las frases hechas no significan lo que dicen palabra por palabra.
+46|También se dice «estar en Babia». Quien está en las nubes no se entera de nada.
+47|Lo contrario podría ser «costar un ojo de la cara», que es ser muy caro, o «sudar tinta», que es costar mucho esfuerzo.
+48|El poema se divide en estrofas y la novela, en capítulos.
+49|La noticia cuenta hechos reales. En la leyenda se mezclan lugares o personas reales con fantasía.
+50|Cervantes escribió «Don Quijote» y Verne, «Veinte mil leguas de viaje submarino».
+51|Rosalía de Castro era gallega y del siglo XIX, y Carmen Laforet escribió la novela «Nada».
+52|Roald Dahl escribió «Matilda», Mark Twain «Tom Sawyer» y Michael Ende «Momo».
+53|Perrault recogió «Caperucita Roja» y Andersen escribió «El patito feo».
+54|Cuando veas uno, piensa: ¿me informa o quiere que compre?
+55|Truco: subraya la idea principal de cada párrafo y escríbela con tus palabras.
+56|Para debatir bien hay que escuchar, respetar el turno y dar razones.
+57|Un sustantivo concreto se puede ver o tocar, como «mesa». El adjetivo sería «feliz».
+58|Positivo es «alto» y comparativo, «más alto que».
+59|«Tan… como» indica igualdad y «menos… que», inferioridad.
+60|«Tú» es la segunda del singular. Aquí hay varias personas, así que es plural.
+61|Pablo es quien regala y las flores son lo regalado. Truco: cámbialo por «le»: le regaló flores.
+62|En el predicado verbal, el verbo cuenta una acción: «el niño corre».
+63|«Cerraron» cuenta algo, los signos ¿ ? preguntan y «quizá» expresa duda.
+64|Canto, como, vivo: la raíz de los regulares nunca cambia.
+65|Hay dos momentos pasados: primero salieron ellos y después llegué yo.
+66|El subjuntivo expresa deseos y dudas: ojalá venga, quizá llueva, quiero que juegues.
+67|Lo mismo pasa con estar, estuve, y tener, tuve.
+68|Yo quepo, tú cabes, él cabe. Es irregular solo en la primera persona.
+69|«Él» con tilde es la persona: «él vino». Pruébalo cambiándolo por «ella».
+70|«Te» sin tilde acompaña al verbo: «te veo mañana».
+71|También sirven para crear suspense: «Abrió la puerta y…».
+72|También van después del saludo de una carta: «Querida Ana:».
+73|También se usan para los títulos de poemas o canciones.
+74|Está en la familia de prohibición y prohibir. No se oye, así que hay que recordarla.
+75|La h va entre dos vocales, como en «almohada» y «búho».
+76|Con b van los pasados acabados en -aba: cantaba, jugaba.
+77|Iba, ibas, iba, íbamos, ibais, iban: solo una forma lleva tilde.
+78|Truco: si en su familia hay ct, lleva cc, como «acto» y «acción». También se oyen los dos sonidos.
+79|La metáfora diría «sus ojos son estrellas», sin «como».
+80|Hay un «tanta… que», pero lo importante es que es imposible comerse una vaca entera.
+81|Otras onomatopeyas son «guau», «plas» y «ring».
+82|La onomatopeya imita ruidos y el refrán da un consejo popular.
+83|El párrafo y el capítulo son de los textos en prosa, y la escena, del teatro.
+84|Lee una noticia y busca las seis respuestas: verás que casi todas están en las primeras líneas.
+85|El francés, el inglés, el portugués y el italiano son oficiales en otros países.
+86|También vienen de esa lengua el gallego, el catalán, el francés y el italiano: son lenguas romances.

@@ -1,0 +1,32 @@
+0|−11 sale si sumas los números. Piensa: debes 8 y pagas 3, aún debes 5.
+1|−15 sale si no cambias el signo. Quitar una deuda es ganar.
+2|Regla: + por − es −. −1 sale al sumar en vez de multiplicar.
+3|−13 sale al sumar. En el producto, menos por menos es más; en la suma, dos negativos siguen siendo negativos.
+4|3⁸ sale si multiplicas los exponentes, y la base no cambia: no es 9.
+5|Escríbelo largo: (5·5·5)·(5·5) son cinco cincos.
+6|7³ sale si divides los exponentes. Tacha: de seis sietes se van dos.
+7|2⁷ sale si sumas. Son cuatro veces 2³: 3 + 3 + 3 + 3 = 12.
+8|El resultado no es negativo, sino pequeño. El menos del exponente significa «uno partido por».
+9|−6 sale si multiplicas base por exponente. Con exponente impar queda un menos sin pareja.
+10|Con paréntesis se eleva también el signo. Sin él, −3² sería −9.
+11|98 es la mitad. Acota: 10² = 100 y 15² = 225, así que está cerca de 15.
+12|24 y 26 sale si divides entre 2. Busca los cuadrados perfectos más próximos.
+13|El número de delante debe estar entre 1 y 10. Cuenta las cifras que quedan detrás del 4: cuatro.
+14|Exponente negativo, número pequeño. Cuenta los lugares hasta colocar la coma detrás del 3.
+15|0,0062 sería con exponente −3. Multiplicar por 1.000 hace el número mayor.
+16|5/7 sale si sumas arriba y abajo. 17/12 es mayor que 1, y tiene sentido: las dos pasan de 1/2.
+17|4/2 sale si restas arriba y abajo. Antes hay que tener trozos del mismo tamaño.
+18|6/35 sale si multiplicas en vez de dividir. 10/21 está del revés.
+19|4/3 sale si solo elevas el de arriba. Escríbelo: 2/3 × 2/3.
+20|9/12 y 15/20 son equivalentes, pero aún se pueden simplificar entre 3 y entre 5.
+21|11/15 es lo que se quita. Falta restarlo del entero.
+22|El mixto tiene cifras antes del periodo, como 1/6 = 0,1666… El exacto se acaba, como 1/4.
+23|35/10 son 3,5. Dos cifras decimales, denominador 100.
+24|14, 4 y 21 no son primos. Todos los factores deben ser primos.
+25|18 no sirve: el primero pasa a los 12, 24 y 36 minutos. Coinciden en el primer múltiplo común.
+26|144 es el mínimo común múltiplo. Para repartir se usa el máximo común divisor: 4 rosas y 3 lirios por ramo.
+27|−5 sale si olvidas que menos por menos es más. Paréntesis, producto y suma, en ese orden.
+28|Se escribe |−15|. Es como decir a cuántos pasos estás del cero, sin importar hacia dónde.
+29|13/20 es lo gastado, no lo que queda. Lee siempre la última frase dos veces.
+30|64 sale si sumas antes: 8². La potencia va antes que la suma.
+31|0,2 tiene un decimal de menos. Cuenta los decimales: uno del primero y dos del segundo.

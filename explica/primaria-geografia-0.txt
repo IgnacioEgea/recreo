@@ -1,0 +1,86 @@
+0|En la montaña hay rocas y bosques, y en la ciudad, calles y edificios.
+1|Rojo es parar y ámbar es que va a cambiar: si no has empezado, espera.
+2|La montaña es alta y tiene cima. La playa es llana y está junto al mar.
+3|En el bosque hay árboles, en la playa arena y en la montaña rocas.
+4|Francia, Italia y Portugal son otros países. La capital de Portugal, por ejemplo, es Lisboa.
+5|El autobús va por la carretera y el avión por el aire.
+6|El reloj da la hora, el cuento narra una historia y la canción se canta.
+7|El velero navega por el agua y el autobús rueda por la carretera.
+8|El panadero hace pan, el médico cura y el cartero reparte cartas.
+9|Si te entra agua en la boca al bañarte en la playa, lo notas. Por eso no se puede beber.
+10|Entre dos coches los conductores no te ven, y en una curva tampoco.
+11|En el centro de la ciudad hay oficinas y tiendas, y en el aeropuerto, aviones.
+12|El bombero apaga fuegos, la médica cura y el panadero hace el pan.
+13|El Sol se ve de día. De noche, además de la Luna, busca las estrellas.
+14|En la farmacia venden medicinas y en el mercado, comida.
+15|En la panadería se compra pan y en el cine se ven películas.
+16|Verde es pasar. No hay semáforos con luz azul.
+17|El océano es agua, el desierto casi no tiene gente y el planeta es la Tierra entera.
+18|A caballo caben una o dos personas. El paraguas y el árbol no son transportes.
+19|Si el coche frena de golpe, el cinturón te sujeta y no te haces daño.
+20|El coche y la bici van por la carretera, y el avión vuela.
+21|El coche, el tren y el autobús tienen motor. Los pedales los empujan tus pies.
+22|En el hospital se cura a los enfermos y en el castillo vivían reyes y caballeros.
+23|En el colegio se aprende y en el teatro se ven obras.
+24|El tractor tiene las ruedas muy grandes para no hundirse en la tierra blanda.
+25|La camiseta va en el cuerpo, el zapato en el pie y la mochila en la espalda.
+26|En la playa es verano, en otoño caen las hojas y las flores salen en primavera.
+27|Si cayeran copos blancos, sería nieve. La niebla es como una nube pegada al suelo.
+28|El cocinero lleva un gorro blanco y el cartero, una bolsa con cartas.
+29|En la cocina se guisa, en el baño nos lavamos y en el garaje se guarda el coche.
+30|Se levanta de madrugada para que tengamos pan recién hecho en el desayuno.
+31|El panadero hace pan, la cartera reparte cartas y el pintor pinta.
+32|La conductora lleva el autobús y el granjero cuida la granja.
+33|La enfermera cuida enfermos y el cocinero prepara comidas.
+34|La dentista cura dientes y el piloto lleva aviones.
+35|El marinero va en barco, el ciclista en bici y el pescador pesca.
+36|El frutero vende fruta y el cartero reparte cartas. ¡Acuérdate de cepillarte los dientes!
+37|El dentista cuida los dientes y el panadero hace el pan.
+38|En la cocina se guisa, en el baño te duchas y en el garaje está el coche.
+39|En el dormitorio se duerme y en la terraza se toma el aire.
+40|En el salón se está en familia y el pasillo une las habitaciones.
+41|Truco: en la librería los libros se compran, y en la biblioteca se piden prestados.
+42|En la frutería hay fruta y en la farmacia, medicinas.
+43|En la juguetería hay juguetes y en la librería, libros.
+44|En la papelería venden lápices y cuadernos. Las medicinas solo te las puede dar un adulto.
+45|En el hospital curan y en el colegio enseñan. El tractor es una máquina del campo.
+46|En las cuevas vivían personas en la Prehistoria. En los pueblos suele haber casas más bajas.
+47|En la playa y en el desierto hace demasiado calor para la nieve.
+48|El coche tiene cuatro, el autobús también o más, y el tren tiene muchísimas.
+49|En la bici va una persona, y el velero navega por el mar.
+50|El tren va por vías, la bici por el suelo y el tractor por el campo.
+51|El coche, el tren y el tractor llevan motor. Si no hay viento, el velero se para.
+52|El coche, el tractor y el avión sí tienen motor y gastan energía.
+53|El helado se come, las tijeras cortan y la pelota es para jugar.
+54|El gorro va en la cabeza y la camiseta en el cuerpo.
+55|El lápiz escribe, el cepillo limpia y la zanahoria se come.
+56|En la cama se duerme y en el vaso se bebe. Lleva la mochila en los dos hombros.
+57|La nieve está en la montaña y los semáforos, en la ciudad.
+58|Si lloviera, verías gotas, y con tormenta, nubes negras y rayos.
+59|La lluvia es agua líquida. Los copos blancos caen cuando hace mucho frío.
+60|Dentro es lo contrario de fuera. Mete tu mano en el bolsillo: ¡está dentro!
+61|Debajo es lo contrario de encima. Tus pies están debajo de la mesa.
+62|Encima es lo contrario de debajo. El plato está encima de la mesa.
+63|Uno de cada diez niños, más o menos, es zurdo. Las dos manos son igual de buenas.
+64|Si corres, te puedes caer, y si miras el móvil, no ves los coches.
+65|El carril bici es para las bicis y las vías, para los trenes.
+66|A una persona mayor le cuesta estar de pie y se puede caer si el autobús frena.
+67|Correr y jugar está bien en el patio. En la biblioteca otros están leyendo.
+68|No salgas a la calle ni te vayas con desconocidos. Quien trabaja allí avisará a tu familia.
+69|Primero uno y luego otro: así todos jugamos y nadie se enfada.
+70|En un equipo o en una clase también hay amigos, pero la familia te cuida cada día.
+71|Tu primo es el hijo de tu tío, y tu abuelo es el padre de tu madre o de tu padre.
+72|Tu hermana es hija de tus padres. Tu tía es la hermana de tu padre o de tu madre.
+73|Los astronautas la han visto desde el espacio: es como una pelota azul.
+74|La Luna gira a nuestro alrededor, el Sol es una estrella y Marte es otro planeta.
+75|En los mapas, el marrón es para las montañas y el verde, para las zonas bajas.
+76|Si hace menos frío, en vez de nieve cae lluvia.
+77|De día hay tanta luz que casi no se ve. De noche brilla mucho más.
+78|Por la carretera van los coches, y el puente sirve para pasar por encima del agua.
+79|Sin puente habría que cruzar en barca o dar una vuelta muy larga.
+80|Los aviones están en el aeropuerto y las vacas, en la granja.
+81|El tren y el autobús llevan personas, y el tractor trabaja en el campo.
+82|El león vive en la sabana, el semáforo está en la calle y el avión en el aeropuerto.
+83|Los turistas están de visita, y los piratas salen en los cuentos.
+84|De lunes a viernes se va al colegio: son cinco días.
+85|El paraguas es para la lluvia y la pelota, para jugar.

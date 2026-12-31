@@ -1,0 +1,28 @@
+0|7 es sumar los catetos y 25 es olvidarse de la raíz. La hipotenusa es siempre menor que la suma.
+1|14 es sumar los catetos. Fíjate: es el triángulo 3, 4, 5 multiplicado por 2.
+2|17 es sumar los catetos y 169, olvidarse de la raíz.
+3|4 sale si restas sin elevar al cuadrado. Si buscas un cateto, se resta; si buscas la hipotenusa, se suma.
+4|Los albañiles lo usan para comprobar esquinas: si miden 3, 4 y 5, el ángulo es recto.
+5|La sombra es 4 veces mayor (12 : 3), así que el árbol también: 2 × 4 = 8.
+6|3 es la razón de los lados. Dibújalo: caben 3 filas de 3. El volumen iría con 27.
+7|94 es el área total de las caras. 12 es la suma de las medidas.
+8|31,4 sale si no elevas el radio al cuadrado. Área de la base (12,56) por la altura.
+9|8 es el volumen en cm³. No olvides ninguna de las 6 caras.
+10|1/2 es la relación entre triángulo y rectángulo, en el plano. En el espacio es un tercio.
+11|62,8 es la longitud de la circunferencia: 2 × π × r. El área lleva el radio al cuadrado.
+12|La esfera sale al girar un semicírculo. Prueba a girar una tarjeta pegada a un lápiz.
+13|El tetraedro tiene 4 caras triangulares y el octaedro, 8.
+14|Fórmula de Euler: caras + vértices = aristas + 2. Aquí, 6 + 8 = 12 + 2.
+15|8 sale si olvidas sumar 1. Se sustituye la x por 4 y se respetan las operaciones.
+16|El 2 es la ordenada en el origen: por dónde corta al eje vertical. Si es negativa, la recta baja.
+17|(−4, 0) está en el eje horizontal. En el vertical, la x siempre vale 0.
+18|Prueba con x = 0: 4 × 0 = 0. En las otras sale 4, 4 y −1.
+19|3x + 2 cambia los papeles. Prueba con 1 km: 2 + 3 = 5 €; con 2 km, 7 €.
+20|Constante es una línea horizontal, y periódica, la que se repite, como las mareas.
+21|Con pendientes distintas, las rectas se acaban cortando en algún punto.
+22|8 sale si no ordenas. Paso uno: ordenar; paso dos: buscar el centro.
+23|Como hay dos en el centro, la mediana puede ser un número que no está en la lista.
+24|Mide lo repartidos que están los datos. No importa el orden, solo los extremos.
+25|5 es la moda y 6, la mediana. Aquí las tres son distintas.
+26|1/6 es sacar un número concreto. Casos favorables: 2, 4 y 6.
+27|3/7 compara rojas con verdes. Abajo va el total de bolas: 3 + 7 = 10.

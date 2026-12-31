@@ -1,0 +1,87 @@
+0|África está al sur de Europa y Asia, al este. América queda sola, entre el Atlántico y el Pacífico.
+1|Italia tiene forma de bota y el Reino Unido es una isla. Francia tiene forma casi de hexágono.
+2|Dentro de Europa, está en el suroeste, en la península ibérica, junto a Portugal.
+3|Aragón está justo al lado, hacia el oeste, y no tiene mar.
+4|Truco: el sol sale por el mar en Valencia, así que está al este.
+5|Oporto es una gran ciudad portuguesa, pero no la capital. Roma lo es de Italia y París, de Francia.
+6|La Antártida está en el polo sur, cubierta de hielo. Oceanía está formada por islas.
+7|Los Alpes están en el centro de Europa, los Andes en América y el Himalaya en Asia.
+8|La libra es del Reino Unido, el dólar de Estados Unidos y el yen, de Japón.
+9|Baleares también son islas, pero están en el Mediterráneo, cerca de Valencia y Cataluña.
+10|En una república el jefe del Estado es un presidente. En la monarquía absoluta el rey manda en todo.
+11|12 son las estrellas de su bandera, no sus países.
+12|La natalidad son los nacimientos. En el turismo, la gente vuelve a su casa.
+13|El polar es frío siempre y el ecuatorial es cálido y lluvioso todo el año.
+14|El Guadalquivir pasa por Sevilla y el Ebro, por Zaragoza. El Duero cruza Castilla y León.
+15|De oeste a este por la costa norte: Galicia, Asturias, Cantabria y País Vasco.
+16|Los jueces aplican las leyes y la policía vela por que se cumplan.
+17|Italia tiene forma de bota y Turquía está más al este, casi toda en Asia.
+18|Si hay menos gente, cierran tiendas y colegios, y entonces se va todavía más gente.
+19|Ocupa casi un tercio de la tierra firme, y limita con Europa en los montes Urales.
+20|El Congreso está en la Carrera de San Jerónimo, en Madrid. Su puerta tiene dos leones.
+21|Están separados para que nadie tenga todo el poder.
+22|A los 14 o 16 años ya puedes participar de otras formas, por ejemplo en el consejo escolar.
+23|El rey representa al Estado, pero no gobierna.
+24|El alcalde gobierna un municipio y el rey es el jefe del Estado.
+25|El Parlamento Europeo se reúne en Estrasburgo y en Bruselas.
+26|1978 es el año de la Constitución y 2002, el de las monedas de euro.
+27|El 12 de octubre es la Fiesta Nacional y el 6 de diciembre, el Día de la Constitución.
+28|27 son los países. Las estrellas están en círculo porque representan la unión.
+29|Gracias al censo se decide, por ejemplo, dónde hacen falta colegios.
+30|El número de muertes se llama mortalidad. Si nacen menos de los que mueren, la población baja.
+31|Truco: inmigrante, con «in» de entrar; emigrante, con «e» de exterior. El turista solo está de paso.
+32|El pescador y el agricultor son del primario y la profesora, del terciario.
+33|El cocinero, la abogada y el mecánico ofrecen servicios: son del sector terciario.
+34|La noticia informa. La publicidad quiere convencerte, aunque a veces se disfrace de juego.
+35|Se apunta lo que entra y lo que sale. Si sale más de lo que entra, hay que recortar.
+36|También pagan carreteras, parques, bomberos y becas.
+37|El mar suaviza la temperatura y las nubes del Atlántico traen la lluvia.
+38|Junto al mar hace menos frío en invierno y menos calor en verano. En el centro no hay mar cerca.
+39|En las cumbres, como el Teide, sí puede nevar.
+40|La línea roja es la temperatura y las barras azules, la lluvia.
+41|El Ebro forma una depresión, una zona más baja entre montañas.
+42|Los Picos de Europa están en el norte y el Sistema Ibérico, al este de la Meseta.
+43|El Teide está en Tenerife, el Mulhacén en Sierra Nevada y el Moncayo, en el Sistema Ibérico.
+44|El Duero acaba en Oporto y el Guadiana, en Huelva. El Ebro es el más largo de los que están enteros en España.
+45|El Miño, el Tajo y el Duero van hacia el oeste, al Atlántico.
+46|El Danubio es el segundo. El Volga mide tres veces y media lo que mide el Tajo.
+47|El Sena pasa por París y el Támesis, por Londres.
+48|Los Apeninos recorren Italia y los Cárpatos están en el este de Europa.
+49|Los Alpes están dentro de Europa, y los Andes, en América del Sur.
+50|El Negro está al sureste de Europa y el Adriático, entre Italia y los Balcanes.
+51|América y Oceanía están muy lejos, al otro lado de los océanos.
+52|El meridiano de Greenwich va de polo a polo y separa el este del oeste.
+53|El norte lo indica la rosa de los vientos y los colores los explica la leyenda.
+54|50 son las provincias. Algunas comunidades solo tienen una, como Murcia o La Rioja.
+55|Andalucía es la segunda en superficie, pero la primera en habitantes.
+56|Le siguen Cataluña y Madrid. Castilla y León es muy grande, pero tiene poca gente.
+57|A Coruña y Vigo son más grandes, pero el Gobierno gallego está en Santiago.
+58|Badajoz y Cáceres son las capitales de provincia. La capital de la comunidad es otra.
+59|Huesca y Teruel son las otras dos provincias. Logroño es la capital de La Rioja.
+60|El Guadiana pasa por Mérida y Badajoz, y el Segura, por Murcia.
+61|El Tajo desemboca en Lisboa y el Miño separa Galicia de Portugal.
+62|Viena es la capital de Austria. Múnich y Hamburgo son ciudades alemanas.
+63|Esparta fue su rival en la Antigüedad, y Sofía es la capital de Bulgaria.
+64|Praga es la capital de Chequia y Budapest, la de Hungría. Cracovia fue capital polaca hace siglos.
+65|Londres es la capital del Reino Unido y Edimburgo, la de Escocia.
+66|Oslo es la capital de Noruega, Helsinki la de Finlandia y Copenhague la de Dinamarca.
+67|Italia y Francia fueron países fundadores. Austria entró en 1995.
+68|«Brexit» une «Britain» (Gran Bretaña) y «exit» (salida).
+69|Ejemplo: 1.000 personas en 10 km² son 100 habitantes por km².
+70|En la costa hay más trabajo y mejor clima. En el centro, solo Madrid tiene tanta gente.
+71|Las ciudades, al contrario, crecen. Internet y los buenos transportes ayudan a que la gente vuelva.
+72|Son servicios los colegios, los hospitales, las tiendas, los hoteles y los transportes.
+73|El primario obtiene el trigo, el secundario hace el pan y el terciario lo vende.
+74|El ecuador es la referencia de la latitud, es decir, del norte y el sur.
+75|La traslación es la vuelta al Sol: dura un año y, con la inclinación del eje, da las estaciones.
+76|«Hidro» es agua: la hidrosfera son los mares y ríos. La corteza y el manto son capas de roca.
+77|Truco: el tiempo es lo que hace hoy, y el clima, lo que suele hacer.
+78|El barómetro mide la presión del aire y la veleta, la dirección del viento.
+79|Las mareas las causa la Luna, y los eclipses son solo sombras. No cambian el clima.
+80|El orden es: Pacífico, Atlántico, Índico, Antártico y Ártico.
+81|Le siguen Canadá, Estados Unidos y China, que son bastante parecidos entre sí.
+82|Atraviesa más de diez países, desde el Atlántico hasta el mar Rojo.
+83|Pasa por Perú, Colombia y Brasil, y lo rodea la selva más grande del mundo.
+84|Entre los objetivos están acabar con la pobreza, cuidar el planeta y que todos vayan al colegio.
+85|Conducir y votar son cosas de mayores de edad, y los niños deben estar protegidos del trabajo.
+86|ONG quiere decir «organización no gubernamental».

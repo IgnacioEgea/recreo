@@ -1,0 +1,28 @@
+0|14 sale si sumas primero. Multiplicar y dividir van antes que sumar y restar.
+1|10 es 5 × 2. El exponente dice cuántas veces se multiplica la base por sí misma.
+2|Truco para el 3: si las cifras suman 3, 6 o 9, es múltiplo de 3. En 27, 2 + 7 = 9.
+3|8 sale si olvidas el signo. Es como deber 3 € y ganar 5: te quedan 2.
+4|32 es la mitad. La raíz pregunta: ¿qué número por sí mismo da 64?
+5|El 2 es divisor de los dos, no múltiplo. Tabla del 6: 6, 12. ¿Está el 12 en la del 4? Sí.
+6|3 sale al restar 7 − 4, pero al pasar por el cero hay que sumar las dos partes.
+7|Entre 4: mira las dos últimas cifras, 35, que no es múltiplo de 4.
+8|−4 sale si no haces caso al paréntesis: 8 − 12. El paréntesis cambia el orden.
+9|Signos iguales dan más; signos distintos, menos. −8 sale al sumar.
+10|10, 20 y 30 son múltiplos. Los divisores nunca son mayores que el número.
+11|36 es el mínimo común múltiplo. 2 y 3 también dividen a los dos, pero 6 es el mayor.
+12|12 sale si sumas 8 + 4. Se cuentan los doses: 2 · 2 · 2 · 2 · 2.
+13|50 × 10⁶ serían 50 millones. El número de delante tiene que estar entre 1 y 10.
+14|Divide entre 2 mientras puedas: 20, 10, 5. Dos doses y un cinco.
+15|Piensa en un termómetro: −9 °C es mucho más frío que −2 °C.
+16|Si te sale 6, has restado al revés. Tienes 4 € y gastas 10: debes 6.
+17|0,6 es mayor que 0,3, y al multiplicar por algo menor que 1 el resultado baja.
+18|Mira la serie: 1.000, 100, 10… cada vez se divide entre 10, así que toca 1.
+19|3,4 sería cortar sin mirar la cifra siguiente. Con 5 o más, se sube.
+20|Tienes 8 € y debes 12: te faltan 4. Sumar un negativo es restar.
+21|Son dos deudas juntas, así que debes más: 5 + 7. Menos y menos solo da más al multiplicar.
+22|72 es el mínimo común múltiplo. 6 divide a los dos, pero 12 también y es mayor.
+23|60 es el mínimo común múltiplo. 15 = 3 × 5 y 20 = 4 × 5: lo común es 5.
+24|24 sale si restas antes de multiplicar. Orden: paréntesis, multiplicación y al final la resta.
+25|30 es 10 × 3. Truco: el exponente de 10 dice cuántos ceros se ponen.
+26|En la división los signos funcionan como en la multiplicación: menos entre más, menos.
+27|60,5 es la mitad. Aprende los cuadrados: 10² = 100, 11² = 121, 12² = 144.

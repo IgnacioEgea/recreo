@@ -99,9 +99,10 @@ const leerPregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id); callar();
   if (esMini(it.id[0])) { // se lee sola: la pregunta y, al responder, la explicación
     if (partida.dada === null) { if (q.en) { decir('Toca', 'es-ES'); decir(q.en, 'en-GB'); } else decir(q.p, 'es-ES'); }
-    else { decir(partida.dada === q.bien ? '¡Muy bien!' : 'Mira, es este.', 'es-ES'); q.en ? decir(q.en, 'en-GB') : decir(q.x, 'es-ES'); }
+    else { decir(partida.dada === q.bien ? '¡Muy bien!' : tocado(q) ? `Casi. Has tocado ${tocado(q)}. Mira, es este.` : 'Casi. Mira, es este.', 'es-ES'); q.en ? decir(q.en, 'en-GB') : decir(q.x, 'es-ES'); }
     return;
   }
+  if (partida.dada !== null) { decir(q.x, 'es-ES'); if (q.m) decir(q.m, 'es-ES'); return; } // después de responder se lee la explicación
   if (q.en) return decir(q.en, 'en-GB');
   if (/^(«[^»]*[a-z]|One)/.test(q.p) && deClave(it.id[0])[1] === 'ingles') return decir(q.p.replace('___', '...'), 'en-GB'); // frases en inglés con hueco
   decir(q.p.replace('___', ', hueco, '), 'es-ES');
@@ -114,6 +115,7 @@ const esApp = () => esTienda || matchMedia('(display-mode: standalone)').matches
 const instalar = async () => { const a = aviso; aviso = null; if (!a) return ir('app'); a.prompt(); await a.userChoice.catch(() => {}); if (ruta === 'menu' || ruta === 'app') PANTALLAS[ruta](); };
 
 // ---------- Pantallas ----------
+const I_IDEA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z" fill="#ffd034" stroke="#17224f" stroke-width="2"/><path d="M9 20h6M10.5 22.5h3" stroke="#17224f" stroke-width="2" stroke-linecap="round"/></svg>';
 const I_VOZ = svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${T}"/><path d="M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13" fill="none" stroke="${T}" stroke-width="2" stroke-linecap="round"/>`);
 // Encendido: icono blanco. Apagado: botón blanco con el icono tachado en rojo.
 const TACHA = '<path d="M3.500 3.500l17 17" stroke="#fff" stroke-width="6"/><path d="M3.500 3.500l17 17" stroke="#c22f3b" stroke-width="2.800" stroke-linecap="round"/>';
@@ -263,14 +265,19 @@ const empezar = n => {
 };
 const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, sinLeer(yo.etapa) ? 5 : 10); if (ids.length) conMapas(ids, () => nueva('Repaso de fallos', ids, { repaso: true })); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); guardar(); ir('patio'); } };
 
-const explicacion = q => { const ok = partida.dada === q.bien, mini = esMini(partida.items[partida.i].id[0]); return `<div class="expl"><div><b>${ok ? (yo.racha > 2 && !mini ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : 'Casi'}</b>${esc(q.x)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : 'Ver resultado'}</button></div>`; };
+const tocado = q => q.imgs && partida.dada !== q.bien ? nombrar(q.imgs[partida.dada]) : '';
+const recuerda = q => q.m ? `<p class="recuerda">${I_IDEA}<span>${esc(q.m)}</span></p>` : '';
+const explicacion = q => {
+  const ok = partida.dada === q.bien, mini = esMini(partida.items[partida.i].id[0]), otro = tocado(q);
+  return `<div class="expl${ok ? '' : ' casi-bien'}"><div><b>${ok ? (yo.racha > 2 && !mini ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : 'Casi. Mira por qué'}</b><p>${otro ? `Has tocado ${esc(otro)}. ` : ''}${esc(q.x)}</p>${recuerda(q)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : 'Ver resultado'}</button></div>`;
+};
 // Al responder solo se cambia lo necesario: los dibujos y el resto de la pantalla no se vuelven a crear.
 const corregir = q => {
   const d = partida.dada, i = partida.i, casilla = document.querySelectorAll('.rayuela rect')[i];
   document.querySelectorAll('.op').forEach(b => { const k = +b.dataset.op; b.disabled = true; if (k === q.bien || k === d) { b.classList.add(k === q.bien ? 'ok' : 'no'); b.insertAdjacentHTML('beforeend', `<span class="marca-r">${k === q.bien ? 'Correcta' : 'Tu respuesta'}</span>`); } });
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
   const h = $('.hueco'); if (h) h.textContent = q.o?.[q.bien] ?? '';
-  $('.juego').classList.remove('nueva'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
+  $('.juego').classList.remove('nueva'); $('.juego').classList.add('vista-r'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
   if (esMini(partida.items[i].id[0]) && hablaSola()) leerPregunta();
 };
 const pregunta = () => {
@@ -297,12 +304,12 @@ const responder = k => {
   if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) yo.repasadas++; yo.fallos = yo.fallos.filter(x => x !== f); }
   else { yo.racha = 0; if (!yo.fallos.includes(f)) yo.fallos.push(f); }
   callar(); guardar(); sonar(ok ? [[523, 0, .14], [784, .1, .24]] : esMini(id[0]) ? [] : [[233, 0, .22]]); corregir(q);
-  if (!(esMini(id[0]) && hablaSola())) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x;
-  const s = $('#seguir'); s.focus({ preventScroll: true }); s.scrollIntoView({ block: 'nearest' });
+  if (!(esMini(id[0]) && hablaSola())) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x + (q.m ? ' ' + q.m : '');
+  const s = $('#seguir'); s.focus({ preventScroll: true }); $('.expl').scrollIntoView({ block: 'nearest' }); s.scrollIntoView({ block: 'nearest' });
   if (ok) EFECTOS.estallar($('.op.ok'), yo.racha > 4 ? 44 : 24);
 };
 // Lo que se ha fallado en la partida, con su respuesta, para verlo una vez más antes de seguir.
-const aprender = l => l.length ? `<section class="aprender"><h2>Para recordar</h2><ul>${l.map(q => `<li><span>${esc(q.p).replace('___', '…')}</span><b>${q.o ? esc(q.o[q.bien]) : ''}</b>${esc(q.x)}</li>`).join('')}</ul></section>` : '';
+const aprender = l => l.length ? `<section class="aprender"><h2>Para recordar</h2><ul>${l.map(q => `<li><span>${esc(q.p).replace('___', '…')}</span><b>${esc(q.o ? q.o[q.bien] : nombrar(q.imgs[q.bien]))}</b>${esc(q.x)}${recuerda(q)}</li>`).join('')}</ul></section>` : '';
 const lograda = (si, m) => si ? `<div class="nuevo dorado">${medalla(true)}<div><b>¡Dominas ${nombreDe(yo.etapa, m)}!</b><br>${CURSOS[yo.etapa][2]}</div></div>` : '';
 const premios = l => l.map(l => `<div class="nuevo">${medalla(true)}<div><b>Logro: ${l[1]}</b><br>${l[2]}</div></div>`).join('');
 const seguir = () => {
