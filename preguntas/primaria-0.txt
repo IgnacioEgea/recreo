@@ -90,7 +90,7 @@ Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana p
 ¿Cuántos dedos tienes en las dos manos? | 10 | 5 | 8 | 20 | 5 y 5 son 10. | mano
 ¿Cómo se llama la parte por la que se dobla el brazo? | El codo | La rodilla | El cuello | El tobillo | La pierna se dobla por la rodilla.
 ¿Qué tenemos dentro del cuerpo que es duro? | Los huesos | La sangre | Los músculos | La piel | Los huesos nos sostienen.
-¿Qué late dentro del pecho? | @corazon | @mano | @ojo | @oreja | El corazón mueve la sangre.
+¿Qué late dentro del pecho? | @latido | @mano | @ojo | @oreja | El corazón mueve la sangre.
 ¿Qué usas para lavarte los dientes? | @cepillo | @jabon | @tijeras | @lapiz | Con pasta y agua, después de comer.
 ¿Qué usas para lavarte las manos? | @jabon | @libro | @gorro | @zapato | Con agua y jabón se van los microbios.
 ¿Qué es mejor beber cuando tienes sed? | @vasoLleno | @helado | @pan | @vasoVacio | El agua es la mejor bebida.

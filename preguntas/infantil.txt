@@ -210,7 +210,7 @@ Adivina: sale de la nube y te moja. | lluvia fuego sol | ¡Es la lluvia!
 ¿Con qué miras un cuento? | ojo oreja nariz | Miramos con los ojos.
 ¿Con qué oyes a los pájaros? | oreja mano ojo | Oímos con las orejas.
 ¿Con qué notas que huele a pan? | nariz ojo mano | Olemos con la nariz.
-¿Qué late en tu pecho y hace pum, pum? | corazon mano ojo | Es el corazón.
+¿Qué late en tu pecho y hace pum, pum? | latido mano ojo | Es el corazón.
 Me han regalado un cuento. ¿Qué cara pongo? | emo:alegre emo:triste emo:enfadado | Estoy contento.
 Se me ha roto un juguete. ¿Qué cara pongo? | emo:triste emo:alegre emo:miedo | Estoy triste. Se puede llorar.
 Me han quitado el turno. ¿Qué cara pongo? | emo:enfadado emo:alegre emo:miedo | Estoy enfadado. Respiro hondo y lo digo.
@@ -252,7 +252,7 @@ Tienes sueño. ¿Adónde vas? | cama playa tractor | A la cama a descansar.
 ¿Qué apagamos al salir de la habitación? | bombilla flor libro | Apagamos la luz para no malgastar.
 ¿Qué no se debe tocar en el bosque? | seta pelota libro | Las setas no se tocan. Algunas son venenosas.
 ¿Dónde te sientas y te abrochas el cinturón? | coche cama bici | En el coche, siempre con cinturón.
-¿Qué te pones en la cabeza para no hacerte daño? | casco corona pan | El casco protege la cabeza.
+¿Qué te pones en la cabeza para no hacerte daño? | cascoBici corona pan | El casco protege la cabeza.
 ¿Dónde tiras un papel? | contenedor:azul flor cama | El papel va al contenedor azul.
 ¿Dónde tiras una botella de plástico? | contenedor:amarillo mesa playa | Al contenedor amarillo.
 ¿Adónde vas si te duele mucho la barriga? | hospital playa castillo | A la doctora, que te cura.

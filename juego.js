@@ -44,6 +44,7 @@ if (!CURSOS[yo.etapa]) yo.etapa = '';
 const fallosDe = e => yo.fallos.filter(f => cursoDe(f.split('/')) === e);
 // Volumen de 0 a 100 de cada cosa. yo.sonido es el interruptor general: si está apagado no suena nada.
 yo.vol = { musica: yo.musica ? 60 : 0, efectos: 80, voz: 100, ...yo.vol };
+if (yo.voz !== 'hombre') yo.voz = 'mujer';
 const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(yo)); } catch {} };
 const nivelDe = (k, n) => yo.niveles[k + '-' + n] || { mejor: 0, veces: 0 };
 const superados = (e, a) => Array.from({ length: cuantos(e) }, (_, n) => nivelDe(clave(e, a), n).mejor >= MINIMO).filter(Boolean).length;
@@ -90,12 +91,10 @@ setInterval(() => { if (partida && ruta === 'jugar' && !document.hidden && Date.
 const sonar = notas => { if (yo.sonido && yo.vol.efectos) try { EFECTOS.tocar(notas); } catch {} };
 const volumenes = () => EFECTOS.volumenes(yo.vol.musica / 100, yo.vol.efectos / 100);
 volumenes();
-const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const hayVoz = HABLA.puede;
 const hablaSola = () => yo.sonido && hayVoz && yo.vol.voz > 0;
-const callar = () => { if (hayVoz) speechSynthesis.cancel(); };
-const vozDe = l => { const v = speechSynthesis.getVoices(); return v.find(x => x.lang.replace('_', '-').toLowerCase() === l.toLowerCase()) || v.find(x => x.lang.startsWith(l.slice(0, 2))) || null; };
-const otroAcento = () => { const v = hayVoz && vozDe('es-ES'); return !!v && !/^es[-_]es$/i.test(v.lang); };
-const decir = (t, l) => { const u = new SpeechSynthesisUtterance(t); u.lang = l; u.rate = .9; u.volume = (yo.vol.voz || 100) / 100; u.voice = vozDe(l); speechSynthesis.speak(u); };
+const callar = () => HABLA.callar();
+const decir = (t, l) => HABLA.decir(t, l, yo.voz, (yo.vol.voz || 100) / 100);
 const leerPregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id); callar();
   if (esMini(it.id[0])) { // se lee sola: la pregunta y, al responder, la explicación
@@ -121,22 +120,34 @@ const TACHA = '<path d="M3.500 3.500l17 17" stroke="#fff" stroke-width="6"/><pat
 const iSon = si => svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${si ? '#fff' : T}"/><path d="M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13" fill="none" stroke="${si ? '#fff' : T}" stroke-width="2" stroke-linecap="round"/>${si ? '' : TACHA}`);
 // El altavoz manda sobre todo: si está apagado no suena nada, tampoco la música.
 const hayMusica = () => yo.sonido && yo.vol.musica > 0;
-const MANDOS = { musica: 'Música', efectos: 'Sonidos', voz: 'Voz que lee' };
-const panel = $('#panel');
-const verPanel = () => {
-  panel.innerHTML = `<h2>Sonido</h2><button class="boton${yo.sonido ? ' blanco' : ''}" id="silencio" aria-pressed="${!yo.sonido}">${yo.sonido ? 'Silenciar todo' : 'Activar el sonido'}</button>
-    ${Object.entries(MANDOS).map(([k, n]) => `<label class="mando"><span>${n}<output>${yo.vol[k]}</output></span><input type="range" min="0" max="100" step="5" value="${yo.vol[k]}" data-vol="${k}" style="--v:${yo.vol[k]}%"></label>`).join('')}
-    ${/iPhone|iPad|Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1 ? '<p>Si no se oye nada, revisa que el iPad o el iPhone no esté en modo silencio.</p>' : ''}${otroAcento() ? '<p>Este dispositivo no tiene instalada una voz de España y lee con otro acento. Puedes añadirla en los ajustes de voz del dispositivo como «Español (España)».</p>' : ''}`;
-  panel.classList.toggle('mudo', !yo.sonido);
+const icono = d => svg(24, 24, `<g fill="none" stroke="${T}" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round">${d}</g>`);
+const trazo = d => svg(24, 24, `<g fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round">${d}</g>`);
+const MANDOS = {
+  musica: ['Música', trazo('<path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500" fill="#fff"/><circle cx="17.500" cy="16" r="2.500" fill="#fff"/>')],
+  efectos: ['Sonidos', trazo('<path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/>')],
+  voz: ['Voz', trazo('<path d="M4 5h16v11h-8l-5 4v-4H4zM8 9h8M8 12h5"/>')]
 };
-const abrirPanel = si => { panel.hidden = !si; $('#sonido')?.setAttribute('aria-expanded', si); if (si) { verPanel(); $('#silencio').focus({ preventScroll: true }); } };
+const VOCES = { mujer: ['Voz de mujer', '<path d="M5 12Q4 3 12 3t7 9l1 5h-4M5 12l-1 5h4"/><circle cx="12" cy="10" r="4.500"/><path d="M5 22q1-5 7-5t7 5"/>'], hombre: ['Voz de hombre', '<path d="M7 9Q6 4 12 4t5 5"/><circle cx="12" cy="9.500" r="4.700"/><path d="M4 22q1-6 8-6t8 6"/>'] };
+// Los ajustes de sonido están siempre en la barra de arriba. Se crean una vez y luego solo se actualizan, para no cortar el gesto de quien mueve un regulador.
+const MESA = `<div class="mesa" role="group" aria-label="Sonido"><button class="son" id="sonido"></button>${Object.entries(MANDOS).map(([k, [n, i]]) => `<label class="mando" title="${n}">${i}<b>${n}</b><input type="range" min="0" max="100" step="5" data-vol="${k}" aria-label="Volumen: ${n}"></label>`).join('')}${hayVoz ? `<div class="quien-lee" role="group" aria-label="Voz que lee">${Object.entries(VOCES).map(([k, [n, i]]) => `<button data-voz="${k}" aria-label="${n}" title="${n}">${icono(i)}</button>`).join('')}</div>` : ''}</div>`;
+const verMesa = () => {
+  const b = $('#sonido'); if (!b) return;
+  b.classList.toggle('apagado', !yo.sonido); b.innerHTML = iSon(yo.sonido); b.title = yo.sonido ? 'Silenciar todo' : 'Activar el sonido'; b.setAttribute('aria-label', b.title);
+  $('.mesa').classList.toggle('mudo', !yo.sonido);
+  for (const k in MANDOS) { const i = $(`[data-vol=${k}]`); i.value = yo.vol[k]; i.style.setProperty('--v', yo.vol[k] + '%'); }
+  document.querySelectorAll('[data-voz]').forEach(x => x.setAttribute('aria-pressed', x.dataset.voz === yo.voz));
+};
 const tres = n => `<span class="tres" role="img" aria-label="${n} de 3 estrellas">${[1, 2, 3].map(i => estrella(i <= n)).join('')}</span>`;
 const tiempo = s => s < 60 ? s + ' s' : s < 3600 ? Math.floor(s / 60) + ' min' : Math.floor(s / 3600) + ' h ' + Math.floor(s % 3600 / 60) + ' min';
-let cabAntes; const cabecera = () => { const h = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button><button class="son${yo.sonido ? '' : ' apagado'}" id="sonido" aria-expanded="${!panel.hidden}" aria-controls="panel" aria-label="Sonido y volumen" title="Sonido y volumen">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi progreso">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; if (h !== cabAntes) $('#cabecera').innerHTML = cabAntes = h; };
+const cabecera = () => {
+  const c = $('#cabecera'); c.hidden = !yo.nombre || ruta === 'entrada'; if (c.hidden) return;
+  if (!$('.mesa')) c.innerHTML = `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button>${MESA}<span class="est" role="img"></span><button class="yo" data-ir="perfil" aria-label="Mi progreso"></button></div>`;
+  const e = c.querySelector('.in>.est'), y = c.querySelector('.yo'), n = estrellas();
+  e.setAttribute('aria-label', n + ' estrellas'); e.innerHTML = estrella(true) + n; y.innerHTML = `${cara(yo.avatar)}<span>${esc(yo.nombre)}</span>`; verMesa();
+};
 const pintar = html => { document.body.classList.toggle('jugando', ruta === 'jugar'); pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
 const I_ATRAS = svg(24, 24, '<path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>');
-const icono = d => svg(24, 24, `<g fill="none" stroke="${T}" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round">${d}</g>`);
 const ICONOS = {
   jugar: icono(`<path d="M8 5l11 7-11 7z" fill="${T}"/>`),
   cursos: icono('<path d="M12 4L2 9l10 5 10-5zM6 11v5q6 4 12 0v-5M22 9v6"/>'),
@@ -187,7 +198,7 @@ const PANTALLAS = {
     if (!yo.etapa) return ir('cursos');
     cargar(yo.etapa).catch(() => {});
     const f = fallosDe(yo.etapa).length, mini = sinLeer(yo.etapa);
-    const sinVoz = !hayVoz || (speechSynthesis.getVoices().length && !speechSynthesis.getVoices().some(v => v.lang.startsWith('es')));
+    const sinVoz = !HABLA.hay();
     const zona = (a, dibujo, nombre, est) => `<button class="zona" data-asig="${a}">${dibujo}<span class="pie">${nombre}${est}</span></button>`;
     pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>${CURSOS[yo.etapa][2]}</h1><button class="salir" data-ir="cursos" aria-label="Cambiar de curso">Cambiar</button></div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : hablaSola() ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido y la voz arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
       ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), nombreDe(yo.etapa, a), tres(estrellasDe(nivelDe(clave(yo.etapa, a), 0).mejor)))).join('')
@@ -234,7 +245,7 @@ const esperar = (promesa, f) => {
 const conPreguntas = f => listas[yo.etapa] ? f() : esperar(cargar(yo.etapa), f);
 const conMapas = (ids, f) => typeof MAPAS === 'undefined' && ids.some(conMapa) ? esperar(bajar('mapas'), f) : f();
 // Cada pantalla se apunta en el historial para que el botón «atrás» del móvil vuelva a la anterior y no cierre el juego.
-const ir = (r, apuntar = true) => { callar(); if (apuntar) try { history[ruta === r && r !== 'jugar' ? 'replaceState' : 'pushState']({ r }, ''); } catch {} if (r !== 'jugar') partida = null; ruta = r; if (!panel.hidden) abrirPanel(false); PANTALLAS[r](); };
+const ir = (r, apuntar = true) => { callar(); if (apuntar) try { history[ruta === r && r !== 'jugar' ? 'replaceState' : 'pushState']({ r }, ''); } catch {} if (r !== 'jugar') partida = null; ruta = r; PANTALLAS[r](); };
 addEventListener('popstate', e => { let r = e.state?.r; if (r === 'jugar') r = 'asignatura'; if (!PANTALLAS[r]) r = 'menu'; if (r === 'asignatura' && (!listas[yo.etapa] || sinLeer(yo.etapa))) r = 'patio'; ir(yo.nombre ? r : 'entrada', false); });
 
 // ---------- Partida ----------
@@ -290,32 +301,45 @@ const responder = k => {
   const s = $('#seguir'); s.focus({ preventScroll: true }); s.scrollIntoView({ block: 'nearest' });
   if (ok) EFECTOS.estallar($('.op.ok'), yo.racha > 4 ? 44 : 24);
 };
+// Lo que se ha fallado en la partida, con su respuesta, para verlo una vez más antes de seguir.
+const aprender = l => l.length ? `<section class="aprender"><h2>Para recordar</h2><ul>${l.map(q => `<li><span>${esc(q.p).replace('___', '…')}</span><b>${q.o ? esc(q.o[q.bien]) : ''}</b>${esc(q.x)}</li>`).join('')}</ul></section>` : '';
 const lograda = (si, m) => si ? `<div class="nuevo dorado">${medalla(true)}<div><b>¡Dominas ${nombreDe(yo.etapa, m)}!</b><br>${CURSOS[yo.etapa][2]}</div></div>` : '';
 const premios = l => l.map(l => `<div class="nuevo">${medalla(true)}<div><b>Logro: ${l[1]}</b><br>${l[2]}</div></div>`).join('');
 const seguir = () => {
   callar();
   if (partida.i < partida.items.length - 1) { partida.i++; partida.dada = null; $('#aviso').textContent = ''; pregunta(); return; }
+  const malas = partida.items.filter((_, i) => !partida.res[i]).map(i => leer(...i.id));
   const c = partida.res.filter(Boolean).length, total = partida.items.length, { k, nivel: n, repaso } = partida, mini = esMini(partida.items[0].id[0]);
   const nota = Math.round(c * 10 / total); // las partidas cortas de Infantil se guardan también sobre 10
   let e = 0; const m = !repaso && materia(k), yaDominada = m && dominada(yo.etapa, m);
   if (!repaso) { const a = nivelDe(k, n); yo.niveles[k + '-' + n] = { mejor: Math.max(a.mejor, nota), veces: a.veces + 1, mejoro: a.mejoro || (a.veces > 0 && nota > a.mejor) }; e = estrellasDe(nota); }
   yo.partidas++;
   const nuevos = revisarLogros(); guardar(); partida = null; ruta = 'fin'; const gana = lograda(m && !yaDominada && dominada(yo.etapa, m), m);
-  if (e > 0) EFECTOS.fiesta();
-  if (e || nuevos.length) sonar([[523, 0, .16], [659, .12, .16], [784, .24, .16], [1047, .36, .4]]);
-  const cab = `<div class="fin"><div style="width:120px">${cara(yo.avatar)}</div><h1>${c} de ${total}</h1>`;
-  if (mini && hablaSola()) decir(c ? `¡Muy bien! Has acertado ${c} de ${total}.` : '¡Muy bien! Vamos a jugar otra vez.', 'es-ES');
-  if (repaso) { const f = fallosDe(yo.etapa).length; pintar(cab + `<p>${f ? `Te ${f === 1 ? 'queda 1 pregunta' : `quedan ${f} preguntas`} por repasar.` : 'Ya no te queda ningún fallo por repasar.'}</p>${premios(nuevos)}<div class="fila">${f ? '<button class="boton" data-repaso="1">Seguir repasando</button>' : ''}<button class="boton blanco" data-ir="patio">Volver al patio</button></div></div>`); return; }
-  if (mini) { pintar(cab + `${tres(e)}${gana}${premios(nuevos)}<div class="fila"><button class="boton" data-nivel="0">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otro juego</button></div></div>`); return; }
-  const hay = n < 2 && abierto(k, n + 1);
-  pintar(cab + `${tres(e)}<p>${e === 3 ? 'Pleno. No has fallado ninguna.' : e ? 'Nivel superado. Con ' + (e === 1 ? '8 aciertos tienes 2 estrellas.' : '10 aciertos tienes las 3 estrellas.') : 'Te han faltado ' + (MINIMO - c) + (MINIMO - c === 1 ? ' acierto' : ' aciertos') + ' para superarlo. Repasa tus fallos y vuelve a probar.'}</p>
-    ${gana}${premios(nuevos)}<div class="fila">${hay ? `<button class="boton" data-nivel="${n + 1}">Nivel ${n + 2}</button>` : ''}<button class="boton blanco" data-nivel="${n}">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otra asignatura</button></div></div>`);
+  // Casillas con estrella: 6, 8 y 10 aciertos (o su equivalente en las partidas cortas).
+  const hitos = repaso ? [] : [6, 8, 10].map(x => Array.from({ length: total }, (_, i) => i + 1).find(h => Math.round(h * 10 / total) >= x)), llega = repaso ? c === total : e > 0;
+  const lista = mini ? '' : aprender(malas);
+  const cab = `<div class="fin">${CARRERA.pintar({ total, hitos, avatar: CARAS[yo.avatar] || CARAS.zorro })}<div class="tras"><h1>${c} de ${total}</h1>`;
+  const queda = fallosDe(yo.etapa).length, falta = Math.max(0, MINIMO - c);
+  let texto, botones;
+  if (repaso) {
+    texto = `<p>${queda ? `Te ${queda === 1 ? 'queda 1 pregunta' : `quedan ${queda} preguntas`} por repasar.` : 'Ya no te queda ningún fallo por repasar.'}</p>`;
+    botones = `${queda ? '<button class="boton" data-repaso="1">Seguir repasando</button>' : ''}<button class="boton blanco" data-ir="patio">Volver al patio</button>`;
+  } else if (mini) { texto = tres(e); botones = '<button class="boton" data-nivel="0">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otro juego</button>'; }
+  else {
+    texto = `${tres(e)}<p>${e === 3 ? 'Tienes las 3 estrellas de este nivel.' : e ? 'Nivel superado. Con ' + (e === 1 ? '8 aciertos tienes 2 estrellas.' : '10 aciertos tienes las 3 estrellas.') : `Te ${falta === 1 ? 'ha faltado 1 acierto' : `han faltado ${falta} aciertos`} para llegar a la meta.`}</p>`;
+    const hay = n < 2 && abierto(k, n + 1);
+    botones = `${hay ? `<button class="boton" data-nivel="${n + 1}">Nivel ${n + 2}</button>` : ''}${malas.length ? `<button class="boton${hay ? ' blanco' : ''}" data-repaso="1">Repasar mis fallos</button>` : ''}<button class="boton blanco" data-nivel="${n}">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otra asignatura</button>`;
+  }
+  pintar(`${cab}${texto}<div class="fila">${botones}</div>${gana}${premios(nuevos)}${lista}</div></div>`);
+  CARRERA.correr({ aciertos: c, total, hitos, estrellas: repaso ? (llega ? 3 : 0) : e, llega, sonar, decir: t => { if (hablaSola() && ruta === 'fin') decir(t, 'es-ES'); }, fin: () => {
+    if (llega) EFECTOS.fiesta();
+    if (llega || nuevos.length) sonar([[523, 0, .16], [659, .12, .16], [784, .24, .16], [1047, .36, .4]]);
+  } });
 };
 
 // ---------- Eventos ----------
 document.addEventListener('click', e => {
-  if (!panel.hidden && !e.target.closest('#panel,#sonido')) abrirPanel(false);
-  if (hayMusica() && !e.target.closest('.son,#panel')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
+  if (hayMusica() && !e.target.closest('.mesa')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
   if (d.ir) { if (d.ir === 'perfil') { visto = yo.etapa; vista = 'materias'; } ir(d.ir); }
@@ -325,8 +349,8 @@ document.addEventListener('click', e => {
   else if (d.op) responder(+d.op);
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
-  else if (b.id === 'sonido') abrirPanel(panel.hidden);
-  else if (b.id === 'silencio') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); cabecera(); abrirPanel(true); sonar([[523, 0, .14]]); }
+  else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); verMesa(); sonar([[523, 0, .14]]); }
+  else if (d.voz) { yo.voz = d.voz; if (!yo.vol.voz) yo.vol.voz = 100; yo.sonido = true; guardar(); verMesa(); EFECTOS.musica(hayMusica()); probarVoz(); }
   else if (b.id === 'instalar') instalar();
   else if (d.etapa) { yo.etapa = d.etapa; guardar(); ir('patio'); }
   else if (d.vista) { vista = d.vista; const y = scrollY; PANTALLAS.perfil(); scrollTo(0, y); $(`[data-vista=${vista}]`).focus({ preventScroll: true }); }
@@ -336,15 +360,13 @@ document.addEventListener('click', e => {
 // Reguladores: el cambio se oye mientras se mueve. Mover uno con todo silenciado vuelve a encender el sonido.
 document.addEventListener('input', e => {
   const k = e.target.dataset?.vol; if (!k) return;
-  yo.vol[k] = +e.target.value; e.target.style.setProperty('--v', yo.vol[k] + '%'); e.target.closest('.mando').querySelector('output').textContent = yo.vol[k];
-  if (!yo.sonido) { yo.sonido = true; cabecera(); panel.classList.remove('mudo'); const b = $('#silencio'); b.textContent = 'Silenciar todo'; b.classList.add('blanco'); b.setAttribute('aria-pressed', false); }
+  yo.vol[k] = +e.target.value; yo.sonido = true; verMesa();
   volumenes(); EFECTOS.musica(hayMusica());
 });
-document.addEventListener('change', e => { const k = e.target.dataset?.vol; if (!k) return; guardar(); if (k === 'efectos') sonar([[523, 0, .14], [784, .1, .24]]); if (k === 'voz' && hayVoz) { callar(); if (yo.vol.voz) decir('Así se oye mi voz.', 'es-ES'); } });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { abrirPanel(false); $('#sonido')?.focus(); } });
+const probarVoz = () => { callar(); if (hayVoz && yo.vol.voz) decir(`¡Hola${yo.nombre ? ', ' + yo.nombre : ''}! Vamos a aprender jugando.`, 'es-ES'); };
+document.addEventListener('change', e => { const k = e.target.dataset?.vol; if (!k) return; guardar(); if (k === 'efectos') sonar([[523, 0, .14], [784, .1, .24]]); if (k === 'voz') probarVoz(); });
 document.addEventListener('submit', e => { e.preventDefault(); yo.avatar = $('.avatares [aria-pressed=true]').dataset.avatar; yo.nombre = $('#apodo').value.trim() || NOMBRES_CARA[yo.avatar]; guardar(); ir(yo.etapa ? 'menu' : 'cursos'); });
 addEventListener('keydown', e => { if (ruta === 'jugar' && /^[1-4]$/.test(e.key) && !e.repeat) document.querySelectorAll('.op')[e.key - 1]?.click(); });
-if (hayVoz) speechSynthesis.getVoices(); // algunas máquinas cargan las voces tarde
 
 // Si la página se actualiza a mitad de un nivel, se recupera la partida.
 const arrancar = async d => {

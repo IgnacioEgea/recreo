@@ -264,8 +264,8 @@ El sentido del oído está en… | oreja nariz ojo | Oímos con los oídos.
 El sentido del olfato está en… | nariz mano oreja | Olemos con la nariz.
 El sentido del tacto lo usamos mucho con… | mano nariz ojo | Tocamos con las manos.
 ¿Qué parte de la cara no está repetida? | nariz ojo oreja | Tenemos una nariz, dos ojos y dos orejas.
-¿Qué órgano mueve la sangre? | corazon ojo mano | El corazón mueve la sangre.
-¿Qué late más deprisa cuando corres? | corazon nariz oreja | El corazón late más deprisa.
+¿Qué órgano mueve la sangre? | latido ojo mano | El corazón mueve la sangre.
+¿Qué late más deprisa cuando corres? | latido nariz oreja | El corazón late más deprisa.
 ¿Qué parte del cuerpo tiene cinco dedos? | mano oreja nariz | La mano tiene cinco dedos.
 Cierra los ojos. ¿Qué sentido te dice que suena una campana? | oreja ojo nariz | Lo oyes con los oídos. | campana
 ¿Con qué sabes de qué color es el globo? | ojo oreja mano | El color se ve con los ojos. | globo:#d6263b
@@ -282,7 +282,7 @@ Un amigo me invita a su cumpleaños. ¿Qué cara pongo? | emo:alegre emo:enfadad
 Le doy las gracias a mi amiga. ¿Qué cara pone? | emo:alegre emo:triste emo:miedo | A todos nos gusta que nos den las gracias.
 Un niño se ha caído y se ha hecho daño. ¿Qué cara tiene? | emo:triste emo:alegre emo:enfadado | Le duele. Le ayudamos a levantarse.
 ¿Qué haces primero al levantarte? Toca de dónde sales. | cama colegio playa | Primero sales de la cama.
-¿Qué te pones antes que los zapatos? | camiseta casco paraguas | Primero nos ponemos la camiseta.
+¿Qué te pones antes que los zapatos? | camiseta cascoBici paraguas | Primero nos ponemos la camiseta.
 ¿Qué te pones al final para salir a la calle? | zapato cama jabon | Los zapatos van al final.
 Por la mañana desayunas y luego vas al… | colegio cama lunaLlena | Vas al colegio.
 Ya es de noche. ¿Qué toca ahora? | cama colegio playa | Toca dormir.
@@ -296,7 +296,7 @@ Vienes del parque con las manos sucias. ¿Qué usas? | jabon helado gorro | Agua
 ¿Qué alimento viene de una planta? | zanahoria huevo leche | La zanahoria crece en la tierra.
 ¿Qué alimento viene de un animal? | huevo platano pan | El huevo lo pone la gallina.
 ¿Con qué se hace una tortilla? | huevo libro jabon | Con huevo.
-¿Qué te pones para montar en bici? | casco corona bombero | El casco te protege. | bici
+¿Qué te pones para montar en bici? | cascoBici corona bombero | El casco te protege. | bici
 ¿Qué tiene tres luces y ordena el tráfico? | semaforo tren cama | El semáforo. Con el rojo esperamos.
 Vas a cruzar la calle. ¿Qué miras? | semaforo helado arbol | Miramos el semáforo y damos la mano a un mayor.
 Hay fuego. ¿Quién viene a apagarlo? | bombero corona gorro | Vienen los bomberos. | fuego
@@ -310,7 +310,7 @@ Hoy es invierno y hace mucho frío. ¿Qué vemos en la montaña? | nieve flor pl
 ¿Qué dibujo es del verano? | playa nieve otono | En verano vamos a la playa.
 ¿Qué dibujo es del invierno? | nieve playa flor | En invierno nieva.
 ¿Qué te pones en verano? | camiseta gorro paraguas | Una camiseta de manga corta.
-¿Qué te pones en la cabeza en invierno? | gorro corona casco | Un gorro de lana.
+¿Qué te pones en la cabeza en invierno? | gorro corona cascoBici | Un gorro de lana.
 Ha salido el sol después de llover. ¿Qué cierras? | paraguas libro cama | Cierras el paraguas. | sol
 ¿Qué hay en el cielo cuando es de noche? | lunaLlena sol arbol | La luna y las estrellas.
 ¿Quién nació hace más años? | abuela nina bebe | La abuela nació antes.
@@ -415,11 +415,11 @@ Ice | cubito fuego pan | «Ice» es hielo.
 Clock | reloj:4:0 libro silla | «Clock» es reloj.
 Phone | movil libro llave | «Phone» es teléfono.
 Letter | carta libro lapiz | «Letter» es carta, y también letra.
-Crown | corona gorro casco | «Crown» es corona.
+Crown | corona gorro cascoBici | «Crown» es corona.
 Candle | vela bombilla llave | «Candle» es vela.
 Soap | jabon cepillo pan | «Soap» es jabón.
 Toothbrush | cepillo lapiz jabon | «Toothbrush» es cepillo de dientes.
-Heart | corazon mano ojo | «Heart» es corazón.
+Heart | latido mano ojo | «Heart» es corazón.
 Mushroom | seta flor arbol | «Mushroom» es seta.
 Plant | planta silla piramides | «Plant» es planta.
 Autumn | otono playa nieve | «Autumn» es otoño.
