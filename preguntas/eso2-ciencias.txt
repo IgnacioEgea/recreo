@@ -1,0 +1,174 @@
+## eso2 naturales 0
+¿Qué dos propiedades tiene toda la materia? | Masa y volumen | Color y olor | Brillo y sabor | Dureza y forma | Todo lo que tiene masa y ocupa un lugar en el espacio es materia.
+¿Cuál es la unidad de masa en el Sistema Internacional? | El kilogramo | El gramo | El litro | El newton | El newton mide la fuerza.
+¿Cuál es la unidad de tiempo en el Sistema Internacional? | El segundo | La hora | El minuto | El día | Su símbolo es s.
+¿Cuál es la fórmula de la densidad? | masa : volumen | volumen : masa | masa × volumen | masa + volumen | La densidad dice cuánta masa hay en cada unidad de volumen.
+Un objeto tiene 200 g de masa y 100 cm³ de volumen. ¿Cuál es su densidad? | 2 g/cm³ | 0,5 g/cm³ | 20 g/cm³ | 300 g/cm³ | 200 : 100 = 2 g/cm³. Se hundiría en el agua.
+¿Qué estado tiene volumen fijo pero no forma fija? | Líquido | Sólido | Gaseoso | Ninguno | Se adapta al recipiente. | vasoLleno
+¿Qué estado ocupa todo el recipiente que lo contiene? | Gaseoso | Sólido | Líquido | Todos | Sus partículas se mueven libremente y muy separadas. | vapor
+Según la teoría cinética, al calentar un cuerpo sus partículas… | se mueven más rápido | se paran | desaparecen | pesan más | La temperatura mide la agitación de las partículas.
+¿Cómo se llama el paso de sólido a gas sin pasar por líquido? | Sublimación | Fusión | Condensación | Solidificación | Ocurre con la naftalina o el hielo seco.
+¿Cómo se llama el paso de sólido a líquido? | Fusión | Vaporización | Solidificación | Sublimación | El hielo se funde a 0 °C. | cubito
+Mientras el agua pura hierve al nivel del mar, su temperatura… | se mantiene en 100 °C | sigue subiendo | baja a 0 °C | sube y baja | En un cambio de estado de una sustancia pura la temperatura no cambia.
+Si comprimes un gas sin cambiar la temperatura, su presión… | aumenta | disminuye | no cambia | se anula | Es la ley de Boyle: a menos volumen, más presión.
+¿Cuál es una mezcla homogénea? | Agua con sal | Agua con arena | Una ensalada | Granito | Sus componentes no se distinguen a simple vista.
+¿Cuál es una mezcla heterogénea? | Agua con aceite | Aire | Vinagre | Agua con azúcar | Se distinguen las dos capas.
+En el agua salada, ¿qué es la sal? | El soluto | El disolvente | La disolución | El precipitado | El disolvente es el agua, que está en mayor cantidad.
+¿Con qué método separas la sal del agua del mar? | Evaporación | Filtración | Imantación | Decantación | El agua se evapora y la sal queda. Así funcionan las salinas. | ola
+¿Con qué método separas agua y aceite? | Decantación | Filtración | Cristalización | Imantación | Se usa un embudo de decantación.
+¿Con qué método separas alcohol y agua? | Destilación | Filtración | Decantación | Tamizado | Aprovecha que hierven a temperaturas distintas.
+¿Con qué separas limaduras de hierro y arena? | Con un imán | Con un filtro | Con un mechero | Con un embudo | El hierro es magnético y la arena, no. | iman
+Disuelves 20 g de azúcar y obtienes 2 litros de disolución. ¿Cuál es la concentración? | 10 g/L | 40 g/L | 22 g/L | 0,1 g/L | 20 g : 2 L = 10 g/L.
+¿Qué partículas hay en el núcleo de un átomo? | Protones y neutrones | Electrones y protones | Solo electrones | Moléculas | Los electrones se mueven alrededor.
+¿Qué carga tiene el electrón? | Negativa | Positiva | Ninguna | Depende del átomo | El protón es positivo y el neutrón no tiene carga.
+¿Qué indica el número atómico de un elemento? | Los protones de su núcleo | Los neutrones | Su masa en gramos | Su densidad | El hidrógeno tiene 1 y el carbono, 6.
+¿Cuál es el símbolo químico del sodio? | Na | S | So | Sd | Viene de su nombre latino, natrium.
+¿Cuál es el símbolo químico del hierro? | Fe | Hi | H | Ir | Viene del latín ferrum.
+¿Qué átomos forman una molécula de agua? | Dos de hidrógeno y uno de oxígeno | Dos de oxígeno y uno de hidrógeno | Uno de cada | Dos de hidrógeno y dos de oxígeno | Por eso su fórmula es H₂O. | gota
+¿Cuál de estas sustancias es un compuesto? | CO₂ | O₂ | Fe | N₂ | Tiene átomos de elementos distintos: carbono y oxígeno.
+¿Qué científico ordenó los elementos en una tabla en 1869? | Mendeléiev | Dalton | Newton | Curie | Dejó huecos para elementos que aún no se habían descubierto.
+## eso2 naturales 1
+¿Qué necesitas para saber si algo se mueve? | Un sistema de referencia | Una balanza | Un termómetro | Un imán | El movimiento siempre se describe respecto a otra cosa.
+¿Cómo se llama la línea que sigue un cuerpo al moverse? | Trayectoria | Desplazamiento | Velocidad | Aceleración | Puede ser recta o curva.
+¿Cómo se calcula la velocidad media? | espacio : tiempo | tiempo : espacio | espacio × tiempo | espacio + tiempo | En el Sistema Internacional se mide en m/s.
+Un tren recorre 300 km en 2 horas. ¿Cuál es su velocidad media? | 150 km/h | 600 km/h | 302 km/h | 75 km/h | 300 : 2 = 150 km/h. | tren
+Un corredor recorre 100 m en 20 s. ¿Cuál es su velocidad media? | 5 m/s | 2.000 m/s | 0,2 m/s | 80 m/s | 100 : 20 = 5 m/s.
+¿Cuántos km/h son 10 m/s? | 36 | 100 | 10 | 3,6 | Para pasar de m/s a km/h se multiplica por 3,6.
+¿Cuántos m/s son 72 km/h? | 20 | 72 | 7,2 | 259 | Se divide entre 3,6: 72 : 3,6 = 20. | coche
+En un movimiento rectilíneo uniforme, la velocidad… | es constante | aumenta | disminuye | es siempre cero | Recorre espacios iguales en tiempos iguales.
+¿Qué mide la aceleración? | El cambio de velocidad en el tiempo | La distancia recorrida | La fuerza del motor | El tiempo del viaje | Se mide en m/s².
+Un coche pasa de 0 a 20 m/s en 5 s. ¿Cuál es su aceleración? | 4 m/s² | 100 m/s² | 15 m/s² | 0,25 m/s² | 20 : 5 = 4 m/s². | coche
+¿En qué unidad se mide la fuerza? | Newton | Julio | Vatio | Kilogramo | Se llama así por Isaac Newton.
+¿Qué aparato mide fuerzas? | El dinamómetro | El termómetro | El cronómetro | El barómetro | Lleva un muelle que se estira.
+¿Qué puede hacer una fuerza sobre un cuerpo? | Deformarlo o cambiar su movimiento | Cambiar su número atómico | Quitarle toda la masa | Cambiar su color | Son los dos efectos de las fuerzas.
+Si sobre un cuerpo en reposo no actúa ninguna fuerza, ¿qué ocurre? | Sigue en reposo | Empieza a moverse | Cae | Se deforma | Es la primera ley de Newton o ley de la inercia.
+Con la misma fuerza, ¿qué cuerpo se acelera más? | El de menos masa | El de más masa | Los dos igual | El más grande | Segunda ley de Newton: a más masa, menos aceleración.
+Sobre un cuerpo de 2 kg actúa una fuerza de 10 N. ¿Qué aceleración tiene? | 5 m/s² | 20 m/s² | 12 m/s² | 0,2 m/s² | F = m × a, así que a = 10 : 2 = 5.
+Al empujar una pared, la pared te empuja a ti. ¿Qué ley lo explica? | Acción y reacción | Inercia | Gravitación | Ley de Boyle | Es la tercera ley de Newton.
+¿Qué fuerza frena una pelota que rueda por el suelo? | El rozamiento | La gravedad | El magnetismo | La inercia | Aparece entre superficies en contacto. | pelota
+¿Por qué hay que llevar cinturón en el coche? | Por la inercia, el cuerpo sigue moviéndose al frenar | Porque aumenta el rozamiento de las ruedas | Porque reduce el peso | Porque acelera el coche | El cinturón evita que salgamos hacia delante. | coche
+¿Qué diferencia hay entre masa y peso? | El peso es una fuerza y la masa, no | Son lo mismo | La masa cambia en la Luna | El peso se mide en kilos | El peso es la fuerza con que la Tierra atrae a un cuerpo.
+En la Luna pesas menos que en la Tierra porque… | su gravedad es menor | tienes menos masa | no hay luz | hace más frío | La gravedad lunar es unas seis veces menor. | lunaLlena
+¿Cuánto pesa en la Tierra un cuerpo de 10 kg? | Unos 98 N | 10 N | 1 N | 980 N | Peso = masa × 9,8.
+Dos cargas eléctricas del mismo signo… | se repelen | se atraen | se anulan | no se afectan | Las de signo contrario se atraen.
+¿Qué ocurre si acercas dos polos norte de dos imanes? | Se repelen | Se atraen | No pasa nada | Se funden | Los polos iguales se repelen y los distintos se atraen. | iman
+¿Por qué apunta al norte la aguja de una brújula? | La Tierra se comporta como un imán | La atrae el Sol | El hielo del polo la atrae | El viento la mueve | Se orienta con el campo magnético terrestre. | brujula
+La presión es una fuerza repartida en una superficie. ¿Cuándo es mayor? | Con la misma fuerza en menos superficie | Con la misma fuerza en más superficie | Sin fuerza | Siempre es igual | Por eso corta un cuchillo afilado.
+¿Qué máquina simple es una rampa? | Un plano inclinado | Una palanca | Una polea | Un torno | Permite subir un peso con menos fuerza.
+¿Qué máquina simple sirve para subir un cubo de un pozo con una cuerda? | La polea | La cuña | El tornillo | El plano inclinado | Cambia la dirección de la fuerza.
+## eso2 naturales 2
+¿En qué unidad se mide la energía en el Sistema Internacional? | Julio | Newton | Metro | Amperio | También se usa la caloría.
+¿Qué dice el principio de conservación de la energía? | Ni se crea ni se destruye, se transforma | Se gasta hasta desaparecer | Se crea en las centrales | Solo existe en movimiento | La energía total se mantiene.
+¿Qué energía tiene un cuerpo por estar en movimiento? | Cinética | Potencial | Nuclear | Química | Aumenta con la masa y con la velocidad. | bici
+¿Qué energía tiene un cuerpo por estar a cierta altura? | Potencial gravitatoria | Cinética | Sonora | Luminosa | Cuanto más alto, más energía potencial. | montana
+¿Qué energía almacenan los alimentos y las pilas? | Química | Eólica | Sonora | Nuclear | Se libera en reacciones químicas. | platano
+¿Qué transformación hace una bombilla? | Eléctrica en luminosa y térmica | Luminosa en eléctrica | Química en cinética | Cinética en eléctrica | Las LED desprenden menos calor. | bombilla
+¿Qué transformación hace un aerogenerador? | Cinética del viento en eléctrica | Eléctrica en química | Luminosa en eléctrica | Térmica en sonora | El viento mueve las palas y un generador. | molino
+¿Cuál es una fuente de energía no renovable? | El gas natural | El viento | El Sol | Las mareas | Tarda millones de años en formarse.
+¿Qué combustible usan las centrales nucleares? | Uranio | Carbón | Petróleo | Biomasa | Su energía sale de romper núcleos de átomos.
+¿Qué es el calor? | Energía que pasa de un cuerpo caliente a otro frío | La temperatura de un cuerpo | Una sustancia | Una fuerza | Pasa hasta que los dos tienen la misma temperatura. | fuego
+¿Cuántos kelvin son 0 °C? | 273 | 0 | 100 | −273 | Más exactamente, 273,15 K.
+Una cuchara de metal se calienta en la sopa. ¿Cómo se transmite el calor? | Por conducción | Por convección | Por radiación | Por dilatación | En los sólidos el calor pasa de partícula a partícula.
+¿Cómo llega a la Tierra el calor del Sol? | Por radiación | Por conducción | Por convección | Por contacto | La radiación viaja por el vacío. | sol
+El aire caliente sube y el frío baja. ¿Qué transmisión de calor es? | Convección | Conducción | Radiación | Fusión | Ocurre en líquidos y gases.
+¿Qué le pasa a un metal cuando se calienta? | Se dilata | Se encoge | Pierde masa | Se vuelve aislante | Por eso hay juntas en los puentes y las vías. | tren
+¿Qué material es aislante térmico? | El corcho | El cobre | El aluminio | El hierro | La lana y el aire quieto también aíslan.
+¿Por dónde NO puede viajar el sonido? | Por el vacío | Por el agua | Por el aire | Por una pared | Necesita un medio material para propagarse.
+¿Cuál es, más o menos, la velocidad del sonido en el aire? | 340 m/s | 300.000 km/s | 34 m/s | 3.400 m/s | La luz es casi un millón de veces más rápida.
+Ves un rayo y oyes el trueno después porque… | la luz viaja más rápido que el sonido | el sonido viaja más rápido | el trueno se forma más tarde | las nubes frenan la luz | Cada 3 segundos de retraso son más o menos 1 km. | lluvia
+Un eco se produce porque el sonido… | se refleja | se refracta | se apaga | se acelera | Rebota en un obstáculo y vuelve. | cueva
+Un lápiz dentro de un vaso de agua parece roto. ¿Qué fenómeno es? | Refracción | Reflexión | Eco | Eclipse | La luz cambia de dirección al pasar de un medio a otro. | vasoMedio
+¿Qué magnitud eléctrica se mide en amperios? | La intensidad | La tensión | La resistencia | La potencia | La tensión se mide en voltios y la resistencia, en ohmios.
+Según la ley de Ohm, si V = 12 V y R = 4 Ω, ¿cuál es la intensidad? | 3 A | 48 A | 8 A | 16 A | I = V : R = 12 : 4 = 3 A.
+En un circuito en serie, si se funde una bombilla… | se apagan todas | las demás brillan más | no pasa nada | solo se apaga la última | Hay un solo camino para la corriente. | bombilla
+¿Cuál es un cambio químico? | Un clavo que se oxida | Un vaso que se rompe | Hielo que se funde | Azúcar que se disuelve | Se forma una sustancia nueva: el óxido.
+En una reacción química, las sustancias que hay al principio se llaman… | reactivos | productos | disolventes | catalizadores | Los productos son las que se forman.
+Reaccionan 4 g de hidrógeno con 32 g de oxígeno. ¿Cuánta agua se forma? | 36 g | 28 g | 128 g | 8 g | La masa se conserva: 4 + 32 = 36. Es la ley de Lavoisier.
+¿Qué gases necesita y produce la combustión del butano? | Necesita oxígeno y produce dióxido de carbono | Necesita nitrógeno y produce oxígeno | Necesita helio y produce hidrógeno | No intervienen gases | También produce vapor de agua. | fuego
+## eso2 geografia 0
+¿Qué ciencia estudia la población? | La demografía | La geología | La meteorología | La cartografía | Analiza cuántos somos, cómo cambiamos y dónde vivimos.
+¿Qué mide la densidad de población? | Los habitantes por kilómetro cuadrado | Los nacidos en un año | La edad media | Los habitantes de una ciudad | Se divide la población entre la superficie.
+Un país tiene 10 millones de habitantes y 100.000 km². ¿Cuál es su densidad? | 100 hab./km² | 10 hab./km² | 1.000 hab./km² | 1 hab./km² | 10.000.000 : 100.000 = 100.
+¿Qué mide la tasa de natalidad? | Los nacimientos por cada 1.000 habitantes en un año | Los hijos de cada familia | Los matrimonios | Los habitantes nuevos por migración | La de mortalidad mide los fallecimientos. | bebe
+¿Qué es el crecimiento natural de una población? | Nacimientos menos muertes | Nacimientos más inmigrantes | Inmigrantes menos emigrantes | Muertes menos nacimientos | No tiene en cuenta las migraciones.
+¿Qué es la esperanza de vida? | Los años que se espera que viva de media un recién nacido | La edad máxima posible | La edad de jubilación | Los años de estudio | En España pasa de los 80 años. | abuela
+¿Qué gráfico representa la población por edades y sexos? | La pirámide de población | El climograma | El plano urbano | El mapa físico | Los hombres van a un lado y las mujeres, al otro.
+Una pirámide con la base muy ancha indica una población… | joven | envejecida | sin niños | que no crece | Nacen muchos niños.
+Una pirámide con la base estrecha y la parte alta ancha indica una población… | envejecida | muy joven | rural | nómada | Es el caso de España, Italia o Japón. | abuela
+¿Qué es un emigrante? | Quien se va de su país o región | Quien llega a un país | Quien viaja por turismo | Quien no tiene casa | Quien llega es un inmigrante. Es la misma persona vista desde dos lugares.
+¿Cómo se llama a quien huye de su país por guerra o persecución y recibe protección? | Refugiado | Turista | Becario | Jubilado | Lo protege la Convención de Ginebra de 1951.
+¿Qué es el éxodo rural? | El paso de mucha gente del campo a la ciudad | El regreso a los pueblos | Un viaje de vacaciones | Una fiesta agrícola | En España fue muy fuerte entre 1950 y 1975.
+¿Cuántos habitantes tiene el mundo, más o menos? | 8.000 millones | 800 millones | 80.000 millones | 2.000 millones | Se llegó a esa cifra en noviembre de 2022, según la ONU. | mundo:Asia
+¿En qué continente vive más gente? | Asia | Europa | África | Oceanía | Reúne a más de la mitad de la humanidad.
+¿Qué continente tiene la población más joven y crece más rápido? | África | Europa | Asia | Oceanía | Más o menos la mitad de sus habitantes tiene menos de 20 años.
+¿Cuál es el estado más pequeño y menos poblado del mundo? | Ciudad del Vaticano | Mónaco | Andorra | Malta | Está dentro de Roma. | eu:Italia
+¿Cuál de estos países tiene muy baja densidad de población? | Australia | India | Países Bajos | Bangladés | La mayor parte es desierto. | mundo:Oceanía
+¿Cuántos habitantes tiene España, más o menos? | Unos 49 millones | Unos 20 millones | Unos 100 millones | Unos 10 millones | Superó los 49 millones entre 2024 y 2025, según el INE.
+¿Dónde vive la mayoría de la población española? | En Madrid y en las costas | En el centro rural | En los Pirineos | En las islas | El interior, salvo Madrid, está mucho menos poblado.
+¿Qué comunidad autónoma tiene más habitantes? | Andalucía | La Rioja | Cantabria | Extremadura | Pasa de los 8 millones y medio. | ccaa:Andalucía
+¿Qué comunidad autónoma tiene menos habitantes? | La Rioja | Madrid | Cataluña | Galicia | Tiene algo más de 300.000. | ccaa:La Rioja
+¿Qué provincia es un ejemplo conocido de despoblación? | Teruel | Barcelona | Málaga | Valencia | También Soria y Cuenca. | ccaa:Aragón
+¿Qué es una política natalista? | La que anima a tener más hijos | La que prohíbe tener hijos | La que cierra las fronteras | La que crea ciudades | Por ejemplo, con ayudas y permisos para madres y padres. | bebe
+¿Qué es la población activa? | La que trabaja o busca trabajo | La que hace deporte | La menor de 16 años | La jubilada | Los parados también son población activa.
+¿Qué recuento oficial de población hace el INE en España? | El censo | El catastro | La bolsa | El registro civil | INE significa Instituto Nacional de Estadística.
+¿Qué consecuencia tiene el envejecimiento de la población? | Más gasto en pensiones y salud | Más colegios | Más nacimientos | Menos hospitales | Hay menos trabajadores por cada jubilado.
+¿Qué es un país receptor de migraciones? | Uno al que llegan muchas personas a vivir | Uno del que se van | Uno sin fronteras | Uno muy pequeño | España lo es, sobre todo, desde finales de los años noventa.
+¿Qué puede ser una causa económica de la migración? | La búsqueda de empleo | Una guerra | Un terremoto | La persecución religiosa | Las otras son causas políticas, naturales o religiosas.
+## eso2 geografia 1
+¿Qué es la tasa de urbanización? | El porcentaje de personas que vive en ciudades | El número de calles | El precio de las casas | La altura de los edificios | En el mundo ya supera el 50 %. | ciudad
+¿Cómo se llama el centro antiguo de una ciudad? | Casco histórico | Periferia | Polígono | Extrarradio | Suele tener calles estrechas e irregulares.
+¿Cómo es un plano urbano ortogonal? | De calles rectas que se cruzan en ángulo recto | De calles en círculos | Sin orden | De una sola calle | También se llama en cuadrícula, como el Ensanche de Barcelona.
+¿Cómo es un plano urbano radiocéntrico? | Calles que salen de un centro como radios | Calles paralelas | Calles sin orden | Una calle larga | Las rondas forman círculos alrededor del centro.
+¿Qué es un área metropolitana? | Una gran ciudad y los municipios de su alrededor | Una estación de metro | Un parque natural | Un barrio antiguo | Comparten transportes, trabajo y servicios.
+¿Qué es una megalópolis? | Una región con varias ciudades grandes unidas | Una ciudad antigua griega | Un pueblo grande | Una isla urbana | Por ejemplo, la que va de Boston a Washington.
+¿Cómo se llaman los barrios pobres de viviendas precarias en muchas ciudades de Brasil? | Favelas | Ensanches | Burgos | Campiñas | Surgen por el crecimiento rápido y la desigualdad. | mundo:América
+¿Qué ciudad es una de las más pobladas del mundo? | Tokio | Toledo | Lisboa | Ginebra | Su área metropolitana supera los 30 millones de habitantes. | mundo:Asia
+¿Qué zona de la ciudad concentra oficinas y grandes empresas? | El centro de negocios | La zona agrícola | El casco histórico | El cinturón verde | En Madrid, por ejemplo, alrededor de la Castellana.
+¿Qué función principal tiene una ciudad como Salamanca, famosa por su universidad? | Cultural | Minera | Militar | Pesquera | Las ciudades pueden tener varias funciones a la vez.
+¿Qué es la agricultura de regadío? | La que añade agua a la de lluvia | La que solo usa la lluvia | La que no usa tierra | La de los bosques | La de secano depende de la lluvia.
+¿Qué cultivos forman la «trilogía mediterránea»? | Trigo, vid y olivo | Arroz, maíz y patata | Tomate, cacao y café | Naranja, plátano y soja | Son cultivos tradicionales de secano.
+¿Qué provincia produce más aceite de oliva en España? | Jaén | Lugo | Gerona | Vizcaya | Es la mayor zona olivarera del mundo. | ccaa:Andalucía
+¿Qué es un cultivo intensivo? | El que saca mucha producción de poca superficie | El que ocupa mucho terreno y produce poco | El que se abandona | El que crece solo | Los invernaderos de Almería son un ejemplo.
+¿Qué es la ganadería extensiva? | La de animales que pastan en grandes espacios | La de granjas cerradas | La cría de peces | La caza | En la dehesa se crían así cerdos y vacas. | vaca
+¿Cómo se llama la cría de peces y mariscos? | Acuicultura | Apicultura | Silvicultura | Avicultura | La apicultura es la cría de abejas. | pez
+¿Qué comunidad destaca en la cría de mejillón? | Galicia | Aragón | La Rioja | Madrid | Se cría en bateas, en las rías. | ccaa:Galicia
+¿A qué sector pertenece una fábrica de coches? | Secundario | Primario | Terciario | Cuaternario | El sector secundario transforma materias primas. | coche
+¿A qué sector pertenece el turismo? | Terciario | Primario | Secundario | Ninguno | Es el sector de los servicios. | playa
+¿Qué sector emplea a más personas en España? | El terciario | El primario | El secundario | La minería | Más de siete de cada diez trabajadores están en los servicios.
+¿Qué problema causa el exceso de tráfico en las ciudades? | Contaminación y ruido | Sequía | Terremotos | Falta de habitantes | Se reduce con transporte público, bici y zonas de bajas emisiones. | semaforo
+¿Qué es una ciudad sostenible? | La que reduce su impacto y cuida la calidad de vida | La que no tiene habitantes | La que crece sin límite | La que solo tiene rascacielos | Es el objetivo 11 de los ODS. | bici
+¿Qué es una ciudad dormitorio? | Aquella cuyos vecinos trabajan en otra ciudad | La que solo tiene hoteles | La que no tiene luz | La que está abandonada | Suele estar cerca de una gran ciudad. | cama
+¿Qué tipo de poblamiento rural tiene Galicia, con muchas aldeas pequeñas? | Disperso | Concentrado | Lineal | Vertical | En Castilla es más concentrado, en pueblos separados. | ccaa:Galicia
+¿Qué es la PAC? | La política agraria común de la Unión Europea | Un partido político | Un tipo de cultivo | Un impuesto municipal | Da ayudas a agricultores y ganaderos. | tractor
+¿Qué es la rehabilitación de un barrio? | Mejorar sus edificios y espacios | Derribarlo entero | Vaciarlo | Cambiarle el nombre | Conserva el patrimonio y mejora la vida de los vecinos.
+¿Qué es la gentrificación? | Que los vecinos se van porque suben los precios del barrio | Que se planta un bosque | Que llega el metro | Que baja el turismo | Ocurre en centros de muchas ciudades.
+¿Qué servicio suele faltar en los pueblos despoblados? | Un médico cada día | Terreno | Silencio | Aire limpio | También faltan transporte público, bancos y colegios. | hospital
+## eso2 geografia 2
+¿Qué significan las siglas ODS? | Objetivos de Desarrollo Sostenible | Organización de Defensa Social | Oficina de Datos Sanitarios | Orden de Derecho Superior | Los aprobó la ONU en 2015 para cumplirlos en 2030.
+¿Cuántos Objetivos de Desarrollo Sostenible hay? | 17 | 10 | 27 | 50 | El primero es acabar con la pobreza.
+¿Qué mide el IDH? | El desarrollo humano: salud, educación e ingresos | La altura de un país | La densidad de población | La contaminación | Es el Índice de Desarrollo Humano de la ONU.
+¿Qué es el PIB? | El valor de lo que produce un país en un año | La población de un país | El impuesto de los ricos | El precio del petróleo | Son las siglas de producto interior bruto.
+¿Qué es el comercio justo? | El que paga precios dignos a los productores | El que se hace sin dinero | El que vende más barato | El que se hace por internet | Es habitual en el café, el cacao o el té.
+¿Qué organización internacional se creó en 1945 para mantener la paz? | La ONU | La Unión Europea | La FIFA | La OTAN | Su sede principal está en Nueva York.
+¿Qué agencia de la ONU protege los derechos de la infancia? | UNICEF | UNESCO | FAO | OMS | La UNESCO se ocupa de la educación, la ciencia y la cultura. | nina
+¿Qué agencia de la ONU se ocupa de la salud? | OMS | FAO | UNICEF | OIT | Son las siglas de Organización Mundial de la Salud. | hospital
+¿Cuál es el parque nacional más antiguo de España, junto con Ordesa? | Picos de Europa (Covadonga) | Doñana | Cabrera | Monfragüe | Los dos se crearon en 1918. | montana
+¿En qué isla está el Parque Nacional de Timanfaya? | Lanzarote | Mallorca | Tenerife | Ibiza | Es un paisaje de volcanes. | volcan
+¿Dónde está el Parque Nacional de las Tablas de Daimiel? | En Castilla-La Mancha | En Andalucía | En Galicia | En Cataluña | Es un humedal de Ciudad Real muy importante para las aves. | ccaa:Castilla-La Mancha
+¿Dónde está el Parque Nacional de Monfragüe? | En Extremadura | En Aragón | En Asturias | En Murcia | Es famoso por sus buitres y su monte mediterráneo. | ccaa:Extremadura
+¿En qué provincia está el Parque Nacional de Ordesa y Monte Perdido? | Huesca | Sevilla | Ávila | Lugo | Está en el Pirineo aragonés. | ccaa:Aragón
+¿Qué es la deforestación? | La pérdida de bosques por la acción humana | La plantación de árboles | La poda de jardines | La lluvia ácida | Reduce la biodiversidad y favorece la erosión. | arbol
+¿Qué es la desertificación? | La pérdida de suelo fértil en zonas secas | El frío del desierto | La lluvia intensa | El aumento de bosques | En España afecta sobre todo al sureste.
+¿Qué gran selva sufre una fuerte deforestación en América del Sur? | La Amazonia | La taiga | El Sáhara | La sabana | Casi dos tercios están en Brasil. | mundo:América
+¿Qué es la huella ecológica? | El impacto de nuestro consumo en el planeta | La marca de un zapato | Un fósil | Un tipo de mapa | Se mide en la superficie necesaria para producir lo que gastamos.
+¿Qué es la globalización? | La unión creciente de economías y culturas del mundo | El calentamiento de la Tierra | La forma del planeta | El fin del comercio | Se ha acelerado con internet y el transporte.
+¿Qué es un mapa temático? | El que representa un solo tema, como el clima | El que solo tiene países | El que no tiene leyenda | El que se hace a mano | Hay mapas de población, de lenguas o de cultivos.
+¿Qué indica la leyenda de un mapa? | El significado de los símbolos y colores | La distancia real | El autor | El norte | Sin leyenda no se puede interpretar el mapa.
+¿Qué unen las curvas de nivel de un mapa topográfico? | Puntos con la misma altitud | Ciudades grandes | Ríos | Fronteras | Si están muy juntas, la pendiente es fuerte. | montana
+¿Qué sistema usa satélites para saber tu posición? | GPS | SIG | PDF | USB | Un SIG combina mapas y datos en el ordenador. | movil
+¿Cuál es la capital de Alemania? | Berlín | Múnich | Hamburgo | Fráncfort | Es también su ciudad más poblada. | eu:Alemania
+¿Cuál es la capital de Polonia? | Varsovia | Praga | Budapest | Cracovia | Fue casi destruida en la Segunda Guerra Mundial. | eu:Polonia
+¿Cuál es la capital de Rumanía? | Bucarest | Budapest | Sofía | Belgrado | Budapest es la capital de Hungría. | eu:Rumanía
+¿Cuál es la capital de Finlandia? | Helsinki | Oslo | Estocolmo | Copenhague | Es un puerto del mar Báltico. | eu:Finlandia
+¿Dónde está la sede del Parlamento Europeo? | En Estrasburgo | En Madrid | En Londres | En Berlín | También celebra sesiones en Bruselas. | eu:Francia
+¿Qué país salió de la Unión Europea en 2020? | Reino Unido | Noruega | Suiza | Irlanda | Se conoce como Brexit. Noruega y Suiza nunca han sido miembros. | eu:Reino Unido

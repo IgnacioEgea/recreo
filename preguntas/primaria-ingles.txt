@@ -1,0 +1,150 @@
+# El dibujo puede ir en la última columna. Una opción que empieza por @ es un dibujo.
+## primaria ingles 1
+What animal is this? | A sheep | A horse | A pig | A hen | «Sheep» es oveja, y su plural también es «sheep». | oveja
+What animal is this? | A horse | A cow | A dog | A duck | «Horse» es caballo. | caballo
+What animal is this? | A frog | A fish | A snake | A bird | «Frog» es rana. | rana
+What animal is this? | A snake | A spider | A lion | A frog | «Snake» es serpiente. | serpiente
+What animal is this? | A spider | A bee | A butterfly | A mouse | «Spider» es araña. | arana
+What is this? | A chair | A table | A bed | A door | «Chair» es silla. | silla
+What is this? | A key | A pen | A ruler | A cup | «Key» es llave. | llave
+What is this? | A pencil | A rubber | A bag | A book | «Pencil» es lápiz. | lapiz
+What is this? | Scissors | Glue | A ruler | A crayon | «Scissors» son las tijeras. Siempre va en plural. | tijeras
+What is this? | An umbrella | A hat | A coat | A bag | «Umbrella» es paraguas. | paraguas
+What is this? | A castle | A school | A farm | A shop | «Castle» es castillo. La t no se pronuncia. | castillo
+What is this? | A train | A plane | A boat | A lorry | «Train» es tren. | tren
+What is this? | Ice cream | Bread | Cheese | Rice | «Ice cream» es helado. | helado
+What is this? | An egg | An apple | An orange | An onion | «Egg» es huevo. | huevo
+How does she feel? | Angry | Happy | Hungry | Sleepy | «Angry» es enfadado o enfadada. | emo:enfadado
+How does he feel? | Scared | Happy | Angry | Hot | «Scared» es asustado. | emo:miedo
+¿Qué día va antes de «Sunday»? | Saturday | Monday | Friday | Thursday | Saturday es sábado y Sunday, domingo.
+¿Qué día es «miércoles»? | Wednesday | Tuesday | Thursday | Friday | La primera d de Wednesday no se pronuncia.
+¿Qué número es «twelve»? | 12 | 20 | 2 | 11 | Eleven es 11 y twelve, 12.
+¿Qué número es «thirteen»? | 13 | 30 | 3 | 31 | Thirty es 30 y thirteen, 13.
+¿Qué número es «twenty»? | 20 | 12 | 2 | 22 | Ten, twenty, thirty…
+What is ten plus one? | Eleven | Twelve | Nine | Ten | 10 + 1 = 11, «eleven».
+What is five plus three? | Eight | Seven | Nine | Six | 5 + 3 = 8, «eight».
+¿Cómo se dice «hermano» en inglés? | Brother | Sister | Father | Uncle | Brother es hermano y sister, hermana.
+¿Cómo se dice «padre» en inglés? | Father | Mother | Brother | Grandfather | También se dice «dad».
+¿Cómo se dice «amigo» en inglés? | Friend | Family | Teacher | Farmer | Friend sirve para amigo y amiga.
+¿Qué significa «teacher»? | Profesor o profesora | Médico | Bombera | Cocinero | Quien enseña en el colegio. | colegio
+¿Qué parte del cuerpo es «hand»? | La mano | El pie | La cabeza | El brazo | Hand es mano y foot, pie. | mano
+¿Qué parte del cuerpo es «ear»? | La oreja | El ojo | La boca | La nariz | Ear es oreja y eye, ojo. | oreja
+¿Qué parte del cuerpo es «mouth»? | La boca | La mano | El pelo | La pierna | Mouth es boca y mouse, ratón.
+¿Qué parte del cuerpo es «head»? | La cabeza | La mano | La rodilla | El dedo | «Head, shoulders, knees and toes» es una canción muy conocida.
+«You ___ my friend.» | are | am | is | be | I am, you are, he is, she is.
+«She ___ my sister.» | is | am | are | be | Con he, she e it se usa «is».
+«We ___ in the classroom.» | are | is | am | has | Con we, you y they se usa «are».
+«They ___ got a dog.» | have | has | is | am | Con they se usa «have got».
+«She has ___ long hair.» | got | get | go | gets | «Has got» es tener.
+«I ___ like fish.» | don't | doesn't | isn't | aren't | Con «I» se usa «don't».
+«Do you like pizza?» — «Yes, I ___.» | do | am | have | is | A «Do you…?» se responde «Yes, I do» o «No, I don't».
+«Is it a cat?» — «No, it ___.» | isn't | aren't | don't | can't | «Isn't» es la forma corta de «is not».
+«Fish can ___.» | swim | fly | read | run | Los peces nadan. | pez
+«A dog can ___.» | run | fly | sing songs | drive | Los perros corren. | perro
+«___ is your name?» | What | Who | Where | When | «What is your name?» es «¿cómo te llamas?».
+«How ___ are you?» — «I'm nine.» | old | many | tall | long | «How old are you?» es «¿cuántos años tienes?».
+«___ are you?» — «I'm fine, thanks.» | How | What | Who | Where | Se usa para preguntar qué tal estás.
+«___ is your birthday?» — «In May.» | When | Where | Who | How | «When» es cuándo.
+¿Cuál es el plural de «dog»? | dogs | doges | dog | dogies | Casi siempre se añade una s. | perro
+¿Cuál es el plural de «box»? | boxes | boxs | box | boxies | Tras x, s, ch y sh se añade -es.
+¿Qué se dice al irse a dormir? | Good night | Good morning | Good afternoon | Hello | «Good night» es buenas noches al despedirse. | cama
+¿Qué se dice por la mañana? | Good morning | Good night | Good evening | Goodbye | «Good morning» es buenos días. | sol
+¿Qué se dice para pedir algo con educación? | Please | Sorry | Goodbye | Welcome | «Please» es por favor.
+¿Qué se dice para pedir perdón? | Sorry | Please | Hello | Yes | «Sorry» es lo siento.
+¿Qué te pide la profesora si dice «Sit down»? | Que te sientes | Que te levantes | Que escribas | Que salgas | «Stand up» es levántate. | silla
+¿Qué te pide la profesora si dice «Listen»? | Que escuches | Que leas | Que dibujes | Que corras | «Listen» es escucha. | oreja
+¿Qué color es «white»? | Blanco | Negro | Gris | Marrón | White es blanco y black, negro.
+¿Qué color sale al mezclar «red» y «yellow»? | Orange | Green | Purple | Blue | Rojo y amarillo dan naranja.
+¿Qué estación es «winter»? | El invierno | El verano | El otoño | La primavera | Spring, summer, autumn, winter. | nieve
+What's the weather like? | It's snowy | It's sunny | It's hot | It's windy | «Snow» es nieve. | nieve
+Where is the ball? | In the box | On the table | Under the table | Next to the box | «In» es dentro de. | pos:dentro
+Where is the ball? | On the table | Under the table | In the box | Behind the box | «On» es encima, tocando la superficie. | pos:sobre
+What time is it? | Seven o'clock | Twelve o'clock | Six o'clock | Eight o'clock | La aguja corta señala el 7. | reloj:7:0
+What time is it? | Half past two | Two o'clock | Half past three | Six o'clock | «Half past two» son las dos y media. | reloj:2:30
+¿Qué habitación es «kitchen»? | La cocina | El baño | El dormitorio | El salón | Bathroom es baño y bedroom, dormitorio.
+¿Qué habitación es «bathroom»? | El cuarto de baño | La cocina | El garaje | El salón | En «bathroom» está la palabra «bath», baño. | jabon
+¿Qué bebida es «water»? | Agua | Leche | Zumo | Té | Water es agua y milk, leche. | vasoLleno
+¿Qué comida es «cheese»? | Queso | Pan | Pollo | Huevo | Muchos dicen «cheese» al hacerse una foto.
+¿Qué ropa es «trousers»? | Pantalones | Camisa | Calcetines | Falda | Siempre va en plural.
+¿Qué ropa es «dress»? | Vestido | Zapato | Abrigo | Gorro | Dress es vestido y también vestirse.
+«I ___ TV in the evening.» | watch | listen | read | eat | «Watch TV» es ver la tele.
+«I ___ a book.» | read | drink | wear | sing | «Read a book» es leer un libro. | libro
+¿Qué palabra NO es un animal? | Spoon | Rabbit | Mouse | Tiger | «Spoon» es cuchara.
+¿Qué palabra NO es un color? | Window | Pink | Grey | Brown | «Window» es ventana.
+¿Qué fiesta es «Christmas»? | La Navidad | El Año Nuevo | La Semana Santa | El Carnaval | «Merry Christmas!» es ¡feliz Navidad!
+¿Qué se dice en un cumpleaños? | Happy birthday! | Good luck! | See you soon! | Good night! | «Birthday» es cumpleaños.
+## primaria ingles 2
+«I ___ playing football now.» | am | is | are | do | Presente continuo: am, is, are + verbo en -ing. | pelota
+«Look! The baby ___.» | is sleeping | sleeps every day | sleep | sleeping | «Look!» indica que ocurre ahora mismo. | bebe
+«My dad ___ in a hospital.» | works | work | working | is work | Con he, she, it el verbo lleva -s. | hospital
+«My mum ___ like coffee.» | doesn't | don't | isn't | aren't | Con he, she, it se usa «doesn't».
+«___ your brother play the guitar?» | Does | Do | Is | Has | Con he, she, it se pregunta con «does». | guitarra
+«Do they live here?» — «No, they ___.» | don't | doesn't | aren't | isn't | A «Do they…?» se responde «No, they don't».
+«We ___ to the beach last summer.» | went | go | goes | going | «Went» es el pasado de «go». | playa
+«They ___ at school yesterday.» | were | was | are | is | I was, you were, he was, they were. | colegio
+«I ___ a film last night.» | watched | watch | watching | watches | Pasado regular: se añade -ed.
+«She ___ pizza yesterday.» | ate | eat | eats | eated | «Eat» es irregular: ate.
+¿Cuál es el pasado de «play»? | played | plaied | plays | playing | Vocal + y: solo se añade -ed.
+¿Cuál es el pasado de «have»? | had | haved | has | having | Es irregular.
+¿Cuál es el pasado de «see»? | saw | seed | seen | sees | Es irregular: see, saw.
+«___ you see the match?» — «Yes, I did.» | Did | Do | Were | Are | «Did» se usa para preguntar en pasado.
+«I'm going ___ visit my grandma.» | to | for | at | on | «Going to» expresa planes. | abuela
+«It is hot. I ___ like some water, please.» | would | am | do | was | «I would like» es una forma educada de pedir. | vasoLleno
+«You ___ wear a helmet on your bike.» | must | mustn't | can't | don't | «Must» expresa obligación. | casco
+«You ___ run in the library.» | mustn't | must | do | are | «Mustn't» expresa prohibición. | libro
+¿Cuál es el comparativo de «tall»? | taller | more tall | tallest | tallier | Los adjetivos cortos añaden -er.
+¿Cuál es el superlativo de «fast»? | the fastest | faster | the most fast | the faster | Los adjetivos cortos añaden -est.
+«An elephant is ___ than a mouse.» | heavier | heavy | heaviest | more heavy | La y cambia a i: heavy, heavier. | elefante
+«This film is ___ than that one.» | more interesting | interestinger | most interesting | interesting | Los adjetivos largos usan «more».
+¿Cuál es el plural de «child»? | children | childs | childrens | childes | Es un plural irregular.
+¿Cuál es el plural de «foot»? | feet | foots | feets | foot | Es irregular, como tooth y teeth.
+¿Cuál es el plural de «mouse»? | mice | mouses | mices | mouse | Es irregular.
+¿Cuál es el plural de «baby»? | babies | babys | babyes | baby | La y tras consonante cambia a -ies. | bebe
+«There ___ three books on the table.» | are | is | am | be | Con plural se usa «there are». | libro
+«How ___ apples do you want?» | many | much | old | long | «How many» se usa con cosas que se pueden contar. | cont:4:manzana
+«How ___ is this T-shirt?» — «Ten euros.» | much | many | old | big | «How much» pregunta el precio. | camiseta
+«There isn't ___ milk.» | any | some | a | many | En frases negativas se usa «any». | vasoVacio
+«This is my sister. ___ name is Eva.» | Her | His | Its | Their | «Her» es su, de ella.
+«That is Paul. ___ dog is big.» | His | Her | Their | Our | «His» es su, de él. | perro
+«We love ___ school.» | our | us | we | ours | «Our» es nuestro o nuestra. | colegio
+«Give the ball to ___.» | me | I | my | mine | Detrás de «to» va me, you, him, her, us, them. | pelota
+«My birthday is ___ June.» | in | on | at | to | Con los meses se usa «in».
+«The party is ___ Friday.» | on | in | at | to | Con los días se usa «on».
+«School starts ___ nine o'clock.» | at | on | in | to | Con las horas se usa «at». | reloj:9:0
+¿Qué mes es «January»? | Enero | Junio | Julio | Marzo | Es el primer mes del año.
+¿Cuál es el tercer mes del año? | March | May | April | June | January, February, March.
+¿Cómo se dice «primero» en inglés? | First | One | Second | Third | First, second, third.
+¿Cómo se escribe «21» en inglés? | Twenty-one | Twelve-one | Twoty-one | Twenty-first | Las decenas y las unidades van unidas con guion.
+¿Qué número es «one hundred»? | 100 | 1.000 | 10 | 11 | «One thousand» es 1.000.
+What time is it? | Quarter to five | Quarter past five | Quarter to four | Five o'clock | «Quarter to five» son las cinco menos cuarto. | reloj:4:45
+What time is it? | Ten past eight | Ten to eight | Eight o'clock | Twenty past eight | Pasan diez minutos de las ocho. | reloj:8:10
+¿Quién es «your uncle»? | Tu tío | Tu primo | Tu abuelo | Tu hermano | «Aunt» es tía y «cousin», primo o prima.
+¿Quién es «your cousin»? | Tu primo o prima | Tu tía | Tu vecino | Tu cocinero | Cousin sirve para los dos.
+¿En qué trabaja «a nurse»? | De enfermera o enfermero | De cartero | De policía | De granjera | Trabaja en un hospital. | hospital
+¿En qué trabaja «a firefighter»? | De bombero o bombera | De piloto | De cocinero | De conductor | «Fire» es fuego. | bombero
+¿Dónde compras pan? | At the baker's | At the chemist's | At the library | At the station | «Baker» es panadero. | pan
+¿Qué lugar es «library»? | La biblioteca | La librería | El laboratorio | La cafetería | La librería, donde se compran libros, es «bookshop». | libro
+¿Qué lugar es «train station»? | La estación de tren | El aeropuerto | La parada de bus | El puerto | «Station» es estación. | tren
+«Go straight on» significa… | Sigue recto | Gira a la derecha | Da la vuelta | Para aquí | Se usa para dar direcciones.
+¿Qué asignatura es «Maths»? | Matemáticas | Música | Lengua | Plástica | «Science» es Ciencias y «Art», Plástica. | num:7
+¿Qué asignatura es «PE»? | Educación Física | Inglés | Ciencias | Historia | Son las letras de «Physical Education». | pelota
+«I brush my ___ after dinner.» | teeth | hands | shoes | hair and face | «Teeth» son los dientes. | cepillo
+«I ___ up at seven o'clock.» | get | go | do | make | «Get up» es levantarse. | reloj:7:0
+«I ___ my homework after school.» | do | make | go | play | Se dice «do my homework». | mochila
+¿Qué adverbio significa «siempre»? | Always | Never | Sometimes | Often | «Never» es nunca y «sometimes», a veces.
+«I ___ eat meat. I'm vegetarian.» | never | always | often | usually | «Never» es nunca. | zanahoria
+¿Qué es lo contrario de «expensive»? | Cheap | Big | Slow | Dirty | «Expensive» es caro y «cheap», barato. | moneda:1:1
+¿Qué es lo contrario de «early»? | Late | Fast | Soon | First | «Early» es temprano y «late», tarde.
+¿Qué es lo contrario de «old», si hablas de personas? | Young | New | Short | Thin | Para las cosas se usa «new». | abuela
+What's the matter? «I've got a ___. My tooth hurts.» | toothache | headache | cold | cough | «Ache» es dolor.
+«I've got a headache.» ¿Qué me duele? | La cabeza | La barriga | El oído | La espalda | «Head» es cabeza.
+¿Qué significa «I'm hungry»? | Tengo hambre | Tengo sed | Tengo frío | Estoy enfadado | «I'm angry» es estoy enfadado. | pan
+¿Qué significa «I'm thirsty»? | Tengo sed | Tengo hambre | Tengo treinta | Tengo sueño | Hay que beber agua. | vasoVacio
+¿De qué país es alguien «Italian»? | De Italia | De Irlanda | De Islandia | De la India | En inglés las nacionalidades van con mayúscula. | eu:Italia
+¿Qué país es «Germany»? | Alemania | Grecia | Hungría | Dinamarca | «German» es alemán. | eu:Alemania
+¿Cuál es la capital de «England»? | London | Dublin | New York | Paris | Por ella pasa el río Támesis. | eu:Reino Unido
+¿Qué fiesta se celebra el 31 de octubre? | Halloween | Easter | Christmas | Pancake Day | Se dice «trick or treat», truco o trato.
+¿Qué animal es «an owl»? | Un búho | Un oso | Un lobo | Un pulpo | Sale por la noche. | lunaLlena
+¿Qué frase está bien escrita? | She has two cats. | She have two cats. | She has two cat. | She haves two cats. | She has y plural con -s. | gato
+¿Qué frase está bien ordenada? | I like red apples. | I like apples red. | Like I red apples. | Red I apples like. | El adjetivo va delante del nombre. | cont:3:manzana
+¿Qué pregunta está bien hecha? | Where do you live? | Where you live? | Where does you live? | Where live you? | Where + do + you + verbo. | casa

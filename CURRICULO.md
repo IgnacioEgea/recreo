@@ -14,3 +14,10 @@ Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real
 - [Lengua](https://www.orientacionandujar.es/wp-content/uploads/2024/01/SABERES-BASICOS-LENGUA-1o-ESO.pdf), [Matemáticas](https://www.orientacionandujar.es/wp-content/uploads/2024/01/SABERES-BASICOS-MATEMATICAS-1o-ESO.pdf) y [Biología y Geología](https://www.orientacionandujar.es/wp-content/uploads/2024/01/SABERES-BASICOS-BIOLOGIA-Y-GEOLOGIA-1o-ESO.pdf): saberes básicos de Andalucía
 - Geografía e Historia: [Salesianos Alcalá](https://alcala.salesianos.edu/colegio/wp-content/uploads/sites/2/2024/12/Geografia_e_Historia-1o_de_E.S.O.pdf), [IES Hermógenes Rodríguez](https://ies-hermogenesrodriguez.centros.castillalamancha.es/sites/ies-hermogenesrodriguez.centros.castillalamancha.es/files/descargas/GEHIS%201%C2%BA%20de%20ESO%20%28LOMLOE%29.pdf)
 - Inglés: [IES Hermanos Argensola](https://ieshermanosargensola.catedu.es/wp-content/uploads/sites/265/2024/12/INGLES1.pdf)
+
+## 2º de ESO
+- Física y Química: [IES Azud, Comunitat Valenciana](https://portal.edu.gva.es/iesazud/wp-content/uploads/sites/537/2025/10/2ESO.pdf), [IES Valdespartera, Aragón](https://iesvaldespartera.catedu.es/wp-content/uploads/sites/291/2024/04/SABERES-BASICOS-2o-ESO.pdf)
+- Geografía e Historia: [IES Clara Campoamor, Castilla-La Mancha](https://ies-claracampoamor.centros.castillalamancha.es/sites/ies-claracampoamor.centros.castillalamancha.es/files/descargas/2o_eso_ga_e_ha.pdf)
+- Matemáticas: [IES Bajo Cinca, Aragón](https://iesbajocinca.catedu.es/wp-content/uploads/sites/248/2026/01/25_26_programacion_matematicas_2_eso_resumida.pdf)
+- Lengua: [IES Prado de Santo Domingo, Madrid](https://site.educa.madrid.org/ies.pradodesantodomingo.alcorcon//wp-content/uploads/ies.pradodesantodomingo.alcorcon/2025/11/LC_2ESO.pdf)
+- Inglés: [IES La Canuela, Castilla-La Mancha](https://ies-lacanuela.centros.castillalamancha.es/sites/ies-lacanuela.centros.castillalamancha.es/files/descargas/2024_25_ingles_2o_eso.pdf) (solo contenidos generales)

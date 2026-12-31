@@ -76,6 +76,7 @@ input{font:700 18px Nunito,sans-serif;width:100%;max-width:340px;height:52px;bor
 .op{background:#e6edfc;border:3px solid #7f9ce0;border-radius:14px;padding:12px 16px;min-height:60px;display:flex;gap:12px;align-items:center;font-size:19px;line-height:1.2}
 .op kbd{font:800 15px Nunito,sans-serif;flex:none;width:28px;height:28px;border-radius:50%;background:#fff;display:grid;place-items:center}
 .op:hover:enabled{border-color:var(--pista)}
+.op>span:not(.marca-r){min-width:0;overflow-wrap:anywhere;hyphens:auto}
 .op.img{padding:8px;flex-direction:column;align-items:stretch;position:relative}.op.img svg{width:100%;height:clamp(110px,20vw,160px);border-radius:8px}.op.img kbd{position:absolute;left:14px;top:14px}
 .op.ok{background:#d3f3e2;border-color:var(--bien)}.op.no{background:#fbdcdf;border-color:var(--mal)}
 .op .marca-r{margin-left:auto;font:800 14px Nunito,sans-serif;flex:none}.op.ok .marca-r{color:var(--bien)}.op.no .marca-r{color:var(--mal)}
@@ -110,4 +111,4 @@ input{font:700 18px Nunito,sans-serif;width:100%;max-width:340px;height:52px;bor
 .mini .rayuela{max-width:290px}.mini .voz{width:68px;height:68px;background:var(--sol)}.mini .voz svg{width:38px}
 .zona .tres{gap:1px}.zona .tres svg{width:24px;height:auto}
 @media(max-width:560px){.mini .ops{grid-template-columns:repeat(4,minmax(0,1fr))}.mini .op{grid-column:span 2}.mini .op:last-child{grid-column:2/span 2}
-.etapas button{padding:8px 12px 6px;font-size:17px}}
+.etapas{width:100%;gap:2px;padding:5px;justify-content:space-between}.etapas button{padding:9px 7px 7px;font-size:17px;white-space:nowrap}}

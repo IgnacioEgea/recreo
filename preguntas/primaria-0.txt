@@ -1,0 +1,234 @@
+# 6 a 8 años. Una opción que empieza por @ es un dibujo.
+## primaria lengua 0
+¿Qué dibujo empieza por la letra «M»? | @mochila | @silla | @leon | @coche | Mochila empieza por M.
+¿Qué dibujo empieza por la letra «T»? | @tijeras | @gato | @vela | @pan | Tijeras empieza por T.
+¿Qué dibujo empieza por la letra «L»? | @leche | @perro | @mano | @tren | Leche empieza por L.
+¿Qué dibujo empieza por la letra «S»? | @sol | @zapato | @tren | @nariz | Sol empieza por S.
+¿Qué dibujo empieza por la letra «C»? | @cama | @pelota | @oveja | @bici | Cama empieza por C.
+¿Qué dibujo empieza por la letra «G»? | @guitarra | @hospital | @tren | @flor | Guitarra empieza por G.
+¿Qué dibujo empieza por la letra «F»? | @flor | @vaca | @pan | @mesa | Flor empieza por F.
+¿Qué dibujo empieza por la letra «B»? | @bombilla | @perro | @dino | @arbol | Bombilla empieza por B.
+¿Qué dibujo empieza por una vocal? | @oreja | @cama | @pez | @tren | Oreja empieza por O. Las vocales son a, e, i, o, u.
+¿Qué dibujo termina en «o»? | @caballo | @vaca | @mesa | @leche | Caballo termina en O.
+¿Qué dibujo termina en «a»? | @mariposa | @pato | @libro | @tren | Mariposa termina en A.
+¿Qué dibujo rima con «cuchara»? | @emo:alegre | @tren | @pan | @flor | Cara rima con cuchara.
+¿Qué dibujo rima con «cuna»? | @lunaLlena | @perro | @leon | @bici | Luna y cuna terminan en -una.
+¿Qué dibujo rima con «botón»? | @leon | @mesa | @vaca | @llave | León y botón terminan en -ón.
+¿Qué dibujo rima con «plato»? | @gato | @perro | @silla | @flor | Gato y plato terminan en -ato.
+¿Qué dibujo rima con «lana»? | @rana | @pez | @sol | @coche | Rana y lana terminan en -ana.
+¿Qué dibujo rima con «cola»? | @ola | @tren | @libro | @pan | Ola y cola terminan en -ola.
+¿Qué dibujo rima con «pastor»? | @flor | @mesa | @pan | @vaca | Flor y pastor terminan en -or.
+¿Qué dibujo tiene dos sílabas? | @perro | @sol | @pelota | @tortuga | Pe-rro: dos palmadas.
+¿Qué dibujo tiene cuatro sílabas? | @mariposa | @gato | @tren | @pelota | Ma-ri-po-sa: cuatro palmadas.
+¿Qué letra falta? «___ato» | G | L | F | S | G-ato: gato. | gato
+¿Qué letra falta? «co___e» | ch | ll | rr | t | Co-che. | coche
+¿Qué letra falta? «lla___e» | v | m | t | s | Lla-ve se escribe con v. | llave
+¿Qué letra falta? «___esa» | M | T | F | R | M-esa: mesa. | mesa
+¿Qué letra falta? «pe___ota» | l | r | s | d | Pe-lo-ta. | pelota
+¿Qué sílaba falta? «za___to» | pa | po | ta | ma | Za-pa-to. | zapato
+¿Qué sílaba falta? «tor___ga» | tu | ta | ti | to | Tor-tu-ga. | tortuga
+¿Qué sílaba falta? «cas___llo» | ti | ta | te | tu | Cas-ti-llo. | castillo
+¿Cómo se escribe este animal? | Abeja | Aveja | Abega | Habeja | Abeja se escribe con b y con j. | abeja
+¿Cómo se escribe este animal? | Oveja | Obeja | Ovega | Oveha | Oveja se escribe con v y con j. | oveja
+¿Cómo se escribe? | Silla | Siya | Cilla | Sila | Silla lleva ll. | silla
+¿Cómo se escribe? | Guitarra | Gitarra | Guitara | Jitarra | Lleva gu y rr. | guitarra
+¿Cómo se escribe? | Helado | Elado | Jelado | Heladdo | Helado lleva h, que no suena. | helado
+Lee: «el gorro». ¿Qué dibujo es? | @gorro | @perro | @zapato | @camiseta | El gorro va en la cabeza.
+Lee: «la vela». ¿Qué dibujo es? | @vela | @vaca | @bombilla | @velero | La vela da luz.
+Lee: «el tren». ¿Qué transporte es? | @tren | @coche | @avion | @bici | Es un tren.
+Lee: «Vuela y tiene alas de colores». ¿Qué es? | @mariposa | @perro | @pez | @tortuga | Es la mariposa.
+Lee: «Es amarillo y se come sin la piel». ¿Qué es? | @platano | @zanahoria | @pan | @helado | Es el plátano.
+Lee: «Tiene cuatro patas y te puedes sentar». ¿Qué es? | @silla | @gato | @coche | @cama | Es la silla.
+Lee: «Pasa las páginas y descubre la historia». ¿Qué es? | @libro | @carta | @silla | @movil | Es el libro.
+¿Qué es lo contrario de «alto»? | Bajo | Largo | Feo | Limpio | Alto y bajo son contrarios.
+¿Qué es lo contrario de «frío»? | Caliente | Mojado | Blanco | Duro | Frío y caliente son contrarios.
+¿Qué es lo contrario de «abrir»? | Cerrar | Correr | Subir | Mirar | Abrir y cerrar son contrarios. | llave
+¿Qué es lo contrario de «lento»? | Rápido | Pequeño | Triste | Viejo | La tortuga es lenta. | tortuga
+¿Qué palabra nombra una fruta? | Pera | Mesa | Rojo | Saltar | La pera es una fruta.
+¿Qué palabra nombra un color? | Verde | Perro | Comer | Silla | El verde es un color.
+¿Qué palabra dice una acción? | Saltar | Casa | Azul | Niño | Saltar es algo que hacemos.
+¿Qué palabra NO es un animal? | Mesa | Gato | Vaca | León | La mesa es un mueble. | mesa
+La vaca es blanca. El gato es ___. | negro | negra | negros | negras | «El gato» es masculino y singular. | gato
+«La niña». ¿Cómo se dice si hay muchas? | Las niñas | Los niñas | La niñas | Las niña | «Las» y una s al final. | nina
+El ___ ladra. | perro | gato | pez | pájaro | El perro dice guau. | perro
+Mi mamá ___ una tarta. | come | comes | como | comen | Ella come.
+¿Qué frase está bien escrita? | El pato nada. | el pato nada | El pato nada | elpato nada. | Empieza con mayúscula, separa las palabras y acaba con punto. | pato
+¿Cuántas palabras hay en «Mi perro come pan»? | 4 | 3 | 5 | 2 | Mi, perro, come, pan. | perro
+Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana pan. | Ana pan come. | Primero quién y después qué hace. | pan
+¿Quién sopló las casas de los tres cerditos? | El lobo | El oso | El zorro | El león | Sopló y sopló, pero la de ladrillos no cayó. | cerdo
+¿Qué llevaba Caperucita Roja en la cesta? | Comida para su abuelita | Piedras | Juguetes | Libros | Iba a ver a su abuelita por el bosque. | abuela
+¿Qué perdió Cenicienta en el baile? | Un zapato | Un gorro | Una llave | Un libro | Era un zapatito de cristal. | zapato
+¿Quién ganó la carrera en la fábula de la liebre y la tortuga? | La tortuga | La liebre | Nadie | Un perro | La liebre se confió y se durmió. | tortuga
+¿Qué dices cuando llegas a clase por la mañana? | Buenos días | Buenas noches | Hasta mañana | Adiós | Saludar es de buena educación. | colegio
+## primaria naturales 0
+¿Qué animal vive en el agua? | @pez | @gallina | @oveja | @gato | Los peces respiran en el agua con branquias.
+¿Qué animal vive en una granja? | @gallina | @leon | @elefante | @serpiente | Las gallinas ponen huevos en el gallinero.
+¿Qué animal pone huevos? | @pato | @vaca | @perro | @oveja | Las aves, como el pato, ponen huevos.
+¿Qué animal tiene ocho patas? | @arana | @abeja | @perro | @gallina | La araña tiene ocho patas.
+¿Qué animal no tiene patas? | @serpiente | @gato | @rana | @pato | La serpiente se arrastra.
+¿Qué animal tiene trompa? | @elefante | @caballo | @cerdo | @leon | La usa para beber, comer y coger cosas.
+¿Qué animal da lana? | @oveja | @pato | @cerdo | @vaca | Con la lana hacemos jerséis y gorros.
+¿Qué animal come hierba? | @caballo | @leon | @arana | @serpiente | Es herbívoro: come plantas.
+¿Qué animal come carne? | @leon | @oveja | @vaca | @caballo | Es carnívoro: come otros animales.
+¿Qué animal es un insecto? | @mariposa | @pez | @gato | @pajaro | Los insectos tienen seis patas.
+¿Qué animal salta y de pequeño fue renacuajo? | @rana | @tortuga | @caballo | @pez | Los renacuajos se convierten en ranas.
+¿Qué animal teje una tela para cazar? | @arana | @abeja | @mariposa | @rana | Atrapa insectos en su telaraña.
+¿Qué animal tiene pelo? | @perro | @pez | @rana | @serpiente | Los mamíferos tienen pelo y maman de pequeños.
+¿Dónde vive el pájaro con sus crías? | En un nido | En una cueva de hielo | En una colmena | En una pecera | Lo hace con ramitas, hojas y plumas. | pajaro
+¿Dónde viven las abejas? | En una colmena | En un nido | En un río | En una cueva | Allí fabrican la miel. | abeja
+¿Cómo se llama la cría de la vaca? | Ternero | Potro | Cordero | Pollito | El potro es la cría del caballo. | vaca
+¿Cómo se llama la cría de la oveja? | Cordero | Ternero | Cachorro | Potro | Bebe leche de su madre. | oveja
+¿Cómo se llama la cría del caballo? | Potro | Cordero | Pollito | Lechón | Se pone de pie muy poco después de nacer. | caballo
+¿De qué nace una planta nueva? | De una semilla | De una piedra | De una hoja seca | De un huevo | Necesita tierra, agua y luz. | planta
+¿Cuál es un árbol? | @arbol | @flor | @cactus | @seta | Los árboles tienen tronco de madera.
+¿Qué planta tiene pinchos y vive en el desierto? | @cactus | @flor | @arbol | @planta | Guarda agua dentro.
+¿Qué parte del árbol es dura y marrón? | El tronco | La flor | La hoja | El fruto | Sujeta las ramas. | arbol
+¿Qué sale de algunas flores y nos podemos comer? | El fruto | La raíz | El tallo | La tierra | La manzana es un fruto. | cont:1:manzana
+¿Qué verdura crece bajo tierra? | @zanahoria | @platano | @pan | @huevo | La zanahoria es una raíz.
+¿Con qué sentido notas si algo quema? | Con el tacto | Con la vista | Con el oído | Con el olfato | Está en la piel. | fuego
+¿Con qué sentido sabes si un helado es de fresa? | Con el gusto | Con el oído | Con el tacto | Con la vista cerrada | La lengua nota los sabores. | helado
+¿Cuántos dedos tienes en las dos manos? | 10 | 5 | 8 | 20 | 5 y 5 son 10. | mano
+¿Qué parte del cuerpo se dobla en el brazo? | El codo | La rodilla | El cuello | El tobillo | La rodilla se dobla en la pierna.
+¿Qué tenemos dentro del cuerpo que es duro? | Los huesos | La sangre | Los músculos | La piel | Los huesos nos sostienen.
+¿Qué late dentro del pecho? | @corazon | @mano | @ojo | @oreja | El corazón mueve la sangre.
+¿Qué usas para lavarte los dientes? | @cepillo | @jabon | @tijeras | @lapiz | Con pasta y agua, después de comer.
+¿Qué usas para lavarte las manos? | @jabon | @libro | @gorro | @zapato | Con agua y jabón se van los microbios.
+¿Qué es mejor beber cuando tienes sed? | @vasoLleno | @helado | @pan | @vasoVacio | El agua es la mejor bebida.
+¿Qué alimento viene de la gallina? | @huevo | @leche | @platano | @zanahoria | Las gallinas ponen huevos.
+¿Qué alimento viene de la vaca? | @leche | @huevo | @platano | @pan | Con la leche se hacen queso y yogur.
+¿Con qué se hace el pan? | Con harina de trigo | Con leche de oveja | Con arena | Con zanahorias | El trigo se muele y sale harina. | pan
+¿Qué comida NO debes tomar todos los días? | Chucherías | Fruta | Verdura | Agua | Tienen mucho azúcar.
+¿Qué te proteges del sol con la crema solar? | La piel | El pelo | Los dientes | La ropa | También ayudan la gorra y la sombra. | sol
+¿Qué estación llega después del invierno? | La primavera | El otoño | El verano | Otro invierno | Salen flores y hojas nuevas. | flor
+¿Qué estación es la más calurosa? | El verano | El invierno | El otoño | La primavera | Mucha gente va a la playa. | playa
+¿Qué dibujo es de otoño? | @otono | @nieve | @playa | @flor | Las hojas se ponen naranjas y caen.
+¿Qué está hecho de agua congelada? | @cubito | @huevo | @pan | @libro | El hielo es agua muy fría.
+¿Qué ocurre si metes agua en el congelador? | Se hace hielo | Se hace humo | Se quema | Se hace pan | Con frío, el agua se congela. | cubito
+¿Qué cosa quema? | @fuego | @nieve | @cubito | @flor | No te acerques nunca al fuego.
+¿Qué cosa está muy fría? | @nieve | @fuego | @sol | @vela | La nieve es agua helada.
+¿Qué cosa es blanda? | Una almohada | Una piedra | Un ladrillo | Una llave | Se hunde cuando la aprietas.
+¿De qué está hecho un libro? | De papel | De cristal | De hierro | De agua | El papel sale de la madera de los árboles. | libro
+¿De qué está hecha una llave? | De metal | De papel | De tela | De madera | El metal es duro y resistente. | llave
+¿Qué contenedor es para el papel y el cartón? | @contenedor:azul | @contenedor:verde | @contenedor:amarillo | @contenedor:marron | Azul para papel y cartón.
+¿Qué contenedor es para las botellas de plástico? | @contenedor:amarillo | @contenedor:azul | @contenedor:verde | @contenedor:marron | Amarillo para plásticos, latas y briks.
+¿Qué contenedor es para los restos de comida? | @contenedor:marron | @contenedor:azul | @contenedor:amarillo | @contenedor:verde | Con ellos se hace abono para las plantas.
+¿Qué haces con el grifo mientras te cepillas los dientes? | Cerrarlo | Dejarlo abierto | Abrirlo más | Taparlo | Así no se malgasta el agua. | gota
+¿Qué debes hacer con tu basura en el campo? | Llevártela | Enterrarla | Dejarla allí | Tirarla al río | La naturaleza debe quedar limpia.
+¿Qué hacemos si encontramos un nido? | Mirarlo sin tocarlo | Llevarlo a casa | Moverlo | Coger los huevos | Los padres cuidan a sus crías. | pajaro
+¿Qué ves en el cielo por la noche? | Estrellas | El arcoíris | El sol | Mariposas | De día no se ven por la luz del Sol. | varios:5:estrella
+¿Qué instrumento suena al golpearlo con baquetas? | @tambor | @guitarra | @libro | @pelota | El tambor vibra cuando lo golpeas.
+¿Qué oyes después de ver un relámpago? | El trueno | Una campana | El silencio | Un pájaro | La luz llega antes que el sonido. | lluvia
+## primaria geografia 0
+¿Quién hace el pan? | El panadero o la panadera | El médico | El bombero | El profesor | Lo cuece en un horno. | pan
+¿Quién te cura cuando estás enfermo? | La médica o el médico | El panadero | La cartera | El pintor | Trabaja en el hospital o en el centro de salud. | hospital
+¿Quién te enseña a leer en el colegio? | La maestra o el maestro | El bombero | La conductora | El granjero | Trabaja con libros y pizarra. | colegio
+¿Quién conduce el autobús? | El conductor o la conductora | La enfermera | El cocinero | La maestra | Lleva a los viajeros a cada parada. | autobus
+¿Quién cuida las vacas? | El ganadero o la ganadera | El cartero | La dentista | El piloto | Les da comida y las ordeña. | vaca
+¿Quién pilota un avión? | El piloto | El marinero | El ciclista | El pescador | Trabaja en la cabina. | avion
+¿Quién cuida tus dientes? | El dentista o la dentista | El frutero | El bombero | El cartero | Es bueno visitarlo una vez al año. | cepillo
+¿Quién te corta el pelo? | La peluquera o el peluquero | El dentista | La piloto | El panadero | Trabaja con peine y tijeras. | tijeras
+¿Dónde duermes en casa? | En el dormitorio | En la cocina | En el baño | En el garaje | Allí está la cama. | cama
+¿Dónde se prepara la comida en casa? | En la cocina | En el dormitorio | En el baño | En la terraza | Allí están la nevera y los fogones.
+¿Dónde te duchas? | En el baño | En el salón | En la cocina | En el pasillo | Con agua y jabón. | jabon
+¿Dónde compras un libro? | En la librería | En la panadería | En la farmacia | En la zapatería | En la biblioteca los prestan. | libro
+¿Dónde compras unos zapatos? | En la zapatería | En la frutería | En la librería | En la farmacia | Te los pruebas antes de comprarlos. | zapato
+¿Dónde compras plátanos? | En la frutería | En la zapatería | En la juguetería | En la librería | Allí venden fruta y verdura. | platano
+¿Dónde compras medicinas? | En la farmacia | En la frutería | En la panadería | En la papelería | En España tiene una cruz verde.
+¿Dónde ves una obra con actores en directo? | @teatro | @hospital | @colegio | @tractor | En el teatro.
+¿Dónde viven muchas personas en pisos altos? | @ciudad | @playa | @montana | @cueva | En la ciudad.
+¿Dónde hay nieve muchas veces en invierno? | En las montañas altas | En la playa | En el fondo del mar | En el desierto | Cuanto más alto, más frío. | montana
+¿Qué transporte tiene dos ruedas? | @bici | @coche | @autobus | @tren | La bici tiene dos ruedas.
+¿Qué transporte lleva a muchos niños al colegio? | @autobus | @bici | @velero | @avion | El autobús escolar.
+¿Qué transporte puede cruzar el océano volando? | @avion | @tren | @bici | @tractor | Los aviones vuelan muy lejos.
+¿Qué transporte necesita viento? | @velero | @coche | @tren | @tractor | El viento empuja las velas.
+¿Qué transporte NO hace ruido de motor? | @bici | @coche | @tractor | @avion | La mueves tú con las piernas.
+¿Qué necesitas si llueve? | @paraguas | @helado | @tijeras | @pelota | Te protege de la lluvia.
+¿Qué te pones en los pies para salir a la calle? | @zapato | @gorro | @camiseta | @mochila | Los zapatos protegen los pies.
+¿Qué abre la puerta de casa? | @llave | @lapiz | @cepillo | @zanahoria | La llave gira en la cerradura.
+¿Dónde llevas los libros al colegio? | @mochila | @cama | @zapato | @vasoLleno | En la mochila.
+¿Qué hay en la playa? | Arena | Nieve | Vías de tren | Semáforos | La arena son trocitos muy pequeños de roca y conchas. | playa
+¿Qué tiempo hace? | Hace sol | Llueve | Nieva | Hay tormenta | El cielo está despejado. | sol
+¿Qué tiempo hace? | Nieva | Hace sol | Llueve | Hace calor | Hay nieve por todas partes. | nieve
+¿Dónde está la pelota? | Dentro de la caja | Fuera de la caja | Encima de la mesa | Debajo de la mesa | Está dentro. | pos:dentro
+¿Dónde está la pelota? | Debajo de la mesa | Encima de la mesa | Dentro de la caja | Al lado de la caja | Está debajo. | pos:debajo
+¿Dónde está la pelota? | Encima de la mesa | Debajo de la mesa | Dentro de la caja | Detrás de la caja | Está encima. | pos:sobre
+¿Con qué mano escriben las personas zurdas? | Con la izquierda | Con la derecha | Con las dos a la vez | Con ninguna | Las personas diestras escriben con la derecha. | mano
+¿Qué debes hacer antes de cruzar? | Mirar a los dos lados | Correr | Cerrar los ojos | Mirar el móvil | Y cruzar de la mano de un mayor. | semaforo
+¿Por dónde caminas en la calle? | Por la acera | Por la carretera | Por las vías | Por el carril bici | La carretera es para los coches.
+¿Qué haces cuando sube una persona mayor al autobús lleno? | Le dejo mi asiento | Me tumbo | La empujo | Grito | Es un gesto amable. | abuela
+¿Qué haces en la biblioteca? | Hablar bajito | Correr | Gritar | Jugar al fútbol | Así todos pueden leer. | libro
+¿Qué haces si te pierdes en una tienda? | Pedir ayuda a alguien que trabaja allí | Salir solo a la calle | Esconderme | Irme con cualquiera | Conviene saber tu nombre completo y un teléfono.
+¿Qué haces para jugar todos juntos? | Respetar los turnos | Empujar | Hacer trampas | Gritar siempre | Así todos se divierten. | pelota
+¿Qué es una familia? | Personas que se quieren y se cuidan | Un equipo de fútbol | Una clase | Una tienda | Hay muchos tipos de familias y todas son valiosas. | abuela
+¿Quién es el hermano de tu madre? | Tu tío | Tu primo | Tu abuelo | Tu padre | Y sus hijos son tus primos.
+¿Quién es la hija de tu tía? | Tu prima | Tu hermana | Tu abuela | Tu madre | Los hijos de tus tíos son tus primos. | nina
+¿Qué forma tiene nuestro planeta? | Redonda, como una pelota | Plana, como un plato | De cubo | De estrella | Se llama Tierra. | mundoEcuador
+¿Cómo se llama nuestro planeta? | Tierra | Luna | Sol | Marte | Es el planeta donde vivimos. | mundoEcuador
+¿De qué color se pinta el mar en los mapas? | Azul | Rojo | Negro | Marrón | Los ríos también se pintan de azul. | mundoEcuador
+¿Qué cae del cielo cuando hace muchísimo frío? | @nieve | @sol | @flor | @fuego | La nieve son cristalitos de hielo.
+¿Cuándo se ve la Luna mejor? | Por la noche | Al mediodía | En el desayuno | Nunca | A veces también se ve de día. | lunaLlena
+¿Qué lleva el agua desde la montaña hasta el mar? | El río | La carretera | El puente | La nube | Los ríos corren cuesta abajo.
+¿Para qué sirve un puente? | Para cruzar un río | Para dormir | Para comer | Para guardar coches | También hay puentes sobre carreteras.
+¿Qué encuentras en un parque? | Árboles y columpios | Camas | Aviones | Vacas lecheras | Es un sitio para jugar y pasear. | arbol
+¿Quién recoge la basura por la noche? | El camión de la basura | El tren | El autobús | El tractor | Trabajan mientras dormimos. | contenedor:verde
+¿Qué hay en una granja? | @vaca | @leon | @semaforo | @avion | En la granja se crían animales.
+¿Quién vive en la casa de al lado? | Los vecinos | Los piratas | Los turistas | Los reyes | Con los vecinos nos saludamos y ayudamos. | casa
+¿Qué día NO hay colegio? | El domingo | El lunes | El martes | El jueves | El sábado y el domingo son el fin de semana. | colegio
+¿Qué escribes para mandar un mensaje por correo? | @carta | @paraguas | @pelota | @cama | La carta va en un sobre con sello.
+## primaria historia 0
+¿Qué día va después del martes? | Miércoles | Lunes | Jueves | Domingo | Lunes, martes, miércoles…
+¿Qué día va después del viernes? | Sábado | Jueves | Lunes | Domingo | Viernes, sábado, domingo.
+¿Qué día va antes del jueves? | Miércoles | Viernes | Martes | Sábado | Martes, miércoles, jueves.
+¿Cuál es el primer día de la semana en España? | Lunes | Domingo | Sábado | Miércoles | En algunos países empieza el domingo.
+¿Qué mes es el último del año? | Diciembre | Enero | Agosto | Junio | El 31 de diciembre es Nochevieja.
+¿Qué mes es el primero del año? | Enero | Diciembre | Marzo | Septiembre | El 1 de enero es Año Nuevo.
+¿En qué mes empieza el colegio después del verano? | Septiembre | Julio | Agosto | Enero | En julio y agosto son las vacaciones. | colegio
+Si hoy es sábado, ¿qué día será mañana? | Domingo | Viernes | Lunes | Jueves | Después del sábado viene el domingo.
+¿Qué parte del día es cuando sale el sol? | La mañana | La noche | La tarde | La medianoche | Es la hora de desayunar. | sol
+¿Cuándo se cena? | Por la noche | Por la mañana | Al amanecer | Antes de desayunar | Es la última comida del día. | lunaLlena
+¿Qué haces primero por la mañana? | Despertarme | Cenar | Acostarme | Comer a mediodía | Después te vistes y desayunas. | reloj:8:0
+¿Qué te pones primero? | Los calcetines | Los zapatos | El abrigo | La mochila | Los zapatos van encima de los calcetines. | zapato
+¿Qué va antes, plantar la semilla o comer el fruto? | Plantar la semilla | Comer el fruto | Las dos a la vez | Ninguna | Primero se planta, luego crece y al final da fruto. | planta
+¿Quién es más mayor? | @abuela | @bebe | @nina | @huevo | La abuela nació hace más años.
+¿Quién nació hace menos tiempo? | @bebe | @abuela | @nina | @arbol | Los bebés acaban de nacer.
+¿Qué eras antes de ser niño o niña? | Un bebé | Un abuelo | Un adulto | Un maestro | Todos hemos sido bebés. | bebe
+¿Qué es más antiguo? | @castillo | @movil | @semaforo | @avion | Los castillos tienen cientos de años.
+¿Qué es más nuevo? | @movil | @carta | @vela | @castillo | Los móviles son un invento reciente.
+¿Qué medio de transporte es más antiguo? | @caballo | @avion | @coche | @tren | Las personas montan a caballo desde hace miles de años.
+¿Qué usaban los caballeros en la cabeza? | @casco | @gorro | @corona | @mochila | Un casco de metal los protegía.
+¿Qué construyeron los antiguos egipcios? | @piramides | @colegio | @castillo | @semaforo | Son enormes tumbas de piedra.
+¿Qué construyeron las personas de la Prehistoria con piedras enormes? | @dolmen | @hospital | @autobus | @molino | Se llama dolmen.
+¿Dónde se han encontrado pinturas muy antiguas de animales? | @cueva | @hospital | @avion | @tren | En cuevas como la de Altamira.
+¿Qué animales pintaban en las cuevas? | Bisontes y ciervos | Dinosaurios | Pingüinos | Jirafas | Los pintaban en cuevas como Altamira. | cueva
+¿Con qué pintaban en la Prehistoria? | Con tierra de colores y carbón | Con rotuladores | Con ceras | Con ordenador | Usaban los dedos y pinceles de pelo. | cueva
+¿De qué se hacían la ropa en la Prehistoria? | De piel de animales | De plástico | De papel | De cristal | Abrigaba del frío.
+¿Cómo encendían fuego en la Prehistoria? | Frotando palos o golpeando piedras | Con cerillas | Con un mechero | Con electricidad | Era muy difícil y lo cuidaban mucho. | fuego
+¿Cómo sabemos que existieron los dinosaurios? | Por sus huesos fósiles | Por fotos | Por vídeos | Por cartas | Los estudian los paleontólogos. | dino
+¿Qué se ponía un rey en la cabeza el día de su coronación? | Una corona | Un gorro de lana | Un casco de bici | Una gorra | De corona viene la palabra coronación. | corona
+¿Con qué defendían los caballeros su cuerpo? | Con un escudo y una armadura | Con un paraguas | Con una manta | Con un libro | Eran de metal o madera. | casco
+¿Con qué luchaban los caballeros? | Con espadas | Con lápices | Con globos | Con cucharas | Hoy se ven en los museos. | casco
+¿Qué hacía este edificio con el trigo? | Molerlo para hacer harina | Pintarlo | Congelarlo | Regarlo | El viento movía las aspas. | molino
+¿Qué llevaba agua a las ciudades romanas? | @acueducto | @teatro | @castillo | @dolmen | El acueducto de Segovia es muy famoso.
+¿Cómo lavaban la ropa antiguamente? | A mano | Con lavadora | No la lavaban | Con aspiradora | Iban al río o al lavadero. | jabon
+¿Dónde escribían los niños en la escuela hace cien años? | En una pizarra pequeña o un cuaderno | En una tableta | En el móvil | En un ordenador | Se escribía con pizarrín o con pluma. | lapiz
+¿A qué jugaban tus bisabuelos? | A la peonza y a las canicas | A la consola | Al móvil | A los videojuegos | Muchos de esos juegos se siguen jugando.
+¿Dónde podemos ver cosas muy antiguas? | En un museo | En un supermercado | En una piscina | En una gasolinera | En los museos se cuidan y se explican. | sarcofago
+¿Qué NO se debe hacer en un museo? | Tocar las obras | Mirar | Preguntar | Aprender | Podrían estropearse.
+¿Quién puede contarte cómo era el pueblo hace muchos años? | @abuela | @bebe | @gato | @pez | Los mayores tienen muchos recuerdos.
+¿Cómo eran las primeras fotos? | En blanco y negro | De colores brillantes | En vídeo | En 3D | El color llegó más tarde.
+¿Cuántos años cumples si tenías 6 y es tu cumpleaños? | 7 | 6 | 5 | 8 | Cada año cumples uno más.
+¿Quién llega a las casas la noche del 5 de enero? | Los Reyes Magos | El Ratón Pérez | Un pirata | Un astronauta | Melchor, Gaspar y Baltasar. | corona
+¿Quién viene cuando se te cae un diente? | El Ratoncito Pérez | Los Reyes Magos | El lobo | Un caballero | Lo escribió Luis Coloma para un rey niño, Alfonso XIII.
+¿Qué fiesta es la de los disfraces? | El Carnaval | La Navidad | El Día del Libro | El cumpleaños | Se celebra en febrero o marzo.
+¿Qué hacemos en Nochevieja en España? | Comer doce uvas | Pintar huevos | Buscar setas | Plantar árboles | Una con cada campanada de las doce. | reloj:12:0
+¿Qué regalamos muchas veces el Día del Libro? | @libro | @zapato | @hacha | @huevo | Es el 23 de abril.
+¿Cuál es una estación del año? | Primavera | Lunes | Enero | Mañana | Primavera, verano, otoño e invierno. | flor
+¿Qué pasa primero en un árbol? | Sale la flor | Se come la fruta | Cae la fruta | Se pudre la fruta | De la flor sale después el fruto. | flor
+¿Quién descubrió América para los europeos en 1492? | Cristóbal Colón | Un caballero | Un faraón | Un astronauta | Viajó en tres barcos. | velero
+¿Cómo viajó Colón a América? | @velero | @avion | @tren | @coche | En barcos de vela.
+¿Dónde estuvo Neil Armstrong en 1969? | @lunaLlena | @castillo | @cueva | @playa | Fue la primera persona que pisó la Luna.
+¿Qué vehículo usaban para arar el campo antes del tractor? | Un arado con bueyes o mulas | Una bici | Un tren | Un barco | Los animales tiraban del arado. | tractor
+¿Qué significa «hace mucho tiempo»? | En el pasado | Mañana | Ahora | Dentro de un rato | Los cuentos suelen pasar hace mucho tiempo. | castillo
+¿Cuándo es «mañana»? | El día después de hoy | El día antes de hoy | Hoy | El año pasado | El día antes de hoy es ayer.
+¿Qué es más largo? | Un año | Un día | Una semana | Un mes | Un año tiene 365 días.
+¿Qué es más corto? | Un minuto | Una hora | Un día | Una semana | Una hora tiene 60 minutos. | reloj:1:0
