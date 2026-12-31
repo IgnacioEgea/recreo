@@ -11,7 +11,7 @@ lengua: [
     ['«Hoja» puede ser de un árbol, de papel o de un cuchillo. Es una palabra…', ['polisémica', 'antónima', 'compuesta', 'invariable'], 'La polisemia es tener varios significados relacionados.', { img: 'otono' }],
     ['¿Qué palabra incluye a todas las demás?', ['Mueble', 'Silla', 'Mesa', 'Armario'], '«Mueble» es el hiperónimo; silla, mesa y armario son sus hipónimos.'],
     ['¿En qué modo está el verbo de «Cierra la puerta»?', ['Imperativo', 'Indicativo', 'Subjuntivo', 'Condicional'], 'El imperativo sirve para dar órdenes, consejos o instrucciones.'],
-    ['¿Qué lengua no viene del latín?', ['El euskera', 'El gallego', 'El catalán', 'El castellano'], 'El euskera ya se hablaba antes de llegar los romanos y su origen no se conoce.', { img: 'ccaa:País Vasco' }]
+    ['¿Qué lengua no viene del latín?', ['El euskera', 'El gallego', 'El catalán', 'El castellano'], 'El euskera ya se hablaba antes de que llegaran los romanos y su origen no se conoce.', { img: 'ccaa:País Vasco' }]
   ],
   [
     ['«___ libro es muy interesante, pero él no lo ha leído.»', ['Tu', 'Tú', 'Tuyo', 'Ti'], '«Tu» sin tilde es posesivo. «Tú» con tilde es el pronombre personal.', { img: 'libro' }],

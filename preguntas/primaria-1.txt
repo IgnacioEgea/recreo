@@ -98,7 +98,7 @@ Completa el refrán: «En abril, aguas ___.» | mil | cien | diez | dos | En abr
 ¿Qué pasa al mezclar agua y aceite? | El aceite queda arriba | Se convierten en hielo | El agua desaparece | Se hacen un solo líquido | El aceite es menos denso y no se mezcla. | vasoMedio
 ## primaria geografia 1
 ¿Qué forma tiene la Tierra? | Casi redonda, como una pelota | Plana | Cuadrada | Triangular | Está un poco achatada por los polos.
-¿Qué hay más en la superficie de la Tierra? | Agua | Tierra | Hielo | Arena | Casi tres cuartas partes son océanos y mares. | ola
+¿Qué ocupa más superficie en la Tierra? | El agua | La tierra firme | El hielo | La arena | Casi tres cuartas partes son océanos y mares. | ola
 ¿Cuántos océanos hay? | 5 | 7 | 3 | 10 | Pacífico, Atlántico, Índico, Ártico y Antártico.
 ¿Cómo se llama una elevación pequeña del terreno? | Colina | Valle | Llanura | Bahía | Es más baja que una montaña.
 ¿Cómo se llama el terreno entre dos montañas? | Valle | Cima | Cabo | Isla | Muchas veces lo recorre un río. | montana

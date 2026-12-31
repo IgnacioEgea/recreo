@@ -93,7 +93,9 @@ volumenes();
 const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const hablaSola = () => yo.sonido && hayVoz && yo.vol.voz > 0;
 const callar = () => { if (hayVoz) speechSynthesis.cancel(); };
-const decir = (t, l) => { const u = new SpeechSynthesisUtterance(t); u.lang = l; u.rate = .9; u.volume = (yo.vol.voz || 100) / 100; const v = speechSynthesis.getVoices(); u.voice = v.find(x => x.lang.replace('_', '-') === l) || v.find(x => x.lang.startsWith(l.slice(0, 2))) || null; speechSynthesis.speak(u); };
+const vozDe = l => { const v = speechSynthesis.getVoices(); return v.find(x => x.lang.replace('_', '-').toLowerCase() === l.toLowerCase()) || v.find(x => x.lang.startsWith(l.slice(0, 2))) || null; };
+const otroAcento = () => { const v = hayVoz && vozDe('es-ES'); return !!v && !/^es[-_]es$/i.test(v.lang); };
+const decir = (t, l) => { const u = new SpeechSynthesisUtterance(t); u.lang = l; u.rate = .9; u.volume = (yo.vol.voz || 100) / 100; u.voice = vozDe(l); speechSynthesis.speak(u); };
 const leerPregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id); callar();
   if (esMini(it.id[0])) { // se lee sola: la pregunta y, al responder, la explicación
@@ -124,7 +126,7 @@ const panel = $('#panel');
 const verPanel = () => {
   panel.innerHTML = `<h2>Sonido</h2><button class="boton${yo.sonido ? ' blanco' : ''}" id="silencio" aria-pressed="${!yo.sonido}">${yo.sonido ? 'Silenciar todo' : 'Activar el sonido'}</button>
     ${Object.entries(MANDOS).map(([k, n]) => `<label class="mando"><span>${n}<output>${yo.vol[k]}</output></span><input type="range" min="0" max="100" step="5" value="${yo.vol[k]}" data-vol="${k}" style="--v:${yo.vol[k]}%"></label>`).join('')}
-    ${/iPhone|iPad|Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1 ? '<p>Si no se oye nada, revisa que el iPad o el iPhone no esté en modo silencio.</p>' : ''}`;
+    ${/iPhone|iPad|Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1 ? '<p>Si no se oye nada, revisa que el iPad o el iPhone no esté en modo silencio.</p>' : ''}${otroAcento() ? '<p>Este dispositivo no tiene instalada una voz de España y lee con otro acento. Puedes añadirla en los ajustes de voz del dispositivo como «Español (España)».</p>' : ''}`;
   panel.classList.toggle('mudo', !yo.sonido);
 };
 const abrirPanel = si => { panel.hidden = !si; $('#sonido')?.setAttribute('aria-expanded', si); if (si) { verPanel(); $('#silencio').focus({ preventScroll: true }); } };

@@ -155,7 +155,7 @@ naturales: [
 geografia: [
   { nombre: 'De 6 a 8 años', q: [
     ['¿Dónde hay arena y mar?', 0, 'La playa es la orilla del mar cubierta de arena.', { imgs: ['playa', 'montana', 'ciudad', 'volcan'] }],
-    ['¿De qué color es el semáforo cuando puedes cruzar?', ['Verde', 'Rojo', 'Naranja', 'Azul'], 'Aunque esté verde, mira siempre a los dos lados.', { img: 'semaforo' }],
+    ['¿De qué color está el semáforo cuando puedes cruzar?', ['Verde', 'Rojo', 'Naranja', 'Azul'], 'Aunque esté verde, mira siempre a los dos lados.', { img: 'semaforo' }],
     ['¿Cuál es una montaña?', 0, 'En las montañas muy altas suele haber nieve.', { imgs: ['montana', 'playa', 'ciudad', 'ola'] }],
     ['¿Dónde hay más edificios y más coches?', ['En la ciudad', 'En el bosque', 'En la playa', 'En la montaña'], 'En los pueblos suele haber menos gente y más campo.', { img: 'ciudad' }],
     ['¿Cómo se llama el país donde está Madrid?', ['España', 'Francia', 'Italia', 'Portugal'], 'Madrid es la capital de España.'],

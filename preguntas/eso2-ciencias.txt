@@ -111,7 +111,7 @@ Una pirámide con la base estrecha y la parte alta ancha indica una población�
 ¿Qué es una política natalista? | La que anima a tener más hijos | La que prohíbe tener hijos | La que cierra las fronteras | La que crea ciudades | Por ejemplo, con ayudas y permisos para madres y padres. | bebe
 ¿Qué es la población activa? | La que trabaja o busca trabajo | La que hace deporte | La menor de 16 años | La jubilada | Los parados también son población activa.
 ¿Qué recuento oficial de población hace el INE en España? | El censo | El catastro | La bolsa | El registro civil | INE significa Instituto Nacional de Estadística.
-¿Qué consecuencia tiene el envejecimiento de la población? | Más gasto en pensiones y salud | Más colegios | Más nacimientos | Menos hospitales | Hay menos trabajadores por cada jubilado.
+¿Qué consecuencia tiene el envejecimiento de la población? | Más gasto en pensiones y sanidad | Más colegios | Más nacimientos | Menos hospitales | Hay menos trabajadores por cada jubilado.
 ¿Qué es un país receptor de migraciones? | Uno al que llegan muchas personas a vivir | Uno del que se van | Uno sin fronteras | Uno muy pequeño | España lo es, sobre todo, desde finales de los años noventa.
 ¿Qué puede ser una causa económica de la migración? | La búsqueda de empleo | Una guerra | Un terremoto | La persecución religiosa | Las otras son causas políticas, naturales o religiosas.
 ## eso2 geografia 1
@@ -125,10 +125,10 @@ Una pirámide con la base estrecha y la parte alta ancha indica una población�
 ¿Qué ciudad es una de las más pobladas del mundo? | Tokio | Toledo | Lisboa | Ginebra | Su área metropolitana supera los 30 millones de habitantes. | mundo:Asia
 ¿Qué zona de la ciudad concentra oficinas y grandes empresas? | El centro de negocios | La zona agrícola | El casco histórico | El cinturón verde | En Madrid, por ejemplo, alrededor de la Castellana.
 ¿Qué función principal tiene una ciudad como Salamanca, famosa por su universidad? | Cultural | Minera | Militar | Pesquera | Las ciudades pueden tener varias funciones a la vez.
-¿Qué es la agricultura de regadío? | La que añade agua a la de lluvia | La que solo usa la lluvia | La que no usa tierra | La de los bosques | La de secano depende de la lluvia.
+¿Qué es la agricultura de regadío? | La que riega los campos | La que solo usa la lluvia | La que no usa tierra | La de los bosques | La de secano depende de la lluvia.
 ¿Qué cultivos forman la «trilogía mediterránea»? | Trigo, vid y olivo | Arroz, maíz y patata | Tomate, cacao y café | Naranja, plátano y soja | Son cultivos tradicionales de secano.
 ¿Qué provincia produce más aceite de oliva en España? | Jaén | Lugo | Gerona | Vizcaya | Es la mayor zona olivarera del mundo. | ccaa:Andalucía
-¿Qué es un cultivo intensivo? | El que saca mucha producción de poca superficie | El que ocupa mucho terreno y produce poco | El que se abandona | El que crece solo | Los invernaderos de Almería son un ejemplo.
+¿Qué es un cultivo intensivo? | El que obtiene mucha producción en poca superficie | El que ocupa mucho terreno y produce poco | El que se abandona | El que crece solo | Los invernaderos de Almería son un ejemplo.
 ¿Qué es la ganadería extensiva? | La de animales que pastan en grandes espacios | La de granjas cerradas | La cría de peces | La caza | En la dehesa se crían así cerdos y vacas. | vaca
 ¿Cómo se llama la cría de peces y mariscos? | Acuicultura | Apicultura | Silvicultura | Avicultura | La apicultura es la cría de abejas. | pez
 ¿Qué comunidad destaca en la cría de mejillón? | Galicia | Aragón | La Rioja | Madrid | Se cría en bateas, en las rías. | ccaa:Galicia

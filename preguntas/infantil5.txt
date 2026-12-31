@@ -24,7 +24,7 @@
 ¿Quién vive en la pecera? | pez gato pajaro | El pez vive en la pecera.
 ¿Quién vive en la charca? | rana leon caballo | La rana vive en la charca.
 ¿Qué animal es salvaje? | elefante perro gallina | El elefante es un animal salvaje.
-¿Qué animal es doméstico, vive con las personas? | perro leon elefante | El perro es un animal doméstico.
+¿Qué animal es doméstico y vive con las personas? | perro leon elefante | El perro es un animal doméstico.
 ¿Qué animal come carne? | leon oveja caballo | El león es carnívoro: come carne.
 ¿Qué animal solo come plantas? | vaca leon arana | La vaca es herbívora: come plantas.
 ¿Qué animal caza moscas con la lengua? | rana vaca pato | La rana tiene una lengua larga y pegajosa.
@@ -56,15 +56,15 @@
 ¿Qué animal puso este huevo que comemos? | gallina oveja vaca | Lo puso una gallina. | huevo
 ¿Quién fabrica la miel que tomamos? | abeja mariposa arana | Las abejas fabrican la miel.
 ¿Qué es un ser vivo? | flor llave coche | La flor nace, crece y muere: es un ser vivo.
-¿Qué cosa no está viva? | pelota arbol gato | La pelota no nace ni crece.
+¿Qué no es un ser vivo? | pelota arbol gato | La pelota no nace ni crece.
 ¿Qué necesita agua para vivir? | planta silla libro | La planta necesita agua.
 ¿Qué necesita comer para vivir? | perro tren campana | El perro come para vivir.
-¿Qué cosa puede crecer? | bebe zapato mesa | El bebé crece.
+¿Quién crece y se hace mayor? | bebe zapato mesa | El bebé crece.
 ¿Qué necesitan las plantas además de agua y tierra? | sol helado movil | Las plantas necesitan la luz del sol.
 Plantas una semilla y la riegas. ¿Qué sale? | planta huevo coche | De la semilla sale una planta.
 ¿Qué crece después en un manzano, cuando se va la flor? | cont:1:manzana huevo pan | De la flor sale la manzana. | flor
 ¿Qué planta vive donde casi no llueve? | cactus seta flor | El cactus guarda agua dentro.
-¿Qué planta es la más alta? | arbol flor seta | El árbol es la más alta.
+¿Cuál es la planta más alta? | arbol flor seta | El árbol es la planta más alta.
 ¿Qué sale en el bosque cuando llueve y tiene sombrero? | seta cactus sol | La seta. No es una planta: es un hongo.
 ¿Qué verdura crece bajo la tierra? | zanahoria platano pan | La zanahoria es una raíz.
 ¿En qué dibujo se caen las hojas del árbol? | otono nieve playa | En otoño caen las hojas.
@@ -133,7 +133,7 @@ Morado, amarillo, morado, amarillo. ¿Qué color va ahora? | globo:#8a4fd0 globo
 ¿Qué flecha señala hacia la izquierda? | flecha:izquierda flecha:derecha flecha:abajo | Esta va hacia la izquierda.
 El avión despega. ¿Hacia dónde va? | flecha:arriba flecha:abajo flecha:izquierda | El avión sube. | avion
 Llueve. ¿Hacia dónde caen las gotas? | flecha:abajo flecha:arriba flecha:derecha | Las gotas caen hacia abajo. | lluvia
-Mira la flecha. ¿Cuál señala al otro lado? | flecha:izquierda flecha:derecha flecha:arriba | Derecha e izquierda son lados contrarios. | flecha:derecha
+Mira la flecha. ¿Cuál señala hacia el otro lado? | flecha:izquierda flecha:derecha flecha:arriba | Derecha e izquierda son lados contrarios. | flecha:derecha
 ¿Qué cinta es la más larga? | cinta:10 cinta:6 cinta:3 | Esta es la más larga.
 ¿Qué cinta es la más corta? | cinta:3 cinta:6 cinta:10 | Esta es la más corta.
 ¿Qué cinta mide igual que la de arriba? | cinta:6 cinta:3 cinta:10 | Las dos miden igual. | cinta:6
@@ -152,13 +152,13 @@ Lleno, medio lleno… ¿cuál sigue? | vasoVacio vasoLleno vasoMedio | El vacío
 ¿Qué color sale al mezclar amarillo y rojo? | globo:#f58a1f globo:#8a4fd0 globo:#38b35a | Sale naranja. | mezcla:#ffd034:#d6263b
 ¿Qué color sale al mezclar blanco y rojo? | globo:#ff8fc0 globo:#8a4fd0 globo:#f58a1f | Sale rosa. | mezcla:#ffffff:#d6263b
 ¿Qué color sale al mezclar amarillo y azul? | globo:#38b35a globo:#8a4fd0 globo:#f58a1f | Sale verde. | mezcla:#ffd034:#1f56c9
-¿Cuál no es un cuerpo que ruede? | cuerpo:piramide cuerpo:esfera cuerpo:cilindro | La pirámide no rueda.
-¿Dónde ha rodado la pelota? Está bajo la mesa. | pos:debajo pos:sobre pos:lado | La pelota está debajo de la mesa.
+¿Cuál de estos cuerpos no rueda? | cuerpo:piramide cuerpo:esfera cuerpo:cilindro | La pirámide no rueda.
+La pelota ha rodado y ha acabado debajo de la mesa. ¿Qué dibujo es? | pos:debajo pos:sobre pos:lado | La pelota está debajo de la mesa.
 La pelota no está encima ni debajo de la mesa. ¿Dónde está? | pos:lado pos:sobre pos:debajo | Está al lado.
 La pelota no está dentro de la caja ni encima. ¿Dónde está? | pos:fuera pos:dentro pos:encima | Está fuera.
 ¿Qué reloj marca las tres en punto? La aguja pequeña señala el tres. | reloj:3:0 reloj:6:0 reloj:9:0 | Son las tres en punto.
 ¿Qué reloj marca las seis en punto? La aguja pequeña señala el seis. | reloj:6:0 reloj:2:0 reloj:10:0 | Son las seis en punto.
-¿Qué moneda es la de dos euros? Tiene un dos. | moneda:2 moneda:1 rueda | Esta es la moneda de dos euros.
+¿Cuál es la moneda de dos euros? Tiene un dos. | moneda:2 moneda:1 rueda | Esta es la moneda de dos euros.
 ¿Dónde está pintado medio círculo? | frac:1:2 frac:1:4 frac:2:3 | Está pintada la mitad.
 ¿Qué tiene forma de triángulo? | montana libro pelota | La montaña termina en punta como un triángulo.
 ¿Qué dibujo no es azul, ni rojo, ni verde? | globo:#ffd034 globo:#d6263b globo:#38b35a | Es el amarillo.
@@ -263,7 +263,7 @@ El sentido de la vista está en… | ojo oreja mano | Vemos con los ojos.
 El sentido del oído está en… | oreja nariz ojo | Oímos con los oídos.
 El sentido del olfato está en… | nariz mano oreja | Olemos con la nariz.
 El sentido del tacto lo usamos mucho con… | mano nariz ojo | Tocamos con las manos.
-¿De qué tenemos solo una en la cara? | nariz ojo oreja | Tenemos una nariz, dos ojos y dos orejas.
+¿Qué parte de la cara no está repetida? | nariz ojo oreja | Tenemos una nariz, dos ojos y dos orejas.
 ¿Qué órgano mueve la sangre? | corazon ojo mano | El corazón mueve la sangre.
 ¿Qué late más deprisa cuando corres? | corazon nariz oreja | El corazón late más deprisa.
 ¿Qué parte del cuerpo tiene cinco dedos? | mano oreja nariz | La mano tiene cinco dedos.
@@ -277,12 +277,12 @@ He perdido mi peluche. ¿Qué cara pongo? | emo:triste emo:alegre emo:enfadado |
 Está muy oscuro y no veo nada. ¿Qué cara pongo? | emo:miedo emo:alegre emo:enfadado | Tengo miedo. Puedo encender una luz.
 Alguien ha roto mi dibujo a propósito. ¿Qué cara pongo? | emo:enfadado emo:alegre emo:miedo | Me enfado. Le digo que no me ha gustado.
 Un amigo me invita a su cumpleaños. ¿Qué cara pongo? | emo:alegre emo:enfadado emo:triste | Estoy contento.
-¿Quién necesita que le pregunten «qué te pasa»? | emo:triste emo:alegre pelota | Está triste y le ayuda hablar.
+¿Quién necesita que le pregunten «qué te pasa»? | emo:triste emo:alegre pelota | Está triste y hablar le ayuda.
 ¿Quién necesita calmarse y respirar hondo? | emo:enfadado emo:alegre emo:triste | Está enfadado. Respirar hondo ayuda.
 Le doy las gracias a mi amiga. ¿Qué cara pone? | emo:alegre emo:triste emo:miedo | A todos nos gusta que nos den las gracias.
 Un niño se ha caído y se ha hecho daño. ¿Qué cara tiene? | emo:triste emo:alegre emo:enfadado | Le duele. Le ayudamos a levantarse.
 ¿Qué haces primero al levantarte? Toca de dónde sales. | cama colegio playa | Primero sales de la cama.
-¿Qué te pones antes de los zapatos y sobre el cuerpo? | camiseta casco paraguas | Primero la camiseta.
+¿Qué te pones antes que los zapatos? | camiseta casco paraguas | Primero nos ponemos la camiseta.
 ¿Qué te pones al final para salir a la calle? | zapato cama jabon | Los zapatos van al final.
 Por la mañana desayunas y luego vas al… | colegio cama lunaLlena | Vas al colegio.
 Ya es de noche. ¿Qué toca ahora? | cama colegio playa | Toca dormir.
@@ -310,7 +310,7 @@ Hoy es invierno y hace mucho frío. ¿Qué vemos en la montaña? | nieve flor pl
 ¿Qué dibujo es del verano? | playa nieve otono | En verano vamos a la playa.
 ¿Qué dibujo es del invierno? | nieve playa flor | En invierno nieva.
 ¿Qué te pones en verano? | camiseta gorro paraguas | Una camiseta de manga corta.
-¿Qué te pones en invierno en la cabeza? | gorro corona casco | Un gorro de lana.
+¿Qué te pones en la cabeza en invierno? | gorro corona casco | Un gorro de lana.
 Ha salido el sol después de llover. ¿Qué cierras? | paraguas libro cama | Cierras el paraguas. | sol
 ¿Qué hay en el cielo cuando es de noche? | lunaLlena sol arbol | La luna y las estrellas.
 ¿Quién nació hace más años? | abuela nina bebe | La abuela nació antes.
@@ -330,7 +330,7 @@ Seré mayor y tendré nietos. ¿Quién seré? | abuela bebe nina | Seré abuela.
 ¿A qué contenedor va un brik de leche? | contenedor:amarillo contenedor:azul contenedor:verde | Los briks van al amarillo. | leche
 ¿Qué apagas cuando te vas del cuarto? | bombilla cama silla | Apagas la luz para ahorrar.
 ¿Qué no hay que malgastar? Toca lo que sale del grifo. | gota pelota zapato | El agua es un tesoro.
-Un amigo se ha olvidado el almuerzo. ¿Qué le puedes dar? | platano zapato llave | Compartes tu fruta.
+A un amigo se le ha olvidado el almuerzo. ¿Qué le puedes dar? | platano zapato llave | Compartes tu fruta.
 Has tirado los juguetes al suelo. ¿Qué recoges? | pelota arbol sol | Recogemos cuando acabamos de jugar.
 Hay un bebé dormido. ¿Qué no tocamos ahora? | tambor cama libro | El tambor hace mucho ruido. | bebe
 Es la hora del cuento. ¿Qué cogemos? | libro tambor pelota | Cogemos un libro.

@@ -164,7 +164,7 @@ geografia: [
     ['¿Qué luz del semáforo te dice que pares?', ['La roja', 'La verde', 'La azul', 'La blanca'], 'Rojo es parar.', { img: 'semaforo' }],
     ['¿Cómo se llama el lugar donde vivimos muchos vecinos?', ['Barrio', 'Océano', 'Desierto', 'Planeta'], 'En un barrio hay calles, casas, tiendas y parques.'],
     ['¿En qué viajan muchas personas a la vez?', 0, 'El autobús es un transporte público y contamina menos por persona que ir en coche.', { imgs: ['autobus', 'caballo', 'paraguas', 'arbol'] }],
-    ['¿Qué ponemos en el coche antes de arrancar?', ['El cinturón', 'El paraguas', 'La mochila', 'El gorro'], 'Los niños también necesitan una silla adecuada a su tamaño.']
+    ['¿Qué nos ponemos en el coche antes de arrancar?', ['El cinturón', 'El paraguas', 'La mochila', 'El gorro'], 'Los niños también necesitan una silla adecuada a su tamaño.']
   ],
   [
     ['¿Por dónde sale el Sol, más o menos?', ['Por el este', 'Por el oeste', 'Por el norte', 'Por el sur'], 'Y se pone por el oeste.', { img: 'brujula' }],
@@ -181,7 +181,7 @@ geografia: [
   [
     ['¿Cuál es la forma de gobierno de España?', ['Monarquía parlamentaria', 'República', 'Monarquía absoluta', 'Imperio'], 'Hay un rey, pero las leyes las aprueban las Cortes, elegidas por los ciudadanos.'],
     ['¿Cuántos países forman la Unión Europea desde 2020?', ['27', '12', '50', '19'], 'Eran 28 hasta que salió el Reino Unido.'],
-    ['¿Cómo se llama el cambio de lugar de residencia de una persona a otro país?', ['Migración', 'Natalidad', 'Turismo', 'Población'], 'Se puede migrar por trabajo, por estudios o para huir de una guerra.'],
+    ['¿Cómo se llama el hecho de irse a vivir a otro país?', ['Migración', 'Natalidad', 'Turismo', 'Población'], 'Se puede migrar por trabajo, por estudios o para huir de una guerra.'],
     ['¿Qué clima tiene inviernos suaves y veranos secos y calurosos?', ['Mediterráneo', 'Polar', 'De montaña', 'Ecuatorial'], 'Es el clima de gran parte de la costa este y sur de España.'],
     ['¿Qué río es este?', ['Duero', 'Ebro', 'Guadalquivir', 'Segura'], 'Nace en los Picos de Urbión, en Soria, y desemboca en Oporto.', { img: 'rio:Duero' }],
     ['¿Qué comunidad autónoma está pintada?', ['País Vasco', 'Asturias', 'Cantabria', 'Navarra'], 'La forman Álava, Bizkaia y Gipuzkoa.', { img: 'ccaa:País Vasco' }],

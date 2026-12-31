@@ -86,9 +86,9 @@ Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana p
 ¿Qué sale de algunas flores y nos podemos comer? | El fruto | La raíz | El tallo | La tierra | La manzana es un fruto. | cont:1:manzana
 ¿Qué verdura crece bajo tierra? | @zanahoria | @platano | @pan | @huevo | La zanahoria es una raíz.
 ¿Con qué sentido notas si algo quema? | Con el tacto | Con la vista | Con el oído | Con el olfato | Está en la piel. | fuego
-¿Con qué sentido sabes si un helado es de fresa? | Con el gusto | Con el oído | Con el tacto | Con la vista cerrada | La lengua nota los sabores. | helado
+¿Con qué sentido sabes si un helado es de fresa? | Con el gusto | Con el oído | Con el tacto | Con la vista | La lengua nota los sabores. | helado
 ¿Cuántos dedos tienes en las dos manos? | 10 | 5 | 8 | 20 | 5 y 5 son 10. | mano
-¿Qué parte del cuerpo se dobla en el brazo? | El codo | La rodilla | El cuello | El tobillo | La rodilla se dobla en la pierna.
+¿Cómo se llama la parte por la que se dobla el brazo? | El codo | La rodilla | El cuello | El tobillo | La pierna se dobla por la rodilla.
 ¿Qué tenemos dentro del cuerpo que es duro? | Los huesos | La sangre | Los músculos | La piel | Los huesos nos sostienen.
 ¿Qué late dentro del pecho? | @corazon | @mano | @ojo | @oreja | El corazón mueve la sangre.
 ¿Qué usas para lavarte los dientes? | @cepillo | @jabon | @tijeras | @lapiz | Con pasta y agua, después de comer.
@@ -98,15 +98,15 @@ Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana p
 ¿Qué alimento viene de la vaca? | @leche | @huevo | @platano | @pan | Con la leche se hacen queso y yogur.
 ¿Con qué se hace el pan? | Con harina de trigo | Con leche de oveja | Con arena | Con zanahorias | El trigo se muele y sale harina. | pan
 ¿Qué comida NO debes tomar todos los días? | Chucherías | Fruta | Verdura | Agua | Tienen mucho azúcar.
-¿Qué te proteges del sol con la crema solar? | La piel | El pelo | Los dientes | La ropa | También ayudan la gorra y la sombra. | sol
+¿Qué proteges con la crema solar? | La piel | El pelo | Los dientes | La ropa | También ayudan la gorra y la sombra. | sol
 ¿Qué estación llega después del invierno? | La primavera | El otoño | El verano | Otro invierno | Salen flores y hojas nuevas. | flor
 ¿Qué estación es la más calurosa? | El verano | El invierno | El otoño | La primavera | Mucha gente va a la playa. | playa
 ¿Qué dibujo es de otoño? | @otono | @nieve | @playa | @flor | Las hojas se ponen naranjas y caen.
 ¿Qué está hecho de agua congelada? | @cubito | @huevo | @pan | @libro | El hielo es agua muy fría.
 ¿Qué ocurre si metes agua en el congelador? | Se hace hielo | Se hace humo | Se quema | Se hace pan | Con frío, el agua se congela. | cubito
-¿Qué cosa quema? | @fuego | @nieve | @cubito | @flor | No te acerques nunca al fuego.
-¿Qué cosa está muy fría? | @nieve | @fuego | @sol | @vela | La nieve es agua helada.
-¿Qué cosa es blanda? | Una almohada | Una piedra | Un ladrillo | Una llave | Se hunde cuando la aprietas.
+¿Qué quema? | @fuego | @nieve | @cubito | @flor | No te acerques nunca al fuego.
+¿Qué está muy frío? | @nieve | @fuego | @sol | @vela | La nieve es agua helada.
+¿Qué es blando? | Una almohada | Una piedra | Un ladrillo | Una llave | Se hunde cuando la aprietas.
 ¿De qué está hecho un libro? | De papel | De cristal | De hierro | De agua | El papel sale de la madera de los árboles. | libro
 ¿De qué está hecha una llave? | De metal | De papel | De tela | De madera | El metal es duro y resistente. | llave
 ¿Qué contenedor es para el papel y el cartón? | @contenedor:azul | @contenedor:verde | @contenedor:amarillo | @contenedor:marron | Azul para papel y cartón.
@@ -135,18 +135,18 @@ Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana p
 ¿Dónde compras plátanos? | En la frutería | En la zapatería | En la juguetería | En la librería | Allí venden fruta y verdura. | platano
 ¿Dónde compras medicinas? | En la farmacia | En la frutería | En la panadería | En la papelería | En España tiene una cruz verde.
 ¿Dónde ves una obra con actores en directo? | @teatro | @hospital | @colegio | @tractor | En el teatro.
-¿Dónde viven muchas personas en pisos altos? | @ciudad | @playa | @montana | @cueva | En la ciudad.
+¿Dónde viven muchas personas en bloques de pisos? | @ciudad | @playa | @montana | @cueva | En la ciudad.
 ¿Dónde hay nieve muchas veces en invierno? | En las montañas altas | En la playa | En el fondo del mar | En el desierto | Cuanto más alto, más frío. | montana
 ¿Qué transporte tiene dos ruedas? | @bici | @coche | @autobus | @tren | La bici tiene dos ruedas.
 ¿Qué transporte lleva a muchos niños al colegio? | @autobus | @bici | @velero | @avion | El autobús escolar.
 ¿Qué transporte puede cruzar el océano volando? | @avion | @tren | @bici | @tractor | Los aviones vuelan muy lejos.
 ¿Qué transporte necesita viento? | @velero | @coche | @tren | @tractor | El viento empuja las velas.
-¿Qué transporte NO hace ruido de motor? | @bici | @coche | @tractor | @avion | La mueves tú con las piernas.
+¿Qué transporte no tiene motor? | @bici | @coche | @tractor | @avion | La bici la mueves tú con las piernas.
 ¿Qué necesitas si llueve? | @paraguas | @helado | @tijeras | @pelota | Te protege de la lluvia.
 ¿Qué te pones en los pies para salir a la calle? | @zapato | @gorro | @camiseta | @mochila | Los zapatos protegen los pies.
 ¿Qué abre la puerta de casa? | @llave | @lapiz | @cepillo | @zanahoria | La llave gira en la cerradura.
 ¿Dónde llevas los libros al colegio? | @mochila | @cama | @zapato | @vasoLleno | En la mochila.
-¿Qué hay en la playa? | Arena | Nieve | Vías de tren | Semáforos | La arena son trocitos muy pequeños de roca y conchas. | playa
+¿Qué hay en la playa? | Arena | Nieve | Vías de tren | Semáforos | La arena está hecha de trocitos muy pequeños de roca y de conchas. | playa
 ¿Qué tiempo hace? | Hace sol | Llueve | Nieva | Hay tormenta | El cielo está despejado. | sol
 ¿Qué tiempo hace? | Nieva | Hace sol | Llueve | Hace calor | Hay nieve por todas partes. | nieve
 ¿Dónde está la pelota? | Dentro de la caja | Fuera de la caja | Encima de la mesa | Debajo de la mesa | Está dentro. | pos:dentro
@@ -155,7 +155,7 @@ Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana p
 ¿Con qué mano escriben las personas zurdas? | Con la izquierda | Con la derecha | Con las dos a la vez | Con ninguna | Las personas diestras escriben con la derecha. | mano
 ¿Qué debes hacer antes de cruzar? | Mirar a los dos lados | Correr | Cerrar los ojos | Mirar el móvil | Y cruzar de la mano de un mayor. | semaforo
 ¿Por dónde caminas en la calle? | Por la acera | Por la carretera | Por las vías | Por el carril bici | La carretera es para los coches.
-¿Qué haces cuando sube una persona mayor al autobús lleno? | Le dejo mi asiento | Me tumbo | La empujo | Grito | Es un gesto amable. | abuela
+¿Qué haces si el autobús va lleno y sube una persona mayor? | Le dejo mi asiento | Me tumbo | La empujo | Grito | Es un gesto amable. | abuela
 ¿Qué haces en la biblioteca? | Hablar bajito | Correr | Gritar | Jugar al fútbol | Así todos pueden leer. | libro
 ¿Qué haces si te pierdes en una tienda? | Pedir ayuda a alguien que trabaja allí | Salir solo a la calle | Esconderme | Irme con cualquiera | Conviene saber tu nombre completo y un teléfono.
 ¿Qué haces para jugar todos juntos? | Respetar los turnos | Empujar | Hacer trampas | Gritar siempre | Así todos se divierten. | pelota
@@ -165,12 +165,12 @@ Ordena: «come · Ana · pan». | Ana come pan. | Pan Ana come. | Come Ana Ana p
 ¿Qué forma tiene nuestro planeta? | Redonda, como una pelota | Plana, como un plato | De cubo | De estrella | Se llama Tierra. | mundoEcuador
 ¿Cómo se llama nuestro planeta? | Tierra | Luna | Sol | Marte | Es el planeta donde vivimos. | mundoEcuador
 ¿De qué color se pinta el mar en los mapas? | Azul | Rojo | Negro | Marrón | Los ríos también se pintan de azul. | mundoEcuador
-¿Qué cae del cielo cuando hace muchísimo frío? | @nieve | @sol | @flor | @fuego | La nieve son cristalitos de hielo.
+¿Qué cae del cielo cuando hace muchísimo frío? | @nieve | @sol | @flor | @fuego | Los copos de nieve son cristalitos de hielo.
 ¿Cuándo se ve la Luna mejor? | Por la noche | Al mediodía | En el desayuno | Nunca | A veces también se ve de día. | lunaLlena
 ¿Qué lleva el agua desde la montaña hasta el mar? | El río | La carretera | El puente | La nube | Los ríos corren cuesta abajo.
 ¿Para qué sirve un puente? | Para cruzar un río | Para dormir | Para comer | Para guardar coches | También hay puentes sobre carreteras.
 ¿Qué encuentras en un parque? | Árboles y columpios | Camas | Aviones | Vacas lecheras | Es un sitio para jugar y pasear. | arbol
-¿Quién recoge la basura por la noche? | El camión de la basura | El tren | El autobús | El tractor | Trabajan mientras dormimos. | contenedor:verde
+¿Qué vehículo recoge la basura por la noche? | El camión de la basura | El tren | El autobús | El tractor | Sus trabajadores la recogen mientras dormimos. | contenedor:verde
 ¿Qué hay en una granja? | @vaca | @leon | @semaforo | @avion | En la granja se crían animales.
 ¿Quién vive en la casa de al lado? | Los vecinos | Los piratas | Los turistas | Los reyes | Con los vecinos nos saludamos y ayudamos. | casa
 ¿Qué día NO hay colegio? | El domingo | El lunes | El martes | El jueves | El sábado y el domingo son el fin de semana. | colegio
@@ -189,7 +189,7 @@ Si hoy es sábado, ¿qué día será mañana? | Domingo | Viernes | Lunes | Juev
 ¿Qué haces primero por la mañana? | Despertarme | Cenar | Acostarme | Comer a mediodía | Después te vistes y desayunas. | reloj:8:0
 ¿Qué te pones primero? | Los calcetines | Los zapatos | El abrigo | La mochila | Los zapatos van encima de los calcetines. | zapato
 ¿Qué va antes, plantar la semilla o comer el fruto? | Plantar la semilla | Comer el fruto | Las dos a la vez | Ninguna | Primero se planta, luego crece y al final da fruto. | planta
-¿Quién es más mayor? | @abuela | @bebe | @nina | @huevo | La abuela nació hace más años.
+¿Quién tiene más años? | @abuela | @bebe | @nina | @huevo | La abuela nació hace más años.
 ¿Quién nació hace menos tiempo? | @bebe | @abuela | @nina | @arbol | Los bebés acaban de nacer.
 ¿Qué eras antes de ser niño o niña? | Un bebé | Un abuelo | Un adulto | Un maestro | Todos hemos sido bebés. | bebe
 ¿Qué es más antiguo? | @castillo | @movil | @semaforo | @avion | Los castillos tienen cientos de años.
@@ -207,21 +207,21 @@ Si hoy es sábado, ¿qué día será mañana? | Domingo | Viernes | Lunes | Juev
 ¿Qué se ponía un rey en la cabeza el día de su coronación? | Una corona | Un gorro de lana | Un casco de bici | Una gorra | De corona viene la palabra coronación. | corona
 ¿Con qué defendían los caballeros su cuerpo? | Con un escudo y una armadura | Con un paraguas | Con una manta | Con un libro | Eran de metal o madera. | casco
 ¿Con qué luchaban los caballeros? | Con espadas | Con lápices | Con globos | Con cucharas | Hoy se ven en los museos. | casco
-¿Qué hacía este edificio con el trigo? | Molerlo para hacer harina | Pintarlo | Congelarlo | Regarlo | El viento movía las aspas. | molino
+¿Qué se hacía con el trigo en este edificio? | Molerlo para hacer harina | Pintarlo | Congelarlo | Regarlo | El viento movía las aspas. | molino
 ¿Qué llevaba agua a las ciudades romanas? | @acueducto | @teatro | @castillo | @dolmen | El acueducto de Segovia es muy famoso.
 ¿Cómo lavaban la ropa antiguamente? | A mano | Con lavadora | No la lavaban | Con aspiradora | Iban al río o al lavadero. | jabon
 ¿Dónde escribían los niños en la escuela hace cien años? | En una pizarra pequeña o un cuaderno | En una tableta | En el móvil | En un ordenador | Se escribía con pizarrín o con pluma. | lapiz
 ¿A qué jugaban tus bisabuelos? | A la peonza y a las canicas | A la consola | Al móvil | A los videojuegos | Muchos de esos juegos se siguen jugando.
 ¿Dónde podemos ver cosas muy antiguas? | En un museo | En un supermercado | En una piscina | En una gasolinera | En los museos se cuidan y se explican. | sarcofago
 ¿Qué NO se debe hacer en un museo? | Tocar las obras | Mirar | Preguntar | Aprender | Podrían estropearse.
-¿Quién puede contarte cómo era el pueblo hace muchos años? | @abuela | @bebe | @gato | @pez | Los mayores tienen muchos recuerdos.
+¿Quién puede contarte cómo era tu pueblo hace muchos años? | @abuela | @bebe | @gato | @pez | Los mayores tienen muchos recuerdos.
 ¿Cómo eran las primeras fotos? | En blanco y negro | De colores brillantes | En vídeo | En 3D | El color llegó más tarde.
 ¿Cuántos años cumples si tenías 6 y es tu cumpleaños? | 7 | 6 | 5 | 8 | Cada año cumples uno más.
 ¿Quién llega a las casas la noche del 5 de enero? | Los Reyes Magos | El Ratón Pérez | Un pirata | Un astronauta | Melchor, Gaspar y Baltasar. | corona
-¿Quién viene cuando se te cae un diente? | El Ratoncito Pérez | Los Reyes Magos | El lobo | Un caballero | Lo escribió Luis Coloma para un rey niño, Alfonso XIII.
+¿Quién viene cuando se te cae un diente? | El Ratoncito Pérez | Los Reyes Magos | El lobo | Un caballero | El cuento lo escribió Luis Coloma para el rey Alfonso XIII, que entonces era un niño.
 ¿Qué fiesta es la de los disfraces? | El Carnaval | La Navidad | El Día del Libro | El cumpleaños | Se celebra en febrero o marzo.
 ¿Qué hacemos en Nochevieja en España? | Comer doce uvas | Pintar huevos | Buscar setas | Plantar árboles | Una con cada campanada de las doce. | reloj:12:0
-¿Qué regalamos muchas veces el Día del Libro? | @libro | @zapato | @hacha | @huevo | Es el 23 de abril.
+¿Qué se suele regalar el Día del Libro? | @libro | @zapato | @hacha | @huevo | Es el 23 de abril.
 ¿Cuál es una estación del año? | Primavera | Lunes | Enero | Mañana | Primavera, verano, otoño e invierno. | flor
 ¿Qué pasa primero en un árbol? | Sale la flor | Se come la fruta | Cae la fruta | Se pudre la fruta | De la flor sale después el fruto. | flor
 ¿Quién descubrió América para los europeos en 1492? | Cristóbal Colón | Un caballero | Un faraón | Un astronauta | Viajó en tres barcos. | velero

@@ -30,7 +30,7 @@ for (const [k, l] of Object.entries(require('./mates.js'))) { const [e, n] = k.s
 require('./ingles6.js').forEach(q => meter('primaria', 'ingles', 0, q));
 require('./contar.js').forEach(q => meter('infantil', 'contar', 0, q));
 require('./contar5.js').forEach(q => meter('infantil5', 'contar', 0, q));
-const linea = q => '  ' + JSON.stringify(q).replace(/"((?:[^"\\]|\\.)*)"(:)?/g, (m, s, d) => d ? s + ':' : `'${JSON.parse(`"${s}"`).replace(/'/g, "\\'")}'`).replace(/,(?=['\[{0])/g, ', ');
+const linea = q => '  ' + JSON.stringify(q).replace(/"((?:[^"\\]|\\.)*)"(:)?/g, (m, s, d) => d ? s + ':' : `'${JSON.parse(`"${s}"`).replace(/'/g, "\\'")}'`).replace(/,(?=['\[{])|(?<='),(?=0)/g, ', ');
 const AVISO = '// Archivo generado con herramientas/montar.js a partir de preguntas/ y de las plantillas. No editar a mano.\n';
 for (const [e, f] of [['infantil', 'banco-mas-infantil'], ['infantil5', 'banco-5anos'], ['primaria', 'banco-mas-primaria'], ['eso', 'banco-mas-eso'], ['eso2', 'banco-2eso']]) {
   const as = Object.entries(B[e]).map(([a, ns]) => `${a}: [${Array.from(ns, (q = [], n) => ENTERAS[e] ? `{ nombre: '${e === 'eso2' ? NIVELES[a][n] : '5 años'}', q: [\n${q.map(linea).join(',\n')}\n]}` : `[\n${q.map(linea).join(',\n')}\n]`).join(', ')}]`).join(',\n');

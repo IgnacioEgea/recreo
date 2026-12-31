@@ -6,7 +6,7 @@ En «Compramos pan», el sujeto es… | omitido (nosotros) | pan | impersonal | 
 En «Marta está cansada», ¿qué función tiene «cansada»? | Atributo | Complemento directo | Sujeto | Complemento circunstancial | Con ser, estar y parecer, la cualidad del sujeto es el atributo.
 ¿Cuáles son los verbos copulativos? | Ser, estar y parecer | Haber, tener y hacer | Ir, venir y volver | Decir, contar y hablar | Unen el sujeto con el atributo.
 En «Regalé flores a mi madre», ¿cuál es el complemento indirecto? | a mi madre | flores | regalé | mi | Se puede cambiar por «le»: le regalé flores.
-En «Leí la carta», ¿por qué pronombre se cambia «la carta»? | la | le | se | lo | El complemento directo femenino singular se sustituye por «la»: la leí.
+En «Leí la carta», ¿qué pronombre sustituye a «la carta»? | la | le | se | lo | El complemento directo femenino singular se sustituye por «la»: la leí.
 En «Llegamos ayer por la tarde», «ayer» es un complemento circunstancial de… | tiempo | lugar | modo | cantidad | Responde a la pregunta «¿cuándo?».
 En «Trabaja con cuidado», «con cuidado» es un complemento circunstancial de… | modo | lugar | tiempo | causa | Responde a la pregunta «¿cómo?».
 ¿Qué oración está en voz pasiva? | El gol fue marcado por Ana | Ana marcó un gol | Ana está contenta | Marcaron un gol | La pasiva se forma con «ser» y el participio.
@@ -31,7 +31,7 @@ En «El libro que me prestaste es genial», «que» es un pronombre… | relativ
 ## eso2 lengua 1
 ¿Cuál es la forma correcta? | hubiera | ubiera | huviera | hubiéra | Todas las formas del verbo «haber» llevan h, y esta se escribe con b.
 «___ gente en la sala.» | Había | Habían | Abía | Haviá | «Haber» impersonal se usa siempre en singular.
-«No sé ___ hacer.» | qué | que | quien | cual | Es interrogativo indirecto, así que lleva tilde.
+«No sé ___ hacer.» | qué | que | quien | cual | Introduce una pregunta indirecta, así que lleva tilde.
 «Quiero ___ vengas.» | que | qué | cuál | de que | Aquí «que» es una conjunción y no lleva tilde.
 «Dime ___ has llegado tarde.» | por qué | porque | porqué | por que | «Por qué» separado y con tilde sirve para preguntar.
 «Nadie entiende el ___ de su enfado.» | porqué | por qué | porque | por que | Es un sustantivo: el porqué, el motivo.
@@ -48,7 +48,7 @@ En «El libro que me prestaste es genial», «que» es un pronombre… | relativ
 «Ayer ___ toda la tarea.» | hizo | izo | hiso | hizó | Es el verbo hacer. «Izo» viene de izar una bandera.
 «Mañana puede ___ tormenta.» | haber | a ver | aver | haver | «Haber» indica existencia. «A ver» son dos palabras: a mirar.
 «___ si llegas a tiempo.» | A ver | Haber | Aver | Ha ver | «A ver» expresa interés o curiosidad.
-¿Qué significa el prefijo «sub-» en «subterráneo»? | Debajo de | Encima de | Contra | Antes de | Por debajo de la tierra.
+¿Qué significa el prefijo «sub-» en «subterráneo»? | Debajo de | Encima de | Contra | Antes de | Subterráneo es lo que está debajo de la tierra.
 ¿Qué significa el prefijo «anti-» en «antivirus»? | Contra | A favor | Dentro | Después | También aparece en antiarrugas y antiniebla.
 ¿Qué palabra es parasintética, con prefijo y sufijo a la vez? | Enrojecer | Rojizo | Pelirrojo | Rojo | En-roj-ecer: no existen «enrojo» ni «rojecer».
 «Radar» y «láser» empezaron siendo… | acrónimos | onomatopeyas | arcaísmos | diminutivos | Se formaron con iniciales de palabras inglesas y hoy son nombres comunes.
@@ -73,7 +73,7 @@ Repetir una palabra al principio de varios versos es una… | anáfora | hipérb
 ¿Qué obra narra las hazañas de Rodrigo Díaz de Vivar? | Cantar de mio Cid | La Celestina | El Lazarillo | Las coplas de Manrique | Es el gran cantar de gesta castellano que se conserva. | castillo
 ¿Quiénes cantaban los cantares de gesta de pueblo en pueblo? | Los juglares | Los monjes | Los escribas | Los pajes | El mester de juglaría era oral y popular.
 ¿Quién escribió «Milagros de Nuestra Señora»? | Gonzalo de Berceo | Jorge Manrique | Garcilaso de la Vega | Lope de Vega | Es el primer poeta en castellano de nombre conocido.
-¿Quién escribió «El conde Lucanor»? | Don Juan Manuel | Alfonso X | Fernando de Rojas | Miguel de Cervantes | Es una colección de cuentos con enseñanza del siglo XIV.
+¿Quién escribió «El conde Lucanor»? | Don Juan Manuel | Alfonso X | Fernando de Rojas | Miguel de Cervantes | Es una colección de cuentos con moraleja, del siglo XIV.
 ¿A quién dedicó Jorge Manrique sus «Coplas»? | A su padre | A su esposa | Al rey | A un amigo | Reflexionan sobre la muerte y el paso del tiempo.
 ¿Cómo empieza la vida del protagonista del «Lazarillo de Tormes»? | Pobre y sirviendo a un ciego | Rico y en un palacio | Como caballero | Como marinero | Es una novela picaresca de autor anónimo, de 1554.
 ¿Qué narrador cuenta la historia en primera persona y participa en ella? | Narrador protagonista | Narrador omnisciente | Narrador externo | Autor real | Dice «yo» y cuenta lo que le pasa.
@@ -109,7 +109,7 @@ Al contar «Dijo que estaba cansada», ¿qué estilo se usa? | Estilo indirecto 
 ¿Cuál fue la capital del Imperio carolingio? | Aquisgrán | París | Roma | Toledo | Hoy está en Alemania y se llama Aachen. | eu:Alemania
 ¿De dónde venían los vikingos? | De Escandinavia | De Arabia | De Grecia | De Mongolia | Eran navegantes de las actuales Noruega, Suecia y Dinamarca. | eu:Noruega
 ¿Cómo se llamaba el territorio que un señor entregaba a un vasallo? | Feudo | Gremio | Burgo | Taifa | A cambio, el vasallo le juraba fidelidad y ayuda. | castillo
-¿Quiénes formaban los tres estamentos medievales? | Nobleza, clero y pueblo llano | Reyes, emperadores y papas | Artesanos, burgueses y campesinos | Caballeros, siervos y esclavos | La nobleza y el clero eran los privilegiados.
+¿Cuáles eran los tres estamentos medievales? | Nobleza, clero y pueblo llano | Reyes, emperadores y papas | Artesanos, burgueses y campesinos | Caballeros, siervos y esclavos | La nobleza y el clero eran los privilegiados.
 ¿Cómo se llamaba el campesino que no podía abandonar la tierra de su señor? | Siervo | Vasallo | Burgués | Hidalgo | El vasallo era un noble al servicio de otro.
 ¿Quiénes copiaban libros a mano en los monasterios? | Los monjes | Los caballeros | Los juglares | Los campesinos | Trabajaban en una sala llamada scriptorium. | libro
 ¿Qué lema resume la regla de San Benito? | Ora et labora | Carpe diem | Veni, vidi, vici | Alea iacta est | Significa «reza y trabaja».
@@ -126,7 +126,7 @@ Al contar «Dijo que estaba cansada», ¿qué estilo se usa? | Estilo indirecto 
 ¿Cuál era el orden de las categorías en un gremio? | Aprendiz, oficial y maestro | Maestro, siervo y vasallo | Paje, escudero y caballero | Monje, abad y obispo | Para ser maestro había que presentar una obra maestra.
 ¿Qué nuevo grupo social creció en las ciudades medievales? | La burguesía | La nobleza | El clero | Los siervos | Eran comerciantes, artesanos y banqueros que vivían en los burgos.
 ¿Qué enfermedad mató a cerca de un tercio de los europeos desde 1348? | La peste negra | La viruela | La gripe | El cólera | La transmitían sobre todo las pulgas de las ratas.
-¿Cuál es la batalla de 1212 que debilitó a los almohades? | Las Navas de Tolosa | Guadalete | Covadonga | Alarcos | Vencieron juntos Castilla, Aragón y Navarra.
+¿Qué batalla de 1212 debilitó a los almohades? | Las Navas de Tolosa | Guadalete | Covadonga | Alarcos | Vencieron juntos Castilla, Aragón y Navarra.
 ¿Qué rey conquistó Sevilla en 1248? | Fernando III | Alfonso X | Jaime I | Pedro I | Unió definitivamente Castilla y León. | ccaa:Andalucía
 ¿Qué rey de Aragón conquistó Mallorca y Valencia? | Jaime I | Alfonso VI | Fernando III | Sancho III | Se le llama «el Conquistador». | ccaa:Islas Baleares
 ¿A qué rey se le llama «el Sabio»? | Alfonso X | Alfonso VIII | Fernando I | Enrique IV | Impulsó la Escuela de Traductores de Toledo.
@@ -138,7 +138,7 @@ Al contar «Dijo que estaba cansada», ¿qué estilo se usa? | Estilo indirecto 
 ¿Qué documento firmó el rey inglés Juan sin Tierra en 1215? | La Carta Magna | El Edicto de Milán | La Constitución | El Tratado de Tordesillas | Limitaba el poder del rey.
 ¿Qué dos países lucharon en la guerra de los Cien Años? | Francia e Inglaterra | España y Portugal | Italia y Alemania | Grecia y Turquía | Duró de 1337 a 1453, con treguas. | eu:Francia
 ¿Quién animó a los franceses contra los ingleses y murió en la hoguera en 1431? | Juana de Arco | Leonor de Aquitania | Isabel la Católica | Hildegarda de Bingen | Era una joven campesina.
-¿Qué monja medieval escribió música, medicina y ciencia? | Hildegarda de Bingen | Juana de Arco | Teresa de Jesús | Leonor de Castilla | Vivió en el siglo XII en Alemania.
+¿Qué monja medieval compuso música y escribió sobre medicina y ciencia? | Hildegarda de Bingen | Juana de Arco | Teresa de Jesús | Leonor de Castilla | Vivió en el siglo XII en Alemania.
 ¿Qué eran las parias? | Tributos que pagaban las taifas | Fiestas religiosas | Tierras comunales | Impuestos a los nobles | Las cobraban los reinos cristianos a cambio de no atacar.
 ¿Cómo se llamaba el reino musulmán que resistió hasta 1492? | Reino nazarí de Granada | Taifa de Zaragoza | Califato de Córdoba | Emirato de Toledo | Construyó la Alhambra.
 ¿Qué corona incluía Cataluña, Valencia y Baleares? | La de Aragón | La de Castilla | La de Navarra | La de Portugal | Se extendió también por el Mediterráneo: Sicilia, Cerdeña y Nápoles.
@@ -164,7 +164,7 @@ Al contar «Dijo que estaba cansada», ¿qué estilo se usa? | Estilo indirecto 
 ¿Quién inició la Reforma protestante en 1517? | Martín Lutero | Juan Calvino | Erasmo de Róterdam | Enrique VIII | Criticó la venta de indulgencias en sus 95 tesis.
 ¿Cómo se llama la respuesta de la Iglesia católica a la Reforma? | Contrarreforma | Reconquista | Ilustración | Cisma | Se organizó en el Concilio de Trento.
 ¿Quién fue rey de España y emperador del Sacro Imperio? | Carlos I (Carlos V) | Felipe II | Fernando el Católico | Felipe IV | Heredó territorios por toda Europa. | corona
-¿Qué movimiento castellano se rebeló contra Carlos I en 1520? | Los comuneros | Los remensas | Los jacobinos | Los almogávares | Padilla, Bravo y Maldonado fueron ejecutados en Villalar en 1521.
+¿Quiénes se rebelaron en Castilla contra Carlos I en 1520? | Los comuneros | Los remensas | Los jacobinos | Los almogávares | Padilla, Bravo y Maldonado fueron ejecutados en Villalar en 1521.
 ¿Qué rey mandó construir El Escorial? | Felipe II | Carlos I | Felipe III | Carlos II | En 1561 fijó la corte en Madrid. | ccaa:Comunidad de Madrid
 ¿Qué batalla naval ganó la Liga Santa a los turcos en 1571? | Lepanto | Trafalgar | La Armada Invencible | Salamina | En ella luchó Cervantes, que fue herido en la mano. | velero
 ¿Quién pintó «El entierro del conde de Orgaz»? | El Greco | Velázquez | Goya | Murillo | Nació en Creta y trabajó en Toledo.

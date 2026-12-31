@@ -13,7 +13,7 @@
 ¿Dónde está la abeja? | abeja arana mariposa | Esta es la abeja.
 ¿Qué animal dice «pío, pío»? | pajaro gato rana | Los pájaros hacen pío, pío.
 ¿Qué animal dice «co, co, co»? | gallina vaca pez | La gallina dice co, co, co.
-¿Qué animal dice «hiii» y corre al trote? | caballo cerdo pato | El caballo relincha.
+¿Qué animal dice «hiii» y trota? | caballo cerdo pato | El caballo relincha.
 ¿Qué animal dice «bzzz»? | abeja perro tortuga | La abeja hace bzzz.
 ¿Qué animal dice «sss»? | serpiente vaca gallina | La serpiente hace sss.
 ¿Qué animal dice «groar»? | leon oveja mariposa | El león ruge muy fuerte.
@@ -29,7 +29,7 @@
 ¿Quién tiene el cuerpo lleno de lana? | oveja pez serpiente | La oveja tiene lana.
 ¿Quién tiene manchas y cuernos? | vaca pato gato | La vaca tiene manchas.
 ¿Quién tiene unas orejas enormes? | elefante pez gallina | El elefante tiene las orejas enormes.
-¿Quién tiene bigotes y le gusta dormir al sol? | gato rana pato | El gato tiene bigotes.
+¿A quién le gusta dormir al sol y tiene bigotes? | gato rana pato | El gato tiene bigotes.
 ¿Quién tiene un pico ancho y nada? | pato leon oveja | El pato nada en el estanque.
 ¿Quién hace la miel? | abeja vaca gallina | Las abejas hacen miel.
 ¿Quién teje una telaraña? | arana pez oveja | La araña teje su tela.
@@ -44,8 +44,8 @@
 ¿Quién puede salir de un huevo como este? | gallina gato caballo | De un huevo puede nacer un pollito, que será gallina o gallo. | huevo
 ¿Quién le ladra al cartero? | perro vaca pez | El perro ladra: guau, guau.
 ¿Quién mueve la cola cuando está contento? | perro pez arana | El perro mueve la cola.
-¿Qué animal de estos no es de la granja? | leon gallina cerdo | El león no vive en la granja.
-¿Qué animal de estos no vuela? | elefante mariposa pajaro | El elefante no vuela.
+¿Cuál de estos animales no vive en la granja? | leon gallina cerdo | El león no vive en la granja.
+¿Cuál de estos animales no vuela? | elefante mariposa pajaro | El elefante no vuela.
 ¿Cuál no es un animal? | arbol gato pez | El árbol es una planta.
 ¿Cuál de estos no es un animal? | coche perro rana | El coche es una cosa.
 ¿Cuál está vivo? | perro silla coche | El perro está vivo: come, crece y respira.
@@ -79,15 +79,15 @@ Toca el globo blanco. | globo:#ffffff globo:#d6263b globo:#1f56c9 | Este es blan
 ¿Qué globo es del color de un tomate? | globo:#d6263b globo:#1f56c9 globo:#7a4a22 | El tomate es rojo.
 ¿Qué globo es del color de la nieve? | globo:#ffffff globo:#d6263b globo:#38b35a | La nieve es blanca.
 ¿Qué globo es del color del chocolate? | globo:#7a4a22 globo:#1f56c9 globo:#ff8fc0 | El chocolate es marrón.
-¿Qué cosa es naranja? | zanahoria rana leche | La zanahoria es naranja.
-¿Qué cosa es verde? | cactus platano sol | El cactus es verde.
-¿Qué cosa es blanca? | leche zanahoria rana | La leche es blanca.
+¿Qué es de color naranja? | zanahoria rana leche | La zanahoria es naranja.
+¿Qué es de color verde? | cactus platano sol | El cactus es verde.
+¿Qué es de color blanco? | leche zanahoria rana | La leche es blanca.
 ¿Qué animal es rosa? | cerdo rana elefante | El cerdo es rosa.
 ¿Qué animal es gris? | elefante cerdo rana | El elefante es gris.
-Mira el sol. ¿Qué cosa es del mismo color? | platano rana llave | El plátano también es amarillo. | sol
-Si mezclas rojo y amarillo, ¿qué color sale? | globo:#f58a1f globo:#1f56c9 globo:#38b35a | Rojo y amarillo hacen naranja. | mezcla:#d6263b:#ffd034
-Si mezclas rojo y azul, ¿qué color sale? | globo:#8a4fd0 globo:#ffd034 globo:#38b35a | Rojo y azul hacen morado. | mezcla:#d6263b:#1f56c9
-Si mezclas rojo y blanco, ¿qué color sale? | globo:#ff8fc0 globo:#1f56c9 globo:#38b35a | Rojo y blanco hacen rosa. | mezcla:#d6263b:#ffffff
+Mira el sol. ¿Qué es del mismo color? | platano rana llave | El plátano también es amarillo. | sol
+Si mezclas rojo y amarillo, ¿qué color sale? | globo:#f58a1f globo:#1f56c9 globo:#38b35a | Al mezclar rojo y amarillo sale naranja. | mezcla:#d6263b:#ffd034
+Si mezclas rojo y azul, ¿qué color sale? | globo:#8a4fd0 globo:#ffd034 globo:#38b35a | Al mezclar rojo y azul sale morado. | mezcla:#d6263b:#1f56c9
+Si mezclas rojo y blanco, ¿qué color sale? | globo:#ff8fc0 globo:#1f56c9 globo:#38b35a | Al mezclar rojo y blanco sale rosa. | mezcla:#d6263b:#ffffff
 Amarillo, rojo, amarillo, rojo. ¿Qué color va ahora? | globo:#ffd034 globo:#1f56c9 globo:#38b35a | Ahora va el amarillo. | serie:#ffd034:#d6263b:#ffd034:#d6263b
 Azul, verde, azul, verde. ¿Qué color va ahora? | globo:#1f56c9 globo:#d6263b globo:#ffd034 | Ahora va el azul. | serie:#1f56c9:#38b35a:#1f56c9:#38b35a
 Rosa, morado, rosa, morado. ¿Qué color va ahora? | globo:#ff8fc0 globo:#38b35a globo:#ffd034 | Ahora va el rosa. | serie:#ff8fc0:#8a4fd0:#ff8fc0:#8a4fd0
@@ -106,15 +106,15 @@ Mira el rectángulo de arriba. ¿Cuál es igual? | rectangulo fig:3 fig:0 | Son 
 La pelota es redonda. ¿Qué figura se le parece? | fig:0 fig:3 fig:4 | Se parece al círculo. | pelota
 La puerta es alargada. ¿Qué figura se le parece? | rectangulo fig:0 fig:3 | Se parece al rectángulo.
 La montaña termina en punta. ¿Qué figura se le parece? | fig:3 fig:0 rectangulo | Se parece al triángulo. | montana
-¿Qué cosa rueda? | pelota libro mesa | La pelota rueda porque es redonda.
-¿Qué cosa redonda está en el cielo por la noche? | lunaLlena libro llave | Es la luna llena.
-¿Qué cosa redonda está en el cielo por el día? | sol silla lapiz | Es el sol.
-¿Qué cosa tiene forma de rectángulo? | libro pelota sol | El libro es un rectángulo.
-¿Qué cosa es larga y fina? | lapiz pelota casa | El lápiz es largo y fino.
-¿Qué cosa es dura? | llave gorro pan | La llave es dura, es de metal.
-¿Qué cosa es blandita? | gorro llave hacha | El gorro es blandito.
-¿Dónde está la pelota al lado de la mesa? | pos:lado pos:sobre pos:debajo | La pelota está al lado.
-¿Dónde está la pelota encima de la caja? | pos:encima pos:dentro pos:fuera | La pelota está encima de la caja.
+¿Qué rueda por el suelo? | pelota libro mesa | La pelota rueda porque es redonda.
+¿Qué se ve redondo en el cielo por la noche? | lunaLlena libro llave | Es la luna llena.
+¿Qué se ve redondo en el cielo durante el día? | sol silla lapiz | Es el sol.
+¿Qué tiene forma de rectángulo? | libro pelota sol | El libro tiene forma de rectángulo.
+¿Qué es largo y fino? | lapiz pelota casa | El lápiz es largo y fino.
+¿Qué está duro? | llave gorro pan | La llave es dura porque es de metal.
+¿Qué es blandito? | gorro llave hacha | El gorro es blandito.
+¿En qué dibujo está la pelota al lado de la mesa? | pos:lado pos:sobre pos:debajo | La pelota está al lado.
+¿En qué dibujo está la pelota encima de la caja? | pos:encima pos:dentro pos:fuera | La pelota está encima de la caja.
 La pelota se ha metido en la caja. ¿Dónde está? | pos:dentro pos:encima pos:fuera | Está dentro de la caja.
 La pelota se ha escondido bajo la mesa. ¿Dónde está? | pos:debajo pos:lado pos:sobre | Está debajo de la mesa.
 ¿Qué pelota no es grande ni pequeña? | tam:50 tam:84 tam:26 | Esta es la mediana.
@@ -124,13 +124,13 @@ La pelota se ha escondido bajo la mesa. ¿Dónde está? | pos:debajo pos:lado po
 ¿Qué va por el suelo, abajo? | coche avion pajaro | El coche va por abajo.
 ¿Qué dibujo es de día? | sol lunaLlena vela | De día vemos el sol.
 ¿Qué está arriba, en el techo, y da luz? | bombilla zapato mochila | La bombilla da luz desde arriba.
-¿Qué pones debajo de los pies? | zapato gorro libro | Los zapatos van en los pies.
-¿Qué ponemos encima de la cabeza? | gorro zapato pelota | El gorro va en la cabeza.
-¿Qué cosa es más alta que tú? | arbol gato zapato | Un árbol es más alto que tú.
-¿Qué cosa cabe en tu mano? | llave casa tren | La llave cabe en tu mano.
-¿Qué cosa no cabe en tu mochila? | autobus lapiz libro | El autobús es enorme.
-¿Qué color dice que paremos? | globo:#d6263b globo:#38b35a globo:#1f56c9 | El rojo del semáforo dice que paremos.
-¿Qué color dice que podemos pasar? | globo:#38b35a globo:#d6263b globo:#1f56c9 | El verde del semáforo dice que podemos pasar.
+¿Qué te pones en los pies? | zapato gorro libro | Nos ponemos los zapatos en los pies.
+¿Qué nos ponemos en la cabeza? | gorro zapato pelota | El gorro va en la cabeza.
+¿Qué es más alto que tú? | arbol gato zapato | Un árbol es más alto que tú.
+¿Qué cabe en tu mano? | llave casa tren | La llave cabe en tu mano.
+¿Qué no cabe en tu mochila? | autobus lapiz libro | El autobús es enorme.
+¿Qué color nos dice que paremos? | globo:#d6263b globo:#38b35a globo:#1f56c9 | El rojo del semáforo dice que paremos.
+¿Qué color nos dice que podemos pasar? | globo:#38b35a globo:#d6263b globo:#1f56c9 | El verde del semáforo dice que podemos pasar.
 ¿Cuál tiene muchos colores? | mariposa cubito llave | La mariposa tiene muchos colores.
 ## palabras
 ¿Dónde está el tren? | tren casa gato | Este es el tren.
@@ -190,7 +190,7 @@ Escucha: za-pa-to. ¿Qué dibujo es? | zapato sol casa | Za-pa-to, zapato.
 En el cuento, el lobo sopla y sopla. ¿Qué quiere tirar? | casa sol pez | La casa de los tres cerditos.
 ¿De quién son las casas de paja, madera y ladrillo del cuento? | cerdo leon elefante | De los tres cerditos.
 ¿Quién ganó la carrera del cuento a la liebre? | tortuga elefante pez | Ganó la tortuga, despacito y sin parar.
-¿Qué animal del cuento era un patito feo? | pato vaca perro | El patito feo se convirtió en un cisne.
+¿Quién es el protagonista del cuento del patito feo? | pato vaca perro | El patito feo se convirtió en un cisne.
 ¿A quién va a ver Caperucita? | abuela bebe leon | Va a ver a su abuelita.
 Adivina: se abre cuando llueve y se cierra cuando sale el sol. | paraguas casa pan | ¡Es el paraguas!
 Adivina: tengo hojas y no soy un árbol. Cuento historias. | libro zapato pez | ¡Es el libro!
@@ -206,13 +206,13 @@ Adivina: sale de la nube y te moja. | lluvia fuego sol | ¡Es la lluvia!
 ¿Dónde está la mano? | mano ojo oreja | Esta es la mano.
 ¿Dónde está la oreja? | oreja nariz mano | Esta es la oreja.
 ¿Con qué saludas a tus amigos? | mano nariz oreja | Saludamos con la mano.
-¿Con qué tocas si algo está suave? | mano ojo oreja | Tocamos con la mano.
+¿Con qué notas si algo es suave? | mano ojo oreja | Tocamos con la mano.
 ¿Con qué miras un cuento? | ojo oreja nariz | Miramos con los ojos.
 ¿Con qué oyes a los pájaros? | oreja mano ojo | Oímos con las orejas.
 ¿Con qué notas que huele a pan? | nariz ojo mano | Olemos con la nariz.
 ¿Qué late en tu pecho y hace pum, pum? | corazon mano ojo | Es el corazón.
 Me han regalado un cuento. ¿Qué cara pongo? | emo:alegre emo:triste emo:enfadado | Estoy contento.
-Se me ha roto mi juguete. ¿Qué cara pongo? | emo:triste emo:alegre emo:miedo | Estoy triste. Se puede llorar.
+Se me ha roto un juguete. ¿Qué cara pongo? | emo:triste emo:alegre emo:miedo | Estoy triste. Se puede llorar.
 Me han quitado el turno. ¿Qué cara pongo? | emo:enfadado emo:alegre emo:miedo | Estoy enfadado. Respiro hondo y lo digo.
 He oído un ruido fuerte y raro. ¿Qué cara pongo? | emo:miedo emo:alegre emo:enfadado | Tengo miedo. Puedo pedir un abrazo.
 Hoy viene la abuela a jugar. ¿Qué cara pongo? | emo:alegre emo:enfadado emo:miedo | Estoy contento.
@@ -243,12 +243,12 @@ Tienes sueño. ¿Adónde vas? | cama playa tractor | A la cama a descansar.
 ¿Qué se ve por la ventana cuando duermes? | lunaLlena sol mariposa | La luna, porque es de noche.
 ¿Qué se ve en el cielo cuando te levantas? | sol lunaLlena vela | El sol, porque es de día.
 ¿Quién es la niña? | nina abuela bebe | Esta es la niña.
-¿Quién es la persona más mayor? | abuela nina bebe | La abuela es la más mayor.
+¿Quién es la persona de más edad? | abuela nina bebe | La abuela es la que tiene más años.
 ¿Quién es la persona más pequeña? | bebe nina abuela | El bebé es el más pequeño.
 ¿Quién no sabe andar todavía? | bebe nina abuela | El bebé todavía no sabe andar.
 ¿Quién es la mamá de tu mamá? | abuela bebe nina | Es tu abuela.
 ¿Qué quema y no se toca? | fuego gorro libro | El fuego quema. No se toca.
-¿Qué corta y se usa con cuidado? | tijeras pelota gorro | Las tijeras se usan con cuidado y con un mayor.
+¿Qué corta y se usa con cuidado? | tijeras pelota gorro | Las tijeras se usan con cuidado y con la ayuda de un mayor.
 ¿Qué apagamos al salir de la habitación? | bombilla flor libro | Apagamos la luz para no malgastar.
 ¿Qué no se debe tocar en el bosque? | seta pelota libro | Las setas no se tocan. Algunas son venenosas.
 ¿Dónde te sientas y te abrochas el cinturón? | coche cama bici | En el coche, siempre con cinturón.

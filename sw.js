@@ -1,6 +1,6 @@
 // Modo sin conexión. Generado con herramientas/empaquetar.js a partir de herramientas/sw-modelo.js.
 // Cada versión guarda su propia copia completa, así que nunca se mezclan archivos de versiones distintas.
-const CAJA = 'recreo-eacc54697d4a', BASE = ["./","privacidad.html","style.css","dibujos.js","dibujos2.js","dibujos3.js","dibujos4.js","dibujos5.js","dibujos6.js","reparto.js","bancos.js","efectos.js","juego.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest"];
+const CAJA = 'recreo-753343fed850', BASE = ["./","privacidad.html","style.css","dibujos.js","dibujos2.js","dibujos3.js","dibujos4.js","dibujos5.js","dibujos6.js","reparto.js","bancos.js","efectos.js","juego.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CAJA).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('recreo-') && k !== CAJA).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

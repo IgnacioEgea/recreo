@@ -62,7 +62,7 @@ geografia: [[
 ]],
 historia: [[
   ['¿Con qué se alumbraban antes de tener electricidad?', 0, 'Usaban velas, candiles y antorchas.', { imgs: ['vela', 'bombilla', 'movil', 'semaforo'] }],
-  ['¿Por cuál hablaban tus abuelos cuando eran jóvenes?', 0, 'Se marcaba girando el disco y no se podía llevar por la calle.', { imgs: ['telViejo', 'movil', 'bombilla', 'libro'] }],
+  ['¿Con cuál hablaban por teléfono tus abuelos cuando eran jóvenes?', 0, 'Se marcaba girando el disco y no se podía llevar por la calle.', { imgs: ['telViejo', 'movil', 'bombilla', 'libro'] }],
   ['¿Cuál es un dinosaurio?', 0, 'Los dinosaurios gigantes desaparecieron hace 66 millones de años.', { imgs: ['dino', 'elefante', 'tortuga', 'leon'] }],
   ['¿Qué herramienta es de la Prehistoria?', 0, 'Es un hacha: una piedra afilada atada a un palo.', { imgs: ['hacha', 'tijeras', 'llave', 'bombilla'] }],
   ['¿Cómo se mandaban mensajes antes de tener teléfono?', 0, 'Por carta. Podía tardar muchos días en llegar.', { imgs: ['carta', 'movil', 'telViejo', 'semaforo'] }],

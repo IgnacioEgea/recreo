@@ -19,10 +19,10 @@ de(k, [[20, 30], [40, 20], [50, 50]], (a, b) => [`¿Cuánto es ${a} + ${b}?`, o(
 de(k, [[29], [39], [99]], n => [`¿Qué número va después del ${n}?`, o(n + 1, n - 1, n + 10, n + 2), `Después del ${n} viene el ${n + 1}.`]);
 de(k, [[20], [50], [71]], n => [`¿Qué número va antes del ${n}?`, o(n - 1, n + 1, n - 10, n - 2), `Si cuentas hacia atrás desde ${n}, llegas a ${n - 1}.`]);
 de(k, [[3], [4], [6]], n => ['¿Cuántas manzanas hay?', o(n, n + 1, n - 1, n + 2), `Hay ${n} manzanas.`, { img: `cont:${n}:manzana` }]);
-de(k, [[2, 6], [4, 4], [6, 5], [1, 6]], (a, b) => ['¿Cuántos puntos hay en total?', o(a + b, a + b - 1, a + b + 1, a + b + 2), `${a} puntos y ${b} puntos: ${a} + ${b} = ${a + b}.`, { img: `domino:${a}:${b}` }]);
+de(k, [[2, 6], [4, 4], [6, 5], [1, 6]], (a, b) => ['¿Cuántos puntos hay en total?', o(a + b, a + b - 1, a + b + 1, a + b + 2), `${a} ${a === 1 ? 'punto' : 'puntos'} y ${b} puntos: ${a} + ${b} = ${a + b}.`, { img: `domino:${a}:${b}` }]);
 de(k, [[1, 5], [3, 2], [4, 1]], (d, n) => ['Cada barra tiene 10 cubos. ¿Cuántos cubos hay?', o(10 * d + n, 10 * n + d, d + n, 10 * d), `${d === 1 ? '1 barra' : d + ' barras'} de 10 y ${n} ${n === 1 ? 'suelto' : 'sueltos'}: ${10 * d + n}.`, { img: `bloques:${d}:${n}` }]);
-de(k, [[2], [6], [9], [11]], h => ['¿Qué hora es?', o(`Las ${h}`, `Las ${h - 1}`, 'Las 12', `Las ${h} y media`), `La aguja corta señala el ${h} y la larga, el 12.`, { img: `reloj:${h}:0` }]);
-de(k, [[3], [8]], h => [`¿Qué reloj marca las ${h} y media?`, 0, 'A las y media, la aguja larga señala el 6.', { imgs: [`reloj:${h}:30`, `reloj:${h}:0`, `reloj:${(h + 3) % 12 + 1}:30`, `reloj:6:0`] }]);
+de(k, [[2], [6], [9], [11]], h => ['¿Qué hora es?', o(`Las ${h}`, `${h === 2 ? 'La' : 'Las'} ${h - 1}`, 'Las 12', `Las ${h} y media`), `La aguja corta señala el ${h} y la larga, el 12.`, { img: `reloj:${h}:0` }]);
+de(k, [[3], [8]], h => [`¿Qué reloj marca las ${h} y media?`, 0, 'Cuando son «y media», la aguja larga señala el 6.', { imgs: [`reloj:${h}:30`, `reloj:${h}:0`, `reloj:${(h + 3) % 12 + 1}:30`, `reloj:6:0`] }]);
 de(k, [[[2, 2]], [[1, 1, 2]], [[2, 2, 2]]], ms => { const t = ms.reduce((a, b) => a + b); return ['¿Cuánto dinero hay?', u(' €', t, t - 1, t + 1, t + 2), `${ms.join(' + ')} = ${t} euros.`, { img: 'moneda:' + ms.join(':') }]; });
 de(k, [[5], [20], [50]], n => [`¿Qué billete es el de ${n} €?`, 0, `Este es el billete de ${n} euros.`, { imgs: [n, ...[5, 10, 20, 50].filter(x => x !== n)].map(x => 'billete:' + x) }]);
 de(k, [['triángulo', 3, 'Tiene 3 lados y 3 puntas.'], ['círculo', 0, 'No tiene lados ni puntas.'], ['pentágono', 5, 'Tiene 5 lados.']], (n, f, x) => [`¿Cuál es ${n === 'círculo' ? 'la figura que no tiene puntas' : 'un ' + n}?`, 0, x, { imgs: [f, ...[3, 4, 0, 5, 6].filter(y => y !== f).slice(0, 3)].map(y => 'fig:' + y) }]);
@@ -38,7 +38,7 @@ meter(k,
   ['¿Cuántas unidades son 3 decenas?', o(30, 3, 13, 33), 'Una decena son 10 unidades: 10 + 10 + 10 = 30.'],
   ['¿Qué número es «cuarenta y seis»?', o(46, 64, 406, 40), '4 decenas y 6 unidades.'], ['¿Qué número es «setenta y dos»?', o(72, 27, 702, 62), '7 decenas y 2 unidades.'],
   ['Ordenados de menor a mayor, ¿cuál va primero?', o(18, 81, 28, 80), '18 es el más pequeño: solo tiene 1 decena.'],
-  ['¿Con qué medirías lo largo que es una mesa?', ['Con un metro', 'Con un reloj', 'Con una báscula', 'Con un vaso'], 'El metro mide longitudes.', { img: 'mesa' }],
+  ['¿Con qué medirías la longitud de una mesa?', ['Con un metro', 'Con un reloj', 'Con una báscula', 'Con un vaso'], 'El metro mide longitudes.', { img: 'mesa' }],
   ['¿Cuántas ruedas tienen en total 2 bicis?', o(4, 2, 3, 6), 'Cada bici tiene 2: 2 + 2 = 4.', { img: 'bici' }],
   ['¿Qué pesa menos?', 0, 'Una abeja pesa muchísimo menos que los demás.', { imgs: ['abeja', 'vaca', 'caballo', 'leon'] }]);
 
@@ -85,7 +85,7 @@ de(k, [[3.5, 'kilómetros', 'metros', 1000], [0.75, 'kilos', 'gramos', 1000], [1
 de(k, [[7, [35, 34, 45, 52]], [4, [28, 30, 26, 42]], [9, [63, 64, 39, 49]]], (n, l) => [`¿Cuál de estos números es múltiplo de ${n}?`, o(...l), `${n} × ${l[0] / n} = ${l[0]}.`]);
 de(k, [[4, 10], [6, 8]], (a, b) => [`¿Cuál es el mínimo común múltiplo de ${a} y ${b}?`, o(mcm(a, b), a * b, mcd(a, b), mcm(a, b) * 3), `Es el primer número que está en la tabla del ${a} y en la del ${b}.`]);
 meter(k,
-  ['Un pantalón de 40 € tiene un 20 % de descuento. ¿Cuánto pagas?', o('32 €', '20 €', '38 €', '8 €'), 'El 20 % de 40 es 8, y 40 − 8 = 32.'], ['Para 4 personas hacen falta 200 g de arroz. ¿Cuántos gramos para 6?', o(300, 250, 400, 206), 'Para una persona son 50 g: 50 × 6 = 300.'],
+  ['Un pantalón de 40 € tiene un 20 % de descuento. ¿Cuánto pagas?', o('32 €', '20 €', '38 €', '8 €'), 'El 20 % de 40 es 8, y 40 − 8 = 32.'], ['Para 4 personas hacen falta 200 g de arroz. ¿Cuántos gramos hacen falta para 6?', o(300, 250, 400, 206), 'Para una persona son 50 g: 50 × 6 = 300.'],
   ['Un coche va a 90 km/h. ¿Cuántos kilómetros recorre en 2 horas?', o(180, 45, 92, 270), '90 × 2 = 180.', { img: 'coche' }], ['Al lanzar un dado, ¿qué probabilidad hay de sacar un 4?', ['1 de 6', '4 de 6', '1 de 4', '1 de 2'], 'Hay 6 caras y solo una es el 4.'],
   ['¿Cuánto es 10 − 2 × 3?', o(4, 24, 6, 5), 'Primero la multiplicación: 2 × 3 = 6, y 10 − 6 = 4.'], ['¿Cuánto es 4²?', o(16, 8, 6, 42), '4 × 4 = 16.'],
   ['¿Cuál de estos números es primo?', o(13, 9, 15, 21), 'Solo se puede dividir entre 1 y entre 13.'], ['¿Cuál es el diámetro de un círculo de 6 cm de radio?', o('12 cm', '3 cm', '6 cm', '36 cm'), 'El diámetro es el doble del radio.', { img: 'fig:0' }],
@@ -149,7 +149,7 @@ k = 'eso2/2'; // Geometría, funciones y estadística
 de(k, [[3, 4, 5], [6, 8, 10], [5, 12, 13]], (a, b, c) => [`Los catetos de un triángulo rectángulo miden ${a} cm y ${b} cm. ¿Cuánto mide la hipotenusa?`, u(' cm', c, a + b, c + 1, c * c), `Pitágoras: ${a * a} + ${b * b} = ${c * c}, y su raíz es ${c}.`]);
 meter(k,
   ['La hipotenusa mide 10 cm y un cateto, 6 cm. ¿Cuánto mide el otro cateto?', ['8 cm', '4 cm', '16 cm', '7 cm'], '100 − 36 = 64, y su raíz es 8.'], ['¿En qué triángulos se cumple el teorema de Pitágoras?', ['En los rectángulos', 'En todos', 'En los equiláteros', 'En los obtusángulos'], 'Necesita un ángulo de 90°.', { img: 'ang:90' }],
-  ['Un poste de 2 m da una sombra de 3 m. A la misma hora, un árbol da una sombra de 12 m. ¿Cuánto mide el árbol?', ['8 m', '6 m', '18 m', '11 m'], 'Triángulos semejantes: 2/3 = x/12.', { img: 'arbol' }], ['Dos cuadrados tienen razón de semejanza 3. ¿Cuántas veces mayor es el área del grande?', o(9, 3, 6, 27), 'Las áreas van con el cuadrado de la razón: 3² = 9.'],
+  ['Un poste de 2 m proyecta una sombra de 3 m. A la misma hora, un árbol proyecta una sombra de 12 m. ¿Cuánto mide el árbol?', ['8 m', '6 m', '18 m', '11 m'], 'Triángulos semejantes: 2/3 = x/12.', { img: 'arbol' }], ['Dos cuadrados tienen razón de semejanza 3. ¿Cuántas veces mayor es el área del grande?', o(9, 3, 6, 27), 'Las áreas van con el cuadrado de la razón: 3² = 9.'],
   ['¿Cuál es el volumen de una caja de 5 × 4 × 3 cm?', ['60 cm³', '12 cm³', '47 cm³', '94 cm³'], 'Largo × ancho × alto.'], ['¿Cuál es el volumen de un cilindro de 2 cm de radio y 5 cm de altura? (π ≈ 3,14)', ['62,8 cm³', '31,4 cm³', '20 cm³', '125,6 cm³'], 'π × r² × h = 3,14 × 4 × 5.'],
   ['¿Cuál es el área total de un cubo de 2 cm de arista?', ['24 cm²', '8 cm²', '12 cm²', '16 cm²'], '6 caras de 4 cm² cada una.'], ['Una pirámide y un prisma tienen la misma base y la misma altura. ¿Qué parte del volumen del prisma ocupa la pirámide?', ['1/3', '1/2', '1/4', '2/3'], 'El volumen de la pirámide es base por altura entre 3.', { img: 'piramides' }],
   ['¿Cuál es el área de un círculo de 10 cm de radio? (π ≈ 3,14)', ['314 cm²', '62,8 cm²', '31,4 cm²', '100 cm²'], 'π × r² = 3,14 × 100.', { img: 'fig:0' }], ['¿Qué cuerpo se obtiene al girar un rectángulo alrededor de un lado?', ['Un cilindro', 'Un cono', 'Una esfera', 'Un prisma'], 'Al girar un triángulo rectángulo se obtiene un cono.'],

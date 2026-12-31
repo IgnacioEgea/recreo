@@ -12,7 +12,7 @@ En «Ayer comimos paella», ¿cuál es el sujeto? | Nosotros (no aparece escrito
 ¿Qué palabra es aguda? | Reloj | Árbol | Mesa | Pájaro | Re-LOJ: la sílaba fuerte es la última. | reloj:3:0
 ¿Qué palabra es llana? | Lápiz | Café | Teléfono | Camión | LÁ-piz: la sílaba fuerte es la penúltima. | lapiz
 ¿Qué palabra debe llevar tilde? | Facil | Feliz | Cantar | Arroz | Fácil es llana acabada en l.
-¿Qué palabra debe llevar tilde? | Musica | Cereza | Limon verde | Pared | Música es esdrújula y todas las esdrújulas llevan tilde.
+¿Qué palabra debe llevar tilde? | Musica | Cereza | Limones | Pared | Música es esdrújula y todas las esdrújulas llevan tilde.
 ¿Qué palabra tiene un diptongo? | Cuaderno | Teatro | País | Mesa | Cua-der-no: u y a van en la misma sílaba. | libro
 ¿Qué palabra tiene un hiato? | Leo | Puente | Aire | Nieve | Le-o: dos vocales abiertas van separadas.
 «___ mucho que no te veo.» | Hace | Ace | Hase | Ase | Es del verbo hacer, que lleva h.
@@ -29,7 +29,7 @@ En «Ayer comimos paella», ¿cuál es el sujeto? | Nosotros (no aparece escrito
 ¿Qué significa «ser pan comido»? | Ser muy fácil | Estar rico | Tener hambre | Ser caro | Es una frase hecha. | pan
 ¿Qué obra se divide en actos y escenas? | Una obra de teatro | Un poema | Una noticia | Una novela | La representan actores y actrices. | teatro
 ¿Qué es una leyenda? | Un relato popular con parte real y parte fantástica | Una noticia de hoy | Una lista de la compra | Una carta | Se transmite de padres a hijos. | castillo
-¿Quién escribió muchos poemas para niños, como «El reino del revés»? | María Elena Walsh | Miguel de Cervantes | Ana Frank | Jules Verne | Era una autora argentina.
+¿Quién escribió «Con diez cañones por banda, viento en popa, a toda vela»? | José de Espronceda | Miguel de Cervantes | Ana Frank | Julio Verne | Así empieza su «Canción del pirata».
 ¿Qué poeta madrileña escribió muchos versos para niños y salía en la tele? | Gloria Fuertes | Rosalía de Castro | Carmen Laforet | Santa Teresa de Jesús | Se hizo muy popular en los programas infantiles. | libro
 ¿Qué autor escribió «La vuelta al mundo en ochenta días»? | Julio Verne | Roald Dahl | Mark Twain | Michael Ende | Fue un escritor francés del siglo XIX.
 ¿Qué autor escribió «Charlie y la fábrica de chocolate»? | Roald Dahl | Julio Verne | Charles Perrault | Hans Christian Andersen | También escribió «Matilda».
@@ -49,7 +49,7 @@ En «Ayer comimos paella», ¿cuál es el sujeto? | Nosotros (no aparece escrito
 ¿Qué huesos protegen el corazón y los pulmones? | Las costillas | El cráneo | La pelvis | Las vértebras del cuello | Forman la caja torácica. | corazon
 ¿Cómo se llaman las células del sistema nervioso? | Neuronas | Glóbulos | Espermatozoides | Plaquetas | Transmiten impulsos nerviosos.
 ¿Qué órgano limpia la sangre y produce la orina? | El riñón | El hígado | El pulmón | El estómago | Tenemos dos.
-¿Qué cambia en la pubertad? | El cuerpo se transforma en adulto | Salen los dientes de leche | Se deja de crecer para siempre | Se pierde la voz | Es una etapa normal que no llega a todos a la misma edad.
+¿Qué ocurre en la pubertad? | El cuerpo se va haciendo adulto | Salen los dientes de leche | Se deja de crecer para siempre | Se pierde la voz | Es una etapa normal que no llega a todos a la misma edad.
 ¿Dónde se desarrolla el bebé durante el embarazo? | En el útero | En el estómago | En el pulmón | En el ovario | Dura unos 9 meses. | bebe
 ¿Cómo se llama la célula reproductora femenina? | Óvulo | Espermatozoide | Neurona | Plaqueta | Al unirse al espermatozoide forma el cigoto.
 ¿Qué enfermedad se contagia de una persona a otra? | La gripe | El asma | Una fractura | La alergia | La causa un virus.
@@ -79,10 +79,10 @@ Un litro de aceite pesa menos que un litro de agua. ¿Qué es menor en el aceite
 ¿Qué método separa el agua y la arena? | La filtración | La evaporación de la arena | El imán | La congelación | El filtro deja pasar el agua y retiene la arena.
 ¿Cómo se llama el paso de líquido a gas? | Vaporización | Fusión | Condensación | Solidificación | Puede ser por evaporación o por ebullición. | vapor
 Freír un huevo es un cambio… | químico | físico | de lugar | de color solo | No se puede volver al huevo crudo: hay sustancias nuevas. | huevo
-Un hierro que se deja a la lluvia se cubre de óxido. ¿Cómo se llama? | Oxidación | Fermentación | Fusión | Combustión | El hierro reacciona con el oxígeno y el agua.
+Si dejas un hierro bajo la lluvia, se cubre de óxido. ¿Cómo se llama este cambio? | Oxidación | Fermentación | Fusión | Combustión | El hierro reacciona con el oxígeno y el agua.
 ¿Qué proceso convierte la leche en yogur? | La fermentación | La combustión | La oxidación | La filtración | La hacen unas bacterias beneficiosas. | leche
 ¿Qué fuerza actúa a distancia? | La gravedad | El empujón | El rozamiento | Un golpe | También la fuerza magnética.
-¿Qué hace el rozamiento con una bici que deja de pedalear? | La frena | La acelera | La eleva | No le hace nada | Por eso al final se para. | bici
+¿Qué le hace el rozamiento a una bici cuando dejas de pedalear? | La frena | La acelera | La eleva | No le hace nada | Por eso al final se para. | bici
 ¿Qué pasa si la luz llega a un espejo? | Se refleja | Se apaga | Se convierte en sonido | Lo atraviesa | Así vemos nuestra imagen. | sol
 ¿En cuántos colores decimos que se separa la luz en el arcoíris? | 7 | 3 | 12 | 5 | Las gotas de lluvia descomponen la luz blanca. | lluvia
 ¿Qué unidad mide la intensidad del sonido? | El decibelio | El metro | El litro | El grado | Más de 85 dB durante mucho tiempo daña el oído. | oreja

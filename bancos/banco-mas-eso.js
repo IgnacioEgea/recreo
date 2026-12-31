@@ -11,7 +11,7 @@ lengua: [[
   ['¿Qué palabra pertenece a la familia léxica de «mar»?', ['Marinero', 'Martes', 'Marrón', 'Océano'], 'Tiene el mismo lexema. «Océano» comparte significado, pero no raíz.', {img:'ola'}]
 ], [
   ['¿Qué palabra es llana?', ['Ventana', 'Reloj', 'Pájaro', 'Cantar'], 'Ven-TA-na: la sílaba fuerte es la penúltima.'],
-  ['¿Qué palabra se escribe con «h» en el hueco: «___uevo»?', ['Con h: huevo', 'Sin h: uevo', 'Con g: guevo', 'Con j: juevo'], 'Las palabras que empiezan por hue- llevan h.', {img:'huevo'}],
+  ['¿Cómo se completa la palabra «___uevo»?', ['Con h: huevo', 'Sin h: uevo', 'Con g: guevo', 'Con j: juevo'], 'Las palabras que empiezan por hue- llevan h.', {img:'huevo'}],
   ['¿Qué palabra está bien escrita?', ['Lección', 'Leción', 'Lexión', 'Lecsión'], 'Se escribe con doble c porque existe «lector», con ct.'],
   ['¿Qué palabra se escribe con «g»?', ['Coger', 'Tejer', 'Crujir', 'Conducir'], 'Los verbos en -ger llevan g, menos tejer y crujir.'],
   ['¿Qué palabra lleva «y»?', ['Ayer', 'Anillo', 'Pollo', 'Lluvia'], 'Las otras se escriben con ll.'],

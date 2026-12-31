@@ -1,5 +1,5 @@
 ## primaria lengua 1
-¿En qué tiempo está «mañana iremos al río»? | Futuro | Pasado | Presente | No tiene verbo | «Iremos» todavía no ha pasado.
+¿En qué tiempo está «mañana iremos al río»? | Futuro | Pasado | Presente | No tiene verbo | «Iremos» indica algo que todavía no ha ocurrido.
 ¿En qué tiempo está «ayer comí sopa»? | Pasado | Futuro | Presente | Infinitivo | «Ayer» y «comí» indican que ya ocurrió.
 ¿Cuál es el infinitivo de «saltamos»? | Saltar | Saltando | Salto | Saltaré | Los infinitivos acaban en -ar, -er o -ir.
 «Nosotros ___ un cuento.» | leemos | lees | leen | leo | Nosotros leemos. | libro
@@ -10,7 +10,7 @@
 ¿Cuál es lo contrario de «ancho»? | Estrecho | Grande | Largo | Gordo | Son antónimos.
 ¿Cuál es lo contrario de «valiente»? | Cobarde | Fuerte | Atrevido | Listo | Son antónimos. | emo:miedo
 ¿Qué palabra significa lo mismo que «coche»? | Automóvil | Avión | Camino | Rueda | Son sinónimos. | coche
-¿Qué palabra es un aumentativo? | Perrazo | Perrito | Perrera | Perruno | Los aumentativos dan idea de grande: -azo, -ón, -ote. | perro
+¿Qué palabra es un aumentativo? | Perrazo | Perrito | Perrera | Perruno | Los aumentativos dan idea de mayor tamaño: -azo, -ón, -ote. | perro
 ¿Qué palabra es de la familia de «mar»? | Marinero | Martes | Martillo | Mármol | Marinero, marea y submarino vienen de mar. | ola
 ¿Qué palabra es de la familia de «flor»? | Florero | Flotador | Flojo | Flecha | Florero, florista y floristería. | flor
 ¿Qué palabra es de la familia de «zapato»? | Zapatería | Zanahoria | Zorro | Sapo | Zapatería, zapatero y zapatilla. | zapato
@@ -102,7 +102,7 @@ En «El cielo es azul», ¿qué tipo de predicado hay? | Nominal | Verbal | Omit
 ¿Qué causa el cambio climático actual? | Los gases de efecto invernadero que emitimos | La Luna | Las mareas | Los eclipses | Vienen sobre todo de quemar carbón, petróleo y gas.
 ¿Cuál es el océano más grande? | El Pacífico | El Atlántico | El Índico | El Ártico | Ocupa casi un tercio del planeta.
 ¿Cuál es el país más grande del mundo? | Rusia | China | Canadá | Estados Unidos | Ocupa parte de Europa y de Asia. | mundo:Asia
-¿En qué continente está el desierto del Sahara? | África | Asia | América | Oceanía | Es el desierto cálido más grande del mundo. | mundo:África
+¿En qué continente está el desierto del Sáhara? | África | Asia | América | Oceanía | Es el desierto cálido más grande del mundo. | mundo:África
 ¿En qué continente está el río Amazonas? | América | África | Asia | Europa | Es el río más caudaloso del mundo. | mundo:América
 ¿Qué significa «Agenda 2030»? | Un plan mundial con 17 objetivos para un futuro mejor | Un calendario escolar | Un juego | Una ley de tráfico | Lo aprobó la ONU en 2015.
 ¿Qué derecho recoge la Convención sobre los Derechos del Niño? | A la educación | A conducir | A votar | A trabajar | Se aprobó en 1989. | colegio
