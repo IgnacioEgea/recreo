@@ -31,7 +31,6 @@ def sonidos(t, l):
     p = fon[l].phonemize([decible(t) if l == 'es-ES' else t.replace('«', '').replace('»', '')])[0].strip()
     for a, b in JUNTOS: p = p.replace(a, b)
     if l == 'es-ES': p = re.sub('[bβ]ˈaka', 'vˈaka', p); p = p.replace('ʎ', 'j')  # ajustes para que se entienda bien «vaca» y la «ll»
-    if l == 'en-GB' and ' ' not in t: p = p.rstrip('.!?'); p = f'{p}. {p}'  # las palabras sueltas en inglés se dicen dos veces
     return p if p[-1:] in '.!?' else p + '.'
 
 def con_ingles(t):
@@ -45,10 +44,29 @@ def con_ingles(t):
     for a, b in JUNTOS: p = p.replace(a, b)
     return p.replace('ʎ', 'j').strip()
 
+MARCO = {'es-ES': ('Escucha esta palabra', 'Ahora dila tú.'), 'en-GB': ('Listen to this word', 'Now you say it.')}
+
+def generar(p, l):
+    """Audio y principio de cada sonido, en muestras."""
+    v = ves if l == 'es-ES' else ven; k = [vocab[c] for c in p if c in vocab]
+    if len(k) > 509: raise SystemExit('Frase demasiado larga: ' + p)
+    a, d = modelo.run(None, dict(zip(entradas, ([[0, *k, 0]], estilo[v][len(k)], np.array([RITMO[l]], np.float32)))))
+    a = a.reshape(-1); d = np.asarray(d).reshape(-1)
+    return a, np.concatenate([[0], np.cumsum(d)]) * len(a) / d.sum()
+
+def es_corta(t, l): return not re.search(r'[.!?…:]', t) and len(sonidos(t, l)) <= 20
+
+def corta(t, l):
+    """Las palabras sueltas salen mal si se generan solas: se dicen dentro de una frase y se recortan por el silencio de los lados."""
+    limpio = lambda x: ''.join(c for c in sonidos(x, l) if c in vocab)
+    p = limpio(t).rstrip('.'); antes = limpio(MARCO[l][0]).rstrip('.') + ': '
+    a, c = generar(antes + p + '. ' + limpio(MARCO[l][1]), l); ini = 1 + len(antes); fin = ini + len(p)
+    e = np.convolve(a ** 2, np.ones(480) / 480, 'same'); x0, x1, y0, y1 = int(c[ini - 2]), int(c[ini] + 720), int(c[fin] - 240), int(c[fin + 2])
+    a = a[x1 - 1 - e[x0:x1][::-1].argmin():y0 + e[y0:y1].argmin()]
+    return np.concatenate([a, np.zeros(7200, np.float32), a]) if l == 'en-GB' and ' ' not in t else a  # en inglés, dos veces
+
 def decir(t, l, mezcla=0):
-    v = ves if l == 'es-ES' else ven; k = [vocab[c] for c in (con_ingles(t) if mezcla else sonidos(t, l)) if c in vocab]
-    if len(k) > 509: raise SystemExit('Frase demasiado larga: ' + t)
-    a = modelo.run(None, dict(zip(entradas, ([[0, *k, 0]], estilo[v][len(k)], np.array([RITMO[l]], np.float32)))))[0].reshape(-1)
+    a = corta(t, l) if not mezcla and es_corta(t, l) else generar(con_ingles(t) if mezcla else sonidos(t, l), l)[0]
     fuerte = np.where(np.abs(a) > .01 * np.abs(a).max())[0]; a = a[max(0, fuerte[0] - 1200):fuerte[-1] + 3600]
     a = np.concatenate([a, np.zeros(2400, np.float32)]); r = np.sqrt((a[np.abs(a) > .02] ** 2).mean())
     a = a * .13 / r; pico = np.abs(a).max()
