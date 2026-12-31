@@ -14,7 +14,7 @@ const deClave = k => k.startsWith('p-') ? ['primaria', k.slice(2)] : ['eso', k];
 const leer = (k, n, i) => { const [e, a] = deClave(k), q = BANCO[e]?.[a]?.[n]?.q[i]; return q && { p: q[0], o: q[1], x: q[2], bien: 0, ...q[3] }; };
 
 // ---------- Datos guardados en el navegador ----------
-let yo = { nombre: '', avatar: 'zorro', etapa: '', sonido: true, segundos: 0, aciertos: 0, respuestas: 0, racha: 0, mejorRacha: 0, partidas: 0, repasadas: 0, niveles: {}, logros: [], fallos: [], asig: null };
+let yo = { nombre: '', avatar: 'zorro', etapa: '', sonido: true, segundos: 0, aciertos: 0, respuestas: 0, racha: 0, mejorRacha: 0, partidas: 0, repasadas: 0, niveles: {}, logros: [], fallos: [], vistas: {}, asig: null };
 try { yo = { ...yo, ...JSON.parse(localStorage.getItem(CLAVE) || '{}') }; } catch {}
 if (yo.nombre && !yo.etapa) yo.etapa = 'eso'; // partidas de la primera versión, que solo tenía Naturales de ESO
 yo.asig ||= yo.respuestas ? { naturales: [yo.aciertos, yo.respuestas] } : {};
@@ -95,8 +95,8 @@ const PANTALLAS = {
   asignatura() {
     const k = clave(yo.etapa, actual), pr = yo.etapa === 'primaria';
     pintar(`<div class="dentro">${ESCENAS[actual]}<div><h1>${NOMBRES[actual]}</h1><p>${pr ? 'Elige el nivel de tu edad. Puedes jugar a todos.' : `Acierta ${MINIMO} de 10 para abrir el siguiente nivel.`}</p><div class="niveles">` + BANCO[yo.etapa][actual].map((n, i) => {
-      const d = nivelDe(k, i), ok = abierto(k, i);
-      return `<button class="nivel" data-nivel="${i}" ${ok ? '' : 'disabled'}><span class="num">${i + 1}</span><span><h3>${n.nombre}</h3><small>${!ok ? 'Supera antes el nivel ' + i : d.veces ? 'Tu mejor resultado: ' + d.mejor + ' de 10' : 'Sin jugar todavía'}</small></span>${ok ? tres(estrellasDe(d.mejor)) : ''}</button>`;
+      const d = nivelDe(k, i), ok = abierto(k, i), vistas = vistasDe(k, i).filter(Boolean).length;
+      return `<button class="nivel" data-nivel="${i}" ${ok ? '' : 'disabled'}><span class="num">${i + 1}</span><span><h3>${n.nombre}</h3><small>${!ok ? 'Supera antes el nivel ' + i : d.veces ? `Tu mejor resultado: ${d.mejor} de 10. Has visto ${vistas} de ${n.q.length} preguntas` : 'Sin jugar todavía'}</small></span>${ok ? tres(estrellasDe(d.mejor)) : ''}</button>`;
     }).join('') + '</div></div></div>');
   },
   jugar() { pregunta(); },
@@ -117,7 +117,13 @@ const CASILLAS = [[0, .5], [1, .5], [2, .5], [3, 0], [3, 1], [4, .5], [5, 0], [5
 const rayuela = () => svg(412, 104, CASILLAS.slice(0, partida.items.length).map(([c, f], i) => { const r = partida.res[i], x = 6 + c * 50, y = 2 + f * 50; return `<rect x="${x}" y="${y}" width="50" height="50" fill="${r === true ? '#ffd034' : r === false ? '#f2643d' : '#1847aa'}" stroke="#fff" stroke-width="4"/><text x="${x + 25}" y="${y + 34}" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="25" fill="${r === undefined ? '#fff' : T}">${i + 1}</text>`; }).join('') + `<g class="ficha" style="transform:translate(${CASILLAS[partida.i][0] * 50 + 10}px,${CASILLAS[partida.i][1] * 50 + 6}px)"><g transform="scale(.42)">${CARAS[yo.avatar]}</g></g>`, `Pregunta ${partida.i + 1} de ${partida.items.length}`).replace('<svg', '<svg class="rayuela"');
 const item = id => ({ id, orden: leer(...id).orden ? [0, 1, 2, 3] : barajar([0, 1, 2, 3]) });
 const nueva = (titulo, ids, extra) => { partida = { titulo, i: 0, res: [], dada: null, items: ids.map(item), ...extra }; ir('jugar'); };
-const empezar = n => { const k = clave(yo.etapa, actual); nueva(NOMBRES[actual] + ': ' + BANCO[yo.etapa][actual][n].nombre, barajar([...Array(10).keys()]).map(i => [k, n, i]), { k, nivel: n }); };
+// yo.vistas['clave/nivel'][i] = veces que ha salido la pregunta i. Quien jugó antes de esto ya vio las 10 primeras.
+const vistasDe = (k, n) => yo.vistas[k + '/' + n] ||= nivelDe(k, n).veces ? Array(10).fill(1) : [];
+const empezar = n => {
+  const k = clave(yo.etapa, actual), { nombre, q } = BANCO[yo.etapa][actual][n], v = vistasDe(k, n);
+  const ids = barajar([...q.keys()]).sort((a, b) => (v[a] || 0) - (v[b] || 0)).slice(0, 10);
+  nueva(NOMBRES[actual] + ': ' + nombre, barajar(ids).map(i => [k, n, i]), { k, nivel: n });
+};
 const repasar = () => { const ids = barajar(yo.fallos.map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, 10); if (ids.length) nueva('Repaso de fallos', ids, { repaso: true }); else { yo.fallos = []; guardar(); ir('inicio'); } };
 
 const pregunta = () => {
@@ -135,6 +141,7 @@ const responder = k => {
   const { id } = partida.items[partida.i], q = leer(...id), ok = k === q.bien, f = id.join('/');
   callar(); partida.dada = k; partida.res[partida.i] = ok;
   const c = yo.asig[id[0]] ||= [0, 0]; c[1]++; yo.respuestas++;
+  const v = vistasDe(id[0], id[1]); v[id[2]] = (v[id[2]] || 0) + 1;
   if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) yo.repasadas++; yo.fallos = yo.fallos.filter(x => x !== f); }
   else { yo.racha = 0; if (!yo.fallos.includes(f)) yo.fallos.push(f); }
   guardar(); sonar(ok ? [[523, 0, .14], [784, .1, .24]] : [[233, 0, .22]]); pregunta();
@@ -154,8 +161,8 @@ const seguir = () => {
   const cab = `<div class="fin"><div style="width:120px">${cara(yo.avatar)}</div><h1>${c} de ${total}</h1>`;
   if (repaso) { const f = yo.fallos.length; pintar(cab + `<p>${f ? `Te ${f === 1 ? 'queda 1 pregunta' : `quedan ${f} preguntas`} por repasar.` : 'Ya no te queda ningún fallo por repasar.'}</p>${premios(nuevos)}<div class="fila">${f ? '<button class="boton" data-repaso="1">Seguir repasando</button>' : ''}<button class="boton blanco" data-ir="inicio">Volver al patio</button></div></div>`); return; }
   const hay = n < 2 && abierto(k, n + 1) && !k.startsWith('p-');
-  pintar(cab + `${tres(e)}<p>${e === 3 ? 'Pleno. No has fallado ninguna.' : e ? 'Nivel superado. Con ' + (e === 1 ? '8 aciertos tienes 2 estrellas.' : '10 aciertos tienes las 3 estrellas.') : 'Te han faltado ' + (MINIMO - c) + (MINIMO - c === 1 ? ' acierto' : ' aciertos') + ' para superarlo. Repítelo ahora que has visto las explicaciones.'}</p>
-    ${premios(nuevos)}<div class="fila">${hay ? `<button class="boton" data-nivel="${n + 1}">Nivel ${n + 2}</button>` : ''}<button class="boton blanco" data-nivel="${n}">Repetir</button><button class="boton blanco" data-ir="inicio">Otra asignatura</button></div></div>`);
+  pintar(cab + `${tres(e)}<p>${e === 3 ? 'Pleno. No has fallado ninguna.' : e ? 'Nivel superado. Con ' + (e === 1 ? '8 aciertos tienes 2 estrellas.' : '10 aciertos tienes las 3 estrellas.') : 'Te han faltado ' + (MINIMO - c) + (MINIMO - c === 1 ? ' acierto' : ' aciertos') + ' para superarlo. Repasa tus fallos y vuelve a probar.'}</p>
+    ${premios(nuevos)}<div class="fila">${hay ? `<button class="boton" data-nivel="${n + 1}">Nivel ${n + 2}</button>` : ''}<button class="boton blanco" data-nivel="${n}">Jugar otra vez</button><button class="boton blanco" data-ir="inicio">Otra asignatura</button></div></div>`);
 };
 
 // ---------- Eventos ----------

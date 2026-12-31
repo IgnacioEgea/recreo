@@ -1,0 +1,13 @@
+# De dónde salen las preguntas
+Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real Decreto 157/2022 para Primaria y Real Decreto 217/2022 para la ESO), leídos en estos documentos educativos españoles. Ningún docente ha revisado las preguntas todavía, y cada comunidad autónoma concreta el temario a su manera.
+
+## Primaria (nivel 1 = primer ciclo, nivel 2 = segundo, nivel 3 = tercero)
+- Conocimiento del Medio: [INTEF, saberes de Primaria](https://descargas.intef.es/form_red/contenidos_moodle/saberes_primaria.pdf), [Generalitat Valenciana](https://portal.edu.gva.es/noucurriculum/wp-content/uploads/sites/1918/2023/02/Conocimiento-del-Medio-Natural-Social-y-Cultural.pdf)
+- Matemáticas: [CEIP Beato Juan de Ávila, Andalucía](https://blogsaverroes.juntadeandalucia.es/ceip-beato-juan-de-avila/files/2025/02/MATEMATICAS-PRIMARIA.pdf) (primer y segundo ciclo), [Generalitat Valenciana](https://portal.edu.gva.es/noucurriculum/wp-content/uploads/sites/1918/2023/02/Matematicas.pdf) (tercer ciclo)
+- Inglés: [programación de 6º, Salesianos Alcalá](https://alcala.salesianos.edu/colegio/wp-content/uploads/sites/2/2025/02/Ingles-6o_de_Educ._Prima.pdf)
+- Lengua: [saberes básicos de Andalucía](https://www.orientacionandujar.es/wp-content/uploads/2023/01/Lengua.pdf)
+
+## 1º de ESO
+- [Lengua](https://www.orientacionandujar.es/wp-content/uploads/2024/01/SABERES-BASICOS-LENGUA-1o-ESO.pdf), [Matemáticas](https://www.orientacionandujar.es/wp-content/uploads/2024/01/SABERES-BASICOS-MATEMATICAS-1o-ESO.pdf) y [Biología y Geología](https://www.orientacionandujar.es/wp-content/uploads/2024/01/SABERES-BASICOS-BIOLOGIA-Y-GEOLOGIA-1o-ESO.pdf): saberes básicos de Andalucía
+- Geografía e Historia: [Salesianos Alcalá](https://alcala.salesianos.edu/colegio/wp-content/uploads/sites/2/2024/12/Geografia_e_Historia-1o_de_E.S.O.pdf), [IES Hermógenes Rodríguez](https://ies-hermogenesrodriguez.centros.castillalamancha.es/sites/ies-hermogenesrodriguez.centros.castillalamancha.es/files/descargas/GEHIS%201%C2%BA%20de%20ESO%20%28LOMLOE%29.pdf)
+- Inglés: [IES Hermanos Argensola](https://ieshermanosargensola.catedu.es/wp-content/uploads/sites/265/2024/12/INGLES1.pdf)
