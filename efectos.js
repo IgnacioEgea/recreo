@@ -3,23 +3,22 @@ const EFECTOS = (() => {
   const calma = matchMedia('(prefers-reduced-motion: reduce)');
 
   // ---------- Fondo: tizas, colinas y colegio, cada capa se mueve a distinta velocidad ----------
-  const tiza = (x, y, g, d) => `<g transform="translate(${x} ${y}) rotate(${g})">${d}</g>`;
-  const TIZAS = `<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    ${tiza(110, 140, 0, '<circle r="34"/><path d="M0-52v-18M0 52v18M-52 0h-18M52 0h18M37-37l12-12M-37-37l-12-12M37 37l12 12M-37 37l-12 12"/>')}
-    ${tiza(1060, 170, 12, '<path d="M0-60l40 54-40 66-40-66zM0-60V60M-40-6h80M0 60q-26 24 0 44t0 44"/>')}
-    ${tiza(90, 520, -10, '<path d="M0-44l13 28 31 4-23 21 6 31-27-15-27 15 6-31-23-21 31-4z"/>')}
-    ${tiza(1110, 520, 8, '<path d="M-46 24a24 24 0 012-48 32 32 0 0160-6 26 26 0 0124 54z"/>')}
-    ${tiza(420, 70, -8, '<path d="M0 0a8 8 0 0116 0 18 18 0 01-36 0 28 28 0 0156 0 38 38 0 01-76 0"/>')}
-    ${tiza(780, 90, 6, '<path d="M-30 30L0-34 30 30M-19 8h38"/>')}
-    ${tiza(610, 640, 0, '<path d="M-90 0h60v60h-60zM-30 0h60v60h-60zM30-30h60v60h-60zM30 30h60v60h-60z"/>')}
-    ${tiza(280, 330, 14, '<path d="M-18-26q34-14 34 10 0 14-18 15 22 1 22 18 0 26-40 14"/>')}
-    ${tiza(930, 380, -12, '<path d="M0 30Q-52-4-30-28 -10-44 0-20 10-44 30-28 52-4 0 30z"/>')}</svg>`;
-  const LEJOS = `<svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice"><path d="M0 130Q160 50 330 116T690 96t300 12 210-22v134H0z" fill="#1c4eb8"/></svg>`;
-  const arbol = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-6 0h12v50H-6z" fill="#113174"/><circle cy="-16" r="34" fill="#173f97"/><circle cx="-24" cy="4" r="22" fill="#173f97"/><circle cx="24" cy="4" r="22" fill="#173f97"/></g>`;
-  const CERCA = `<svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice"><path d="M0 180Q300 140 620 172T1200 158v62H0z" fill="#15398a"/><path d="M850 78h170v96H850z" fill="#173f97"/><path d="M836 80l99-52 99 52z" fill="#113174"/><path d="M932 28V2h28l-8 8 8 8h-24" fill="#113174"/><g fill="#3f70d8"><path d="M868 98h26v24h-26zM976 98h26v24h-26zM920 126h30v48h-30z"/><circle cx="935" cy="64" r="11"/></g>${arbol(110, 118, 1)}${arbol(196, 134, .75)}${arbol(770, 126, .85)}${arbol(1104, 116, 1.05)}</svg>`;
+  // Cada dibujo es una pieza entera con tamaño propio: nunca se estira ni se recorta, sea cual sea la pantalla.
+  const tiza = (g, d) => `<svg viewBox="-80 -80 160 160" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(${g})">${d}</g></svg>`;
+  const IZQ = [
+    tiza(0, '<circle r="34"/><path d="M0-52v-18M0 52v18M-52 0h-18M52 0h18M37-37l12-12M-37-37l-12-12M37 37l12 12M-37 37l-12 12"/>'),
+    tiza(8, '<path d="M-30 30L0-34 30 30M-19 8h38"/>'),
+    tiza(-10, '<path transform="translate(0 8) scale(1.2)" d="M0-44l13 28 31 4-23 21 6 31-27-15-27 15 6-31-23-21 31-4z"/>')];
+  const DER = [
+    tiza(14, '<path transform="translate(0 -18) scale(.84)" d="M0-60l40 54-40 66-40-66zM0-60V60M-40-6h80M0 60q-26 24 0 44t0 14"/>'),
+    tiza(-10, '<path transform="scale(1.200)" d="M0 30Q-52-4-30-28 -10-44 0-20 10-44 30-28 52-4 0 30z"/>'),
+    tiza(0, '<path transform="translate(0 8)" d="M-46 24a24 24 0 012-48 32 32 0 0160-6 26 26 0 0124 54z"/>')];
+  const colina = (d, c, n) => `<svg class="colina ${n}" viewBox="0 0 1200 220" preserveAspectRatio="none"><path d="${d}" fill="${c}"/></svg>`;
+  const arbol = n => `<svg class="pieza arbol ${n}" viewBox="0 0 100 130"><path d="M43 60h14v70H43z" fill="#113174"/><circle cx="50" cy="38" r="36" fill="#173f97"/><circle cx="25" cy="60" r="24" fill="#173f97"/><circle cx="75" cy="60" r="24" fill="#173f97"/></svg>`;
+  const COLEGIO = '<svg class="pieza colegio" viewBox="0 0 200 180"><path d="M100 34V4h30l-9 9 9 9h-26v12zM2 86l98-56 98 56z" fill="#113174"/><path d="M15 84h170v96H15z" fill="#173f97"/><g fill="#3f70d8"><path d="M33 104h26v26H33zM141 104h26v26h-26zM84 128h32v52H84z"/><circle cx="100" cy="66" r="11"/></g></svg>';
   const fondo = document.createElement('div');
   fondo.id = 'fondo'; fondo.setAttribute('aria-hidden', 'true');
-  fondo.innerHTML = `<div class="capa tizas">${TIZAS}</div><div class="capa lejos">${LEJOS}</div><div class="capa cerca">${CERCA}</div>`;
+  fondo.innerHTML = `<div class="tizas izq">${IZQ.join('')}</div><div class="tizas der">${DER.join('')}</div><div class="paisaje">${colina('M0 130Q160 50 330 116T690 96t300 12 210-22v134H0z', '#1c4eb8', 'lejos')}<div class="cerca">${arbol('a1')}${arbol('a2')}${arbol('a3')}${COLEGIO}${arbol('a4')}</div>${colina('M0 180Q300 140 620 172T1200 158v62H0z', '#15398a', 'suelo')}</div>`;
   document.body.prepend(fondo);
   let mx = 0, pedido = 0;
   const mover = () => { pedido = 0; fondo.style.setProperty('--mx', mx.toFixed(3)); fondo.style.setProperty('--sy', Math.min(scrollY, 600)); };

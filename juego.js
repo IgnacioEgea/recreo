@@ -102,13 +102,21 @@ const leerPregunta = () => {
   if (q.o && deClave(it.id[0])[1] !== 'ingles') it.orden.forEach(k => decir(q.o[k], 'es-ES'));
 };
 
+let aviso = null; // permiso del navegador para instalar la app, si lo ofrece
+const esApp = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const instalar = async () => { const a = aviso; aviso = null; if (!a) return ir('app'); a.prompt(); await a.userChoice.catch(() => {}); if (ruta === 'menu' || ruta === 'app') PANTALLAS[ruta](); };
+
 // ---------- Pantallas ----------
 const I_VOZ = svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${T}"/><path d="M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13" fill="none" stroke="${T}" stroke-width="2" stroke-linecap="round"/>`);
-const iSon = si => svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="#fff"/><path d="${si ? 'M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13' : 'M16 9l6 6M22 9l-6 6'}" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>`);
-const iMus = si => svg(24, 24, `<path d="M9 18V6l10-2v11" fill="none" stroke="#fff" stroke-width="2.200" stroke-linejoin="round"/><circle cx="6.500" cy="18" r="2.800" fill="#fff"/><circle cx="16.500" cy="15.500" r="2.800" fill="#fff"/>${si ? '' : '<path d="M3 3l18 18" stroke="#1847aa" stroke-width="5"/><path d="M3 3l18 18" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/>'}`);
+// Encendido: icono blanco. Apagado: botón blanco con el icono tachado en rojo.
+const TACHA = '<path d="M3.500 3.500l17 17" stroke="#fff" stroke-width="6"/><path d="M3.500 3.500l17 17" stroke="#c22f3b" stroke-width="2.800" stroke-linecap="round"/>';
+const iSon = si => svg(24, 24, `<path d="M3 9v6h4l6 5V4L7 9z" fill="${si ? '#fff' : T}"/><path d="M16 8.5q3 3.5 0 7M18.5 5.5q6 6.5 0 13" fill="none" stroke="${si ? '#fff' : T}" stroke-width="2" stroke-linecap="round"/>${si ? '' : TACHA}`);
+const iMus = si => svg(24, 24, `<path d="M9 18V6l10-2v11" fill="none" stroke="${si ? '#fff' : T}" stroke-width="2.200" stroke-linejoin="round"/><g fill="${si ? '#fff' : T}"><circle cx="6.500" cy="18" r="2.800"/><circle cx="16.500" cy="15.500" r="2.800"/></g>${si ? '' : TACHA}`);
+// El altavoz manda sobre todo: si está apagado no suena nada, tampoco la música.
+const hayMusica = () => yo.sonido && yo.musica;
 const tres = n => `<span class="tres" role="img" aria-label="${n} de 3 estrellas">${[1, 2, 3].map(i => estrella(i <= n)).join('')}</span>`;
 const tiempo = s => s < 60 ? s + ' s' : s < 3600 ? Math.floor(s / 60) + ' min' : Math.floor(s / 3600) + ' h ' + Math.floor(s % 3600 / 60) + ' min';
-let cabAntes; const cabecera = () => { const h = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button><button class="son" id="musica" aria-pressed="${yo.musica}" aria-label="Música">${iMus(yo.musica)}</button><button class="son" id="sonido" aria-pressed="${yo.sonido}" aria-label="Sonidos">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi progreso">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; if (h !== cabAntes) $('#cabecera').innerHTML = cabAntes = h; };
+let cabAntes; const cabecera = () => { const h = !yo.nombre || ruta === 'entrada' ? '' : `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button><button class="son${hayMusica() ? '' : ' apagado'}" id="musica" aria-pressed="${hayMusica()}" aria-label="Música" title="${hayMusica() ? 'Quitar la música' : 'Poner la música'}">${iMus(hayMusica())}</button><button class="son${yo.sonido ? '' : ' apagado'}" id="sonido" aria-pressed="${yo.sonido}" aria-label="Sonido" title="${yo.sonido ? 'Silenciar todo' : 'Activar el sonido'}">${iSon(yo.sonido)}</button><span class="est" role="img" aria-label="${estrellas()} estrellas">${estrella(true)}${estrellas()}</span><button class="yo" data-ir="perfil" aria-label="Mi progreso">${cara(yo.avatar)}<span>${esc(yo.nombre)}</span></button></div>`; if (h !== cabAntes) $('#cabecera').innerHTML = cabAntes = h; };
 const pintar = html => { pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
 const I_ATRAS = svg(24, 24, '<path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>');
@@ -118,6 +126,7 @@ const ICONOS = {
   cursos: icono('<path d="M12 4L2 9l10 5 10-5zM6 11v5q6 4 12 0v-5M22 9v6"/>'),
   progreso: icono('<path d="M5 20v-6M12 20V4M19 20v-9"/>'),
   repaso: icono('<path d="M4 12a8 8 0 118 8M4 12l-2-3M4 12l3-2.500"/>'),
+  app: icono('<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>'),
   personaje: icono('<circle cx="12" cy="8" r="4"/><path d="M4 20q1-6 8-6t8 6"/>')
 };
 const barra = (n, max, que) => `<span class="medida" role="img" aria-label="${n} de ${max} ${que}"><i style="width:${max ? 100 * n / max : 0}%"></i></span>`;
@@ -140,7 +149,20 @@ const PANTALLAS = {
       ${op('', 'data-ir="cursos"', 'cursos', 'Cursos', 'Infantil, Primaria y ESO')}
       ${op('', 'data-ir="perfil"', 'progreso', 'Mi progreso', `${plural(estrellas(), 'estrella', 'estrellas')} y ${plural(d, 'materia dominada', 'materias dominadas')}`)}
       ${f ? op('', 'data-repaso="1"', 'repaso', 'Repasar fallos', plural(f, 'pregunta pendiente', 'preguntas pendientes')) : ''}
-      ${op('', 'data-ir="entrada"', 'personaje', 'Mi personaje', 'Cambia la cara o el apodo')}</div></div></div>`);
+      ${op('', 'data-ir="entrada"', 'personaje', 'Mi personaje', 'Cambia la cara o el apodo')}
+      ${esApp() ? '' : op('', aviso ? 'id="instalar"' : 'data-ir="app"', 'app', 'Descargar la app', 'En el móvil, la tableta o el ordenador')}</div></div></div>`);
+  },
+  app() {
+    const PASOS = {
+      ios: ['iPhone y iPad', ['Abre recreo-tau.vercel.app en Safari.', 'Toca el botón Compartir (el cuadrado con una flecha hacia arriba).', 'Elige «Añadir a pantalla de inicio» y toca «Añadir».'], 'La app puede empezar de cero, sin el progreso que ya tengas en Safari.'],
+      android: ['Android', ['Abre recreo-tau.vercel.app en Chrome.', 'Toca el menú de los tres puntos.', 'Elige «Instalar aplicación» o «Añadir a pantalla de inicio».']],
+      pc: ['Ordenador', ['Abre recreo-tau.vercel.app en Chrome o Edge.', 'Pulsa el icono de instalar, a la derecha de la barra de direcciones.', 'Confirma con «Instalar».'], 'En un Mac también puedes usar Safari: menú Archivo, «Añadir al Dock».']
+    };
+    const ua = navigator.userAgent, mio = /iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : 'pc';
+    const lista = ([, p, nota]) => `<ol>${p.map(x => `<li>${x}</li>`).join('')}</ol>${nota ? `<p class="nota">${nota}</p>` : ''}`;
+    pintar(`<div class="app">${volver('menu', 'Menú')}<div class="ficha-app"><img src="icono-192.png" alt=""><div><h1>Descargar la app</h1><p>Se abre como cualquier otra, con su icono, y funciona sin conexión.</p></div></div>
+      ${esApp() ? '<p>Ya estás usando la app.</p>' : aviso ? '<div><button class="boton" id="instalar">Instalar ahora</button></div>' : `<div class="pasos"><h2>${PASOS[mio][0]}</h2>${lista(PASOS[mio])}</div>`}
+      ${Object.keys(PASOS).filter(k => k !== mio).map(k => `<details><summary>${PASOS[k][0]}</summary>${lista(PASOS[k])}</details>`).join('')}</div>`);
   },
   cursos() {
     pintar(`<div class="tope">${volver('menu')}<h1>Elige tu curso</h1></div>${Object.entries(ETAPAS).map(([et, sub]) => `<section class="etapa ${et.toLowerCase()}"><h2>${et}</h2><p>${sub}</p><div class="cursos">${Object.entries(CURSOS).filter(c => c[1][0] === et).map(([k, c]) => { const r = resumen(k); return `<button class="curso" data-etapa="${k}" aria-pressed="${k === yo.etapa}" aria-label="${c[2]}, ${c[3]}. ${r.est} de ${r.max} estrellas"><span class="num">${c[1]}${et === 'Infantil' ? '<i>años</i>' : ''}</span><small>${c[3]}</small><span class="est">${estrella(true)}${r.est}<em>/${r.max}</em></span></button>`; }).join('')}</div></section>`).join('')}`);
@@ -276,7 +298,7 @@ const seguir = () => {
 
 // ---------- Eventos ----------
 document.addEventListener('click', e => {
-  if (yo.musica && !e.target.closest('#musica')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
+  if (hayMusica() && !e.target.closest('.son')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
   if (d.ir) { if (d.ir === 'perfil') { visto = yo.etapa; vista = 'materias'; } ir(d.ir); }
@@ -286,8 +308,9 @@ document.addEventListener('click', e => {
   else if (d.op) responder(+d.op);
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
-  else if (b.id === 'musica') { yo.musica = !yo.musica; guardar(); EFECTOS.musica(yo.musica); cabecera(); $('#musica').focus(); }
-  else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); cabecera(); $('#sonido').focus(); sonar([[523, 0, .14]]); }
+  else if (b.id === 'musica') { if (hayMusica()) yo.musica = false; else yo.musica = yo.sonido = true; guardar(); EFECTOS.musica(hayMusica()); cabecera(); $('#musica').focus(); }
+  else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); cabecera(); $('#sonido').focus(); sonar([[523, 0, .14]]); }
+  else if (b.id === 'instalar') instalar();
   else if (d.etapa) { yo.etapa = d.etapa; guardar(); ir('patio'); }
   else if (d.vista) { vista = d.vista; const y = scrollY; PANTALLAS.perfil(); scrollTo(0, y); $(`[data-vista=${vista}]`).focus({ preventScroll: true }); }
   else if (d.ver) { visto = d.ver; vista = 'materias'; PANTALLAS.perfil(); $('.vista').scrollIntoView({ block: 'nearest' }); }
@@ -304,6 +327,12 @@ const arrancar = async d => {
 };
 // Copia en el dispositivo: el juego abre al momento y funciona sin conexión. Si llega una versión nueva, se cambia al estar en el menú.
 let hayVersion = false;
+// ---------- App instalable ----------
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; if (ruta === 'app' || ruta === 'menu') PANTALLAS[ruta](); });
+addEventListener('appinstalled', () => { aviso = null; bajarTodo(); if (ruta === 'app') ir('menu'); });
+// La app guarda todos los cursos para poder jugar sin conexión.
+const bajarTodo = async () => { try { await navigator.serviceWorker.ready; for (const f of [...Object.keys(CURSOS).map(c => 'datos/' + c), 'mapas']) await fetch(f + '.js'); } catch {} };
+if (esApp() && 'serviceWorker' in navigator) addEventListener('load', () => setTimeout(bajarTodo, 3000));
 if ('serviceWorker' in navigator && self === top && /^https?:$/.test(location.protocol)) {
   const habia = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (!habia) return; if (ruta === 'menu') location.reload(); else hayVersion = true; });

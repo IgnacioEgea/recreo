@@ -49,7 +49,7 @@ input{font:700 18px Nunito,sans-serif;width:100%;max-width:340px;height:52px;bor
 .repaso{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;background:var(--pista2);border-radius:16px;padding:16px 20px;margin-top:20px}
 .dentro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:stretch}
 .dentro>svg{width:100%;height:100%;min-height:200px;border:5px solid #fff}
-@media(max-width:760px){.dentro{grid-template-columns:minmax(0,1fr);gap:18px}.dentro>svg{height:190px;min-height:0}}
+@media(max-width:760px){.dentro{grid-template-columns:minmax(0,1fr);gap:18px}}
 .titulo{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
 .voz{flex:none;width:48px;height:48px;border-radius:50%;background:#e6edfc;display:grid;place-items:center}.voz svg{width:26px}.voz:hover{background:var(--sol)}
 .peque .carta h2{font-size:clamp(25px,4vw,33px)}.peque .op{font-size:22px}
@@ -151,10 +151,17 @@ header .yo{padding:2px 14px 2px 6px;border-radius:24px}
 
 /* ---------- Fondo en capas ---------- */
 #fondo{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:radial-gradient(120% 80% at 50% 0,#2b68e4,transparent 70%)}
-.capa{position:absolute;will-change:transform}
-.tizas{inset:-5%;opacity:.13;transform:translate(calc(var(--mx,0)*-14px),calc(var(--sy,0)*-.05px))}.tizas svg{width:100%;height:100%}
-.lejos,.cerca{left:-4%;right:-4%;bottom:-24px}.capa:not(.tizas) svg{width:100%;height:clamp(130px,24vh,220px)}
-.lejos{transform:translate(calc(var(--mx,0)*-26px),calc(var(--sy,0)*.02px))}.cerca{transform:translate(calc(var(--mx,0)*-54px),calc(var(--sy,0)*.05px))}
+.tizas{position:absolute;top:104px;bottom:calc(var(--alto) + 6px);width:calc((100vw - 1080px)/2 - 24px);display:none;flex-direction:column;justify-content:space-evenly;opacity:.2;--alto:clamp(130px,24vh,220px)}
+.tizas svg{width:min(100%,150px);height:auto;flex:none}.izq{left:12px;transform:translate(calc(var(--mx,0)*-14px))}.der{right:12px;transform:translate(calc(var(--mx,0)*-14px))}
+.tizas svg:nth-child(odd){align-self:flex-start}.tizas svg:nth-child(even){align-self:flex-end}.der svg:nth-child(odd){align-self:flex-end}.der svg:nth-child(even){align-self:flex-start}
+/* Solo hay dibujos de tiza donde caben enteros: en los márgenes de las pantallas anchas. */
+@media(min-width:1320px) and (min-height:560px){.tizas{display:flex}}@media(max-height:800px){.tizas svg:nth-child(2){display:none}}
+.paisaje{--h:clamp(130px,24vh,220px);position:absolute;left:0;right:0;bottom:0;height:var(--h)}
+.colina{position:absolute;bottom:0;left:-40px;width:calc(100% + 80px);height:100%}.lejos{transform:translate(calc(var(--mx,0)*-26px))}
+.cerca{position:absolute;inset:0;transform:translate(calc(var(--mx,0)*-40px))}
+.pieza{position:absolute;bottom:17%}.arbol{height:calc(var(--h)*.52)}.colegio{height:calc(var(--h)*.68);right:calc(26px + var(--h)*.42)}
+.a1{left:26px}.a2{left:calc(30px + var(--h)*.42);height:calc(var(--h)*.4)}.a4{right:26px}.a3{right:calc(40px + var(--h)*1.18);height:calc(var(--h)*.42)}
+@media(max-width:560px){.a1,.a4{height:calc(var(--h)*.46)}.a1{left:8px}.a4{right:8px}.a2,.a3{display:none}.colegio{right:calc(16px + var(--h)*.36)}}
 #confeti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
 
 /* ---------- Movimiento ---------- */
@@ -226,3 +233,15 @@ header .in{gap:8px;padding:8px 12px}header .marca{font-size:24px}header .yo{padd
 @media(min-width:761px) and (max-height:480px){.portada svg{height:270px}}
 .dentro .salir{margin-bottom:12px}
 @media(max-width:560px){.tope{gap:10px 12px}.tope h1{font-size:25px}.tope .salir{padding-inline:14px}}
+
+/* Las ilustraciones se ven siempre enteras. */
+.portada{width:100%;max-width:max(300px,calc(66vh*1.300));justify-self:center}.portada svg{height:auto!important}
+.dentro{align-items:start}.dentro>svg{height:auto;min-height:0;aspect-ratio:3/2}
+.zona>svg{height:auto;aspect-ratio:3/2}
+.son.apagado{background:#fff}
+/* Descargar la app */
+.app{max-width:720px;margin:auto;display:grid;gap:18px}.app .ficha-app{display:flex;gap:18px;align-items:center}.ficha-app img{width:96px;height:96px;border-radius:22px;border:4px solid #fff}
+.pasos{background:#fff;color:var(--tinta);border-radius:20px;padding:18px 22px;box-shadow:0 6px 0 #a9bbe6}.pasos h2{margin-bottom:8px}.pasos ol{margin:0;padding-left:24px}.pasos li{margin:6px 0}
+.app details{background:var(--pista2);border-radius:16px;padding:12px 18px}.app summary{font-weight:800;cursor:pointer;min-height:28px}
+.app>.salir{justify-self:start}.ficha-app img{flex:none}
+@media(max-width:560px){.tope{gap:10px 9px}.tope h1{font-size:22px}.tope .salir{padding-inline:11px;font-size:16px}}
