@@ -103,3 +103,11 @@ input{font:700 18px Nunito,sans-serif;width:100%;max-width:340px;height:52px;bor
 #aviso{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:480px){.zona .pie{font-size:17px;padding:8px 8px 6px;gap:4px}.zona .pie .est{font-size:15px}.asigs div{grid-template-columns:104px minmax(0,1fr) 58px}}
+/* Infantil: tres dibujos grandes, sin números ni rojos. */
+.adulto{margin-top:14px;font-size:17px}
+.mini .ops{grid-template-columns:repeat(3,minmax(0,1fr))}.mini .op kbd{display:none}.mini .op.img svg{height:auto}
+.mini .op.no{background:#e6edfc;border-color:#7f9ce0;opacity:.55}.mini .op.no .marca-r{display:none}.mini .op.ok{border-width:7px;padding:4px}
+.mini .rayuela{max-width:290px}.mini .voz{width:68px;height:68px;background:var(--sol)}.mini .voz svg{width:38px}
+.zona .tres{gap:1px}.zona .tres svg{width:24px;height:auto}
+@media(max-width:560px){.mini .ops{grid-template-columns:repeat(4,minmax(0,1fr))}.mini .op{grid-column:span 2}.mini .op:last-child{grid-column:2/span 2}
+.etapas button{padding:8px 12px 6px;font-size:17px}}

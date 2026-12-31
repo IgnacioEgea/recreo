@@ -1,5 +1,8 @@
 # De dónde salen las preguntas
-Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real Decreto 157/2022 para Primaria y Real Decreto 217/2022 para la ESO), leídos en estos documentos educativos españoles. Ningún docente ha revisado las preguntas todavía, y cada comunidad autónoma concreta el temario a su manera.
+Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real Decreto 95/2022 para Infantil, Real Decreto 157/2022 para Primaria y Real Decreto 217/2022 para la ESO), leídos en estos documentos educativos españoles. Ningún docente ha revisado las preguntas todavía, y cada comunidad autónoma concreta el temario a su manera.
+
+## Infantil, 4 años
+- [Criterios y saberes de 4 años, CEIP Juan Ramón Jiménez, Andalucía](https://blogsaverroes.juntadeandalucia.es/ceipjuanramonjimenezviveros/files/2023/12/CRITERIOS-Y-SABERES-4-AÑOS.docx.pdf) y [programación de 4 años, CP Salvador de Madariaga, Madrid](https://site.educa.madrid.org/cp.salvadordemadariaga.daganzo//wp-content/uploads/cp.salvadordemadariaga.daganzo/2026/03/PROGRAMACION-4-anos-B-1-1.pdf): números hasta el 6, cuantificadores, formas, posiciones, rimas y primeros sonidos, emociones, higiene, seres vivos.
 
 ## Primaria (nivel 1 = primer ciclo, nivel 2 = segundo, nivel 3 = tercero)
 - Conocimiento del Medio: [INTEF, saberes de Primaria](https://descargas.intef.es/form_red/contenidos_moodle/saberes_primaria.pdf), [Generalitat Valenciana](https://portal.edu.gva.es/noucurriculum/wp-content/uploads/sites/1918/2023/02/Conocimiento-del-Medio-Natural-Social-y-Cultural.pdf)
