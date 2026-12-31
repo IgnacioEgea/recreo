@@ -130,7 +130,7 @@ const pregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id), bien = q.bien, d = partida.dada, peque = it.id[0].startsWith('p-') && it.id[1] === 0;
   const marca = k => d === null ? '' : k === bien ? '<span class="marca-r">Correcta</span>' : k === d ? '<span class="marca-r">Tu respuesta</span>' : '';
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
-  const titulo = esc(q.p).replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
+  const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
   pintar(`<div class="juego${peque ? ' peque' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.repaso ? 'inicio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${rayuela()}
     <div class="carta"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${verDibujo(q.img)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
     <div class="ops${q.imgs ? ' imgs' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>

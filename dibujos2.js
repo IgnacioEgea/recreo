@@ -71,6 +71,7 @@ const PARAM = {
   oceano: (x, y) => ['Mapa del mundo con una flecha que señala un océano', PARAM.mundo()[1] + flecha(+x + 6, +y - 62, +x, +y)],
   eu: n => ['Mapa de Europa con un país pintado', cieloR('#9fdcf5') + Object.entries(MAPAS.europa).map(([k, d]) => k === n ? '' : tierra(d)).join('') + tierra(MAPAS.europa[n], 1)]
 };
+globalThis.FIGURAS = PARAM;
 DIBUJOS.mundoEcuador = null;
 globalThis.verDibujo = k => {
   if (k === 'mundoEcuador') return svg(320, 200, PARAM.mundo()[1] + `<path d="${MAPAS.ecuador}" fill="none" stroke="#d6263b" stroke-width="3" stroke-dasharray="8 5"/>`, 'Mapa del mundo con el ecuador marcado en rojo');
