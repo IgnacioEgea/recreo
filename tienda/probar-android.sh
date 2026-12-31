@@ -1,11 +1,11 @@
-# Instala la app en el emulador, la abre y comprueba que se ve el juego y que la voz responde.
+# Instala la app en el emulador, la abre y pregunta a la propia página si el juego y la voz funcionan.
+ID=io.github.ignacioegea.recreo
 adb install -r android/app/build/outputs/apk/debug/app-debug.apk
 adb logcat -c
-adb shell am start -W -n io.github.ignacioegea.recreo/.MainActivity
-sleep 30
-adb shell uiautomator dump /sdcard/v.xml; adb pull /sdcard/v.xml v.xml
-TEXTO=$(grep -o 'text="[^"]\{2,\}"' v.xml | head -12 | tr '\n' ' ')
-FALLOS=$(adb logcat -d | grep -E 'FATAL EXCEPTION|Capacitor/Console.*(E |Error)|Uncaught' | head -5 | tr '\n' ' ')
-echo "::notice title=Android::Se ve: $TEXTO"
-echo "::notice title=Fallos Android::${FALLOS:-ninguno}"
-grep -qi 'recreo' v.xml && [ -z "$FALLOS" ]
+adb shell am start -W -n $ID/.MainActivity
+sleep 20
+PID=$(adb shell pidof $ID | tr -d '\r')
+echo "::notice title=Fallos Android::$(adb logcat -d | grep -A6 'FATAL EXCEPTION' | grep -A6 "$ID" | head -6 | tr '\n' ' ' | grep . || echo ninguno)"
+[ -n "$PID" ] || { echo "::error title=Android::La app no sigue abierta"; exit 1; }
+adb forward tcp:9222 localabstract:webview_devtools_remote_$PID
+node probar-android.js
