@@ -31,7 +31,7 @@ const CARRERA = (() => {
       <path d="M0 ${h * .5}Q${w * .25} ${h * .3} ${w * .5} ${h * .48}T${w} ${h * .42}V${h}H0z" fill="#8fd07c"/><path d="M0 ${h * .66}Q${w * .3} ${h * .5} ${w * .6} ${h * .66}T${w} ${h * .6}V${h}H0z" fill="#6bbd62"/>
       <path d="${camino}" fill="none" stroke="#4a9a49" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><path d="${camino}" fill="none" stroke="#f6dfa8" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
       ${p.slice(1, -1).map(([x, y], i) => `<g class="cas" transform="translate(${Math.round(x)} ${Math.round(y)})"><ellipse cy="5" rx="27" ry="18" fill="rgba(16,33,74,.3)"/><ellipse rx="27" ry="18" fill="${COL[i % 4]}" stroke="#fff" stroke-width="4"/><text y="7" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="20" fill="#10214a">${i + 1}</text>${hitos.includes(i + 1) ? `<g class="hito"><path transform="translate(0 -56)" d="M0-20l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#ffd034" stroke="#10214a" stroke-width="3" stroke-linejoin="round"/></g>` : ''}</g>`).join('')}
-      ${arco(...p[total + 1])}<g class="corredor" style="transform:translate(${p[0][0]}px,${p[0][1]}px)"><ellipse class="sombra" cy="4" rx="22" ry="7" fill="rgba(16,33,74,.35)"/><g class="cuerpo"><g transform="translate(-39 -74) scale(.78)">${avatar}</g></g></g></svg></div>`;
+      ${arco(...p[total + 1])}<g class="corredor" style="transform:translate(${p[0][0]}px,${p[0][1]}px)"><ellipse class="sombra" cy="4" rx="22" ry="7" fill="rgba(16,33,74,.35)"/><g class="cuerpo"><g class="giro"><g transform="translate(-39 -74) scale(.78)">${avatar}</g></g></g></g></svg></div>`;
   };
   // Avanza un salto por acierto. llega: si supera el nivel, el último salto es a la meta. Se puede saltar tocando.
   const correr = async ({ aciertos, total, hitos, estrellas, llega, decir, sonar, fin }) => {
@@ -44,10 +44,14 @@ const CARRERA = (() => {
     let antes = 0, est = 0;
     for (const k of pasos) {
       if (!caja.isConnected) return;
-      const meta = k > total, dur = meta ? 720 : 330, alto = meta ? 90 : 38;
+      const meta = k > total, dur = meta ? 860 : 330, alto = meta ? 90 : 38;
       if (!prisa) {
         yo.style.transition = `transform ${dur}ms linear`;
-        cuerpo.animate([{ transform: 'scale(1.1,.85)' }, { transform: `translateY(-${alto}px) scale(.95,1.08)${meta ? ' rotate(180deg)' : ''}`, offset: .5 }, { transform: `scale(1)${meta ? ' rotate(360deg)' : ''}` }], { duration: dur, easing: 'ease-in-out' });
+        // Todos los fotogramas llevan las mismas funciones y en el mismo orden: si no, el navegador mezcla matrices y el giro sale deforme.
+        const pose = (y, sx, sy) => ({ transform: `translateY(${-y}px) scale(${sx},${sy})` });
+        cuerpo.animate([pose(0, 1.1, .85), { ...pose(alto, .95, 1.08), offset: .5 }, pose(0, 1, 1)], { duration: dur, easing: 'ease-in-out' });
+        // La voltereta gira el dibujo sobre su propio centro, aparte del salto.
+        if (meta) cuerpo.querySelector('.giro').animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(360deg)' }], { duration: dur * .8, delay: dur * .1, easing: 'ease-in-out' });
       } else yo.style.transition = 'none';
       yo.style.transform = `translate(${p[k][0]}px,${p[k][1]}px)`; antes = k;
       await espera(dur); if (!caja.isConnected) return;

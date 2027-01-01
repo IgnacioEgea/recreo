@@ -1,5 +1,14 @@
 # De dónde salen las preguntas
-Los textos son propios. El temario sigue los saberes básicos de la LOMLOE (Real Decreto 95/2022 para Infantil, Real Decreto 157/2022 para Primaria y Real Decreto 217/2022 para la ESO), leídos en estos documentos educativos españoles. Ningún docente ha revisado las preguntas todavía, y cada comunidad autónoma concreta el temario a su manera.
+Los textos de las preguntas son propios. El temario sigue el currículo estatal vigente (LOMLOE), consultado en el BOE el 1 de enero de 2027 en su texto consolidado:
+
+| Etapa | Norma | Última actualización en el BOE |
+|---|---|---|
+| Infantil | [Real Decreto 95/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654) | 2 de febrero de 2022 |
+| Primaria | [Real Decreto 157/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296) | 2 de marzo de 2022 |
+| ESO | [Real Decreto 217/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975) | 30 de marzo de 2022 |
+| Bachillerato | [Real Decreto 243/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521) | 2 de julio de 2026 |
+
+El BOE fija los saberes básicos de cada materia, no las preguntas ni los datos concretos. Cada comunidad autónoma completa el temario a su manera, y ningún docente ha revisado las preguntas todavía. Los documentos de abajo (comunidades, INTEF y programaciones de centros) se usaron para bajar al detalle de cada curso.
 
 ## Infantil, 4 años
 - [Criterios y saberes de 4 años, CEIP Juan Ramón Jiménez, Andalucía](https://blogsaverroes.juntadeandalucia.es/ceipjuanramonjimenezviveros/files/2023/12/CRITERIOS-Y-SABERES-4-AÑOS.docx.pdf) y [programación de 4 años, CP Salvador de Madariaga, Madrid](https://site.educa.madrid.org/cp.salvadordemadariaga.daganzo//wp-content/uploads/cp.salvadordemadariaga.daganzo/2026/03/PROGRAMACION-4-anos-B-1-1.pdf): números hasta el 6, cuantificadores, formas, posiciones, rimas y primeros sonidos, emociones, higiene, seres vivos.

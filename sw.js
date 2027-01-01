@@ -1,6 +1,6 @@
 // Modo sin conexión. Generado con herramientas/empaquetar.js a partir de herramientas/sw-modelo.js.
 // Cada versión guarda su propia copia completa, así que nunca se mezclan archivos de versiones distintas.
-const CAJA = 'recreo-1597606fd69a', VOCES = 'recreo-voces-2', BASE = ["./","privacidad.html","style.css","dibujos.js","dibujos2.js","dibujos3.js","dibujos4.js","dibujos5.js","dibujos6.js","dibujos7.js","nombres.js","reparto.js","bancos.js","lectura.js","efectos.js","voz.js","carrera.js","juego.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest","voces/lista.json"];
+const CAJA = 'recreo-16a5d1473a93', VOCES = 'recreo-voces-2', BASE = ["./","privacidad.html","style.css","dibujos.js","dibujos2.js","dibujos3.js","dibujos4.js","dibujos5.js","dibujos6.js","dibujos7.js","escenas.js","nombres.js","materias.js","reparto.js","bancos.js","lectura.js","efectos.js","voz.js","carrera.js","cuadro.js","cuentas.js","piezas.js","juego.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest","voces/lista.json"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CAJA).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('recreo-') && k !== CAJA && k !== VOCES).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

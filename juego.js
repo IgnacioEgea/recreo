@@ -5,31 +5,29 @@ const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const barajar = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const estrellasDe = n => n === 10 ? 3 : n >= 8 ? 2 : n >= MINIMO ? 1 : 0;
 
-// Cada curso: etapa, número grande del botón, nombre completo y edad. En Infantil el número es la edad.
-const ORD = ['1º', '2º', '3º', '4º', '5º', '6º'];
-const CURSOS = { infantil: ['Infantil', '4', 'Infantil, 4 años', '2º de Infantil'], infantil5: ['Infantil', '5', 'Infantil, 5 años', '3º de Infantil'],
-  ...Object.fromEntries(ORD.map((o, i) => ['p' + (i + 1), ['Primaria', o, o + ' de Primaria', `${i + 6} y ${i + 7} años`]])),
-  eso: ['ESO', '1º', '1º de ESO', '12 y 13 años'], eso2: ['ESO', '2º', '2º de ESO', '13 y 14 años'] };
-const ETAPAS = { Infantil: 'Se juega sin leer, tocando dibujos', Primaria: 'De 6 a 12 años', ESO: 'Secundaria, de 12 a 14 años' };
-const NOMBRES = { naturales: 'Naturales', lengua: 'Lengua', mates: 'Matemáticas', ingles: 'Inglés', geografia: 'Geografía', historia: 'Historia' };
-const ASIG = Object.keys(NOMBRES);
 // Infantil tiene sus propias zonas, con un solo nivel, y partidas de 5 preguntas que se juegan sin leer.
 const ZONAS = { animales: ['Animales', 'vaca'], contar: ['Contar', 'varios:3:estrella'], formas: ['Colores y formas', 'globo:#d6263b'], palabras: ['Palabras', 'tambor'], cuerpo: ['Yo y mi día', 'nina'], ingles: ['Inglés', 'pato'] };
 const sinLeer = e => e.startsWith('infantil');
-const nombreDe = (e, a) => sinLeer(e) ? (e === 'infantil5' && a === 'palabras' ? 'Letras y palabras' : ZONAS[a][0]) : e === 'eso2' && a === 'naturales' ? 'Física y Química' : NOMBRES[a];
+const nombreDe = (e, a) => sinLeer(e) ? (e === 'infantil5' && a === 'palabras' ? 'Letras y palabras' : ZONAS[a][0]) : ALIAS[e + '/' + a] || NOMBRE_MATERIA[a];
+const esIngles = e => e.startsWith('en'); // los cursos de inglés del B1 al profesional
 const esMini = k => /^[ij]-/.test(k);
-// Clave de una asignatura al guardar: 'naturales' en 1º de ESO, 's-naturales' en 2º de ESO, 'p3-naturales' en 3º de Primaria, 'i-contar' en 4 años y 'j-contar' en 5 años.
-const clave = (e, a) => (/^p\d$/.test(e) ? e + '-' : { infantil: 'i-', infantil5: 'j-', eso2: 's-' }[e] || '') + a;
-// Los id de pregunta de Primaria usan 'p-' y la posición en el banco, que reúne los dos cursos de cada ciclo.
-const deClave = k => k.startsWith('p-') ? ['primaria', k.slice(2)] : esMini(k) ? [k[0] === 'i' ? 'infantil' : 'infantil5', k.slice(2)] : k.startsWith('s-') ? ['eso2', k.slice(2)] : ['eso', k];
+// Clave de una asignatura al guardar: 'lengua' en 1º de ESO, 's-lengua' en 2º de ESO, 'p3-lengua' en 3º de Primaria, 'i-contar' en 4 años, 'j-contar' en 5 años y 'xbach1.fisica' desde 3º de ESO.
+const PREFIJO = { infantil: 'i-', infantil5: 'j-', eso: '', eso2: 's-' };
+const clave = (e, a) => (/^p\d$/.test(e) ? e + '-' : PREFIJO[e] ?? bancoDe(e) + '.') + a;
+// Los id de pregunta de Primaria usan 'p-' y la posición en el banco, que reúne los dos cursos de cada ciclo. Los de los bancos nuevos llevan un punto: 'xp3.lengua'.
+const deClave = k => k.includes('.') ? k.split('.') : k.startsWith('p-') ? ['primaria', k.slice(2)] : esMini(k) ? [k[0] === 'i' ? 'infantil' : 'infantil5', k.slice(2)] : k.startsWith('s-') ? ['eso2', k.slice(2)] : ['eso', k];
 const leer = (k, n, i) => { const [e, a] = deClave(k), q = BANCO[e]?.[a]?.[n]?.q[i]; return q && { p: q[0], o: q[1], x: q[2], bien: 0, ...q[3] }; };
-const zonasDe = e => sinLeer(e) ? Object.keys(ZONAS) : ASIG;
+const zonasDe = e => sinLeer(e) ? Object.keys(ZONAS) : PLAN[e];
 const cuantos = e => sinLeer(e) ? 1 : 3; // niveles de cada materia
-// Niveles de una materia, con los id de sus preguntas. En Primaria las del curso se reparten entre los tres niveles.
+const TERCIOS = ids => [0, 1, 2].map(l => ids.filter((_, j) => j % 3 === l));
+// Niveles de una materia, con los id de sus preguntas: las del banco antiguo, si lo hay, y las del nuevo.
 const nivelesDe = (e, a) => {
-  if (!/^p/.test(e)) return BANCO[e][a].map((n, i) => ({ nombre: n.nombre, ids: n.q.map((_, j) => [clave(e, a), i, j]) }));
-  const n = Math.floor((e[1] - 1) / 2), ids = Object.keys(BANCO.primaria[a][n].q).map(j => ['p-' + a, n, +j]).filter(id => cursoDe(id) === e);
-  return [0, 1, 2].map(l => ({ nombre: 'Nivel ' + (l + 1), ids: ids.filter((_, j) => j % 3 === l) }));
+  if (sinLeer(e)) return BANCO[e][a].map((n, i) => ({ nombre: n.nombre, ids: n.q.map((_, j) => [clave(e, a), i, j]) }));
+  const nuevo = BANCO[bancoDe(e)]?.[a] || [], sep = SEPARADAS[e + '/' + a], viejo = BANCO[e]?.[a]; let base = [[], [], []], nombres = nuevo.map(n => n.nombre);
+  if (/^p/.test(e)) { const n = Math.floor((e[1] - 1) / 2); base = TERCIOS(Object.keys(BANCO.primaria[a][n].q).map(j => ['p-' + a, n, +j]).filter(id => cursoDe(id) === e)); nombres = ['Nivel 1', 'Nivel 2', 'Nivel 3']; }
+  else if (sep) { const ids = sep.slice(1).flatMap(([n, d, h]) => BANCO[e][sep[0]][n].q.map((_, j) => [PREFIJO[e] + sep[0], n, j]).filter(id => id[2] >= d && id[2] <= h)), t = Math.ceil(ids.length / 3); base = [0, 1, 2].map(l => ids.slice(l * t, l * t + t)); }
+  else if (viejo) { base = viejo.map((n, i) => n.q.map((_, j) => [clave(e, a), i, j])); nombres = viejo.map(n => n.nombre); }
+  return [0, 1, 2].map(l => ({ nombre: nombres[l] || 'Nivel ' + (l + 1), ids: [...base[l], ...(nuevo[l]?.q || []).map((_, j) => [bancoDe(e) + '.' + a, l, j])] }));
 };
 
 // ---------- Datos guardados en el navegador ----------
@@ -39,9 +37,11 @@ if (yo.nombre && !yo.etapa) yo.etapa = 'eso'; // partidas de la primera versión
 yo.musica ??= yo.sonido; // quien ya tenía el juego en silencio sigue en silencio
 yo.asig ||= yo.respuestas ? { naturales: [yo.aciertos, yo.respuestas] } : {};
 // Antes Primaria tenía un nivel por cada dos cursos. Sus estrellas pasan al primer curso de los dos y hay que elegir curso.
-for (const a of ASIG) for (const n of [0, 1, 2]) { const k = `p-${a}-${n}`, v = yo.niveles[k]; if (v) { yo.vistas[`p-${a}/${n}`] ||= v.veces ? Array(10).fill(1) : []; yo.niveles[`p${n * 2 + 1}-${a}-0`] ||= v; delete yo.niveles[k]; } }
+for (const a of PLAN.p1) for (const n of [0, 1, 2]) { const k = `p-${a}-${n}`, v = yo.niveles[k]; if (v) { yo.vistas[`p-${a}/${n}`] ||= v.veces ? Array(10).fill(1) : []; yo.niveles[`p${n * 2 + 1}-${a}-0`] ||= v; delete yo.niveles[k]; } }
+for (const k in HEREDA) if (yo.niveles[HEREDA[k]] && !yo.niveles[k]) yo.niveles[k] = { ...yo.niveles[HEREDA[k]] };
+for (const k in yo.niveles) if (/^(s-)?naturales-/.test(k)) delete yo.niveles[k]; // ya se han repartido entre las materias nuevas
 if (!CURSOS[yo.etapa]) yo.etapa = '';
-const fallosDe = e => yo.fallos.filter(f => cursoDe(f.split('/')) === e);
+const fallosDe = e => yo.fallos.filter(f => esDe(f.split('/'), e));
 // Volumen de 0 a 100 de cada cosa. yo.sonido es el interruptor general: si está apagado no suena nada.
 yo.vol = { musica: yo.musica ? 60 : 0, efectos: 80, voz: 100, ...yo.vol };
 if (yo.voz !== 'hombre') yo.voz = 'mujer';
@@ -57,9 +57,9 @@ const dominada = (e, a) => estrellasEn(e, a).every(x => x >= 2);
 const suma = l => l.reduce((s, x) => s + x, 0);
 const resumen = e => { const z = zonasDe(e); return { est: suma(z.map(a => suma(estrellasEn(e, a)))), max: z.length * cuantos(e) * 3, dom: z.filter(a => dominada(e, a)).length, materias: z.length }; };
 const dominadas = () => suma(Object.keys(CURSOS).map(e => resumen(e).dom));
-const cadaMateria = f => Object.keys(CURSOS).some(e => !sinLeer(e) && ASIG.some(a => f(e, a)));
+const cadaMateria = f => Object.keys(CURSOS).some(e => !sinLeer(e) && PLAN[e].some(a => f(e, a)));
 
-const materia = k => k.replace(/^(p\d?|[ijs])-/, '');
+const materia = k => k.replace(/^((p\d?|[ijs])-|x\w+\.)/, '');
 const LOGROS = [
   ['primero', 'Primer salto', 'Supera tu primer nivel', () => hechos() >= 1],
   ['racha5', 'En racha', 'Acierta 5 preguntas seguidas', () => yo.mejorRacha >= 5],
@@ -68,9 +68,9 @@ const LOGROS = [
   ['perfecto', 'Nivel perfecto', 'Consigue 3 estrellas en un nivel', () => Object.values(yo.niveles).some(v => v.mejor === 10)],
   ['mejora', 'A la segunda', 'Repite un nivel y mejora tu resultado', () => Object.values(yo.niveles).some(v => v.mejoro)],
   ['repaso', 'Borrón y cuenta nueva', 'Corrige 10 fallos en el repaso', () => yo.repasadas >= 10],
-  ['todas', 'Mochila llena', 'Prueba las 6 asignaturas', () => [false, true].some(m => new Set(Object.keys(yo.asig).filter(k => esMini(k) === m).map(materia)).size === 6)],
+  ['todas', 'Mochila llena', 'Prueba 6 asignaturas', () => [false, true].some(m => new Set(Object.keys(yo.asig).filter(k => esMini(k) === m).map(materia)).size >= 6)],
   ['asignatura', 'Asignatura completa', 'Supera los 3 niveles de una asignatura', () => cadaMateria((e, a) => superados(e, a) === 3)],
-  ['naturales', 'Naturalista', 'Supera los 3 niveles de Naturales o de Física y Química', () => cadaMateria((e, a) => a === 'naturales' && superados(e, a) === 3)],
+  ['naturales', 'Mente científica', 'Supera los 3 niveles de una materia de ciencias', () => cadaMateria((e, a) => /^(naturales|biologia|geologia|fisica|quimica)$/.test(a) && superados(e, a) === 3)],
   ['dominada', 'Materia dominada', 'Consigue 2 estrellas o más en todos los niveles de una materia', () => dominadas() >= 1],
   ['dominadas6', 'Sabelotodo', 'Domina 6 materias', () => dominadas() >= 6],
   ['curso', 'Fin de curso', 'Supera todos los niveles de un curso', () => Object.keys(CURSOS).some(e => zonasDe(e).every(a => superados(e, a) === cuantos(e)))],
@@ -83,7 +83,7 @@ const LOGROS = [
 const revisarLogros = () => { const n = LOGROS.filter(l => !yo.logros.includes(l[0]) && l[3]()); yo.logros.push(...n.map(l => l[0])); return n; };
 
 // El tiempo solo cuenta con un nivel en marcha, la pestaña a la vista y alguien jugando (2 min sin tocar = pausa).
-let partida = null, ruta = 'menu', vista = 'materias', visto = '', actual = 'naturales', ultimoToque = Date.now();
+let partida = null, ruta = 'menu', vista = 'materias', visto = '', actual = 'lengua', ultimoToque = Date.now();
 for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => ultimoToque = Date.now(), true);
 setInterval(() => { if (partida && ruta === 'jugar' && !document.hidden && Date.now() - ultimoToque < 120000) { yo.segundos++; if (yo.segundos % 5 === 0) guardar(); } }, 1000);
 
@@ -145,6 +145,7 @@ const cabecera = () => {
 };
 const pintar = html => { document.body.classList.toggle('jugando', ruta === 'jugar'); pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
+const I_LAPIZ = svg(24, 24, '<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>');
 const I_ATRAS = svg(24, 24, '<path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>');
 const ICONOS = {
   jugar: icono(`<path d="M8 5l11 7-11 7z" fill="${T}"/>`),
@@ -171,7 +172,7 @@ const PANTALLAS = {
     const op = (clase, datos, ic, t, sub) => `<button class="menu-op ${clase}" ${datos}><span class="ic">${ICONOS[ic]}</span><span><b>${t}</b><small>${sub}</small></span></button>`;
     pintar(`<div class="menu"><div class="portada">${PATIO.replace('<!--ficha-->', CARAS[yo.avatar] || CARAS.zorro)}</div><div><h1>¡Hola, ${esc(yo.nombre)}!</h1><div class="menu-ops">
       ${op('principal', `data-ir="${e ? 'patio' : 'cursos'}"`, 'jugar', 'Jugar', e ? CURSOS[e][2] : 'Elige primero tu curso')}
-      ${op('', 'data-ir="cursos"', 'cursos', 'Cursos', 'Infantil, Primaria y ESO')}
+      ${op('', 'data-ir="cursos"', 'cursos', 'Cursos', 'De Infantil a 2º de Bachillerato')}
       ${op('', 'data-ir="perfil"', 'progreso', 'Mi progreso', `${plural(estrellas(), 'estrella', 'estrellas')} y ${plural(d, 'materia dominada', 'materias dominadas')}`)}
       ${f ? op('', 'data-repaso="1"', 'repaso', 'Repasar fallos', plural(f, 'pregunta pendiente', 'preguntas pendientes')) : ''}
       ${op('', 'data-ir="entrada"', 'personaje', 'Mi personaje', 'Cambia la cara o el apodo')}
@@ -190,7 +191,7 @@ const PANTALLAS = {
       ${Object.keys(PASOS).filter(k => k !== mio).map(k => `<details><summary>${PASOS[k][0]}</summary>${lista(PASOS[k])}</details>`).join('')}</div>`);
   },
   cursos() {
-    pintar(`<div class="tope">${volver('menu')}<h1>Elige tu curso</h1></div>${Object.entries(ETAPAS).map(([et, sub]) => `<section class="etapa ${et.toLowerCase()}"><h2>${et}</h2><p>${sub}</p><div class="cursos">${Object.entries(CURSOS).filter(c => c[1][0] === et).map(([k, c]) => { const r = resumen(k); return `<button class="curso" data-etapa="${k}" aria-pressed="${k === yo.etapa}" aria-label="${c[2]}, ${c[3]}. ${r.est} de ${r.max} estrellas"><span class="num">${c[1]}${et === 'Infantil' ? '<i>años</i>' : ''}</span><small>${c[3]}</small><span class="est">${estrella(true)}${r.est}<em>/${r.max}</em></span></button>`; }).join('')}</div></section>`).join('')}`);
+    pintar(`<div class="tope">${volver('menu')}<h1>Elige tu curso</h1></div>${Object.entries(ETAPAS).filter(([et]) => Object.values(CURSOS).some(c => c[0] === et)).map(([et, sub]) => `<section class="etapa ${et.toLowerCase()}"><h2>${et}</h2><p>${sub}</p><div class="cursos">${Object.entries(CURSOS).filter(c => c[1][0] === et).map(([k, c]) => { const r = resumen(k); return `<button class="curso" data-etapa="${k}" aria-pressed="${k === yo.etapa}" aria-label="${c[2]}, ${c[3]}. ${r.est} de ${r.max} estrellas"><span class="num">${c[1]}${et === 'Infantil' ? '<i>años</i>' : ''}</span><small>${c[3]}</small><span class="est">${estrella(true)}${r.est}<em>/${r.max}</em></span></button>`; }).join('')}</div></section>`).join('')}`);
   },
   patio() {
     if (!yo.etapa) return ir('cursos');
@@ -200,7 +201,8 @@ const PANTALLAS = {
     const zona = (a, dibujo, nombre, est) => `<button class="zona" data-asig="${a}">${dibujo}<span class="pie">${nombre}${est}</span></button>`;
     pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>${CURSOS[yo.etapa][2]}</h1><button class="salir" data-ir="cursos" aria-label="Cambiar de curso">Cambiar</button></div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : hablaSola() ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido y la voz arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
       ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), nombreDe(yo.etapa, a), tres(estrellasDe(nivelDe(clave(yo.etapa, a), 0).mejor)))).join('')
-      : ASIG.map(a => { const h = superados(yo.etapa, a); return zona(a, ESCENAS[a], nombreDe(yo.etapa, a), `<span class="est" role="img" aria-label="${h} de 3 niveles superados">${h}/3</span>`); }).join('')}</div>
+      : PLAN[yo.etapa].map(a => { const h = superados(yo.etapa, a); return zona(a, ESCENAS[a], nombreDe(yo.etapa, a), `<span class="est" role="img" aria-label="${h} de 3 niveles superados">${h}/3</span>`); }).join('')}</div>
+      ${conCuadro(yo.etapa) ? `<button class="mi-cuadro" data-ir="cuadro">${CUADRO.pintar(cuadrosDe(yo.etapa).at(-1))}<span><b>Mi cuadro</b><small>${pinceladas(yo.etapa) ? `Tienes ${plural(pinceladas(yo.etapa), 'pincelada', 'pinceladas')} para pintar` : 'Cada estrella te da una pincelada'}</small></span></button>` : ''}
       ${f ? `<div class="repaso"><div><h2>Repasa tus fallos</h2><p>${f === 1 ? 'Tienes 1 pregunta' : `Tienes ${f} preguntas`} para volver a intentar.</p></div><button class="boton" data-repaso="1">Repasar</button></div>` : ''}`);
   },
   asignatura() {
@@ -210,6 +212,16 @@ const PANTALLAS = {
       const d = nivelDe(k, i), ok = abierto(k, i), vistas = n.ids.filter(id => vistasDe(id[0], id[1])[id[2]]).length;
       return `<button class="nivel" data-nivel="${i}" ${ok ? '' : 'disabled'}><span class="num">${i + 1}</span><span><h3>${n.nombre}</h3><small>${!ok ? 'Supera antes el nivel ' + i : d.veces ? `Tu mejor resultado: ${d.mejor} de 10. Has visto ${vistas} de ${n.ids.length} preguntas` : `${n.ids.length} preguntas. Sin jugar todavía`}</small></span>${ok ? tres(estrellasDe(d.mejor)) : ''}</button>`;
     }).join('') + '</div></div></div>');
+  },
+  cuadro() {
+    const e = yo.etapa; if (!conCuadro(e)) return ir('patio');
+    const l = cuadrosDe(e), q = l.at(-1), n = pinceladas(e), lleno = Object.keys(q.c).length === CUADRO.TOTAL, hechos = l.filter(x => Object.keys(x.c).length === CUADRO.TOTAL), libres = Object.keys(CARAS);
+    pintar(`<div class="tope">${volver('patio', CURSOS[e][2])}<h1>Mi cuadro</h1><span class="est">${I_BROCHA}${n}</span></div>
+      <p class="adulto" id="guia">${lleno ? '¡Has terminado el cuadro! Elige el animal del siguiente.' : n ? `Tienes ${plural(n, 'pincelada', 'pinceladas')}. Elige un color y toca una parte del dibujo.` : 'Gana estrellas o repasa tus fallos para conseguir pinceladas.'}</p>
+      <div class="lienzo${n && !lleno ? ' activo' : ''}">${CUADRO.pintar(q)}</div>
+      ${lleno ? `<div class="avatares">${libres.map(k => `<button type="button" data-cuadro="${k}" aria-label="${NOMBRES_CARA[k]}">${cara(k)}</button>`).join('')}</div>` : `<div class="brochas" role="group" aria-label="Colores"><button type="button" class="magica" data-brocha="0" aria-pressed="${brocha === '0'}" aria-label="Color mágico: el suyo" title="Color mágico"></button>${CUADRO.PALETA.map(c => `<button type="button" data-brocha="${c}" aria-pressed="${brocha === c}" aria-label="Color" style="background:${c}"></button>`).join('')}</div>`}
+      ${!n && !lleno ? `<div class="fila centro"><button class="boton" data-ir="patio">Jugar</button>${fallosDe(e).length ? '<button class="boton blanco" data-repaso="1">Repasar fallos</button>' : ''}</div>` : ''}
+      ${hechos.length ? `<h2>Mis cuadros terminados</h2><div class="galeria">${hechos.map(x => CUADRO.pintar(x, 'Cuadro terminado')).join('')}</div>` : ''}`);
   },
   jugar() { pregunta(); },
   perfil() {
@@ -233,6 +245,19 @@ const PANTALLAS = {
       <p class="nota">Tu progreso se guarda solo en este dispositivo. Los mapas usan datos del ${esTienda ? 'Instituto Geográfico Nacional' : '<a style="color:inherit" href="https://www.ign.es">Instituto Geográfico Nacional</a>'} (CC BY 4.0) y de Natural Earth. <a style="color:inherit" href="privacidad.html">Privacidad</a></p>`);
   }
 };
+// El cuadro para colorear de Infantil y Primaria. Pinceladas = estrellas del curso + una por cada 3 fallos corregidos − las ya gastadas.
+let brocha = '0';
+const I_BROCHA = svg(24, 24, '<path d="M20 3q-9 4-12 10l3 3q6-3 9-13z" fill="#ffd034" stroke="#10214a" stroke-width="1.600" stroke-linejoin="round"/><path d="M8 13q-4 0-4 4 0 2-2 3 7 3 9-4z" fill="#f2643d" stroke="#10214a" stroke-width="1.600" stroke-linejoin="round"/>');
+const conCuadro = e => /^(infantil5?|p\d)$/.test(e);
+const cuadrosDe = e => (yo.cuadros ||= {})[e] ||= [{ a: yo.avatar in CARAS ? yo.avatar : 'zorro', c: {} }];
+const pinceladas = e => Math.max(0, resumen(e).est + Math.floor((yo.reparos?.[e] || 0) / 3) - suma(cuadrosDe(e).map(q => Object.keys(q.c).length)));
+pantalla.addEventListener('click', ev => {
+  const g = ev.target.closest('.lienzo.activo .parte'); if (!g) return;
+  const e = yo.etapa, q = cuadrosDe(e).at(-1), i = g.dataset.parte, nueva = !(i in q.c); if (nueva && !pinceladas(e)) return;
+  q.c[i] = brocha === '0' ? 0 : brocha; guardar(); sonar([[523 * 2 ** (Object.keys(q.c).length / 12), 0, .16]]);
+  const lleno = Object.keys(q.c).length === CUADRO.TOTAL; PANTALLAS.cuadro(); $(`.parte[data-parte="${i}"]`).classList.add('recien');
+  if (lleno && nueva) { EFECTOS.fiesta(); sonar([[523, 0, .16], [659, .12, .16], [784, .24, .16], [1047, .36, .4]]); if (hablaSola()) decir('¡Qué cuadro tan bonito!', 'es-ES'); }
+});
 // Los mapas pesan más que todo lo demás junto, así que solo se bajan con las preguntas que los usan.
 const conMapa = id => { const q = leer(...id); return q && [q.img, ...(q.imgs || [])].some(d => /^(ccaa|rio|mundo|eu)(:|[A-Z]|$)/.test(d || '')); };
 // Espera a que esté lo que hace falta. Casi siempre ya lo está, porque se pide al abrir el menú.
@@ -250,29 +275,43 @@ addEventListener('popstate', e => { let r = e.state?.r; if (r === 'jugar') r = '
 // partida.items = [{ id: [clave, nivel, pregunta], orden: [...] }]
 const CASILLAS = [[0, .5], [1, .5], [2, .5], [3, 0], [3, 1], [4, .5], [5, 0], [5, 1], [6, .5], [7, .5]];
 const rayuela = () => svg(esMini(partida.items[0].id[0]) ? 212 : 412, 104, CASILLAS.slice(0, partida.items.length).map(([c, f], i) => { const r = partida.res[i], x = 6 + c * 50, y = 2 + f * 50; return `<rect x="${x}" y="${y}" width="50" height="50" fill="${r === true ? '#ffd034' : r === false ? '#f2643d' : '#1847aa'}" stroke="#fff" stroke-width="4"/><text x="${x + 25}" y="${y + 34}" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="25" fill="${r === undefined ? '#fff' : T}">${i + 1}</text>`; }).join('') + `<g class="ficha" style="transform:translate(${CASILLAS[partida.i][0] * 50 + 10}px,${CASILLAS[partida.i][1] * 50 + 6}px)"><g class="salto"><g transform="scale(.42)">${CARAS[yo.avatar]}</g></g></g>`, `Pregunta ${partida.i + 1} de ${partida.items.length}`).replace('<svg', '<svg class="rayuela"');
-const item = id => { const q = leer(...id), n = [...(q.o || q.imgs).keys()]; return { id, orden: q.orden ? n : barajar(n) }; };
+const item = id => { const q = leer(...id), n = [...(q.o || q.imgs || []).keys()]; return { id, orden: q.orden ? n : barajar(n) }; };
 const nueva = (titulo, ids, extra) => { partida = { titulo, i: 0, res: [], dada: null, items: ids.map(item), ...extra }; ir('jugar'); };
 // yo.vistas['clave/nivel'][i] = veces que ha salido la pregunta i. Quien jugó antes de esto ya vio las 10 primeras.
 const vistasDe = (k, n) => yo.vistas[k + '/' + n] ||= nivelDe(k, n).veces ? Array(10).fill(1) : [];
+const esCuenta = q => /\d\s?[+−×:·÷]\s?\(?\d/.test(q.p) && q.p.length < 60;
+// Las preguntas de números llevan una pizarra para hacer la cuenta. Si la operación se reconoce, sale ya colocada.
+const conPizarra = (q, id) => !q.t && !q.imgs && /^(mates|matesl|fisica|quimica|economia)$/.test(materia(id[0])) && /\d/.test(q.p) && !esMini(id[0]);
+const laCuenta = q => { const m = q.p.replace(/(\d)\.(?=\d{3})/g, '$1').match(/(?<![\d,+−×:] ?)(\d+) ([+−×:]) (\d+)(?! ?[\d,+−×:/])/); if (!m) return null; const a = +m[1], b = +m[3]; return a > 9 && b && !(m[2] === '−' && b > a) && !(m[2] === ':' && a < b) && a < 1e6 && b < 1e4 ? [m[2], a, b] : null; };
 const empezar = n => {
   const k = clave(yo.etapa, actual), { nombre, ids: todas } = nivelesDe(yo.etapa, actual)[n], v = id => vistasDe(id[0], id[1])[id[2]] || 0;
-  const ids = barajar(barajar(todas).sort((a, b) => v(a) - v(b)).slice(0, esMini(k) ? 5 : 10));
+  // En Matemáticas, como mucho 3 de las 10 son cuentas sueltas: el resto, teoría, problemas y procedimientos. Las preguntas de mover piezas, como mucho 4.
+  const cola = barajar(todas).sort((a, b) => v(a) - v(b)), sale = [], quedan = []; let cuentas = 0, piezas = 0;
+  for (const id of cola) { const q = leer(...id), c = esCuenta(q), t = !!q.t; (c && ++cuentas > 3) || (t && ++piezas > 4) ? quedan.push(id) : sale.push(id); }
+  const ids = barajar([...sale, ...quedan].slice(0, esMini(k) ? 5 : 10));
   conMapas(ids, () => nueva(nombreDe(yo.etapa, actual) + (esMini(k) ? '' : ': ' + nombre), ids, { k, nivel: n }));
 };
 const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, sinLeer(yo.etapa) ? 5 : 10); if (ids.length) conMapas(ids, () => nueva('Repaso de fallos', ids, { repaso: true })); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); guardar(); ir('patio'); } };
 
+// Imagen de la pregunta. Si daría la respuesta (q.tarde), antes se ve el mapa sin pintar o un cuadro tapado, y al contestar se descubre.
+const TAPADA = svg(320, 200, `<rect width="320" height="200" fill="#dfe8fd"/><path d="M0 0h320L0 200z" fill="#cfdcfb"/><circle cx="160" cy="92" r="56" fill="#1847aa"/><text x="160" y="118" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="76" fill="#ffd034">?</text><text x="160" y="180" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="700" font-size="17" fill="#1847aa">Se descubre al responder</text>`, 'Imagen tapada: se descubre al responder');
+const lamina = (q, d) => !q.tarde || d !== null ? verDibujo(q.img) : /^(ccaa|rio|mundo|eu):/.test(q.img) ? verDibujo(q.img.replace(/:.*/, ':-')) : TAPADA;
+// La respuesta correcta, en texto, sea cual sea el tipo de pregunta.
+const buena = q => q.t ? PIEZAS.solucion(q) : q.o ? q.o[q.bien] : nombrar(q.imgs[q.bien]);
 const tocado = q => q.imgs && partida.dada !== q.bien ? nombrar(q.imgs[partida.dada]) : '';
 const recuerda = q => q.m ? `<p class="recuerda">${I_IDEA}<span>${esc(q.m)}</span></p>` : '';
 const explicacion = q => {
   const ok = partida.dada === q.bien, mini = esMini(partida.items[partida.i].id[0]), otro = tocado(q);
-  return `<div class="expl${ok ? '' : ' casi-bien'}"><div><b>${ok ? (yo.racha > 2 && !mini ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : 'Casi. Mira por qué'}</b><p>${otro ? `Has tocado ${esc(otro)}. ` : ''}${esc(q.x)}</p>${recuerda(q)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : 'Ver resultado'}</button></div>`;
+  return `<div class="expl${ok ? '' : ' casi-bien'}"><div><b>${ok ? (yo.racha > 2 && !mini ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : 'Casi. Mira por qué'}</b><p>${otro ? `Has tocado ${esc(otro)}. ` : ''}${q.t && !ok && q.t !== 'pares' ? `<strong>${esc(buena(q))}</strong><br>` : ''}${esc(q.x)}</p>${recuerda(q)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : 'Ver resultado'}</button></div>`;
 };
 // Al responder solo se cambia lo necesario: los dibujos y el resto de la pantalla no se vuelven a crear.
 const corregir = q => {
   const d = partida.dada, i = partida.i, casilla = document.querySelectorAll('.rayuela rect')[i];
   document.querySelectorAll('.op').forEach(b => { const k = +b.dataset.op; b.disabled = true; if (k === q.bien || k === d) { b.classList.add(k === q.bien ? 'ok' : 'no'); b.insertAdjacentHTML('beforeend', `<span class="marca-r">${k === q.bien ? 'Correcta' : 'Tu respuesta'}</span>`); } });
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
+  if (q.tarde) { const l = $('.lamina'); l.innerHTML = lamina(q, d); l.classList.add('descubre'); }
   const h = $('.hueco'); if (h) h.textContent = q.o?.[q.bien] ?? '';
+  $('#pizarra')?.remove();
   $('.juego').classList.remove('nueva'); $('.juego').classList.add('vista-r'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
   if (esMini(partida.items[i].id[0]) && hablaSola()) leerPregunta();
 };
@@ -282,30 +321,32 @@ const pregunta = () => {
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
   pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${rayuela()}
-    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${verDibujo(q.img)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
-    <div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>
+    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
+    ${conPizarra(q, it.id) && d === null ? `<button type="button" class="salir abre-pizarra" id="pizarra">${I_LAPIZ}${laCuenta(q) ? 'Hacer la cuenta en la pizarra' : 'Abrir la pizarra'}</button>` : ''}
+    ${q.t ? PIEZAS.pintar(q) : `<div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>`}
     ${d === null ? '' : explicacion(q)}</div></div>`);
   if (d === null && partida.i && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
     const g = $('.ficha'), hasta = g.style.transform, [c, f] = CASILLAS[partida.i - 1];
     g.style.transition = 'none'; g.style.transform = `translate(${c * 50 + 10}px,${f * 50 + 6}px)`; g.getBoundingClientRect(); g.style.transition = ''; g.style.transform = hasta; $('.salto').classList.add('ya');
   }
+  if (q.t && d === null) PIEZAS.montar($('.tablero'), q, ok => responder(ok ? 0 : 1));
   if (mini && hablaSola()) { leerPregunta(); if (d === null) prepararVoz(); }
 };
 const responder = k => {
   if (!partida || partida.dada !== null) return;
   const { id } = partida.items[partida.i], q = leer(...id), ok = k === q.bien, f = id.join('/');
   partida.dada = k; partida.res[partida.i] = ok;
-  const e = cursoDe(id), c = yo.asig[clave(e, materia(id[0]))] ||= [0, 0]; c[1]++; yo.respuestas++;
+  const c = yo.asig[partida.k || clave(yo.etapa, materia(id[0]))] ||= [0, 0]; c[1]++; yo.respuestas++;
   const v = vistasDe(id[0], id[1]); v[id[2]] = (v[id[2]] || 0) + 1;
-  if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) yo.repasadas++; yo.fallos = yo.fallos.filter(x => x !== f); }
+  if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) { yo.repasadas++; (yo.reparos ||= {})[yo.etapa] = (yo.reparos[yo.etapa] || 0) + 1; } yo.fallos = yo.fallos.filter(x => x !== f); }
   else { yo.racha = 0; if (!yo.fallos.includes(f)) yo.fallos.push(f); }
   callar(); guardar(); sonar(ok ? [[523, 0, .14], [784, .1, .24]] : esMini(id[0]) ? [] : [[233, 0, .22]]); corregir(q);
   if (!(esMini(id[0]) && hablaSola())) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x + (q.m ? ' ' + q.m : '');
   const s = $('#seguir'); s.focus({ preventScroll: true }); $('.expl').scrollIntoView({ block: 'nearest' }); s.scrollIntoView({ block: 'nearest' });
-  if (ok) EFECTOS.estallar($('.op.ok'), yo.racha > 4 ? 44 : 24);
+  if (ok) EFECTOS.estallar($('.op.ok') || $('.tablero'), yo.racha > 4 ? 44 : 24);
 };
 // Lo que se ha fallado en la partida, con su respuesta, para verlo una vez más antes de seguir.
-const aprender = l => l.length ? `<section class="aprender"><h2>Para recordar</h2><ul>${l.map(q => `<li><span>${esc(q.p).replace('___', '…')}</span><b>${esc(q.o ? q.o[q.bien] : nombrar(q.imgs[q.bien]))}</b>${esc(q.x)}${recuerda(q)}</li>`).join('')}</ul></section>` : '';
+const aprender = l => l.length ? `<section class="aprender"><h2>Para recordar</h2><ul>${l.map(q => `<li><span>${esc(q.p).replace('___', '…')}</span><b>${esc(buena(q))}</b>${esc(q.x)}${recuerda(q)}</li>`).join('')}</ul></section>` : '';
 const lograda = (si, m) => si ? `<div class="nuevo dorado">${medalla(true)}<div><b>¡Dominas ${nombreDe(yo.etapa, m)}!</b><br>${CURSOS[yo.etapa][2]}</div></div>` : '';
 const premios = l => l.map(l => `<div class="nuevo">${medalla(true)}<div><b>Logro: ${l[1]}</b><br>${l[2]}</div></div>`).join('');
 const seguir = () => {
@@ -333,7 +374,7 @@ const seguir = () => {
     const hay = n < 2 && abierto(k, n + 1);
     botones = `${hay ? `<button class="boton" data-nivel="${n + 1}">Nivel ${n + 2}</button>` : ''}${malas.length ? `<button class="boton${hay ? ' blanco' : ''}" data-repaso="1">Repasar mis fallos</button>` : ''}<button class="boton blanco" data-nivel="${n}">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otra asignatura</button>`;
   }
-  pintar(`${cab}${texto}<div class="fila">${botones}</div>${gana}${premios(nuevos)}${lista}</div></div>`);
+  pintar(`${cab}${texto}<div class="fila">${conCuadro(yo.etapa) && pinceladas(yo.etapa) ? `<button class="boton pinta" data-ir="cuadro">${I_BROCHA}Pintar mi cuadro (${pinceladas(yo.etapa)})</button>` : ''}${botones}</div>${gana}${premios(nuevos)}${lista}</div></div>`);
   CARRERA.correr({ aciertos: c, total, hitos, estrellas: repaso ? (llega ? 3 : 0) : e, llega, sonar, decir: t => { if (hablaSola() && ruta === 'fin') decir(t, 'es-ES'); }, fin: () => {
     if (llega) EFECTOS.fiesta();
     if (llega || nuevos.length) sonar([[523, 0, .16], [659, .12, .16], [784, .24, .16], [1047, .36, .4]]);
@@ -352,6 +393,9 @@ document.addEventListener('click', e => {
   else if (d.op) responder(+d.op);
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
+  else if (b.id === 'pizarra') { const it = partida.items[partida.i], q = leer(...it.id); PIZARRA.abrir(it.id.join('/'), q.p.replace('___', '…'), laCuenta(q)); }
+  else if (d.brocha !== undefined) { brocha = d.brocha; document.querySelectorAll('[data-brocha]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+  else if (d.cuadro) { const l = cuadrosDe(yo.etapa); l.push({ a: d.cuadro, c: {} }); guardar(); PANTALLAS.cuadro(); }
   else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); verMesa(); sonar([[523, 0, .14]]); }
   else if (d.voz) { yo.voz = d.voz; if (!yo.vol.voz) yo.vol.voz = 100; yo.sonido = true; guardar(); verMesa(); EFECTOS.musica(hayMusica()); probarVoz(); }
   else if (b.id === 'instalar') instalar();
@@ -368,7 +412,7 @@ document.addEventListener('input', e => {
 });
 const probarVoz = () => { callar(); if (hayVoz && yo.vol.voz) decir(LECTURA.SALUDO, 'es-ES'); };
 document.addEventListener('change', e => { const k = e.target.dataset?.vol; if (!k) return; guardar(); if (k === 'efectos') sonar([[523, 0, .14], [784, .1, .24]]); if (k === 'voz') probarVoz(); });
-document.addEventListener('submit', e => { e.preventDefault(); yo.avatar = $('.avatares [aria-pressed=true]').dataset.avatar; yo.nombre = $('#apodo').value.trim() || NOMBRES_CARA[yo.avatar]; guardar(); ir(yo.etapa ? 'menu' : 'cursos'); });
+document.addEventListener('submit', e => { e.preventDefault(); if (e.target.id !== 'alta') return; yo.avatar = $('.avatares [aria-pressed=true]').dataset.avatar; yo.nombre = $('#apodo').value.trim() || NOMBRES_CARA[yo.avatar]; guardar(); ir(yo.etapa ? 'menu' : 'cursos'); });
 addEventListener('keydown', e => { if (ruta === 'jugar' && /^[1-4]$/.test(e.key) && !e.repeat) document.querySelectorAll('.op')[e.key - 1]?.click(); });
 
 // Si la página se actualiza a mitad de un nivel, se recupera la partida.

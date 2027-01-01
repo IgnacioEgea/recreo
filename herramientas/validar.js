@@ -8,7 +8,8 @@ for (const e in BANCO) for (const a in BANCO[e]) { const vis = new Map(), prev =
       if (vis.has(k)) R.push(`REPETIDA ${w}  =  ${vis.get(k)}`); vis.set(k, w);
       for (const d of x.imgs || []) if (!d.startsWith('cinta') && !/^\S+ \S/.test(nombrar(d))) R.push(`NOMBRE ${d} ${w}`);
       if (!q[2]) R.push('SIN EXPLICACIÓN ' + w);
-      if (!ops || new Set(ops).size !== (e.startsWith('infantil') ? 3 : 4) || ops.length !== new Set(ops).size) R.push('OPCIONES ' + w);
+      if (x.t) { const t = x.t === 'orden' ? x.pz?.length > 1 : x.t === 'clases' ? x.cl?.length > 1 : x.t === 'pares' ? x.pr?.length > 2 : x.t === 'cuenta' ? x.b > 0 && x.a >= x.b * (x.op === ':' || x.op === '−') : x.r?.length; if (!t) R.push('PIEZAS ' + w); }
+      if (!x.t) if (!ops || new Set(ops).size !== (e.startsWith('infantil') ? 3 : 4) || ops.length !== new Set(ops).size) R.push('OPCIONES ' + w);
       if (q[1]) { tot++; if (ops[0].length > Math.max(...ops.slice(1).map(s => s.length))) larga++; }
       for (const d of [x.img, ...(x.imgs || [])]) if (d) { let s = ''; try { s = verDibujo(d); } catch { } if (!s || /undefined|NaN/.test(s)) R.push(`DIBUJO ${d} ${w}`); }
       const t = pal(q[0]); for (const [t2, b2, w2, im] of prev) { const c = [...t].filter(z => t2.has(z)).length, s = c / Math.max(1, Math.min(t.size, t2.size)); if (String(b2) === String(buena) && s >= .6 && t.size > 1 && im === x.img) P.push(`${w}  ~  ${w2}  [${buena}]`); }

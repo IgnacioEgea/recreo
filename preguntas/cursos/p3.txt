@@ -1,0 +1,11 @@
+## naturales 0
+> Ordena el ciclo del agua, empezando por el mar | El Sol calienta el agua del mar | El agua se evapora | Se forman las nubes | Llueve o nieva | El agua vuelve al mar por los ríos | x: el agua no se gasta, da vueltas sin parar
+& ¿Qué come cada animal? | Herbívoro: vaca, oveja, conejo | Carnívoro: león, lobo, águila | x: los herbívoros comen plantas y los carnívoros, otros animales
+~ Une cada órgano con su función | Corazón = Mueve la sangre | Pulmones = Toman el aire | Estómago = Digiere la comida | Cerebro = Da las órdenes | x: cada órgano tiene su trabajo
+## lengua 0
+? Escribe el plural de «lápiz» con sus tildes | lápices | la z cambia a c delante de e
+## mates 0
+% área del rectángulo | A = b × h | A es el área, b la base y h la altura
+% perímetro del cuadrado | P = 4 × l | P es el perímetro y l el lado
+% área del cuadrado | A = l × l | A es el área y l el lado
+% perímetro del rectángulo | P = 2 × b + 2 × h | P es el perímetro
