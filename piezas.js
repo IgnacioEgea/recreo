@@ -22,7 +22,7 @@ const PIEZAS = (() => {
         if (v.pointerId !== e.pointerId) return; const dx = v.clientX - x0, dy = v.clientY - y0;
         if (!mueve && Math.hypot(dx, dy) < 7) return;
         if (!mueve) { mueve = true; p.classList.add('en-mano'); }
-        v.preventDefault(); const z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z')) || 1; p.style.transform = `translate(${dx / z}px,${dy / z}px) rotate(2deg)`;
+        v.preventDefault(); const z = parseFloat(getComputedStyle(p).getPropertyValue('--z')) || 1; p.style.transform = `translate(${dx / z}px,${dy / z}px) rotate(2deg)`;
       };
       const fin = v => {
         if (v.pointerId !== e.pointerId) return;

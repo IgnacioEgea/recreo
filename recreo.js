@@ -471,30 +471,39 @@ const CUENTAS = (() => {
   return { pintar, montar, solucion, resultado, colocada };
 })();
 const PIZARRA = (() => {
-  let trazos = [], de = ''; const COLORES = ['#10214a', '#d6263b', '#1f8a4c'];
+  let trazos = [], de = '', color = '#10214a', grosor = 1; const COLORES = [['#10214a', 'azul oscuro'], ['#d6263b', 'rojo'], ['#f28a1d', 'naranja'], ['#1f8a4c', 'verde'], ['#2f7fe0', 'azul'], ['#9b4fd0', 'morado']], GROSORES = [[3, 'fino'], [6, 'medio'], [13, 'grueso']];
   const I = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-  const abrir = (clave, enunciado, cuenta) => {
+  const crear = (clave, cuenta, cerrar) => {
     if (clave !== de) { trazos = []; de = clave; }
-    const d = document.createElement('dialog'); d.className = 'pizarra'; d.setAttribute('aria-label', 'Pizarra');
-    d.innerHTML = `<div class="pz-cab"><p></p><button type="button" class="boton" data-pz="cerrar">Ya lo tengo</button></div><div class="pz-hoja">${cuenta ? `<div class="pz-cuenta">${CUENTAS.colocada(...cuenta)}</div>` : ''}<canvas></canvas></div>
-      <div class="pz-mandos" role="group" aria-label="Herramientas">${COLORES.map((c, i) => `<button type="button" data-color="${c}" aria-pressed="${!i}" aria-label="Lápiz ${['azul', 'rojo', 'verde'][i]}"><i style="background:${c}"></i></button>`).join('')}<button type="button" data-pz="goma" aria-pressed="false" aria-label="Goma de borrar" title="Goma">${I('M7 20h12M4 14l9-9 7 7-8 8H8z')}</button><button type="button" data-pz="atras" aria-label="Deshacer" title="Deshacer">${I('M8 5L4 9l4 4M4 9h10a6 6 0 010 12H9')}</button><button type="button" data-pz="limpiar" aria-label="Borrar todo" title="Borrar todo">${I('M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6')}</button></div>`;
-    d.querySelector('p').textContent = enunciado; document.body.append(d); d.showModal();
-    const lz = d.querySelector('canvas'), x = lz.getContext('2d'); let color = COLORES[0], goma = false;
-    const pintar = t => { x.globalCompositeOperation = t.goma ? 'destination-out' : 'source-over'; x.strokeStyle = t.c; x.lineWidth = t.goma ? 30 : 4; x.lineCap = x.lineJoin = 'round'; const p = t.p; x.beginPath(); x.moveTo(...p[0]); if (p.length < 2) x.lineTo(p[0][0] + .1, p[0][1]); for (let i = 1; i < p.length; i++) { const m = [(p[i - 1][0] + p[i][0]) / 2, (p[i - 1][1] + p[i][1]) / 2]; x.quadraticCurveTo(...p[i - 1], ...m); } if (p.length > 1) x.lineTo(...p.at(-1)); x.stroke(); };
-    const todo = () => { x.clearRect(0, 0, lz.width, lz.height); trazos.forEach(pintar); };
-    const medir = () => { const r = lz.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); lz.width = r.width * k; lz.height = r.height * k; x.setTransform(k, 0, 0, k, 0, 0); todo(); };
-    const ob = new ResizeObserver(medir); ob.observe(lz);
-    const punto = e => { const r = lz.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    const d = document.createElement('section'); d.className = 'pizarra'; d.setAttribute('aria-label', 'Pizarra');
+    d.innerHTML = `<div class="pz-cab"><button type="button" data-pz="atras" aria-label="Deshacer" title="Deshacer">${I('M8 5L4 9l4 4M4 9h10a6 6 0 010 12H9')}</button><button type="button" data-pz="limpiar" aria-label="Borrar todo" title="Borrar todo">${I('M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6')}</button><button type="button" class="pz-cierra" data-pz="cerrar">${I('M6 6l12 12M18 6L6 18')}<span>Cerrar</span></button></div>
+      <div class="pz-hoja">${cuenta ? `<div class="pz-cuenta">${CUENTAS.colocada(...cuenta)}</div>` : ''}<canvas></canvas></div>
+      <div class="pz-mandos" role="group" aria-label="Lápices">${COLORES.map(([c, n]) => `<button type="button" data-color="${c}" aria-label="Color ${n}" title="Color ${n}"><i style="background:${c}"></i></button>`).join('')}<button type="button" data-pz="grosor"><i></i></button><button type="button" data-pz="goma" aria-label="Goma de borrar" title="Goma">${I('M7 20h12M4 14l9-9 7 7-8 8H8z')}</button></div>`;
+    const lz = d.querySelector('canvas'), x = lz.getContext('2d'), op = d.querySelector('.pz-cuenta'); let goma = false, s = 1, medio = 0;
+    const pintar = t => { x.globalCompositeOperation = t.goma ? 'destination-out' : 'source-over'; x.strokeStyle = t.c; x.lineWidth = t.w; x.lineCap = x.lineJoin = 'round'; const p = t.p; x.beginPath(); x.moveTo(...p[0]); if (p.length < 2) x.lineTo(p[0][0] + .1, p[0][1]); for (let i = 1; i < p.length; i++) { const m = [(p[i - 1][0] + p[i][0]) / 2, (p[i - 1][1] + p[i][1]) / 2]; x.quadraticCurveTo(...p[i - 1], ...m); } if (p.length > 1) x.lineTo(...p.at(-1)); x.stroke(); };
+    const todo = () => { x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, lz.width, lz.height); x.restore(); trazos.forEach(pintar); };
+    const medir = () => {
+      const r = lz.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); if (!r.width) return; let ax = 1, ay = 1;
+      for (const t of trazos) if (!t.goma) for (const [a, b] of t.p) { ax = Math.max(ax, Math.abs(a) + t.w); ay = Math.max(ay, b + t.w); }
+      if (op) { ax = Math.max(ax, op.offsetWidth / 2 + 8); ay = Math.max(ay, op.offsetHeight + 24); }
+      medio = r.width / 2; s = Math.min(1, medio / ax, r.height / ay); lz.width = r.width * k; lz.height = r.height * k; x.setTransform(k * s, 0, 0, k * s, k * medio, 0);
+      if (op) { const z = lz.offsetWidth ? r.width / lz.offsetWidth : 1; op.style.transform = `translate(-50%,${14 * s / z}px) scale(${s})`; } todo();
+    };
+    new ResizeObserver(medir).observe(lz);
+    const punto = e => { const r = lz.getBoundingClientRect(); return [(e.clientX - r.left - medio) / s, (e.clientY - r.top) / s]; };
     let ahora = null, lapiz = false;
-    lz.onpointerdown = e => { if (ahora || (lapiz && e.pointerType === 'touch')) return; if (e.pointerType === 'pen') lapiz = true; lz.setPointerCapture(e.pointerId); ahora = { c: color, goma, p: [punto(e)], id: e.pointerId }; trazos.push(ahora); pintar(ahora); e.preventDefault(); };
+    lz.onpointerdown = e => { if (ahora || e.button || (lapiz && e.pointerType === 'touch')) return; if (e.pointerType === 'pen') lapiz = true; try { lz.setPointerCapture(e.pointerId); } catch {} ahora = { c: color, goma, w: goma ? 34 : GROSORES[grosor][0], p: [punto(e)], id: e.pointerId }; trazos.push(ahora); pintar(ahora); e.preventDefault(); };
     lz.onpointermove = e => { if (!ahora || ahora.id !== e.pointerId) return; for (const v of e.getCoalescedEvents?.() || [e]) ahora.p.push(punto(v)); todo(); };
     lz.onpointerup = lz.onpointercancel = e => { if (ahora?.id === e.pointerId) ahora = null; };
-    const marcar = () => { d.querySelectorAll('[data-color]').forEach(b => b.setAttribute('aria-pressed', !goma && b.dataset.color === color)); d.querySelector('[data-pz=goma]').setAttribute('aria-pressed', goma); };
-    d.addEventListener('close', () => { ob.disconnect(); d.remove(); });
+    const marcar = () => {
+      d.querySelectorAll('[data-color]').forEach(b => b.setAttribute('aria-pressed', !goma && b.dataset.color === color)); d.querySelector('[data-pz=goma]').setAttribute('aria-pressed', goma);
+      const g = d.querySelector('[data-pz=grosor]'), [w, n] = GROSORES[grosor]; g.setAttribute('aria-label', `Trazo ${n}. Cambiar el grosor`); g.title = `Trazo ${n}`; g.firstChild.style.cssText = `width:${w * 1.5 + 3}px;height:${w * 1.5 + 3}px;background:${color}`;
+    }; marcar();
     d.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation(); const q = b.dataset;
-      if (q.color) { color = q.color; goma = false; marcar(); } else if (q.pz === 'goma') { goma = !goma; marcar(); } else if (q.pz === 'atras') { trazos.pop(); todo(); } else if (q.pz === 'limpiar') { trazos = []; todo(); } else d.close(); });
+      if (q.color) { color = q.color; goma = false; } else if (q.pz === 'goma') goma = !goma; else if (q.pz === 'grosor') { grosor = (grosor + 1) % 3; goma = false; } else if (q.pz === 'atras') { trazos.pop(); todo(); } else if (q.pz === 'limpiar') { trazos = []; todo(); } else return cerrar(); marcar(); });
+    return d;
   };
-  return { abrir };
+  return { crear };
 })();
 
 const PIEZAS = (() => {
@@ -519,7 +528,7 @@ const PIEZAS = (() => {
         if (v.pointerId !== e.pointerId) return; const dx = v.clientX - x0, dy = v.clientY - y0;
         if (!mueve && Math.hypot(dx, dy) < 7) return;
         if (!mueve) { mueve = true; p.classList.add('en-mano'); }
-        v.preventDefault(); const z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z')) || 1; p.style.transform = `translate(${dx / z}px,${dy / z}px) rotate(2deg)`;
+        v.preventDefault(); const z = parseFloat(getComputedStyle(p).getPropertyValue('--z')) || 1; p.style.transform = `translate(${dx / z}px,${dy / z}px) rotate(2deg)`;
       };
       const fin = v => {
         if (v.pointerId !== e.pointerId) return;
@@ -828,7 +837,7 @@ const cabecera = () => {
 };
 const pintar = html => { document.body.classList.toggle('jugando', ruta === 'jugar'); pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
-const I_LAPIZ = svg(24, 24, '<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>');
+const I_PINTAR = svg(32, 32, '<path d="M4 25q5-7 9-3t8-1" fill="none" stroke="#f2643d" stroke-width="3.500" stroke-linecap="round"/><path d="M12 18L24 4l5 4.500-13 13-5 1.500z" fill="#ffd034" stroke="#10214a" stroke-width="2.200" stroke-linejoin="round"/><path d="M21 7.500l5 4.500" stroke="#10214a" stroke-width="2.200"/><path d="M12 18l4 3.500-5 1.500z" fill="#10214a"/>');
 const I_ATRAS = svg(24, 24, '<path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>');
 const ICONOS = {
   estudiar: svg(40, 40, '<path d="M20 11Q12 5 3 8v23q9-3 17 3 8-6 17-3V8q-9-3-17 3z" fill="#fff" stroke="#10214a" stroke-width="2.500" stroke-linejoin="round"/><path d="M20 11v23M8 14q4-1 8 1M8 20q4-1 8 1M32 14q-4-1-8 1M32 20q-4-1-8 1" fill="none" stroke="#4aa8ff" stroke-width="2.500" stroke-linecap="round"/>'),
@@ -972,7 +981,6 @@ const item = id => { const q = leer(...id), n = [...(q.o || q.imgs || []).keys()
 const nueva = (titulo, ids, extra) => { partida = { titulo, i: 0, res: [], dada: null, items: ids.map(item), ...extra }; ir('jugar'); };
 const vistasDe = (k, n) => yo.vistas[k + '/' + n] ||= nivelDe(k, n).veces ? Array(10).fill(1) : [];
 const esCuenta = q => /\d\s?[+−×:·÷]\s?\(?\d/.test(q.p) && q.p.length < 60;
-const conPizarra = (q, id) => !q.t && !q.imgs && /^(mates|matesl|fisica|quimica|economia)$/.test(materia(id[0])) && /\d/.test(q.p) && !esMini(id[0]);
 const laCuenta = q => { const m = q.p.replace(/(\d)\.(?=\d{3})/g, '$1').match(/(?<![\d,+−×:] ?)(\d+) ([+−×:]) (\d+)(?! ?[\d,+−×:/])/); if (!m) return null; const a = +m[1], b = +m[3]; return a > 9 && b && !(m[2] === '−' && b > a) && !(m[2] === ':' && a < b) && a < 1e6 && b < 1e4 ? [m[2], a, b] : null; };
 const empezar = n => {
   const k = clave(yo.etapa, actual), { nombre, ids: todas } = nivelesDe(yo.etapa, actual)[n], v = id => vistasDe(id[0], id[1])[id[2]] || 0;
@@ -997,7 +1005,7 @@ const corregir = q => {
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
   if (q.tarde) { const l = $('.lamina'); l.innerHTML = lamina(q, d); l.classList.add('descubre'); }
   const h = $('.hueco'); if (h) h.textContent = q.o?.[q.bien] ?? '';
-  $('#pizarra')?.remove(); $('.oye')?.classList.add('abierto'); $('#ver-texto')?.remove();
+  $('.oye')?.classList.add('abierto'); $('#ver-texto')?.remove();
   $('.juego').classList.remove('nueva'); $('.juego').classList.add('vista-r'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
   if (esMini(partida.items[i].id[0]) && hablaSola()) leerPregunta();
 };
@@ -1007,8 +1015,7 @@ const pregunta = () => {
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
   pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.estudio ? mini ? 'estudio' : 'tema' : partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${partida.estudio ? `<div class="sin-prisa">${mini ? '' : `${partida.bien} de ${partida.total} aprendidas`}</div>` : rayuela()}
-    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
-    ${conPizarra(q, it.id) && d === null ? `<button type="button" class="salir abre-pizarra" id="pizarra">${I_LAPIZ}${laCuenta(q) ? 'Hacer la cuenta en la pizarra' : 'Abrir la pizarra'}</button>` : ''}
+    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2><button type="button" class="dibuja" id="pizarra" aria-label="Dibujar en la pizarra" title="Dibujar en la pizarra">${I_PINTAR}<span>Dibujar</span></button>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
     ${q.t ? PIEZAS.pintar(q) : `<div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>`}
     ${d === null ? partida.estudio && !mini ? '<button type="button" class="salir ensena" id="ensena">No lo sé, enséñamelo</button>' : '' : explicacion(q)}</div></div>`); ajustar();
   if (d === null && partida.i && !partida.estudio && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
@@ -1018,7 +1025,22 @@ const pregunta = () => {
   if (q.t && d === null) PIEZAS.montar($('.tablero'), q, ok => responder(ok ? 0 : 1));
   if (mini && hablaSola()) { leerPregunta(); if (d === null) prepararVoz(); }
 };
+const abrirPizarra = () => {
+  const j = $('.juego'), it = partida?.items[partida.i]; if (!j || !it || $('.pizarra')) return; const q = leer(...it.id);
+  document.querySelectorAll('.carta svg').forEach(s => { s.style.height = s.style.width = ''; });
+  j.classList.remove('nueva'); j.classList.add('con-pizarra'); j.append(PIZARRA.crear(it.id.join('/'), laCuenta(q), cerrarPizarra)); encajar(); scrollTo(0, 0); $('.pz-cierra').focus({ preventScroll: true });
+};
+const cerrarPizarra = () => { const j = $('.juego'), c = $('.carta'); $('.pizarra').remove(); j.classList.remove('con-pizarra'); j.style.height = ''; c.style.cssText = ''; ajustar(); $('#pizarra')?.focus({ preventScroll: true }); };
+const encajar = () => {
+  const j = $('.con-pizarra'); if (!j) return; const c = $('.carta'), z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z')) || 1, lado = innerWidth > innerHeight && innerWidth >= 640, h = $('header');
+  const alto = innerHeight - h.getBoundingClientRect().height - 30; j.style.height = alto / z + 'px';
+  const tope = () => lado ? alto - (c.getBoundingClientRect().top - j.getBoundingClientRect().top) : alto * (innerWidth > 600 ? .56 : partida.dada === null ? .5 : .66);
+  let k = 1; do { c.style.cssText = `zoom:${k};--z:${z * k}`; k -= .05; } while (k > .55 && c.getBoundingClientRect().height > tope() + 1);
+  c.style.maxHeight = tope() / (z * (k + .05)) + 'px'; c.scrollTop = 0;
+};
+addEventListener('resize', () => encajar());
 const ajustar = () => {
+  if ($('.con-pizarra')) return encajar();
   const d = document.documentElement, l = innerWidth < 600 ? [] : [...document.querySelectorAll('.ops.imgs svg,.lamina svg')]; if (!l.length || d.scrollHeight <= innerHeight + 1) return;
   const h = l.map(s => s.clientHeight || s.getBoundingClientRect().height);
   for (let k = .92; k > .55 && d.scrollHeight > innerHeight + 1; k -= .08) l.forEach((s, i) => { s.style.cssText += `;height:${h[i] * k}px;width:auto;max-width:100%;margin-inline:auto`; });
@@ -1092,7 +1114,7 @@ document.addEventListener('click', e => {
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
   else if (b.id === 'oir') { callar(); oirTexto(leer(...partida.items[partida.i].id).oye); }
-  else if (b.id === 'pizarra') { const it = partida.items[partida.i], q = leer(...it.id); PIZARRA.abrir(it.id.join('/'), q.p.replace('___', '…'), laCuenta(q)); }
+  else if (b.id === 'pizarra') abrirPizarra();
   else if (d.brocha !== undefined) { brocha = d.brocha; document.querySelectorAll('[data-brocha]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
   else if (d.cuadro) { const l = cuadrosDe(yo.etapa); l.push({ a: d.cuadro, c: {} }); guardar(); PANTALLAS.cuadro(); }
   else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); verMesa(); sonar([[523, 0, .14]]); }

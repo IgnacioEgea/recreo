@@ -147,7 +147,7 @@ const cabecera = () => {
 };
 const pintar = html => { document.body.classList.toggle('jugando', ruta === 'jugar'); pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); cabecera(); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
-const I_LAPIZ = svg(24, 24, '<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>');
+const I_PINTAR = svg(32, 32, '<path d="M4 25q5-7 9-3t8-1" fill="none" stroke="#f2643d" stroke-width="3.500" stroke-linecap="round"/><path d="M12 18L24 4l5 4.500-13 13-5 1.500z" fill="#ffd034" stroke="#10214a" stroke-width="2.200" stroke-linejoin="round"/><path d="M21 7.500l5 4.500" stroke="#10214a" stroke-width="2.200"/><path d="M12 18l4 3.500-5 1.500z" fill="#10214a"/>');
 const I_ATRAS = svg(24, 24, '<path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>');
 const ICONOS = {
   estudiar: svg(40, 40, '<path d="M20 11Q12 5 3 8v23q9-3 17 3 8-6 17-3V8q-9-3-17 3z" fill="#fff" stroke="#10214a" stroke-width="2.500" stroke-linejoin="round"/><path d="M20 11v23M8 14q4-1 8 1M8 20q4-1 8 1M32 14q-4-1-8 1M32 20q-4-1-8 1" fill="none" stroke="#4aa8ff" stroke-width="2.500" stroke-linecap="round"/>'),
@@ -302,8 +302,7 @@ const nueva = (titulo, ids, extra) => { partida = { titulo, i: 0, res: [], dada:
 // yo.vistas['clave/nivel'][i] = veces que ha salido la pregunta i. Quien jugó antes de esto ya vio las 10 primeras.
 const vistasDe = (k, n) => yo.vistas[k + '/' + n] ||= nivelDe(k, n).veces ? Array(10).fill(1) : [];
 const esCuenta = q => /\d\s?[+−×:·÷]\s?\(?\d/.test(q.p) && q.p.length < 60;
-// Las preguntas de números llevan una pizarra para hacer la cuenta. Si la operación se reconoce, sale ya colocada.
-const conPizarra = (q, id) => !q.t && !q.imgs && /^(mates|matesl|fisica|quimica|economia)$/.test(materia(id[0])) && /\d/.test(q.p) && !esMini(id[0]);
+// Cuentas que la pizarra puede sacar ya colocadas.
 const laCuenta = q => { const m = q.p.replace(/(\d)\.(?=\d{3})/g, '$1').match(/(?<![\d,+−×:] ?)(\d+) ([+−×:]) (\d+)(?! ?[\d,+−×:/])/); if (!m) return null; const a = +m[1], b = +m[3]; return a > 9 && b && !(m[2] === '−' && b > a) && !(m[2] === ':' && a < b) && a < 1e6 && b < 1e4 ? [m[2], a, b] : null; };
 const empezar = n => {
   const k = clave(yo.etapa, actual), { nombre, ids: todas } = nivelesDe(yo.etapa, actual)[n], v = id => vistasDe(id[0], id[1])[id[2]] || 0;
@@ -333,7 +332,7 @@ const corregir = q => {
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
   if (q.tarde) { const l = $('.lamina'); l.innerHTML = lamina(q, d); l.classList.add('descubre'); }
   const h = $('.hueco'); if (h) h.textContent = q.o?.[q.bien] ?? '';
-  $('#pizarra')?.remove(); $('.oye')?.classList.add('abierto'); $('#ver-texto')?.remove();
+  $('.oye')?.classList.add('abierto'); $('#ver-texto')?.remove();
   $('.juego').classList.remove('nueva'); $('.juego').classList.add('vista-r'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
   if (esMini(partida.items[i].id[0]) && hablaSola()) leerPregunta();
 };
@@ -343,8 +342,7 @@ const pregunta = () => {
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
   pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.estudio ? mini ? 'estudio' : 'tema' : partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${partida.estudio ? `<div class="sin-prisa">${mini ? '' : `${partida.bien} de ${partida.total} aprendidas`}</div>` : rayuela()}
-    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
-    ${conPizarra(q, it.id) && d === null ? `<button type="button" class="salir abre-pizarra" id="pizarra">${I_LAPIZ}${laCuenta(q) ? 'Hacer la cuenta en la pizarra' : 'Abrir la pizarra'}</button>` : ''}
+    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2><button type="button" class="dibuja" id="pizarra" aria-label="Dibujar en la pizarra" title="Dibujar en la pizarra">${I_PINTAR}<span>Dibujar</span></button>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
     ${q.t ? PIEZAS.pintar(q) : `<div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>`}
     ${d === null ? partida.estudio && !mini ? '<button type="button" class="salir ensena" id="ensena">No lo sé, enséñamelo</button>' : '' : explicacion(q)}</div></div>`); ajustar();
   if (d === null && partida.i && !partida.estudio && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
@@ -354,8 +352,25 @@ const pregunta = () => {
   if (q.t && d === null) PIEZAS.montar($('.tablero'), q, ok => responder(ok ? 0 : 1));
   if (mini && hablaSola()) { leerPregunta(); if (d === null) prepararVoz(); }
 };
+// La pizarra se abre junto a la pregunta (al lado en horizontal, debajo en vertical) y se puede contestar sin cerrarla.
+const abrirPizarra = () => {
+  const j = $('.juego'), it = partida?.items[partida.i]; if (!j || !it || $('.pizarra')) return; const q = leer(...it.id);
+  document.querySelectorAll('.carta svg').forEach(s => { s.style.height = s.style.width = ''; });
+  j.classList.remove('nueva'); j.classList.add('con-pizarra'); j.append(PIZARRA.crear(it.id.join('/'), laCuenta(q), cerrarPizarra)); encajar(); scrollTo(0, 0); $('.pz-cierra').focus({ preventScroll: true });
+};
+const cerrarPizarra = () => { const j = $('.juego'), c = $('.carta'); $('.pizarra').remove(); j.classList.remove('con-pizarra'); j.style.height = ''; c.style.cssText = ''; ajustar(); $('#pizarra')?.focus({ preventScroll: true }); };
+// La pregunta se reduce lo justo para que quepan ella, las respuestas y la pizarra sin desplazarse.
+const encajar = () => {
+  const j = $('.con-pizarra'); if (!j) return; const c = $('.carta'), z = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--z')) || 1, lado = innerWidth > innerHeight && innerWidth >= 640, h = $('header');
+  const alto = innerHeight - h.getBoundingClientRect().height - 30; j.style.height = alto / z + 'px';
+  const tope = () => lado ? alto - (c.getBoundingClientRect().top - j.getBoundingClientRect().top) : alto * (innerWidth > 600 ? .56 : partida.dada === null ? .5 : .66);
+  let k = 1; do { c.style.cssText = `zoom:${k};--z:${z * k}`; k -= .05; } while (k > .55 && c.getBoundingClientRect().height > tope() + 1);
+  c.style.maxHeight = tope() / (z * (k + .05)) + 'px'; c.scrollTop = 0;
+};
+addEventListener('resize', () => encajar());
 // En tabletas la pregunta entera tiene que caber: si no cabe, se reducen un poco los dibujos.
 const ajustar = () => {
+  if ($('.con-pizarra')) return encajar();
   const d = document.documentElement, l = innerWidth < 600 ? [] : [...document.querySelectorAll('.ops.imgs svg,.lamina svg')]; if (!l.length || d.scrollHeight <= innerHeight + 1) return;
   const h = l.map(s => s.clientHeight || s.getBoundingClientRect().height);
   for (let k = .92; k > .55 && d.scrollHeight > innerHeight + 1; k -= .08) l.forEach((s, i) => { s.style.cssText += `;height:${h[i] * k}px;width:auto;max-width:100%;margin-inline:auto`; });
@@ -433,7 +448,7 @@ document.addEventListener('click', e => {
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
   else if (b.id === 'oir') { callar(); oirTexto(leer(...partida.items[partida.i].id).oye); }
-  else if (b.id === 'pizarra') { const it = partida.items[partida.i], q = leer(...it.id); PIZARRA.abrir(it.id.join('/'), q.p.replace('___', '…'), laCuenta(q)); }
+  else if (b.id === 'pizarra') abrirPizarra();
   else if (d.brocha !== undefined) { brocha = d.brocha; document.querySelectorAll('[data-brocha]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
   else if (d.cuadro) { const l = cuadrosDe(yo.etapa); l.push({ a: d.cuadro, c: {} }); guardar(); PANTALLAS.cuadro(); }
   else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); verMesa(); sonar([[523, 0, .14]]); }

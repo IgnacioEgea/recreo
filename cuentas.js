@@ -68,28 +68,39 @@ const CUENTAS = (() => {
 
 // ---------- Pizarra: hoja de cuadros para dibujar y hacer la cuenta con el dedo, el lápiz o el ratón ----------
 const PIZARRA = (() => {
-  let trazos = [], de = ''; const COLORES = ['#10214a', '#d6263b', '#1f8a4c'];
+  // Los trazos se guardan con el origen arriba y en el centro: si la pizarra cambia de tamaño, el dibujo se reduce entero y no se corta.
+  let trazos = [], de = '', color = '#10214a', grosor = 1; const COLORES = [['#10214a', 'azul oscuro'], ['#d6263b', 'rojo'], ['#f28a1d', 'naranja'], ['#1f8a4c', 'verde'], ['#2f7fe0', 'azul'], ['#9b4fd0', 'morado']], GROSORES = [[3, 'fino'], [6, 'medio'], [13, 'grueso']];
   const I = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-  const abrir = (clave, enunciado, cuenta) => {
+  // Devuelve el panel de la pizarra. clave: la pregunta (al volver a abrirla sigue el dibujo). cuenta: operación que sale ya colocada.
+  const crear = (clave, cuenta, cerrar) => {
     if (clave !== de) { trazos = []; de = clave; }
-    const d = document.createElement('dialog'); d.className = 'pizarra'; d.setAttribute('aria-label', 'Pizarra');
-    d.innerHTML = `<div class="pz-cab"><p></p><button type="button" class="boton" data-pz="cerrar">Ya lo tengo</button></div><div class="pz-hoja">${cuenta ? `<div class="pz-cuenta">${CUENTAS.colocada(...cuenta)}</div>` : ''}<canvas></canvas></div>
-      <div class="pz-mandos" role="group" aria-label="Herramientas">${COLORES.map((c, i) => `<button type="button" data-color="${c}" aria-pressed="${!i}" aria-label="Lápiz ${['azul', 'rojo', 'verde'][i]}"><i style="background:${c}"></i></button>`).join('')}<button type="button" data-pz="goma" aria-pressed="false" aria-label="Goma de borrar" title="Goma">${I('M7 20h12M4 14l9-9 7 7-8 8H8z')}</button><button type="button" data-pz="atras" aria-label="Deshacer" title="Deshacer">${I('M8 5L4 9l4 4M4 9h10a6 6 0 010 12H9')}</button><button type="button" data-pz="limpiar" aria-label="Borrar todo" title="Borrar todo">${I('M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6')}</button></div>`;
-    d.querySelector('p').textContent = enunciado; document.body.append(d); d.showModal();
-    const lz = d.querySelector('canvas'), x = lz.getContext('2d'); let color = COLORES[0], goma = false;
-    const pintar = t => { x.globalCompositeOperation = t.goma ? 'destination-out' : 'source-over'; x.strokeStyle = t.c; x.lineWidth = t.goma ? 30 : 4; x.lineCap = x.lineJoin = 'round'; const p = t.p; x.beginPath(); x.moveTo(...p[0]); if (p.length < 2) x.lineTo(p[0][0] + .1, p[0][1]); for (let i = 1; i < p.length; i++) { const m = [(p[i - 1][0] + p[i][0]) / 2, (p[i - 1][1] + p[i][1]) / 2]; x.quadraticCurveTo(...p[i - 1], ...m); } if (p.length > 1) x.lineTo(...p.at(-1)); x.stroke(); };
-    const todo = () => { x.clearRect(0, 0, lz.width, lz.height); trazos.forEach(pintar); };
-    const medir = () => { const r = lz.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); lz.width = r.width * k; lz.height = r.height * k; x.setTransform(k, 0, 0, k, 0, 0); todo(); };
-    const ob = new ResizeObserver(medir); ob.observe(lz);
-    const punto = e => { const r = lz.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    const d = document.createElement('section'); d.className = 'pizarra'; d.setAttribute('aria-label', 'Pizarra');
+    d.innerHTML = `<div class="pz-cab"><button type="button" data-pz="atras" aria-label="Deshacer" title="Deshacer">${I('M8 5L4 9l4 4M4 9h10a6 6 0 010 12H9')}</button><button type="button" data-pz="limpiar" aria-label="Borrar todo" title="Borrar todo">${I('M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6')}</button><button type="button" class="pz-cierra" data-pz="cerrar">${I('M6 6l12 12M18 6L6 18')}<span>Cerrar</span></button></div>
+      <div class="pz-hoja">${cuenta ? `<div class="pz-cuenta">${CUENTAS.colocada(...cuenta)}</div>` : ''}<canvas></canvas></div>
+      <div class="pz-mandos" role="group" aria-label="Lápices">${COLORES.map(([c, n]) => `<button type="button" data-color="${c}" aria-label="Color ${n}" title="Color ${n}"><i style="background:${c}"></i></button>`).join('')}<button type="button" data-pz="grosor"><i></i></button><button type="button" data-pz="goma" aria-label="Goma de borrar" title="Goma">${I('M7 20h12M4 14l9-9 7 7-8 8H8z')}</button></div>`;
+    const lz = d.querySelector('canvas'), x = lz.getContext('2d'), op = d.querySelector('.pz-cuenta'); let goma = false, s = 1, medio = 0;
+    const pintar = t => { x.globalCompositeOperation = t.goma ? 'destination-out' : 'source-over'; x.strokeStyle = t.c; x.lineWidth = t.w; x.lineCap = x.lineJoin = 'round'; const p = t.p; x.beginPath(); x.moveTo(...p[0]); if (p.length < 2) x.lineTo(p[0][0] + .1, p[0][1]); for (let i = 1; i < p.length; i++) { const m = [(p[i - 1][0] + p[i][0]) / 2, (p[i - 1][1] + p[i][1]) / 2]; x.quadraticCurveTo(...p[i - 1], ...m); } if (p.length > 1) x.lineTo(...p.at(-1)); x.stroke(); };
+    const todo = () => { x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, lz.width, lz.height); x.restore(); trazos.forEach(pintar); };
+    const medir = () => {
+      const r = lz.getBoundingClientRect(), k = Math.min(2, devicePixelRatio || 1); if (!r.width) return; let ax = 1, ay = 1;
+      for (const t of trazos) if (!t.goma) for (const [a, b] of t.p) { ax = Math.max(ax, Math.abs(a) + t.w); ay = Math.max(ay, b + t.w); }
+      if (op) { ax = Math.max(ax, op.offsetWidth / 2 + 8); ay = Math.max(ay, op.offsetHeight + 24); }
+      medio = r.width / 2; s = Math.min(1, medio / ax, r.height / ay); lz.width = r.width * k; lz.height = r.height * k; x.setTransform(k * s, 0, 0, k * s, k * medio, 0);
+      if (op) { const z = lz.offsetWidth ? r.width / lz.offsetWidth : 1; op.style.transform = `translate(-50%,${14 * s / z}px) scale(${s})`; } todo();
+    };
+    new ResizeObserver(medir).observe(lz);
+    const punto = e => { const r = lz.getBoundingClientRect(); return [(e.clientX - r.left - medio) / s, (e.clientY - r.top) / s]; };
     let ahora = null, lapiz = false;
-    lz.onpointerdown = e => { if (ahora || (lapiz && e.pointerType === 'touch')) return; if (e.pointerType === 'pen') lapiz = true; lz.setPointerCapture(e.pointerId); ahora = { c: color, goma, p: [punto(e)], id: e.pointerId }; trazos.push(ahora); pintar(ahora); e.preventDefault(); };
+    lz.onpointerdown = e => { if (ahora || e.button || (lapiz && e.pointerType === 'touch')) return; if (e.pointerType === 'pen') lapiz = true; try { lz.setPointerCapture(e.pointerId); } catch {} ahora = { c: color, goma, w: goma ? 34 : GROSORES[grosor][0], p: [punto(e)], id: e.pointerId }; trazos.push(ahora); pintar(ahora); e.preventDefault(); };
     lz.onpointermove = e => { if (!ahora || ahora.id !== e.pointerId) return; for (const v of e.getCoalescedEvents?.() || [e]) ahora.p.push(punto(v)); todo(); };
     lz.onpointerup = lz.onpointercancel = e => { if (ahora?.id === e.pointerId) ahora = null; };
-    const marcar = () => { d.querySelectorAll('[data-color]').forEach(b => b.setAttribute('aria-pressed', !goma && b.dataset.color === color)); d.querySelector('[data-pz=goma]').setAttribute('aria-pressed', goma); };
-    d.addEventListener('close', () => { ob.disconnect(); d.remove(); });
+    const marcar = () => {
+      d.querySelectorAll('[data-color]').forEach(b => b.setAttribute('aria-pressed', !goma && b.dataset.color === color)); d.querySelector('[data-pz=goma]').setAttribute('aria-pressed', goma);
+      const g = d.querySelector('[data-pz=grosor]'), [w, n] = GROSORES[grosor]; g.setAttribute('aria-label', `Trazo ${n}. Cambiar el grosor`); g.title = `Trazo ${n}`; g.firstChild.style.cssText = `width:${w * 1.5 + 3}px;height:${w * 1.5 + 3}px;background:${color}`;
+    }; marcar();
     d.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation(); const q = b.dataset;
-      if (q.color) { color = q.color; goma = false; marcar(); } else if (q.pz === 'goma') { goma = !goma; marcar(); } else if (q.pz === 'atras') { trazos.pop(); todo(); } else if (q.pz === 'limpiar') { trazos = []; todo(); } else d.close(); });
+      if (q.color) { color = q.color; goma = false; } else if (q.pz === 'goma') goma = !goma; else if (q.pz === 'grosor') { grosor = (grosor + 1) % 3; goma = false; } else if (q.pz === 'atras') { trazos.pop(); todo(); } else if (q.pz === 'limpiar') { trazos = []; todo(); } else return cerrar(); marcar(); });
+    return d;
   };
-  return { abrir };
+  return { crear };
 })();

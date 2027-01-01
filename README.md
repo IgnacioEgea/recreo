@@ -11,6 +11,7 @@ Juego educativo desde los 4 años hasta 2º de Bachillerato, con un modo de ingl
 - `estudio.js`: modo «Estudiar» (apuntes, tarjetas, preguntas sin prisa, mapas mudos, siluetas y mapas mentales). No guarda estrellas, fallos ni estadísticas.
 - `atlas/*.js`: los mapas mudos, generados con `herramientas/mapas/atlas.js` (Instituto Geográfico Nacional, CC BY 4.0, y Natural Earth). `preguntas/mentales.txt`: los mapas mentales.
 - `recreo.js` y `laminas.js` los genera `empaquetar.js` juntando los demás archivos: no los edites. El primero basta para ver el menú y el segundo trae los dibujos.
+- `cuentas.js`: cuentas a mano y la pizarra que se abre junto a cualquier pregunta con el botón «Dibujar».
 - `juegos.js`: ahorcado, sopa de letras, parejas, puzle del mapa y rompecabezas. Usan las definiciones del curso.
 - `CURRICULO.md`: de dónde sale el temario.
 - `dibujos.js`, `dibujos2.js`, `dibujos3.js`, `dibujos4.js`, `dibujos5.js`, `dibujos6.js` y `dibujos7.js`: ilustraciones propias en SVG, figuras con parámetros (`reloj:3:30`, `frac:3:4`, `ccaa:Galicia`) y escenas del menú.
