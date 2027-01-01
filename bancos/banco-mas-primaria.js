@@ -624,7 +624,7 @@ historia: [[
   ['¿Qué vehículo usaban para arar el campo antes del tractor?', ['Un arado con bueyes o mulas', 'Una bici', 'Un tren', 'Un barco'], 'Los animales tiraban del arado.', {img:'tractor'}],
   ['¿Qué significa «hace mucho tiempo»?', ['En el pasado', 'Mañana', 'Ahora', 'Dentro de un rato'], 'Los cuentos suelen pasar hace mucho tiempo.', {img:'castillo'}],
   ['¿Cuándo es «mañana»?', ['El día después de hoy', 'El día antes de hoy', 'Hoy', 'El año pasado'], 'El día antes de hoy es ayer.'],
-  ['¿Qué es más largo?', ['Un año', 'Un día', 'Una semana', 'Un mes'], 'Un año tiene 365 días.'],
+  ['¿Qué dura más?', ['Un año', 'Un día', 'Una semana', 'Un mes'], 'Un año tiene 365 días.'],
   ['¿Qué es más corto?', ['Un minuto', 'Una hora', 'Un día', 'Una semana'], 'Una hora tiene 60 minutos.', {img:'reloj:1:0'}]
 ], [
   ['¿Cuántos años son un milenio?', ['1.000', '100', '10', '500'], 'Diez siglos son un milenio.'],

@@ -16,7 +16,7 @@ lengua: [
   [
     ['«___ libro es muy interesante, pero él no lo ha leído.»', ['Tu', 'Tú', 'Tuyo', 'Ti'], '«Tu» sin tilde es posesivo. «Tú» con tilde es el pronombre personal.', { img: 'libro' }],
     ['¿Qué palabra contiene un hiato?', ['Poeta', 'Aire', 'Ciudad', 'Cuento'], 'Po-e-ta: las dos vocales van en sílabas distintas.'],
-    ['¿Cuál está bien escrita?', ['Examen', 'Exámen', 'Ésamen', 'Examén'], 'Es llana y acaba en n, así que no lleva tilde. Su plural, «exámenes», sí.'],
+    ['¿Qué palabra está bien escrita?', ['Examen', 'Exámen', 'Ésamen', 'Examén'], 'Es llana y acaba en n, así que no lleva tilde. Su plural, «exámenes», sí.'],
     ['¿Qué signo va antes de una enumeración como «Compré: pan, leche y fruta»?', ['Los dos puntos', 'El punto y coma', 'Los puntos suspensivos', 'El guion'], 'Los dos puntos anuncian lo que viene después.'],
     ['«Si ___ tiempo, iré al cine.»', ['tengo', 'tendría', 'tendré', 'tuve'], 'Con «si» para algo posible en el futuro se usa el presente.'],
     ['¿Qué frase está bien escrita?', ['Ha comido a las dos', 'A comido a las dos', 'Ha comido ha las dos', 'Ah comido a las dos'], '«Ha» viene del verbo haber. «A» es una preposición.', { img: 'reloj:2:0' }],

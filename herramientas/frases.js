@@ -7,7 +7,7 @@ const cursos = process.argv.slice(2), salen = new Map(), poner = ([t, l], mezcla
 const finales = [...carrera.slice(0, carrera.indexOf('const pintar')).matchAll(/'(¡[^']{16,})'/g)].map(m => m[1]);
 [LECTURA.SALUDO, LECTURA.BIEN, LECTURA.casi(''), ...finales].forEach(t => poner([t, 'es-ES']));
 for (const e in BANCO) for (const a in BANCO[e]) BANCO[e][a].forEach((n, i) => n.q.forEach((b, j) => {
-  if (!cursos.includes(e === 'primaria' ? cursoDe(['p-' + a, i, j]) : e)) return;
+  if (!cursos.includes(e === 'primaria' ? cursoDe(['p-' + a, i, j]) : e.replace(/^x/, ''))) return;
   const q = { p: b[0], o: b[1], x: b[2], bien: 0, ...b[3] }, mini = e.startsWith('infantil'), si = { mini, ingles: a === 'ingles', orden: q.o ? q.o.map((_, k) => k) : [] };
   [...LECTURA.antes(q, si), ...LECTURA.despues(q, { mini, acierto: true })].forEach(f => poner(f, si.ingles)); // en Inglés, lo que va entre «» se pronuncia en inglés
   if (mini && q.imgs) q.imgs.slice(1).forEach(k => poner([LECTURA.casi(nombrar(k)), 'es-ES']));

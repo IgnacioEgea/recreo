@@ -194,7 +194,7 @@ geografia: [
 historia: [
   [
     ['¿Cómo se llaman los padres de tus padres?', ['Abuelos', 'Primos', 'Tíos', 'Hermanos'], 'Ellos pueden contarte cómo se vivía antes.'],
-    ['¿Qué va antes?', ['El desayuno', 'La comida', 'La merienda', 'La cena'], 'Se desayuna por la mañana, al empezar el día.'],
+    ['¿Qué comida del día va primero?', ['El desayuno', 'La comida', 'La merienda', 'La cena'], 'Se desayuna por la mañana, al empezar el día.'],
     ['¿Qué parte del día viene después de la tarde?', ['La noche', 'La mañana', 'El mediodía', 'El desayuno'], 'Mañana, tarde y noche.', { img: 'lunaLlena' }],
     ['¿En qué viajaba la gente antes de que hubiera coches?', 0, 'También iban en carros tirados por animales.', { imgs: ['caballo', 'autobus', 'avion', 'semaforo'] }],
     ['¿Qué mes va después de enero?', ['Febrero', 'Marzo', 'Diciembre', 'Abril'], 'Enero, febrero, marzo…'],

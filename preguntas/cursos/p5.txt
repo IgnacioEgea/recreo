@@ -1,0 +1,135 @@
+# 5º de Primaria
+## naturales 0
+= célula | parte más pequeña de un ser vivo que está viva
+= tejido | grupo de células parecidas que trabajan juntas
+= órgano | parte del cuerpo formada por tejidos que realiza un trabajo, como el corazón
+= bacteria | ser vivo de una sola célula, sin núcleo
+= hongo | ser vivo que no es planta ni animal, como la levadura o el champiñón
+> Ordena de menor a mayor | célula | tejido | órgano | aparato | organismo | x: las células forman tejidos, los tejidos forman órganos y los órganos, aparatos
+## naturales 1
+- fotosíntesis | proceso por el que las plantas fabrican su alimento con la luz
+- clorofila | sustancia verde que capta la luz del sol
+= savia bruta | agua con sales minerales que sube desde la raíz
+= savia elaborada | alimento que la planta reparte desde las hojas
+= polinización | transporte del polen de una flor a otra
+& ¿Qué toma y qué suelta la planta en la fotosíntesis? | Toma: agua, dióxido de carbono, luz | Suelta: oxígeno | x: con luz, agua y dióxido de carbono fabrica alimento, y le sobra oxígeno
+~ Une cada función con sus aparatos | Nutrición = Digestivo y respiratorio | Relación = Nervioso y locomotor | Reproducción = Reproductor | x: los seres vivos realizan estas tres funciones vitales
+## naturales 2
+= densidad | relación entre la masa de un cuerpo y su volumen
+= mezcla homogénea | mezcla cuyos componentes no se distinguen a simple vista
+= mezcla heterogénea | mezcla cuyos componentes se distinguen a simple vista
+= fuerza | causa que deforma un cuerpo o cambia su movimiento
+= gravedad | fuerza que nos atrae hacia la Tierra
+& ¿De qué tipo es cada mezcla? | Homogénea: agua con azúcar, aire limpio, vinagre | Heterogénea: ensalada, granito, agua con arena | x: en las homogéneas no se ven los componentes por separado
+~ Une cada mezcla con la forma de separarla | Agua y arena = Filtración | Agua y sal = Evaporación | Arena y limaduras de hierro = Imán | Agua y aceite = Decantación | x: se aprovecha una propiedad distinta en cada caso
+## lengua 0
+= núcleo del sujeto | sustantivo o pronombre más importante del sujeto
+= complemento directo | elemento que recibe directamente la acción del verbo
+= preposición | palabra invariable que enlaza otras, como «de», «con» o «para»
+= conjunción | palabra que une palabras u oraciones, como «y» o «pero»
+= interjección | palabra que expresa una emoción, como «¡ay!» o «¡hola!»
+& Clasifica estas palabras | Preposición: con, desde, hasta | Conjunción: y, pero, porque | Adverbio: cerca, mañana, despacio | x: las tres clases son invariables: no cambian de género ni de número
+## lengua 1
+= diptongo | dos vocales seguidas en la misma sílaba
+= hiato | dos vocales seguidas en sílabas distintas
+= polisémica | palabra que tiene varios significados, como «banco»
+= homófonas | palabras que suenan igual y se escriben de forma distinta, como «vaca» y «baca»
+= palabra compuesta | palabra formada por otras dos, como «sacapuntas»
+& ¿Diptongo o hiato? | Diptongo: puerta, aire, ciudad | Hiato: país, teatro, río | x: en el diptongo las dos vocales se pronuncian en un solo golpe de voz
+? Escribe con su tilde la palabra «arbol» | árbol | es llana y no termina en n, s ni vocal, así que lleva tilde
+? Escribe con su tilde la palabra «pais» | país | la i con tilde rompe el diptongo y marca el hiato
+## lengua 2
+= metáfora | recurso que llama a una cosa con el nombre de otra a la que se parece
+= comparación | recurso que relaciona dos cosas usando «como» o «parece»
+= personificación | recurso que da cualidades humanas a animales o cosas
+= rima | repetición de sonidos al final de los versos
+= narrador | voz que cuenta la historia
+= acotación | nota del teatro que indica gestos y movimientos
+~ Une cada género con su ejemplo | Narrativa = Una novela | Lírica = Un poema | Teatro = Una obra con diálogos y actos | x: la narrativa cuenta, la lírica expresa sentimientos y el teatro se representa
+## mates 0
+= múltiplo | número que sale al multiplicar otro por 1, 2, 3, 4…
+= divisor | número que divide a otro de forma exacta
+= número primo | número que solo se puede dividir entre 1 y él mismo
+= número compuesto | número que tiene más de dos divisores
+= potencia | multiplicación de un número por sí mismo varias veces
+@ 14628 : 12
+@ 3472 × 56
+@ 50021 − 18764
+& ¿Es primo o compuesto? | Primo: 7, 11, 13 | Compuesto: 9, 15, 21 | x: 9 es 3 × 3, 15 es 3 × 5 y 21 es 3 × 7
+## mates 1
+= fracción propia | fracción menor que la unidad
+= fracción impropia | fracción mayor que la unidad
+= fracciones equivalentes | fracciones que representan la misma cantidad
+= décima | cada una de las diez partes iguales de la unidad
+= centésima | cada una de las cien partes iguales de la unidad
+~ Une cada fracción con su decimal | 1/2 = 0,5 | 1/4 = 0,25 | 3/4 = 0,75 | 1/10 = 0,1 | x: la fracción se convierte en decimal dividiendo el numerador entre el denominador
+@ 7344 : 24
+@ 608 × 45
+## mates 2
+% área del triángulo | A = ( b × h ) : 2 | b es la base y h la altura: es la mitad de un rectángulo
+% área del rectángulo | A = b × h | b es la base y h la altura
+% longitud de la circunferencia | L = 2 × π × r | r es el radio y π vale aproximadamente 3,14
+% área del cuadrado | A = l × l | l es el lado
+= radio | segmento que va del centro a cualquier punto de la circunferencia
+= diámetro | segmento que une dos puntos de la circunferencia pasando por el centro
+= cuerda | segmento que une dos puntos cualesquiera de la circunferencia
+= arco | trozo de circunferencia entre dos puntos
+## ingles 0
+= neighbour | a person who lives near you
+= cousin | the son or daughter of your uncle
+= guest | a person you invite to your house
+= stranger | a person you do not know
+> Ordena las palabras para formar la frase | They | are | playing | football | in the park. | x: el presente continuo se forma con «to be» y el verbo acabado en -ing
+## ingles 1
+= recipe | instructions to cook something
+= menu | a list of food in a restaurant
+= bill | the paper that says how much you must pay
+= slice | a thin, flat piece of bread or cake
+~ Une cada verbo con su pasado | buy = bought | take = took | write = wrote | drink = drank | x: son verbos irregulares muy frecuentes
+## ingles 2
+= desert | a very dry place with little rain
+= volcano | a mountain that can throw out hot lava
+= waterfall | water that falls from a high place
+= rainforest | a hot and wet place with many tall trees
+> Ordena de menor a mayor frecuencia | never | sometimes | often | usually | always | x: van de «nunca» a «siempre»
+## geografia 0
+- atmósfera | capa de aire que rodea la Tierra
+= hidrosfera | conjunto de todas las aguas de la Tierra
+= corteza | capa más externa y sólida de la Tierra
+= manto | capa de la Tierra que está entre la corteza y el núcleo
+= núcleo | parte central y más caliente de la Tierra
+> Ordena las capas de la Tierra desde fuera | corteza | manto | núcleo externo | núcleo interno | x: la temperatura aumenta cuanto más nos acercamos al centro
+## geografia 1
+= clima | tiempo que suele hacer en un lugar a lo largo de muchos años
+= precipitación | agua que cae de las nubes en forma de lluvia, nieve o granizo
+= termómetro | instrumento que mide la temperatura
+= pluviómetro | instrumento que mide la lluvia caída
+= anemómetro | instrumento que mide la velocidad del viento
+~ Une cada clima de España con su rasgo | Oceánico = Lluvia todo el año | Mediterráneo = Veranos secos y calurosos | Subtropical = Temperaturas suaves todo el año | De montaña = Inviernos muy fríos con nieve | x: el subtropical es el de Canarias
+## geografia 2
+= natalidad | número de nacimientos en un lugar durante un tiempo
+= mortalidad | número de muertes en un lugar durante un tiempo
+= densidad de población | número de habitantes por kilómetro cuadrado
+= emigrante | persona que se va de su país para vivir en otro
+= censo | recuento oficial de todos los habitantes
+¿Cómo se calcula la densidad de población? | Habitantes divididos entre la superficie | Habitantes multiplicados por la superficie | Nacimientos menos muertes | Superficie dividida entre habitantes | El resultado se expresa en habitantes por kilómetro cuadrado | Nacimientos menos muertes es el crecimiento natural, no la densidad
+## historia 0
+= romanización | proceso por el que Hispania adoptó la lengua y las costumbres de Roma
+= Hispania | nombre que dieron los romanos a la península ibérica
+= latín | lengua que hablaban los romanos
+= legión | gran unidad del ejército romano
+= foro | plaza principal de una ciudad romana
+## historia 1
+- al-Ándalus | territorio de la península gobernado por los musulmanes
+= califato | Estado gobernado por un califa
+= taifa | cada uno de los pequeños reinos en que se dividió al-Ándalus
+= feudo | tierras que un señor entregaba a un noble a cambio de su ayuda
+= gremio | asociación medieval de artesanos del mismo oficio
+> Ordena estos hechos | Llegada de los musulmanes | Califato de Córdoba | Reinos de taifas | Conquista de Granada | x: ocurrieron en 711, 929, 1031 y 1492
+## historia 2
+~ Une cada estilo con su rasgo | Románico = Muros gruesos y pocas ventanas | Gótico = Arcos apuntados y vidrieras | Islámico = Arcos de herradura | Romano = Arcos de medio punto en acueductos | x: cada época construyó de una manera distinta
+= campesino | persona que trabajaba la tierra en la Edad Media
+= noble | señor que poseía tierras y un castillo
+= artesano | persona que fabricaba objetos a mano en un taller
+= mercader | persona que compraba y vendía productos de un lugar a otro
+& ¿A qué cultura pertenece cada obra? | Romana: acueducto de Segovia, teatro de Mérida | Islámica: Alhambra de Granada, mezquita de Córdoba | Cristiana: catedral de Burgos, catedral de León | x: la península conserva monumentos de las tres culturas

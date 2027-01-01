@@ -1,0 +1,137 @@
+# 6º de Primaria
+## naturales 0
+= neurona | célula que transmite los mensajes del sistema nervioso
+= cerebro | órgano que recibe la información y toma las decisiones
+= médula espinal | cordón nervioso que recorre el interior de la columna
+= nervio | haz que comunica el cerebro y la médula con el resto del cuerpo
+= acto reflejo | respuesta rápida e involuntaria, como apartar la mano del fuego
+> Ordena lo que pasa al ver un balón y pararlo | El ojo capta el balón | El nervio lleva el mensaje | El cerebro decide | Otros nervios llevan la orden | Los músculos se mueven | x: los sentidos informan, el cerebro decide y los músculos actúan
+## naturales 1
+- óvulo | célula reproductora femenina
+= espermatozoide | célula reproductora masculina
+= fecundación | unión del óvulo y el espermatozoide
+- útero | órgano donde crece el bebé durante el embarazo
+= placenta | órgano por el que el bebé recibe alimento y oxígeno antes de nacer
+> Ordena las etapas de la vida | infancia | adolescencia | edad adulta | vejez | x: la adolescencia es el paso de la infancia a la edad adulta
+& ¿Qué vaso o qué célula es? | Vaso sanguíneo: arteria, vena, capilar | Célula de la sangre: glóbulo rojo, glóbulo blanco | x: los vasos son los conductos por los que viaja la sangre
+## naturales 2
+= velocidad | distancia que se recorre en un tiempo determinado
+= conductor | material que deja pasar la electricidad, como el cobre
+= aislante | material que no deja pasar la electricidad, como el plástico
+= reflexión | rebote de la luz en una superficie, como en un espejo
+= refracción | cambio de dirección de la luz al pasar del aire al agua
+= oxidación | reacción de un material con el oxígeno, como el hierro que se pone naranja
+% velocidad | v = d : t | d es la distancia y t el tiempo
+% densidad | d = m : V | m es la masa y V el volumen
+% distancia recorrida | d = v × t | v es la velocidad y t el tiempo
+% masa de un cuerpo | m = d × V | d es la densidad y V el volumen
+& ¿Cambio físico o químico? | Físico: romper un plato, derretir hielo, doblar papel | Químico: quemar leña, oxidarse un clavo, hacer yogur | x: en un cambio químico aparecen sustancias nuevas
+## lengua 0
+= complemento indirecto | persona o cosa que recibe el daño o el beneficio de la acción
+= atributo | complemento que acompaña a «ser», «estar» o «parecer»
+= complemento circunstancial | complemento que indica lugar, tiempo, modo u otra circunstancia
+= modo subjuntivo | modo verbal que expresa deseos o dudas, como «ojalá llueva»
+= modo imperativo | modo verbal que expresa órdenes, como «ven aquí»
+& ¿En qué modo está cada verbo? | Indicativo: canto, comimos, vivirá | Subjuntivo: cante, comiéramos, viva | Imperativo: cantad, comed, venid | x: el indicativo habla de hechos, el subjuntivo de deseos o dudas y el imperativo da órdenes
+## lengua 1
+= prefijo | parte que se pone delante de una palabra para formar otra, como «in-» en «injusto»
+= sufijo | parte que se pone detrás de una palabra para formar otra, como «-ero» en «panadero»
+= raíz | parte de la palabra que comparten todas las de su familia
+= familia de palabras | conjunto de palabras con la misma raíz
+= campo semántico | conjunto de palabras de la misma clase y del mismo tema, como los colores
+~ Une cada prefijo con lo que significa | in- = Lo contrario | re- = Otra vez | pre- = Antes | sub- = Debajo | x: inútil, releer, prehistoria y subterráneo son algunos ejemplos
+? Escribe con su tilde la palabra «linea» | línea | es esdrújula: lí-ne-a, y todas las esdrújulas llevan tilde
+? Escribe con su tilde la palabra «raiz» | raíz | la tilde marca el hiato entre la a y la i
+## lengua 2
+= hipérbole | recurso que consiste en exagerar mucho
+= aliteración | repetición de un mismo sonido en varias palabras cercanas
+= rima asonante | rima en la que solo coinciden las vocales
+= rima consonante | rima en la que coinciden vocales y consonantes
+= entrevista | diálogo con preguntas para conocer a una persona
+= texto argumentativo | texto que defiende una opinión con razones
+> Ordena las partes de una noticia | titular | entradilla | cuerpo | x: el titular resume, la entradilla da lo esencial y el cuerpo cuenta los detalles
+~ Une cada obra con su autor | Don Quijote de la Mancha = Miguel de Cervantes | Platero y yo = Juan Ramón Jiménez | La vida es sueño = Calderón de la Barca | Rimas = Gustavo Adolfo Bécquer | x: son cuatro autores muy importantes de la literatura española
+## mates 0
+= mínimo común múltiplo | menor múltiplo que comparten dos números, sin contar el cero
+= máximo común divisor | mayor número que divide a la vez a otros dos
+= base | número que se multiplica por sí mismo en una potencia
+= exponente | número que indica cuántas veces se multiplica la base
+= raíz cuadrada | operación contraria a elevar al cuadrado
+= número entero | número positivo, negativo o cero sin parte decimal
+@ 25194 : 34
+@ 7083 × 69
+> Ordena los pasos de una operación combinada | paréntesis | potencias | multiplicaciones y divisiones | sumas y restas | x: si hay varias del mismo tipo, se hacen de izquierda a derecha
+## mates 1
+= porcentaje | cantidad que se toma de cada cien
+= escala | relación entre las medidas de un plano y las reales
+= magnitudes proporcionales | cantidades que aumentan o disminuyen a la vez en la misma proporción
+= fracción irreducible | fracción que ya no se puede simplificar más
+~ Une cada porcentaje con su fracción | 50 % = 1/2 | 25 % = 1/4 | 20 % = 1/5 | 75 % = 3/4 | x: 50 de cada 100 es la mitad, y 25 de cada 100, la cuarta parte
+@ 90000 − 46285
+@ 18900 : 45
+## mates 2
+% área del círculo | A = π × r × r | r es el radio y π vale aproximadamente 3,14
+% volumen de un prisma rectangular | V = a × b × c | a, b y c son el largo, el ancho y el alto
+% área del triángulo | A = ( b × h ) : 2 | b es la base y h la altura
+% área del rombo | A = ( D × d ) : 2 | D es la diagonal mayor y d la menor
+% media de tres datos | M = ( a + b + c ) : 3 | se suman los datos y se divide entre cuántos hay
+= media | suma de todos los datos dividida entre el número de datos
+= moda | dato que más se repite
+= mediana | dato que queda en el centro al ordenarlos todos
+= rango | diferencia entre el dato mayor y el menor
+## ingles 0
+= journey | when you travel from one place to another
+= luggage | the bags you take when you travel
+= passport | a document you need to enter another country
+= map | a drawing that shows where places are
+> Ordena las palabras para formar la frase | I | have | never | been | to London. | x: «never» va entre «have» y el participio
+## ingles 1
+= headache | pain in your head
+= medicine | something you take when you are ill
+= ambulance | it takes ill people to hospital
+= healthy | good for your body
+~ Une cada comparativo con su superlativo | better = the best | worse = the worst | bigger = the biggest | more useful = the most useful | x: «good» y «bad» son irregulares
+## ingles 2
+= recycle | to use old materials to make new things
+= pollution | dirty air, water or land
+= planet | a large round object that moves around a star
+= engineer | a person who designs machines or bridges
+& Clasifica estos verbos en pasado | Regular: played, watched, visited | Irregular: went, bought, saw | x: los regulares terminan en -ed
+## geografia 0
+= latitud | distancia de un punto al ecuador
+= longitud | distancia de un punto al meridiano de Greenwich
+= ecuador | línea imaginaria que divide la Tierra en hemisferio norte y sur
+= rotación | giro de la Tierra sobre sí misma, que dura un día
+= traslación | giro de la Tierra alrededor del Sol, que dura un año
+& ¿Qué produce cada movimiento de la Tierra? | Rotación: el día y la noche | Traslación: el paso de las estaciones | x: las estaciones se deben también a que el eje de la Tierra está inclinado
+## geografia 1
+= fiordo | valle glaciar estrecho y profundo invadido por el mar
+= archipiélago | conjunto de islas
+= estrecho | paso de mar entre dos tierras que comunica dos mares
+= glaciar | gran masa de hielo que se desliza muy despacio
+~ Une cada país con su capital | Portugal = Lisboa | Italia = Roma | Alemania = Berlín | Polonia = Varsovia | Grecia = Atenas | x: los cinco países pertenecen a la Unión Europea
+## geografia 2
+= Unión Europea | grupo de países europeos que colaboran y comparten normas
+= euro | moneda que comparten muchos países de Europa
+= importación | compra de productos a otros países
+= exportación | venta de productos a otros países
+= desarrollo sostenible | forma de progresar sin agotar los recursos del planeta
+& ¿Qué poder tiene cada institución? | Legislativo: Congreso, Senado | Ejecutivo: Gobierno | Judicial: jueces, tribunales | x: uno hace las leyes, otro gobierna y otro juzga si se cumplen
+## historia 0
+= monarquía absoluta | sistema en el que el rey tiene todos los poderes
+= colonia | territorio dominado y explotado por otro país
+= Renacimiento | movimiento artístico que recuperó las ideas de Grecia y Roma
+= Barroco | estilo artístico del siglo XVII, recargado y con contrastes de luz
+> Ordena estos hechos | Llegada de Colón a América | Primera vuelta al mundo | Publicación del Quijote | Guerra de Sucesión | x: ocurrieron en 1492, de 1519 a 1522, en 1605 y a partir de 1701
+## historia 1
+= revolución industrial | paso de fabricar a mano a fabricar con máquinas
+= burguesía | grupo social formado por comerciantes y dueños de negocios
+= proletariado | clase social formada por los obreros de las fábricas
+= sufragio universal | derecho a votar de todos los ciudadanos adultos
+> Ordena estos hechos de la historia de España | Guerra de la Independencia | Constitución de Cádiz | Primera República | Segunda República | Guerra Civil | x: comenzaron en 1808, 1812, 1873, 1931 y 1936
+## historia 2
+= dictadura | sistema en el que una persona o un grupo tiene todo el poder sin límites
+= democracia | sistema en el que los ciudadanos eligen a sus gobernantes
+- Transición | paso de la dictadura a la democracia en España
+= monarquía parlamentaria | sistema en el que hay un rey, pero gobiernan los elegidos en las urnas
+~ Une cada fecha con su hecho | 1931 = Empieza la Segunda República | 1939 = Termina la Guerra Civil | 1978 = Se aprueba la Constitución | 1986 = España entra en la Comunidad Europea | x: son cuatro fechas clave del siglo XX en España

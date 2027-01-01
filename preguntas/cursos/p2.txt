@@ -1,0 +1,41 @@
+# 2º de Primaria
+## mates 0
+@ 38 + 27
+@ 65 − 32
+> Ordena de menor a mayor | 99 | 109 | 190 | 901 | x: primero mira cuántas cifras tiene y después la cifra de las centenas
+## mates 1
+@ 156 + 78
+@ 73 − 48
+~ Une cada suma con su multiplicación | 2 + 2 + 2 = 2 × 3 | 5 + 5 = 5 × 2 | 4 + 4 + 4 + 4 = 4 × 4 | x: multiplicar es sumar varias veces el mismo número
+## mates 2
+@ 243 × 2
+@ 312 − 146
+& ¿Cuántos lados tiene cada figura? | Tres lados: triángulo | Cuatro lados: cuadrado, rectángulo | Ninguno: círculo | x: el círculo es redondo y no tiene lados rectos
+## lengua 0
+> Ordena las letras como en el abecedario | a | d | h | m | s | x: di el abecedario despacio y fíjate en cuál sale antes
+& ¿Nombre o acción? | Nombre: mesa, perro, abuela | Acción: correr, leer, cantar | x: las palabras que dicen lo que hacemos se llaman verbos
+## lengua 1
+~ Une cada palabra con otra que significa casi lo mismo | bonito = bello | contento = alegre | empezar = comenzar | x: se llaman sinónimos
+> Ordena las palabras para formar la frase | Los niños | juegan | al escondite | en el patio. | x: primero va quién lo hace y después lo que hace
+## lengua 2
+& Clasifica por el número de sílabas | Una sílaba: sol, pan, tren | Dos sílabas: mesa, árbol, gato | Tres sílabas: pelota, tomate, camisa | x: da una palmada por cada golpe de voz
+? Escribe la palabra que nombra al animal que dice «miau» | gato | el gato maúlla, el perro ladra y la vaca muge
+## naturales 0
+& ¿Qué comen? | Plantas: vaca, oveja, conejo | Otros animales: león, lobo, águila | x: unos son herbívoros y otros, carnívoros
+## naturales 1
+~ Une cada parte de la planta con lo que hace | Raíz = Toma el agua del suelo | Tallo = Sostiene la planta | Flor = Da lugar al fruto | x: cada parte ayuda a la planta a vivir
+## naturales 2
+> Ordena la vida de una mariposa | huevo | oruga | crisálida | mariposa | x: este cambio tan grande se llama metamorfosis
+& ¿Sólido o líquido? | Sólido: piedra, lápiz, hielo | Líquido: agua, zumo, leche | x: los líquidos toman la forma del vaso
+## geografia 0
+& ¿Campo o ciudad? | Campo: granja, huerta, establo | Ciudad: rascacielos, metro, semáforo | x: en la ciudad viven muchas más personas que en un pueblo
+## geografia 1
+~ Une cada paisaje con lo que tiene | Playa = Arena y mar | Montaña = Cimas muy altas | Bosque = Muchos árboles | x: España tiene paisajes muy distintos
+## geografia 2
+> Ordena de más pequeño a más grande | casa | calle | pueblo | país | x: en una calle hay muchas casas y en un pueblo, muchas calles
+## historia 0
+> Ordena los meses | enero | febrero | marzo | abril | mayo | x: el año tiene doce meses y empieza en enero
+## historia 1
+> Ordena de menor a mayor duración | hora | día | semana | mes | año | x: un día tiene 24 horas, y una semana, 7 días
+## historia 2
+> Ordena de lo más antiguo a lo más moderno | carro de caballos | tren de vapor | avión | nave espacial | x: cada invento permitió viajar más lejos

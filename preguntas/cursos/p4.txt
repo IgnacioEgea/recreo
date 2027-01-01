@@ -8,3 +8,132 @@
 ## mates 2
 @ 48 × 36
 @ 7425 : 25
+## naturales 0
+= productor | ser vivo que fabrica su propio alimento, como las plantas
+= consumidor | ser vivo que se alimenta de otros seres vivos
+= descomponedor | ser vivo que aprovecha los restos, como los hongos
+= omnívoro | animal que come plantas y también otros animales
+= ecosistema | conjunto de seres vivos y del lugar en el que viven
+> Ordena esta cadena alimentaria | hierba | saltamontes | rana | serpiente | águila | x: la flecha va del que es comido al que se lo come
+## naturales 1
+= masticación | acción de triturar los alimentos con los dientes
+= digestión | transformación de los alimentos en sustancias que el cuerpo puede usar
+= inspiración | entrada de aire en los pulmones
+= espiración | salida de aire de los pulmones
+= latido | movimiento del corazón al impulsar la sangre
+> Ordena el recorrido del aire al inspirar | nariz | faringe | laringe | tráquea | bronquios | pulmones | x: el aire entra por la nariz, que lo calienta y lo limpia
+& Clasifica cada órgano en su aparato | Digestivo: estómago, hígado, intestino | Respiratorio: pulmón, tráquea, bronquio | Circulatorio: corazón, vena, arteria | x: los tres aparatos colaboran en la nutrición
+## naturales 2
+= masa | cantidad de materia que tiene un cuerpo
+= volumen | espacio que ocupa un cuerpo
+= mezcla | unión de dos o más sustancias
+= condensación | paso de gas a líquido, como el vapor que empaña un cristal
+= solidificación | paso de líquido a sólido, como el agua al congelarse
+~ Une cada energía con su ejemplo | Eólica = Viento que mueve un molino | Solar = Placas en un tejado | Hidráulica = Agua que cae en una presa | Química = Pila de una linterna | x: la energía se transforma de unas formas en otras
+& ¿Es una energía renovable? | Renovable: sol, viento, agua | No renovable: carbón, petróleo, gas natural | x: las renovables no se agotan con el uso
+## lengua 0
+= sujeto | parte de la oración que dice quién realiza la acción
+= predicado | parte de la oración que dice qué hace el sujeto
+= pronombre | palabra que sustituye al nombre, como «ella» o «nosotros»
+= determinante | palabra que acompaña al nombre y lo concreta, como «este» o «mi»
+= adverbio | palabra que dice cómo, cuándo o dónde, como «lejos»
+& Separa el sujeto y el predicado | Sujeto: Los niños, Mi perro, La profesora | Predicado: juegan al balón, ladra mucho, explica la lección | x: el predicado siempre contiene el verbo
+## lengua 1
+= aguda | palabra cuya sílaba fuerte es la última
+= llana | palabra cuya sílaba fuerte es la penúltima
+= esdrújula | palabra cuya sílaba fuerte es la antepenúltima
+= tilde | rayita que se escribe sobre algunas vocales
+& Clasifica según la sílaba tónica | Aguda: camión, pared, sofá | Llana: árbol, mesa, lápiz | Esdrújula: pájaro, música, plátano | x: busca la sílaba que suena con más fuerza y cuenta desde el final
+? Escribe con su tilde la palabra «pajaro» | pájaro | es esdrújula y todas las esdrújulas llevan tilde
+? Escribe con su tilde la palabra «cancion» | canción | es aguda y termina en n, así que lleva tilde
+## lengua 2
+= fábula | relato corto, casi siempre de animales, con moraleja
+= leyenda | relato antiguo que mezcla hechos reales y fantásticos
+= noticia | texto que cuenta un hecho reciente e interesante
+= receta | texto que explica paso a paso cómo preparar un plato
+= verso | cada línea de un poema
+= estrofa | grupo de versos de un poema
+~ Une cada frase con su recurso | Tus ojos brillan como estrellas = Comparación | El viento susurraba mi nombre = Personificación | Te lo he dicho un millón de veces = Exageración | x: la comparación usa «como», y la personificación da cualidades humanas a algo que no lo es
+## mates 0
+= numerador | número de arriba de una fracción: las partes que se toman
+= denominador | número de abajo de una fracción: las partes iguales en que se divide la unidad
+= dividendo | número que se reparte en una división
+= divisor | número entre el que se reparte en una división
+= cociente | resultado de una división
+= resto | lo que sobra en una división
+@ 4058 − 1879
+@ 2346 × 7
+## mates 1
+= recta | línea que no tiene principio ni final y no se curva
+= segmento | trozo de recta entre dos puntos
+= rectas paralelas | rectas que no se cortan nunca
+= rectas perpendiculares | rectas que se cortan y forman cuatro ángulos rectos
+= ángulo agudo | ángulo menor que un ángulo recto
+= ángulo obtuso | ángulo mayor que un ángulo recto y menor que uno llano
+@ 2864 : 8
+@ 307 × 24
+## mates 2
+% área del cuadrado | A = l × l | A es el área y l el lado
+% perímetro del rectángulo | P = 2 × b + 2 × h | b es la base y h la altura
+% área del rectángulo | A = b × h | A es el área, b la base y h la altura
+% perímetro de un triángulo | P = a + b + c | a, b y c son los tres lados
+@ 9153 : 9
+@ 6000 − 2347
+> Ordena de menor a mayor | 1/8 | 1/4 | 1/2 | 3/4 | 1 | x: con el mismo numerador, cuanto mayor es el denominador, más pequeña es la parte
+## ingles 0
+= astronaut | a person who travels into space
+= firefighter | a person who puts out fires
+= vet | a doctor for animals
+= waiter | a person who serves food in a restaurant
+> Ordena las palabras para formar la pregunta | What | time | do | you | get up? | x: en las preguntas, «do» va delante del sujeto
+## ingles 1
+= spring | the season after winter
+= summer | the hottest season of the year
+= storm | bad weather with strong wind and rain
+= rainbow | colours in the sky after the rain
+~ Une cada verbo con su pasado | go = went | eat = ate | see = saw | have = had | x: son verbos irregulares: el pasado hay que aprenderlo
+## ingles 2
+= island | land with water all around it
+= bridge | you cross it to go over a river
+= castle | a big old building where kings lived
+= airport | a place where planes take off and land
+& Clasifica estas palabras | Food: cheese, apple, rice | Clothes: coat, skirt, trousers | Animals: horse, duck, sheep | x: «food» es comida, «clothes» es ropa y «animals», animales
+## geografia 0
+= relieve | conjunto de formas del terreno
+= sierra | conjunto de montañas más pequeño que una cordillera
+= cordillera | conjunto grande de montañas unidas
+= meseta | terreno llano y elevado
+= depresión | terreno hundido, más bajo que los que lo rodean
+## geografia 1
+= nacimiento | lugar donde empieza un río
+= cauce | camino por el que corre el agua de un río
+= caudal | cantidad de agua que lleva un río
+= desembocadura | lugar donde un río entrega sus aguas al mar
+= afluente | río que termina en otro río más grande
+~ Une cada río con el mar donde desemboca | Ebro = Mar Mediterráneo | Tajo = Océano Atlántico | Nalón = Mar Cantábrico | x: la mayoría de los ríos largos de España van al Atlántico; el Ebro es la gran excepción
+## geografia 2
+= alcalde | persona que dirige el ayuntamiento
+= ayuntamiento | institución que gobierna un municipio
+= Constitución | ley más importante de España
+= Parlamento | lugar donde los representantes de los ciudadanos hacen las leyes
+& ¿De qué sector es cada trabajo? | Primario: agricultor, pescador, ganadero | Secundario: albañil, panadero de fábrica, mecánico de montaje | Terciario: médica, conductora, cajero | x: el primario obtiene productos de la naturaleza, el secundario los transforma y el terciario presta servicios
+## historia 0
+= Paleolítico | etapa en la que se vivía de cazar, pescar y recoger frutos
+= Neolítico | etapa en la que empezaron la agricultura y la ganadería
+= Edad de los Metales | etapa en la que se aprendió a trabajar el cobre, el bronce y el hierro
+= dolmen | monumento de grandes piedras usado como tumba
+> Ordena estas etapas | Paleolítico | Neolítico | Edad de los Metales | Edad Antigua | x: la Prehistoria termina cuando se inventa la escritura
+## historia 1
+= íberos | pueblo que vivía en el este y el sur de la península antes de los romanos
+= acueducto | construcción romana para llevar agua a las ciudades
+= anfiteatro | edificio romano donde luchaban los gladiadores
+= calzada | camino romano empedrado
+= mosaico | dibujo hecho con piezas pequeñas de colores
+> Ordena la llegada de estos pueblos a la península | fenicios | romanos | visigodos | musulmanes | x: los musulmanes llegaron en el año 711
+## historia 2
+= castillo | fortaleza donde vivía un señor en la Edad Media
+= monasterio | edificio donde viven los monjes
+= mezquita | edificio donde rezan los musulmanes
+= sinagoga | edificio donde rezan los judíos
+- juglar | artista que cantaba y contaba historias de pueblo en pueblo
+> Ordena las edades de la historia | Edad Antigua | Edad Media | Edad Moderna | Edad Contemporánea | x: ahora vivimos en la Edad Contemporánea

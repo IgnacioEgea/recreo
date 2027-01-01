@@ -1,12 +1,14 @@
 # Recreo (nombre provisional)
-Juego educativo desde los 4 años hasta 2º de ESO. Web estática, sin instalación: abre `index.html`.
-- Preguntas: 3.601. 4 años 525; 5 años 511; 6 a 8 años 526; 8 a 10 años 507; 10 a 12 años 520; 1º de ESO 504; 2º de ESO 508. Cada partida elige 10 (5 en 4 y 5 años) y da prioridad a las menos vistas. La primera opción es la correcta.
+Juego educativo desde los 4 años hasta 2º de Bachillerato, con un modo de inglés de B1 a C2 y profesional. Web estática, sin instalación: abre `index.html`.
+- Preguntas: 7.665 (el recuento por curso sale al ejecutar `empaquetar.js`). Cada partida elige 10 (5 en 4 y 5 años) y da prioridad a las menos vistas. La primera opción es la correcta.
 - `preguntas/*.txt`: aquí se escriben las preguntas nuevas, una por línea. `herramientas/mates.js`, `contar.js`, `contar5.js` e `ingles6.js` crean las de Matemáticas, contar y vocabulario de inglés con plantillas y datos fijos.
 - `node herramientas/montar.js` genera en `bancos/` los archivos `banco-mas-infantil.js`, `banco-mas-primaria.js`, `banco-mas-eso.js`, `banco-5anos.js` y `banco-2eso.js`. `node herramientas/validar.js` busca repetidas, opciones iguales y dibujos que faltan (con `--parecidas`, también las que se parecen).
 - En `bancos/`: `banco-primaria*.js`, `banco-eso.js`, `banco-eso2.js` (segunda tanda de 1º) y `banco-infantil.js`: las primeras 900, escritas directamente.
 - `reparto.js`: qué preguntas de Primaria van a 2º, 4º y 6º; el resto van a 1º, 3º y 5º. Al añadir preguntas de Primaria, apunta aquí las del segundo curso de cada pareja.
 - `node herramientas/empaquetar.js`: **siempre antes de publicar**, aunque solo cambie el código. Genera `datos/*.js` (un archivo por curso, lo que descarga el navegador) y `sw.js` (juego sin conexión).
 - Añade siempre al final de cada lista y no borres ni reordenes: el progreso guarda la posición de cada pregunta.
+- `preguntas/cursos/*.txt`: los bancos nuevos, uno por curso, con definiciones, fórmulas, piezas, cuentas a mano, lecturas y escuchas. El formato está explicado al principio de `herramientas/cursos.js`.
+- `juegos.js`: ahorcado, sopa de letras, parejas, puzle del mapa y rompecabezas. Usan las definiciones del curso.
 - `CURRICULO.md`: de dónde sale el temario.
 - `dibujos.js`, `dibujos2.js`, `dibujos3.js`, `dibujos4.js`, `dibujos5.js`, `dibujos6.js` y `dibujos7.js`: ilustraciones propias en SVG, figuras con parámetros (`reloj:3:30`, `frac:3:4`, `ccaa:Galicia`) y escenas del menú.
 - `mapas.js`: trazados generados. España: Instituto Geográfico Nacional (CC BY 4.0) vía es-atlas. Mundo, Europa y ríos: Natural Earth (dominio público).

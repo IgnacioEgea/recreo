@@ -2,6 +2,7 @@
 //   ## materia nivel Nombre del nivel
 //   pregunta | correcta | otra | otra | otra | explicación | segunda explicación      (opcional al final: | img=dibujo)
 //   = término | definición                                     → pregunta de definición y palabra para los juegos
+//   - término | definición                                     → solo para los juegos, si ya hay una pregunta igual
 //   % nombre de lo que calcula | fórmula con espacios | qué es cada letra   → reconocer la fórmula y montarla con piezas
 //   > instrucción | pieza | pieza | pieza… | x: explicación     → ordenar
 //   & instrucción | Grupo: a, b, c | Grupo: d, e | x: explicación   → clasificar
@@ -22,7 +23,7 @@ module.exports = () => {
       if (l.startsWith('## ')) { const [, a, k, nom] = l.match(/^## (\S+) (\d)(?: (.+))?$/) || []; if (!a) return err('cabecera'); mat = a; pas = null; n = ((B[b] ||= {})[a] ||= [])[k] ||= { nombre: nom || 'Nivel ' + (+k + 1), q: [], g: [] }; return; }
       if (!l.trim() || l.startsWith('#')) return; if (!n) return err('sin cabecera');
       if (/^[$!] /.test(l)) { pas = [l[0] === '$' ? 'lee' : 'oye', l.slice(2).trim()]; return; }
-      const ing = en || mat === 'ingles', tipo = /^[=%>&~?@] /.test(l) ? l[0] : '', c = (tipo ? l.slice(2) : l).split(' | ').map(s => s.trim());
+      const ing = en || mat === 'ingles', tipo = /^[-=%>&~?@] /.test(l) ? l[0] : '', c = (tipo ? l.slice(2) : l).split(' | ').map(s => s.trim());
       if (c.some(s => !s)) return err('columna vacía');
       const ex = () => { const u = c.at(-1); if (!/^x: /.test(u)) { err('falta x:'); return ''; } c.pop(); return punto(u.slice(3)); };
       if (!tipo) {
@@ -30,7 +31,8 @@ module.exports = () => {
         if (c.length !== 7) return err(c.length + ' columnas');
         if (new Set(c.slice(1, 5)).size < 4) return err('opciones iguales');
         n.q.push([c[0], c.slice(1, 5), punto(c[5]), { m: punto(c[6]), ...(img && { img }), ...(pas && { [pas[0]]: pas[1] }) }]);
-      } else if (tipo === '=') { if (c.length !== 2) return err('término'); n.g.push(c); n.q.push({ def: c, ing }); }
+      } else if (tipo === '-') { if (c.length !== 2) return err('término'); n.g.push(c); }
+      else if (tipo === '=') { if (c.length !== 2) return err('término'); n.g.push(c); n.q.push({ def: c, ing }); }
       else if (tipo === '%') { if (c.length !== 3) return err('fórmula'); (n.f ||= []).push(c); n.q.push({ form: c }, [`Monta la fórmula: ${min(c[0])}`, 0, punto(c[2]), { t: 'orden', junto: 1, pz: c[1].split(' ') }]); }
       else if (tipo === '>') { const x = ex(), flecha = !ing && !/frase|oración|verso/i.test(c[0]); if (c.length < 4) return err('pocas piezas'); n.q.push([c[0], 0, x, { t: 'orden', pz: c.slice(1), ...(flecha && { flecha: 1 }) }]); }
       else if (tipo === '&') { const x = ex(), cl = c.slice(1).map(g => { const [, k, v] = g.match(/^([^:]+): (.+)$/) || []; return k ? [k, v.split(/, /)] : (err('grupo'), ['', []]); }); if (cl.length < 2) return err('grupos'); n.q.push([c[0], 0, x, { t: 'clases', cl }]); }

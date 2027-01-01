@@ -1,0 +1,202 @@
+# 2º de ESO
+## quimica 0
+= átomo | partícula más pequeña de un elemento que conserva sus propiedades
+= molécula | grupo de átomos unidos entre sí
+= elemento | sustancia formada por un solo tipo de átomos
+= compuesto | sustancia formada por átomos de distintos elementos unidos
+= sublimación | paso directo de sólido a gas
+= fusión | paso de sólido a líquido
+= ebullición | paso de líquido a gas en toda la masa, a una temperatura fija
+& ¿Elemento o compuesto? | Elemento: hierro, oxígeno, oro | Compuesto: agua, sal común, dióxido de carbono | x: los elementos están en la tabla periódica; los compuestos combinan varios
+~ Une cada símbolo con su elemento | Na = Sodio | Fe = Hierro | Ag = Plata | K = Potasio | x: muchos símbolos vienen del latín: natrium, ferrum, argentum y kalium
+## quimica 1
+= disolución | mezcla homogénea de dos o más sustancias
+= soluto | componente que está en menor cantidad en una disolución
+= disolvente | componente que está en mayor cantidad en una disolución
+= coloide | mezcla que parece homogénea pero tiene partículas visibles al microscopio, como la leche
+= solubilidad | máxima cantidad de soluto que admite un disolvente a una temperatura
+= destilación | separación de líquidos que hierven a temperaturas distintas
+= decantación | separación de líquidos que no se mezclan o de un sólido que se hunde
+% concentración en masa | c = m : V | m es la masa de soluto y V el volumen de disolución
+% densidad de una sustancia | d = m : V | m es la masa de la sustancia y V su propio volumen
+% porcentaje en masa de una disolución | % = m : M × 100 | m es la masa de soluto y M la masa de disolución
+% masa total de una disolución | M = ms + md | ms es la masa de soluto y md la de disolvente
+¿Qué técnica permite separar el agua y la sal sin perder el agua? | La destilación | La filtración | El imán | La decantación | El agua hierve, se enfría y se recoge en otro recipiente | El filtro no retiene la sal disuelta y la decantación sirve para líquidos que no se mezclan
+## quimica 2
+= reactivo | sustancia que hay al principio de una reacción química
+= producto | sustancia que se forma en una reacción química
+= combustión | reacción con oxígeno que desprende luz y calor
+= oxidación | reacción de una sustancia con el oxígeno, como la que estropea el hierro
+= ley de conservación de la masa | principio que dice que la masa de los reactivos es igual a la de los productos
+= catalizador | sustancia que acelera una reacción sin gastarse
+& ¿Cambio físico o químico? | Físico: evaporarse el agua, romper un vidrio, disolver azúcar | Químico: quemar papel, hacer pan, oxidarse un clavo | x: en los químicos se forman sustancias nuevas
+Si 10 gramos de reactivos se transforman por completo en un recipiente cerrado, ¿qué masa tendrán los productos? | 10 gramos | 5 gramos | 20 gramos | 0 gramos | La masa se conserva en las reacciones químicas, como demostró Lavoisier | Los átomos se reorganizan, pero no desaparecen ni se crean
+## fisica 0
+= magnitud | propiedad que se puede medir
+= unidad | cantidad que se toma como referencia para medir
+= trayectoria | línea que describe un cuerpo al moverse
+= desplazamiento | distancia en línea recta entre la posición inicial y la final
+= velocidad | espacio recorrido en cada unidad de tiempo
+= aceleración | cambio de la velocidad en cada unidad de tiempo
+% velocidad media | v = e : t | e es el espacio recorrido y t el tiempo
+% aceleración media | a = ( vf − vi ) : t | vf es la velocidad final, vi la inicial y t el tiempo
+~ Une cada magnitud con su unidad del Sistema Internacional | Longitud = Metro | Masa = Kilogramo | Tiempo = Segundo | Temperatura = Kelvin | Fuerza = Newton | x: el Sistema Internacional permite comparar medidas de todo el mundo
+## fisica 1
+= fuerza | interacción capaz de deformar un cuerpo o de cambiar su movimiento
+= peso | fuerza con la que la Tierra atrae a un cuerpo
+= masa | cantidad de materia de un cuerpo, que no cambia de un planeta a otro
+= rozamiento | fuerza que se opone al deslizamiento entre dos superficies
+= dinamómetro | aparato que mide fuerzas
+= presión | fuerza que se ejerce sobre cada unidad de superficie
+% peso | P = m × g | m es la masa y g la gravedad, unos 9,8 N/kg en la Tierra
+% ley de Hooke | F = k × x | k es la constante del muelle y x lo que se alarga
+% presión | p = F : S | F es la fuerza y S la superficie
+¿Qué le pasa a tu masa si viajas a la Luna? | Es la misma | Es seis veces menor | Es el doble | Desaparece | La masa es la cantidad de materia y no depende del lugar | Lo que baja es el peso, porque la gravedad de la Luna es unas seis veces menor
+## fisica 2
+= energía cinética | energía que tiene un cuerpo por moverse
+= energía potencial | energía que tiene un cuerpo por estar a cierta altura
+- calor | energía que pasa de un cuerpo caliente a otro más frío
+= temperatura | medida del movimiento de las partículas de un cuerpo
+= conducción | transmisión del calor por contacto, como en una cuchara metálica
+= convección | transmisión del calor por el movimiento de un líquido o de un gas
+= radiación | transmisión del calor por ondas, sin necesidad de materia
+% energía potencial | Ep = m × g × h | m es la masa, g la gravedad y h la altura
+% energía cinética | Ec = m × v² : 2 | m es la masa y v la velocidad
+> Ordena cómo cambia la energía en una central hidroeléctrica | Agua embalsada en lo alto | Agua que cae deprisa | Turbina que gira | Generador que produce electricidad | x: la energía potencial pasa a cinética y después a eléctrica
+## lengua 0
+= sujeto paciente | sujeto que recibe la acción en una oración pasiva
+= complemento agente | complemento con «por» que dice quién hace la acción en la pasiva
+= oración impersonal | oración que no tiene sujeto, como «Llueve mucho»
+= oración copulativa | oración con «ser», «estar» o «parecer» y atributo
+= oración transitiva | oración que lleva complemento directo
+= perífrasis verbal | unión de dos verbos que funcionan como uno, como «tengo que irme»
+& ¿Copulativa o predicativa? | Copulativa: El cielo está gris, Ana es alta | Predicativa: Ana canta bien, El tren llegó tarde | x: las copulativas llevan ser, estar o parecer con un atributo
+> Ordena las piezas para formar una oración pasiva | La ciudad | fue fundada | por los romanos | en el siglo I. | x: el sujeto paciente recibe la acción y «por los romanos» es el complemento agente
+## lengua 1
+= homonimia | relación entre palabras que coinciden en la forma pero tienen origen y significado distintos
+= polisemia | hecho de que una palabra tenga varios significados relacionados
+= hiperónimo | palabra de significado general que incluye a otras, como «flor»
+= hipónimo | palabra de significado concreto incluido en otra más general, como «rosa»
+= tecnicismo | palabra propia de una ciencia o de una profesión
+= eufemismo | palabra suave que sustituye a otra desagradable
+~ Une cada palabra con su hiperónimo | trucha = pez | violín = instrumento | martillo = herramienta | castaño = árbol | x: el hiperónimo es más general que el hipónimo
+? Escribe con su tilde la palabra «dificil» | difícil | es llana y termina en l, así que lleva tilde
+? Escribe con su tilde la palabra «oceano» | océano | es esdrújula: o-cé-a-no
+## lengua 2
+= cantar de gesta | poema épico medieval que narra las hazañas de un héroe
+= mester de juglaría | oficio de quienes recitaban obras de memoria ante el pueblo
+= mester de clerecía | escuela de autores cultos medievales que escribían en cuaderna vía
+= jarcha | cancioncilla en lengua romance al final de un poema árabe o hebreo
+= villancico | canción tradicional castellana con estribillo
+= texto expositivo | texto que explica un tema con objetividad
+~ Une cada obra con su autor | Milagros de Nuestra Señora = Gonzalo de Berceo | El conde Lucanor = Don Juan Manuel | Libro de buen amor = Arcipreste de Hita | Coplas a la muerte de su padre = Jorge Manrique | x: son obras fundamentales de la Edad Media castellana
+> Ordena de la más antigua a la más moderna | Cantar de mio Cid | El conde Lucanor | La Celestina | Lazarillo de Tormes | Don Quijote de la Mancha | x: van de hacia 1200 a 1605
+## mates 0
+= potencia de exponente cero | potencia que vale 1 si la base no es cero
+= notación científica | forma de escribir números muy grandes o muy pequeños con potencias de diez
+= raíz cuadrada exacta | raíz cuyo resultado es un número entero
+= decimal periódico | número con cifras decimales que se repiten sin fin
+= número racional | número que se puede escribir como fracción de enteros
+% producto de potencias de la misma base | aᵐ × aⁿ = aᵐ⁺ⁿ | se deja la base y se suman los exponentes
+% cociente de potencias de la misma base | aᵐ : aⁿ = aᵐ⁻ⁿ | se deja la base y se restan los exponentes
+% potencia de una potencia | ( aᵐ )ⁿ = aᵐˣⁿ | se deja la base y se multiplican los exponentes
+& ¿Qué signo tiene el resultado? | Positivo: (−3) × (−2), (−8) : (−4), (−2)² | Negativo: (−3) × 2, 8 : (−4), (−2)³ | x: signos iguales dan positivo y signos distintos dan negativo; el exponente impar conserva el signo menos
+## mates 1
+= monomio | producto de un número por una o varias letras con exponente natural
+= polinomio | suma o resta de monomios
+= coeficiente | número que multiplica a la parte literal
+= grado de un monomio | suma de los exponentes de sus letras
+= monomios semejantes | monomios que tienen la misma parte literal
+= sistema de ecuaciones | conjunto de ecuaciones que deben cumplirse a la vez
+% cuadrado de una suma | (a+b)² = a² + 2ab + b² | cuadrado del primero, doble del primero por el segundo y cuadrado del segundo
+% cuadrado de una diferencia | (a−b)² = a² − 2ab + b² | cambia el signo del término central
+% suma por diferencia | (a+b) × (a−b) = a² − b² | es igual a la diferencia de los cuadrados
+> Ordena los pasos para resolver 2(x + 3) = 14 | 2(x + 3) = 14 | 2x + 6 = 14 | 2x = 8 | x = 4 | x: primero se quita el paréntesis y después se despeja la x
+## mates 2
+% volumen de un cilindro | V = π × r² × h | r es el radio de la base y h la altura
+% volumen de un cono | V = π × r² × h : 3 | es la tercera parte del cilindro con la misma base y altura
+% volumen de una esfera | V = 4 × π × r³ : 3 | r es el radio de la esfera
+% función lineal | y = m × x | m es la pendiente y la recta pasa por el origen
+= pendiente | número que indica la inclinación de una recta
+= variable independiente | variable a la que damos valores libremente, la x
+= variable dependiente | variable cuyo valor depende de la otra, la y
+= figuras semejantes | figuras con la misma forma y lados proporcionales
+= frecuencia absoluta | número de veces que aparece un dato
+= frecuencia relativa | frecuencia absoluta dividida entre el total de datos
+~ Une cada cuerpo con su descripción | Prisma = Dos bases iguales y caras rectangulares | Pirámide = Una base y caras que se unen en un vértice | Cilindro = Sale al girar un rectángulo | Cono = Sale al girar un triángulo rectángulo | x: los poliedros tienen caras planas; el cilindro y el cono son cuerpos de revolución
+## ingles 0
+= to borrow | to take something and give it back later
+= to lend | to give something to somebody for a short time
+= to win | to be the best in a game or a race
+= to earn | to get money for your work
+> Ordena las palabras para formar la frase | I | was | having a shower | when | the phone | rang. | x: el pasado continuo describe la acción en curso y el simple, la que interrumpe
+~ Une cada pasado con su participio | went = gone | saw = seen | wrote = written | ate = eaten | x: el participio se usa con «have» en el presente perfecto
+## ingles 1
+= advice | words that help somebody to decide
+= promise | when you say you will certainly do something
+= rule | it tells you what you can or cannot do
+= plan | something you have decided to do in the future
+> Ordena las palabras para formar la frase | If | it rains, | we | will | stay | at home. | x: en el primer condicional, «if» va con presente y la otra parte con «will»
+~ Une cada verbo modal con su uso | must = Obligación | should = Consejo | can = Capacidad | might = Posibilidad | x: los modales van seguidos del verbo en forma base
+## ingles 2
+= thief | a person who steals things
+= witness | a person who sees a crime or an accident
+= headline | the title of a story in a newspaper
+= journalist | a person who writes news stories
+& Clasifica estos adjetivos | Personality: generous, shy, lazy | Appearance: tall, slim, bald | x: unos describen la forma de ser y otros, el aspecto físico
+> Ordena las palabras para formar la frase | This is | the most | interesting | book | I have ever read. | x: los adjetivos largos forman el superlativo con «the most»
+## geografia 0
+= tasa de natalidad | nacimientos al año por cada mil habitantes
+= tasa de mortalidad | muertes al año por cada mil habitantes
+- esperanza de vida | años que se espera que viva una persona al nacer
+= saldo migratorio | diferencia entre quienes llegan a un lugar y quienes se van
+= crecimiento natural | diferencia entre nacimientos y defunciones
+= pirámide de población | gráfico que muestra la población por edad y sexo
+- refugiado | persona que huye de su país por una guerra o por persecución
+¿Qué indica una pirámide de población con la base muy estrecha? | Que nacen pocos niños | Que nacen muchos niños | Que mueren muchos niños | Que solo hay hombres | La base representa las edades más bajas | Si la base fuera muy ancha, habría muchos nacimientos, como en los países jóvenes
+## geografia 1
+- área metropolitana | gran ciudad unida a los municipios que la rodean
+= casco antiguo | zona más vieja de la ciudad, a menudo con calles estrechas
+= ensanche | barrio planificado en el siglo XIX con calles rectas y anchas
+- éxodo rural | marcha de la población del campo a la ciudad
+= agricultura extensiva | agricultura de grandes terrenos con poco rendimiento por hectárea
+= agricultura intensiva | agricultura que obtiene mucha producción de poco terreno
+= barbecho | descanso que se da a la tierra para que recupere nutrientes
+& ¿Cultivo de secano o de regadío? | Secano: trigo, olivo, vid | Regadío: arroz, tomate, naranjo | x: el secano se conforma con la lluvia; el regadío necesita que aportemos agua
+## geografia 2
+- globalización | creciente relación económica y cultural entre todos los países
+= desarrollo sostenible | progreso que no impide a las generaciones futuras cubrir sus necesidades
+- deforestación | destrucción de los bosques por la acción humana
+- desertificación | conversión de tierras fértiles en desierto
+= índice de desarrollo humano | indicador que combina renta, educación y esperanza de vida
+- huella ecológica | superficie necesaria para producir lo que consumimos y absorber nuestros residuos
+~ Une cada organización con su tarea | UNESCO = Educación y cultura | OMS = Salud en el mundo | FAO = Alimentación y agricultura | ACNUR = Ayuda a los refugiados | x: las cuatro forman parte del sistema de las Naciones Unidas
+## historia 0
+= Hégira | viaje de Mahoma de La Meca a Medina, en el año 622
+= Corán | libro sagrado del islam
+= emir | gobernante musulmán con poder político
+= califa | máximo jefe político y religioso de los musulmanes
+= mozárabe | cristiano que vivía en territorio musulmán
+= muladí | cristiano de al-Ándalus que se convertía al islam
+= vasallo | noble que juraba fidelidad a un señor
+> Ordena las etapas de al-Ándalus | Emirato dependiente | Emirato independiente | Califato de Córdoba | Primeras taifas | Reino nazarí de Granada | x: van del año 711 a 1492
+& ¿Privilegiados o no en la sociedad feudal? | Privilegiados: nobleza, clero | No privilegiados: campesinos, artesanos | x: los privilegiados no pagaban la mayoría de los impuestos
+## historia 1
+= burgo | barrio o ciudad medieval donde vivían artesanos y comerciantes
+= Cortes | asamblea de nobles, clero y representantes de las ciudades
+= mudéjar | musulmán que vivía en territorio cristiano
+= repoblación | ocupación con nuevos habitantes de tierras conquistadas
+= arbotante | arco exterior que descarga el peso de la bóveda gótica
+= bóveda de cañón | techo semicircular típico del románico
+= peste negra | epidemia que mató a gran parte de Europa en el siglo XIV
+& ¿Románico o gótico? | Románico: muros gruesos, arco de medio punto, ventanas pequeñas | Gótico: arco apuntado, grandes vidrieras, arbotantes | x: el gótico reparte mejor el peso y por eso sus muros pueden abrirse
+## historia 2
+= humanismo | corriente que sitúa al ser humano en el centro del pensamiento
+= Reforma protestante | movimiento religioso iniciado por Lutero en 1517
+- Contrarreforma | respuesta de la Iglesia católica a la Reforma
+= mecenas | persona rica que protege y paga a los artistas
+= virreinato | gran territorio americano gobernado en nombre del rey
+= valido | persona de confianza en la que el rey dejaba el gobierno
+= monarquía autoritaria | sistema en el que el rey refuerza su poder frente a la nobleza
+> Ordena estos reinados | Reyes Católicos | Carlos I | Felipe II | Felipe III | Felipe IV | Carlos II | x: con Carlos II termina la dinastía de los Austrias en España, en 1700
+~ Une cada obra con su autor | Las meninas = Velázquez | David = Miguel Ángel | La Gioconda = Leonardo da Vinci | La escuela de Atenas = Rafael | x: los tres italianos son del Renacimiento y Velázquez, del Barroco

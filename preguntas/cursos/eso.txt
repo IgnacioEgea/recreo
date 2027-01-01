@@ -1,0 +1,196 @@
+# 1º de ESO
+## biologia 0
+= célula procariota | célula sin núcleo, como la de las bacterias
+= célula eucariota | célula con núcleo que contiene el ADN
+= membrana plasmática | capa que rodea la célula y controla lo que entra y sale
+= cloroplasto | orgánulo vegetal donde se realiza la fotosíntesis
+= autótrofo | ser vivo que fabrica su propia materia orgánica
+= heterótrofo | ser vivo que se alimenta de materia orgánica ya fabricada
+& ¿En qué reino está cada ser vivo? | Animales: esponja, lombriz, águila | Plantas: musgo, helecho, pino | Hongos: levadura, moho, champiñón | x: las plantas hacen la fotosíntesis; los animales y los hongos necesitan alimentarse de otros
+> Ordena los grupos de clasificación del más amplio al más concreto | reino | filo | clase | orden | familia | género | especie | x: cada grupo se divide en otros más pequeños hasta llegar a la especie
+## biologia 1
+= angiosperma | planta con flores y semillas dentro de un fruto
+= gimnosperma | planta con semillas desnudas, como el pino
+= estambre | parte masculina de la flor, que produce el polen
+= pistilo | parte femenina de la flor, que contiene los óvulos
+= estoma | poro de la hoja por el que entran y salen gases
+= artrópodo | invertebrado con patas articuladas y esqueleto externo
+= molusco | invertebrado de cuerpo blando, a menudo con concha
+& Clasifica estos invertebrados | Artrópodo: araña, cangrejo, hormiga | Molusco: caracol, pulpo, mejillón | Anélido: lombriz, sanguijuela | x: los artrópodos tienen patas articuladas, los moluscos cuerpo blando y los anélidos cuerpo en anillos
+~ Une cada vertebrado con su rasgo | Peces = Respiran por branquias toda la vida | Anfibios = Pasan por metamorfosis | Reptiles = Tienen escamas y respiran por pulmones | Aves = Tienen plumas | Mamíferos = Alimentan a sus crías con leche | x: son los cinco grupos de vertebrados
+¿Qué diferencia a los hongos de las plantas? | No hacen la fotosíntesis | No están formados por células | No se reproducen | No necesitan agua | Los hongos se alimentan de materia orgánica ya hecha | Los hongos están formados por células y se reproducen por esporas
+## biologia 2
+= biocenosis | conjunto de seres vivos de un ecosistema
+= biotopo | conjunto de condiciones físicas de un ecosistema, como la luz o el suelo
+= hábitat | lugar donde vive una especie
+= población | conjunto de individuos de la misma especie que viven en un lugar
+= depredación | relación en la que un ser vivo caza a otro para comérselo
+= parasitismo | relación en la que uno se beneficia y el otro sale perjudicado sin morir enseguida
+= mutualismo | relación en la que los dos seres vivos se benefician
+- biodiversidad | variedad de seres vivos de un lugar
+~ Une cada pareja con su relación | Garrapata y perro = Parasitismo | Abeja y flor = Mutualismo | Lobo y oveja = Depredación | x: fíjate en quién gana y quién pierde en cada relación
+> Ordena esta cadena trófica | fitoplancton | zooplancton | sardina | atún | tiburón | x: los productores, como el fitoplancton, son siempre el primer eslabón
+## geologia 0
+= mineral | sólido natural, inorgánico y de composición definida
+= roca | material natural formado por uno o varios minerales
+= exfoliación | propiedad de romperse en láminas o formas regulares
+= dureza | resistencia de un mineral a ser rayado
+= brillo | aspecto que tiene un mineral al reflejar la luz
+= mena | mineral del que se extrae un metal con beneficio
+& ¿De qué tipo es cada roca? | Sedimentaria: caliza, arenisca, arcilla | Magmática: granito, basalto, piedra pómez | Metamórfica: mármol, pizarra, gneis | x: las sedimentarias nacen de sedimentos, las magmáticas de magma y las metamórficas de otras rocas sometidas a presión y calor
+> Ordena estos minerales del más blando al más duro | talco | yeso | calcita | cuarzo | diamante | x: es el orden de la escala de Mohs, en la que el talco tiene un 1 y el diamante un 10
+## geologia 1
+= troposfera | capa de la atmósfera donde ocurren las nubes y la lluvia
+= estratosfera | capa de la atmósfera donde está la capa de ozono
+= efecto invernadero | retención de parte del calor de la Tierra por algunos gases
+- acuífero | roca subterránea que almacena agua
+= escorrentía | agua que corre por la superficie del terreno
+= infiltración | paso del agua al interior del suelo
+> Ordena las capas de la atmósfera desde el suelo | troposfera | estratosfera | mesosfera | termosfera | x: en la troposfera vivimos y se produce el tiempo atmosférico
+¿Qué gas es el más abundante en el aire? | El nitrógeno | El oxígeno | El dióxido de carbono | El vapor de agua | Forma aproximadamente el 78 % del aire | El oxígeno es el segundo, con cerca del 21 %, y el dióxido de carbono no llega al 1 %
+## geologia 2
+= galaxia | conjunto enorme de estrellas, gas y polvo
+= estrella | astro que emite luz propia
+= planeta | astro sin luz propia que gira alrededor de una estrella
+= satélite | astro que gira alrededor de un planeta
+= cometa | astro de hielo y polvo que forma una cola al acercarse al Sol
+= eclipse de Sol | ocultación del Sol cuando la Luna se pone delante
+= eclipse de Luna | oscurecimiento de la Luna al entrar en la sombra de la Tierra
+> Ordena los planetas desde el más cercano al Sol | Mercurio | Venus | Tierra | Marte | Júpiter | Saturno | x: después de Saturno están Urano y Neptuno
+& ¿Rocoso o gaseoso? | Rocoso: Mercurio, Venus, Marte | Gaseoso: Júpiter, Saturno | x: los planetas interiores son pequeños y rocosos; los gigantes gaseosos están más lejos
+## lengua 0
+= sustantivo abstracto | sustantivo que nombra ideas o sentimientos, como «alegría»
+= sustantivo colectivo | sustantivo que en singular nombra un conjunto, como «rebaño»
+= lexema | parte de la palabra que contiene su significado principal
+= morfema | parte que añade información al lexema, como el género o el número
+= sintagma | palabra o grupo de palabras que funciona como una unidad
+= locución | grupo fijo de palabras que equivale a una sola, como «a menudo»
+& ¿Concreto o abstracto? | Concreto: lámpara, río, zapato | Abstracto: miedo, justicia, belleza | x: los concretos se perciben con los sentidos; los abstractos nombran ideas o sentimientos
+> Ordena las piezas para formar la oración | Los alumnos de primero | visitaron | el museo | la semana pasada. | x: sujeto, verbo, complemento directo y complemento circunstancial
+## lengua 1
+= tilde diacrítica | tilde que distingue dos palabras iguales, como «tú» y «tu»
+= hiato | encuentro de dos vocales que se pronuncian en sílabas distintas
+= sobresdrújula | palabra acentuada antes de la antepenúltima sílaba, como «cuéntamelo»
+= dígrafo | dos letras que representan un solo sonido, como «ch» o «ll»
+= monosílabo | palabra que tiene una sola sílaba
+~ Une cada palabra con su significado | tú = Pronombre: tú vienes | tu = Posesivo: tu casa | él = Pronombre: él canta | el = Artículo: el perro | x: la tilde diacrítica distingue palabras que se escriben igual
+? Escribe con su tilde la palabra «rapidamente» | rápidamente | los adverbios en -mente conservan la tilde del adjetivo: rápida
+? Escribe con su tilde la palabra «heroe» | héroe | es esdrújula: hé-ro-e
+## lengua 2
+= género lírico | género que expresa sentimientos, casi siempre en verso
+= género narrativo | género en el que un narrador cuenta una historia
+= género dramático | género escrito para representarse en un escenario
+= soneto | poema de catorce versos de once sílabas
+= romance | poema de versos de ocho sílabas con rima asonante en los pares
+= mito | relato antiguo de dioses y héroes que explica el mundo
+= monólogo | texto en el que habla una sola persona
+~ Une cada recurso con su ejemplo | Metáfora = Las perlas de tu boca | Anáfora = Érase una vez… Érase un rey… | Hipérbole = Lloró un mar de lágrimas | Onomatopeya = El tictac del reloj | x: la metáfora sustituye, la anáfora repite el comienzo, la hipérbole exagera y la onomatopeya imita un sonido
+## mates 0
+= número entero | número positivo, negativo o cero sin decimales
+= valor absoluto | distancia de un número al cero, sin tener en cuenta el signo
+= opuesto | número con el mismo valor absoluto y distinto signo
+= criterio de divisibilidad | regla para saber si un número se puede dividir entre otro sin hacer la división
+= factorizar | escribir un número como producto de números primos
+@ 38457 : 63
+@ 4096 × 187
+> Ordena de menor a mayor | −8 | −3 | 0 | 2 | 7 | x: entre los negativos, es menor el que está más lejos del cero
+¿Qué dice la propiedad distributiva? | Que 3 × (2 + 5) = 3 × 2 + 3 × 5 | Que 2 + 5 = 5 + 2 | Que 3 × 1 = 3 | Que (2 + 5) + 1 = 2 + (5 + 1) | Multiplicar una suma es lo mismo que multiplicar cada sumando y sumar después | 2 + 5 = 5 + 2 es la propiedad conmutativa, y cambiar los paréntesis en una suma, la asociativa
+## mates 1
+= fracción inversa | fracción que multiplicada por otra da 1
+= razón | división entre dos cantidades que se comparan
+= proporción | igualdad entre dos razones
+= magnitudes inversamente proporcionales | magnitudes en las que una se divide entre dos si la otra se multiplica por dos
+= porcentaje | razón cuyo denominador es 100
+> Ordena los pasos para sumar fracciones con distinto denominador | Buscar un denominador común | Convertir las fracciones | Sumar los numeradores | Simplificar el resultado | x: los denominadores no se suman nunca
+~ Une cada operación con su resultado | 1/2 + 1/4 = 3/4 | 1/2 × 1/4 = 1/8 | 1/2 − 1/4 = 1/4 | 1/2 : 1/4 = 2 | x: para dividir fracciones se multiplica por la inversa de la segunda
+## mates 2
+% teorema de Pitágoras | a² = b² + c² | a es la hipotenusa; b y c son los catetos
+% área del trapecio | A = ( B + b ) × h : 2 | B y b son las bases y h la altura
+% área de un polígono regular | A = P × ap : 2 | P es el perímetro y ap la apotema
+% área del círculo | A = π × r² | r es el radio
+% longitud de la circunferencia | L = 2 × π × r | r es el radio
+= hipotenusa | lado mayor de un triángulo rectángulo, opuesto al ángulo recto
+= cateto | cada uno de los dos lados que forman el ángulo recto
+= ecuación | igualdad con letras que solo se cumple para algunos valores
+= incógnita | letra cuyo valor se quiere averiguar
+= bisectriz | recta que divide un ángulo en dos partes iguales
+= mediatriz | recta perpendicular a un segmento por su punto medio
+> Ordena los pasos para resolver 3x + 4 = 19 | 3x + 4 = 19 | 3x = 19 − 4 | 3x = 15 | x = 15 : 3 | x = 5 | x: se pasa el 4 restando y el 3 dividiendo
+## ingles 0
+= nephew | the son of your brother or sister
+= hobby | something you enjoy doing in your free time
+= surname | your family name
+= twins | two children born on the same day to the same mother
+> Ordena las palabras para formar la pregunta | Does | your brother | play | the guitar? | x: con «does» el verbo va en forma base, sin -s
+& ¿Countable or uncountable? | Countable: apple, chair, egg | Uncountable: water, rice, music | x: los contables tienen plural; los incontables, no
+## ingles 1
+= timetable | a plan that shows the times of your lessons
+= homework | school work you do at home
+= uniform | special clothes that students wear at some schools
+= break | a short time to rest between lessons
+> Ordena las palabras para formar la frase | She | usually | has lunch | at school | on Mondays. | x: el adverbio de frecuencia va delante del verbo principal
+~ Une cada pregunta con su respuesta | How often do you swim? = Twice a week | Where does he live? = In Seville | Whose is this bag? = It's Anna's | Why are you tired? = Because I got up early | x: fíjate en la palabra interrogativa que abre cada pregunta
+## ingles 2
+= cheap | not expensive
+= dangerous | not safe
+= crowded | full of people
+= noisy | making a lot of loud sounds
+> Ordena las palabras para formar la frase | Yesterday | we | didn't | go | to the beach. | x: en negativa, «didn't» ya indica el pasado y el verbo va en forma base
+~ Une cada verbo con su pasado | teach = taught | catch = caught | bring = brought | find = found | x: son verbos irregulares
+## geografia 0
+= proyección | forma de representar la superficie curva de la Tierra en un plano
+= escala | relación entre la distancia en el mapa y la distancia real
+= meridiano | semicírculo imaginario que une los dos polos
+= paralelo | círculo imaginario paralelo al ecuador
+= huso horario | cada una de las 24 franjas con la misma hora
+= solsticio | día en que la diferencia entre la duración del día y de la noche es mayor
+= equinoccio | día en que el día y la noche duran casi lo mismo
+¿Qué dos datos sitúan con exactitud un punto en la Tierra? | La latitud y la longitud | La escala y la leyenda | La altitud y el clima | El continente y el océano | La latitud se mide desde el ecuador y la longitud desde Greenwich | La escala y la leyenda ayudan a leer un mapa, pero no localizan un punto
+## geografia 1
+- erosión | desgaste del relieve por el agua, el viento o el hielo
+= sedimentación | depósito de los materiales arrastrados por el agua o el viento
+= placa tectónica | cada uno de los grandes bloques en que se divide la corteza terrestre
+= cuenca hidrográfica | territorio cuyas aguas van a parar a un mismo río
+= estuario | desembocadura ancha en la que entra el mar
+- delta | desembocadura donde el río acumula sedimentos
+= permafrost | capa del suelo que permanece siempre helada
+& ¿Qué fuerza actúa? | Interna: volcán, terremoto, formación de montañas | Externa: viento, río, glaciar | x: las fuerzas internas crean el relieve y las externas lo modelan
+~ Une cada paisaje con su clima | Selva = Ecuatorial | Sabana = Tropical | Taiga = Continental | Tundra = Polar | x: la vegetación depende de la temperatura y de la lluvia
+## geografia 2
+= Meseta | gran llanura elevada del centro de la península
+= archipiélago | conjunto de islas, como Canarias
+= rasa | llanura elevada junto al mar, típica de la costa cantábrica
+= ría | valle de un río invadido por el mar, típico de Galicia
+= albufera | laguna de agua salada separada del mar por una franja de arena
+& ¿Qué río va a cada vertiente? | Atlántica: Duero, Tajo, Guadalquivir | Mediterránea: Ebro, Júcar, Segura | Cantábrica: Nalón, Bidasoa | x: los ríos atlánticos son largos y los cantábricos, cortos y caudalosos
+~ Une cada cordillera con lo que separa o rodea | Pirineos = Separan España y Francia | Sistema Ibérico = Rodea la Meseta por el este | Sierra Morena = Limita la Meseta por el sur | Sistema Central = Divide la Meseta en dos | x: la Meseta organiza todo el relieve peninsular
+## historia 0
+= hominización | proceso de evolución que llevó hasta el ser humano actual
+= bipedismo | capacidad de caminar sobre dos piernas
+= depredador | quien obtiene su alimento cazando, pescando o recolectando
+= menhir | gran piedra vertical clavada en el suelo
+= crómlech | círculo de grandes piedras
+= excedente | parte de la cosecha que sobra y se puede guardar o cambiar
+~ Une cada etapa con su avance | Paleolítico = Dominio del fuego | Neolítico = Agricultura y ganadería | Edad de los Metales = Fabricación de armas de bronce | x: cada avance cambió la forma de vivir
+> Ordena estos antepasados del más antiguo al más reciente | Australopithecus | Homo habilis | Homo erectus | Homo sapiens | x: los australopitecos vivieron hace más de 3 millones de años y nuestra especie tiene unos 300 000
+## historia 1
+= faraón | rey de Egipto, considerado un dios
+= escriba | funcionario que sabía leer y escribir
+= zigurat | templo escalonado de Mesopotamia
+= escritura cuneiforme | escritura mesopotámica con signos en forma de cuña
+= jeroglífico | signo de la escritura egipcia
+= politeísmo | creencia en varios dioses
+= código de Hammurabi | conjunto de leyes de Babilonia grabado en piedra
+> Ordena la pirámide social egipcia desde arriba | faraón | sacerdotes y nobles | escribas | campesinos | esclavos | x: el faraón tenía todo el poder y los campesinos eran la mayoría
+& ¿De qué civilización es? | Egipto: pirámide, papiro, Nilo | Mesopotamia: zigurat, tablilla de arcilla, Tigris | x: las dos nacieron junto a grandes ríos
+## historia 2
+= polis | ciudad griega independiente, con su propio gobierno
+= ágora | plaza pública de las ciudades griegas
+= acrópolis | parte alta y fortificada de una ciudad griega
+= democracia ateniense | gobierno en el que los ciudadanos varones votaban en asamblea
+= patricio | miembro de las familias más poderosas de Roma
+= plebeyo | ciudadano romano que no era de familia privilegiada
+= senado | asamblea de Roma formada por antiguos magistrados
+> Ordena las etapas de Roma | monarquía | república | imperio | caída del Imperio de Occidente | x: la República empezó en 509 a. C., el Imperio en 27 a. C. y Occidente cayó en 476
+~ Une cada dios griego con su nombre romano | Zeus = Júpiter | Afrodita = Venus | Ares = Marte | Poseidón = Neptuno | x: los romanos adoptaron los dioses griegos y les dieron otros nombres
+& ¿Grecia o Roma? | Grecia: Partenón, Pericles, Esparta | Roma: Coliseo, Julio César, Rómulo | x: el Partenón está en Atenas y el Coliseo en Roma

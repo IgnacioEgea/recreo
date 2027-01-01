@@ -39,3 +39,9 @@ El BOE fija los saberes básicos de cada materia, no las preguntas ni los datos 
 ## Reparto de Primaria por cursos
 
 El currículo estatal fija los saberes de Primaria por ciclos de dos cursos, no curso a curso. La separación entre 1º y 2º, 3º y 4º, 5º y 6º (`reparto.js`) es propia y orientativa: lo más sencillo o lo que suele darse antes va al primer curso. En Historia, 3º se queda con la Prehistoria, el tiempo y la vida cotidiana; 4º con Egipto, Grecia, Roma y la Edad Media; 5º con la Edad Media y el inicio de la Moderna; y 6º con las Edades Moderna y Contemporánea.
+
+## 3º y 4º de ESO y Bachillerato
+Materias y saberes básicos de los anexos II de los reales decretos 217/2022 (ESO) y 243/2022 (Bachillerato). En 4º de ESO y en Bachillerato, el juego separa un itinerario de ciencias y otro de letras; cada centro ofrece sus propias combinaciones de materias.
+
+## Inglés, de B1 a C2 y profesional
+Niveles del [Marco común europeo de referencia](https://www.coe.int/en/web/common-european-framework-reference-languages), del Consejo de Europa. Los ejercicios son propios: no salen de exámenes oficiales ni equivalen a un certificado.

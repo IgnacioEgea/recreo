@@ -73,7 +73,7 @@ ingles: [
     ['What\'s the weather like?', ['It\'s rainy', 'It\'s hot', 'It\'s sunny', 'It\'s snowy'], '«Rainy» es lluvioso.', { img: 'lluvia', en: 'What\'s the weather like?' }],
     ['¿Quién es «your grandmother»?', ['Tu abuela', 'Tu tía', 'Tu hermana', 'Tu prima'], 'Aunt es tía, sister es hermana y cousin es primo o prima.', { en: 'Your grandmother' }],
     ['«The dog is ___ than the cat.»', ['bigger', 'big', 'biggest', 'more big'], 'Para comparar se añade -er: big, bigger.'],
-    ['¿Cuál es un desayuno?', ['Milk and cereal', 'Desk and chair', 'Rain and snow', 'Hands and feet'], '«Milk and cereal» es leche con cereales.']
+    ['¿Qué podemos tomar para desayunar?', ['Milk and cereal', 'Desk and chair', 'Rain and snow', 'Hands and feet'], '«Milk and cereal» es leche con cereales.']
   ] }
 ],
 mates: [
@@ -216,7 +216,7 @@ historia: [
     ['¿Qué pasó antes?', ['Se pintaron las cuevas', 'Se hicieron los castillos', 'Se inventó el avión', 'Se inventó internet'], 'Las pinturas de las cuevas son de la Prehistoria.']
   ] },
   { nombre: 'De 10 a 12 años', q: [
-    ['¿Cuál es el orden correcto?', ['Prehistoria, Edad Antigua, Edad Media', 'Edad Media, Prehistoria, Edad Antigua', 'Edad Antigua, Edad Media, Prehistoria', 'Edad Media, Edad Antigua, Prehistoria'], 'Después vienen la Edad Moderna y la Edad Contemporánea.'],
+    ['¿Cuál es el orden correcto de estas etapas de la historia?', ['Prehistoria, Edad Antigua, Edad Media', 'Edad Media, Prehistoria, Edad Antigua', 'Edad Antigua, Edad Media, Prehistoria', 'Edad Media, Edad Antigua, Prehistoria'], 'Después vienen la Edad Moderna y la Edad Contemporánea.'],
     ['¿Qué invento marca el paso de la Prehistoria a la Historia?', ['La escritura', 'La rueda', 'El reloj', 'El barco'], 'Con ella se pudo dejar constancia de lo que ocurría.', { img: 'jeroglifico' }],
     ['¿Qué pueblo llegó a la península ibérica en el año 711?', ['Los musulmanes', 'Los romanos', 'Los griegos', 'Los vikingos'], 'Llamaron al-Ándalus al territorio que gobernaron.'],
     ['¿Qué monumento de Granada construyeron los reyes musulmanes?', ['La Alhambra', 'El acueducto', 'La Sagrada Familia', 'La Torre Eiffel'], 'Es un conjunto de palacios, jardines y fortaleza.'],

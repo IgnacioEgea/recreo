@@ -1,0 +1,40 @@
+# 1º de Primaria
+## mates 0
+@ 12 + 5
+@ 21 + 14
+> Ordena de menor a mayor | 3 | 7 | 10 | 15 | x: cuando contamos, primero decimos los números más pequeños
+## mates 1
+@ 34 + 25
+@ 18 − 6
+~ Une cada suma con su resultado | 5 + 5 = 10 | 4 + 3 = 7 | 6 + 2 = 8 | x: puedes contar con los dedos para comprobarlo
+## mates 2
+@ 47 − 23
+@ 52 + 36
+> Ordena de mayor a menor | 50 | 30 | 20 | 10 | x: el más grande va primero
+## lengua 0
+> Ordena las palabras para formar la frase | El | gato | bebe | leche. | x: la frase empieza con mayúscula y termina con punto
+& ¿Son vocales o consonantes? | Vocal: a, e, o | Consonante: m, p, s | x: las vocales son a, e, i, o, u
+## lengua 1
+> Ordena las palabras para formar la frase | La niña | salta | en | el parque. | x: la frase cuenta quién salta y dónde
+~ Une cada palabra con su contrario | grande = pequeño | día = noche | frío = calor | x: los contrarios dicen cosas opuestas
+## lengua 2
+> Ordena las palabras para formar la frase | Mi abuela | hace | un bizcocho | muy rico. | x: empieza por la palabra que lleva mayúscula
+& ¿Es uno o son varios? | Uno: perro, flor, silla | Varios: gatos, casas, peces | x: cuando hay varios, la palabra suele terminar en s
+## naturales 0
+& ¿Dónde vive cada animal? | En el agua: pez, pulpo, ballena | En la tierra: vaca, perro, león | x: cada animal vive donde encuentra comida y refugio
+## naturales 1
+~ Une cada sentido con su parte del cuerpo | Ver = Ojos | Oír = Orejas | Oler = Nariz | Saborear = Lengua | x: con los sentidos conocemos lo que nos rodea
+## naturales 2
+> Ordena cómo crece una planta | semilla | brote | planta | flor | x: la planta nace de una semilla y necesita agua y luz
+## geografia 0
+& ¿Dónde está cada cosa? | En casa: cama, sofá, cocina | En la calle: semáforo, acera, farola | x: la casa es donde vivimos, y la calle la compartimos con todos
+## geografia 1
+~ Une cada trabajo con su lugar | Maestra = Escuela | Médico = Hospital | Panadera = Panadería | x: cada persona ayuda a los demás con su trabajo
+## geografia 2
+> Ordena las estaciones, empezando por la primavera | primavera | verano | otoño | invierno | x: después del invierno vuelve la primavera
+## historia 0
+> Ordena los momentos del día | mañana | tarde | noche | x: el día empieza por la mañana y termina por la noche
+## historia 1
+> Ordena de más joven a mayor | bebé | niño | padre | abuelo | x: todas las personas mayores han sido bebés
+## historia 2
+& ¿Es de antes o de ahora? | De antes: carro de caballos, vela para alumbrar | De ahora: coche, bombilla, ordenador | x: los objetos cambian con el paso del tiempo

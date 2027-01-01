@@ -208,7 +208,7 @@ header .in{gap:8px;padding:8px 12px}header .marca{font-size:24px}header .yo{padd
 .curso .num{background:var(--cara);width:100%;border-radius:15px 15px 0 0;padding:14px 0 8px;font-size:46px;font-weight:800;line-height:1;box-shadow:inset 0 3px 0 rgba(255,255,255,.4)}.curso .num i{font:700 18px "Baloo 2",sans-serif;margin-left:5px}
 .curso small{font:700 15px Nunito,sans-serif;margin-top:6px}.curso em,.materia em{font-style:normal}.curso .est{font-size:16px;gap:4px}.curso .est svg{width:19px}
 .infantil .curso{--cara:linear-gradient(#ffb3d6,#ff8fc0)}.eso .curso{--cara:linear-gradient(#6fdc8c,#38b35a)}
-.infantil .cursos,.eso .cursos{grid-template-columns:repeat(2,minmax(0,170px))}
+.infantil .cursos,.bachillerato .cursos,.inglés .cursos,.eso .cursos{grid-template-columns:repeat(5,minmax(0,170px))}.bachillerato .curso{--cara:linear-gradient(#c79bf0,#a06bd8)}.inglés .curso{--cara:linear-gradient(#8fd0ff,#4aa8ff)}
 .curso[aria-pressed=true]{border-color:var(--sol);box-shadow:0 0 0 3px var(--sol),0 var(--canto) 0 3px #c99500}
 
 /* ---------- Progreso ---------- */
@@ -226,7 +226,7 @@ header .in{gap:8px;padding:8px 12px}header .marca{font-size:24px}header .yo{padd
 @media(prefers-reduced-motion:no-preference){.menu-op,.etapa{animation:entra .35s backwards cubic-bezier(.3,1.3,.6,1)}.menu-op:nth-child(2),.etapa:nth-of-type(2){animation-delay:.05s}.menu-op:nth-child(3),.etapa:nth-of-type(3){animation-delay:.1s}.menu-op:nth-child(4){animation-delay:.15s}.menu-op:nth-child(5){animation-delay:.2s}
 .bote{animation:flota 1.8s infinite ease-in-out;transform-origin:300px 430px}}
 @media(max-width:900px){.materias{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.cursos{grid-template-columns:repeat(3,minmax(0,1fr))}.infantil .cursos,.eso .cursos{grid-template-columns:repeat(2,minmax(0,1fr))}.filas{grid-template-columns:minmax(0,1fr)}
+@media(max-width:760px){.cursos{grid-template-columns:repeat(3,minmax(0,1fr))}.infantil .cursos{grid-template-columns:repeat(2,minmax(0,1fr))}.eso .cursos,.bachillerato .cursos,.inglés .cursos{grid-template-columns:repeat(3,minmax(0,1fr))}.filas{grid-template-columns:minmax(0,1fr)}
 .menu{grid-template-columns:minmax(0,1fr);gap:16px}.portada svg{height:clamp(170px,29vh,300px)}.menu-ops{gap:12px;margin-top:12px}}
 @media(max-width:560px){.materias{grid-template-columns:minmax(0,1fr)}.cursos{gap:11px}.curso .num{font-size:38px;padding:11px 0 5px}.curso small{font-size:14px}.menu-op{padding-block:7px}.principal{padding-block:11px}.cifras b{font-size:25px}.cifras div{font-size:15px}.tope h1{font-size:30px}.vista .tope h2{font-size:22px}
 .etapas button{flex:1;text-align:center}}
@@ -271,7 +271,7 @@ main{padding-top:14px;padding-bottom:18px}
 .juego .arriba{display:contents}.juego .salir{grid-area:1/1}.juego .arriba>span{grid-area:1/3;max-width:200px;text-align:right;line-height:1.2}
 .juego .rayuela{grid-area:1/2;margin:0 auto;height:78px;width:auto;max-width:100%}.juego .carta{grid-column:1/-1;padding:18px 24px}
 .con-lamina{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 24px;align-items:start;grid-template-rows:auto auto 1fr}
-.con-lamina .titulo{grid-column:1/-1}.con-lamina .lamina{grid-area:2/1/4/2;margin:0;max-width:none;width:100%}.con-lamina .lamina svg{height:auto;max-height:calc(100vh/var(--z) - 270px)}
+.con-lamina .abre-pizarra{grid-area:2/2/3/3;margin:0}.con-lamina .titulo{grid-area:1/1/2/-1}.con-lamina .lamina{grid-area:2/1/4/2;margin:0;max-width:none;width:100%}.con-lamina .lamina svg{height:auto;max-height:calc(100vh/var(--z) - 270px)}
 .con-lamina .ops{grid-column:2;margin:0}.con-lamina .ops:not(.cortas):not(.imgs){grid-template-columns:minmax(0,1fr);gap:11px}.con-lamina .ops .op{min-height:56px}
 .con-lamina .expl{grid-column:2;margin:4px 0 0;padding-top:12px;grid-template-columns:minmax(0,1fr) auto}
 .ops.imgs svg{max-height:none}}
