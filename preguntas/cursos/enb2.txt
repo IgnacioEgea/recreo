@@ -1,0 +1,207 @@
+# Inglés B2. Descriptores del Marco Común Europeo de Referencia
+## vocabulario 0 People and society
+= reliable | that can be trusted to do what is expected
+= selfish | caring only about yourself
+= self-confident | sure of your own abilities
+= wealthy | having a lot of money
+= poverty | the state of being very poor
+= equality | the same rights and opportunities for everyone
+= threat | something that could cause harm
+= citizen | a person who belongs to a country and has rights there
+= peer | a person of the same age or position as you
+= upbringing | the way a child is cared for and taught
+& Positive or negative? | Positive: thoughtful, open-minded, hard-working | Negative: arrogant, lazy, moody | x: muchos adjetivos de carácter se forman con dos palabras
+~ Make nouns from these adjectives | honest = honesty | strong = strength | free = freedom | happy = happiness | x: cada adjetivo toma un sufijo distinto
+## vocabulario 1 Work, money and science
+= redundancy | losing your job because the company doesn't need it any more
+= promotion | a move to a better job in the same company
+= applicant | a person who asks for a job
+= loan | money that a bank gives you and you must pay back
+= debt | money that you owe
+= bargain | something sold for less than its usual price
+= evidence | facts that show something is true
+= breakthrough | an important discovery after a lot of work
+= device | a small machine made for a purpose
+= software | programs that run on a computer
+& Money in or money out? | Money in: income, wage, pension | Money out: expense, fee, fine | x: «fine» como nombre significa multa
+> Put the steps of getting a job in order | see the advert | send your CV | have an interview | receive an offer | sign the contract | x: «CV» es más británico y «résumé», más americano
+## vocabulario 2 Environment, media and feelings
+= wildlife | animals and plants in natural conditions
+= emissions | gases sent out into the air
+= renewable | that will not run out when it is used
+= broadcast | to send out a programme on radio or TV
+= biased | showing an unfair preference for one side
+= viewer | a person who watches television
+= relieved | happy because something bad didn't happen
+= puzzled | confused because you don't understand something
+= jealous | unhappy because someone has what you want
+= overwhelmed | unable to cope because there is too much
+~ Match the strong adjective with the normal one | furious = angry | starving = hungry | filthy = dirty | huge = big | x: con los adjetivos fuertes se dice «absolutely», no «very»
+& Press or cinema? | Press: headline, editor, column | Cinema: plot, cast, soundtrack | x: «cast» es el reparto de actores
+## gramatica 0 Tenses and narrative
+This time tomorrow I ___ on a beach. | will be lying | will lie | lie | am lain | Acción en curso en un momento futuro: future continuous | «Will lie» no da la idea de estar en mitad de la acción
+She ___ here for years before she moved. | had been living | has lived | is living | lives | Duración antes de otro hecho pasado | El present perfect llegaría hasta hoy
+I ___ three emails this morning, and it's only ten. | have written | wrote | had written | was writing | La mañana no ha terminado | Si fuera por la tarde, se usaría «wrote»
+He ___ always losing his keys! | is | does | has | will | «Be always + -ing» expresa que algo molesta | El present simple solo lo describiría
+It's the first time I ___ sushi. | have eaten | eat | am eating | ate | «It's the first time» + present perfect | En español usamos presente, y de ahí viene el error
+We would ___ to the lake every summer when we were kids. | go | went | going | gone | «Would» + infinitivo para costumbres del pasado | Con estados como «be» o «have» se usa «used to»
+I wish you ___ so loudly. | wouldn't talk | don't talk | won't talk | didn't talked | «Wish + would» expresa queja sobre otra persona | Busca que cambie su comportamiento
+By 2050, scientists ___ a solution. | will have found | will be finding | find | have found | Estará terminado antes de esa fecha | «By» suele pedir futuro perfecto
+> Order the sentence | I | had | no | sooner | sat | down | than | the | bell | rang | x: «no sooner… than» significa «apenas… cuando»
+? Complete with one word: «I'm not used to ___ (drive) on the left» | driving | aquí «to» es preposición y va seguida de -ing
+~ Match the tense with the idea | present perfect = result now | past perfect = before another past action | future perfect = finished before a future moment | past continuous = in progress in the past | x: el tiempo verbal indica el punto de vista
+## gramatica 1 Conditionals, modals and passives
+If you had listened, we ___ lost now. | wouldn't be | wouldn't have been | won't be | weren't | Condicional mixto: pasado irreal con efecto en el presente | «Now» pide «would» + infinitivo
+She ___ have left already; her coat is still here. | can't | must | should | needn't | Estamos seguros de que no | «Must have left» diría lo contrario
+You ___ have bought bread. We had plenty. | needn't | can't | mustn't | couldn't | Lo hiciste, pero no hacía falta | «Didn't need to buy» no aclara si lo compraste
+___ you need help, call this number. | Should | Would | Had | Were | Inversión formal: equivale a «If you should need» | «Had» introduciría algo del pasado
+The suspect is believed ___ the country. | to have left | to leave | that has left | leaving | La salida es anterior: infinitivo perfecto | «To leave» se referiría a algo futuro o habitual
+I need to ___ my car repaired. | have | do | make | take | «Have something done»: lo hace otra persona | También se dice «get my car repaired»
+We were made ___ outside. | to wait | wait | waiting | waited | En pasiva, «make» recupera el «to» | En activa: «They made us wait»
+It's time you ___ to bed. | went | go | will go | have gone | «It's time» + pasado | Habla del presente, aunque el verbo esté en pasado
+> Order the sentence | If | only | I | had | taken | your | advice! | x: «If only» + past perfect expresa arrepentimiento
+& Certain or possible? | Almost certain: must be, can't be | Possible: might be, could be, may be | x: la elección muestra cuánto seguro está quien habla
+~ Match the sentence with its meaning | You must have seen it = I'm sure you did | You should have seen it = you missed something good | You can't have seen it = I'm sure you didn't | You might have seen it = perhaps you did | x: modal + have + participio habla del pasado
+## gramatica 2 Linking and reporting
+He apologised ___ late. | for being | to be | of being | because being | «Apologise for» + -ing | Las preposiciones van seguidas de -ing
+She advised me ___ a lawyer. | to see | see | seeing | that see | «Advise someone to do» | Sin persona: «advise seeing»
+___ the rain, the match went ahead. | Despite | Although | Even though | However | «Despite» + nombre | «Although» necesita sujeto y verbo
+I'll lend you the car ___ you drive carefully. | as long as | even if | unless | in case | Es una condición | «Unless» significaría «a menos que»
+The film, ___ was shot in Spain, won an award. | which | that | what | where | Oración explicativa, entre comas | «That» no se usa entre comas
+___ surprised me was his calm. | What | That | Which | It | «What» significa «lo que» | Sirve para destacar una parte de la frase
+It was ___ a good book that I read it twice. | such | so | very | too | «Such a» + adjetivo + nombre | «So» va solo con el adjetivo: «so good that»
+I'd rather ___ at home tonight. | stay | to stay | staying | stayed | «Would rather» + infinitivo sin «to» | Lleva pasado cuando se habla de otra persona
+> Order the sentence | Not | only | is | it | cheap | but | it | is | also | healthy | x: hay inversión tras «not only»
+& Which verbs go with -ing? | Verb + -ing: avoid, suggest, deny | Verb + to: refuse, manage, agree | x: «suggest to do» es un error muy común
+? Rewrite in one word: «He said I had broken it» = «He ___ me of breaking it» (accuse) | accused | «accuse someone of doing something»
+## expresiones 0 Phrasal verbs
+= carry out | to do or complete a task or plan
+= come across | to find something by chance
+= cut down on | to reduce the amount of something
+= drop out | to leave a course before finishing it
+= get over | to recover from an illness or a problem
+= let down | to disappoint someone
+= look into | to investigate
+= set up | to start a business or organisation
+I can't ___ that noise any longer! | put up with | put off | put out | put down to | «Put up with» es soportar | «Put off» es aplazar
+Who do you ___, your mum or your dad? | take after | take over | take off | take up | «Take after» es parecerse a un familiar | «Take over» es hacerse cargo
+~ Match each phrasal verb with its formal verb | put off = postpone | go up = increase | put out = extinguish | turn down = reject | x: en textos formales se prefiere el verbo de una palabra
+& Separable or inseparable? | Separable: turn off, pick up, throw away | Inseparable: look after, run into, get over | x: se dice «turn it off», pero «look after it»
+## expresiones 1 Idioms
+= cost an arm and a leg | to be very expensive
+= get cold feet | to become too nervous to do something
+= hit the nail on the head | to say exactly the right thing
+= let the cat out of the bag | to tell a secret by mistake
+= on the tip of my tongue | almost remembered, but not quite
+= pull someone's leg | to joke with someone by telling a lie
+= see red | to become very angry
+= the last straw | the final problem that makes a situation impossible
+Don't worry about the exam. It'll be a piece of ___. | cake | bread | paper | advice | «A piece of cake» es algo muy fácil | «A piece of advice» es un consejo
+We're all in the same ___. | boat | car | train | bus | Estamos en la misma situación | También existe en español: «en el mismo barco»
+~ Match the animals with the idiom | hold your horses = wait | smell a rat = suspect something | have butterflies = be nervous | be a guinea pig = be used in a test | x: muchos idioms usan animales
+> Order the idiom | Don't | judge | a | book | by | its | cover | x: no hay que fiarse de las apariencias
+## expresiones 2 Collocations and discourse
+= as far as I'm concerned | in my opinion
+= bear in mind | to remember and consider
+= by and large | in general
+= for the time being | for now, but not forever
+= in the meantime | while you wait for something
+= make ends meet | to have just enough money to live
+= in vain | without success
+= no matter what | in any situation
+It's raining ___. Don't go out. | heavily | strong | hardly | highly | «Heavy rain» y «raining heavily» | «Strong» se usa con el viento: strong wind
+The news came as a ___ shock. | complete | tall | wide | thick | «A complete shock» es una combinación natural | No todas las palabras se combinan, aunque se entienda la idea
+& Which verb goes with these nouns? | Take: a risk, notes, part | Have: a chat, a go, second thoughts | x: aprende el verbo junto con el nombre
+> Order the sentence | To | be | honest, | I | couldn't | care | less | x: «I couldn't care less» significa que no me importa nada
+## escucha 0 Interviews
+! Interviewer: So, why did you leave a well-paid job to become a baker? Guest: Well, everyone thinks I was stressed, but actually I was bored. I spent all day in meetings about meetings. Now I get up at four, I earn half as much, and I have never been happier.
+Why did the guest leave the old job? | It was boring | It was stressful | It was badly paid | It was too early | «Actually I was bored» corrige lo que la gente cree | El sueldo antes era mejor
+What is true about the new job? | It pays less | It starts late | It has many meetings | It makes the guest sad | «I earn half as much» es ganar la mitad | Se levanta a las cuatro
+What does «meetings about meetings» suggest? | That the work was pointless | That the work was fun | That there were few meetings | That the guest was the boss | Es una exageración irónica | Critica una rutina sin sentido
+! People often ask me if being a twin is like having a mirror. Not really. My brother and I look the same, but he can't stand crowds and I can't live without them. What annoys us both is getting one birthday present to share.
+How are the twins different? | In personality | In appearance | In age | In their birthday | Uno odia las multitudes y el otro las adora | «Can't stand» es no soportar
+What do both of them dislike? | Sharing a present | Looking the same | Going to parties | Having a mirror | «What annoys us both…» | «Annoy» es molestar
+! I used to check my phone two hundred times a day. Then I tried a simple trick: I left it in the kitchen at night. The first week was awful. By the second week I was reading again. I won't say I'm cured, but I've finished nine books this year.
+What was the speaker's trick? | Leaving the phone in another room | Buying books | Turning the phone off all day | Deleting every app | «I left it in the kitchen at night» | No dice que borrara aplicaciones
+What does «I won't say I'm cured» mean? | The problem has not disappeared completely | The speaker is ill | The trick failed | The speaker went to the doctor | Ha mejorado, pero no del todo | Usa «cured» en sentido figurado
+What was the result? | The speaker reads more | The speaker sleeps in the kitchen | The speaker bought a new phone | Nothing changed | Ha terminado nueve libros | La primera semana fue dura, pero funcionó
+! We asked the council for a bike lane. They said there was no money. So a group of parents painted one at night, with their own hands. The next day, the mayor was furious, but within a month the lane was official.
+Who painted the bike lane first? | Some parents | The council | The mayor | The cyclists' club | «A group of parents painted one at night» | El ayuntamiento había dicho que no
+How did the story end? | The lane was accepted | The parents went to prison | The lane was removed | The mayor resigned | «Within a month the lane was official» | Al principio el alcalde estaba furioso
+## escucha 1 Short talks
+! Plastic bags are not always the villain. A cotton bag needs to be used many times before it becomes the greener choice, because growing cotton takes a lot of water. The real answer is boring: use whatever bag you already have, again and again.
+What is the speaker's main point? | Reuse the bag you have | Buy cotton bags | Ban all bags | Plastic is always better | Lo importante es reutilizar | No defiende el plástico en todos los casos
+Why is cotton a problem? | It needs a lot of water | It is ugly | It breaks easily | It is expensive | «Growing cotton takes a lot of water» | No menciona el precio
+Why does the speaker call the answer «boring»? | Because it is simple and not new | Because nobody can do it | Because it is wrong | Because it is long | No hay una solución espectacular | El tono es ligeramente irónico
+! In the nineteenth century, doctors didn't wash their hands between patients. When Ignaz Semmelweis suggested it, many colleagues felt insulted. He had the numbers on his side: deaths fell dramatically in his hospital. Sadly, he was ignored during his lifetime.
+How did many doctors react to Semmelweis? | They were offended | They thanked him | They copied him at once | They laughed politely | «Felt insulted» es sentirse ofendido | No aceptaron su propuesta
+What does «he had the numbers on his side» mean? | The data supported him | He was good at maths | Many people agreed with him | He had a lot of money | Los datos demostraban que tenía razón | La gente, en cambio, no le hizo caso
+When was he recognised? | After his death | Immediately | When he was young | Never | «Ignored during his lifetime» indica que fue después | Hoy se le considera pionero de la higiene
+! Learning a language as an adult is not harder, it's different. Children have time and no fear. Adults have something else: they know how to learn. The problem is that we hate sounding silly, so we stay quiet.
+What advantage do adults have? | They know how to study | They have more time | They are not afraid | They have better ears | «They know how to learn» | El tiempo y la falta de miedo son ventajas de los niños
+What stops adults from speaking? | The fear of looking foolish | Their age | Lack of books | Their teachers | «We hate sounding silly» | «Silly» y «foolish» significan tonto o ridículo
+! The results of the trial were, let's say, mixed. Workers who did a four-day week were less tired and took fewer days off. Managers, however, found it difficult to organise meetings. The company will continue the experiment for six more months before deciding.
+What was good about the four-day week? | Workers were less tired | Meetings were easier | Managers earned more | Nobody was absent | También faltaron menos días | «Fewer days off» no quiere decir ninguno
+What will the company do next? | Carry on testing | Cancel the idea | Make it permanent | Hire new managers | Seguirá seis meses más | Todavía no ha decidido
+What does «mixed» mean here? | Both good and bad | Very good | Secret | Confusing | Hubo ventajas e inconvenientes | «However» marca el contraste
+## escucha 2 Conversations with opinions
+! Woman: The reviews were brilliant, but I nearly fell asleep. Man: Really? I thought the slow pace was the whole point. Woman: Maybe, but three hours? They could have told the same story in ninety minutes.
+What are they discussing? | A film | A restaurant | A book club | A flight | Hablan de ritmo, duración e historia | «Pace» es el ritmo
+What does the woman think? | It was too long | It was too short | It was brilliant | It was too fast | «They could have told the same story in ninety minutes» | Las buenas opiniones eran de la crítica
+What does the man think of the slow pace? | It was deliberate | It was a mistake | He didn't notice it | It was boring | «The whole point» significa que era la intención | No coincide con ella
+! Man: I'm thinking of getting a dog. Woman: With your job? You're hardly ever at home. Man: I know, but I could take it to the office. Woman: Have you actually asked your boss, or are you just hoping for the best?
+What is the woman's attitude? | Doubtful | Enthusiastic | Jealous | Bored | Ve problemas en la idea | «Hardly ever» es casi nunca
+What does «hoping for the best» mean? | Trusting that things will go well without a plan | Wanting the best dog | Working very hard | Asking for permission | Confía en la suerte | Por eso le pregunta si ha hablado con su jefe
+What is the main problem? | The man is rarely at home | The man hates dogs | The office is closed | Dogs are expensive | Su trabajo lo tiene fuera | El precio no se menciona
+! Woman: I've been offered the job in Dublin. Man: That's fantastic! Woman: I suppose so. It's just that my mother's getting older and I'd only see her twice a year. Man: Have you told her? She might be the first to tell you to go.
+How does the woman feel? | Divided | Thrilled | Angry | Indifferent | «I suppose so» y «It's just that» muestran dudas | «Thrilled» sería entusiasmada
+What does the man suggest about the mother? | She might support the move | She will be furious | She should move too | She doesn't like Dublin | «She might be the first to tell you to go» | «Might» expresa posibilidad
+What is holding the woman back? | Her family | The salary | The language | The weather | Le preocupa ver poco a su madre | «Hold back» es frenar a alguien
+! Man: Technology has made us lonelier. Woman: I'm not so sure. My grandfather lives alone and video calls are the highlight of his week. Man: Fair enough, but a screen isn't a hug. Woman: No, but it's better than silence.
+What does «the highlight of his week» mean? | The best moment of his week | A bright lamp | The end of the week | His weekly problem | Es lo mejor de la semana para él | «Highlight» también es subrayar
+How does the man respond to her example? | He partly accepts it | He completely agrees | He ignores it | He gets angry | «Fair enough, but…» concede y matiza | Mantiene parte de su opinión
+## lectura 0 Opinion texts
+$ I have nothing against tourists; I am one myself, twice a year. What I object to is the idea that a city exists to be photographed. When the last bakery in my street became a shop selling magnets, something more than bread was lost.
+What is the writer's view of tourism? | It can damage everyday city life | It should be forbidden | It only brings benefits | It is boring | La panadería perdida simboliza la vida del barrio | Dice que no tiene nada contra los turistas
+Why does the writer mention the bakery? | As a symbol of local life | Because the bread was bad | To recommend it | Because they own it | «Something more than bread was lost» | El ejemplo concreto da fuerza a la idea
+What does «I am one myself» refer to? | Being a tourist | Being a baker | Being a photographer | Being a city | «One» sustituye a «tourist» | Evita repetir la palabra
+$ Every January, gyms fill up with people who have promised to change their lives. By March, most have disappeared. The fault is not weakness, but ambition. Someone who decides to walk for ten minutes a day is far more likely to succeed than someone who signs up for a marathon.
+Why do most people fail, according to the text? | Their goals are too big | They are lazy | Gyms are expensive | January is cold | «Not weakness, but ambition» | Un objetivo pequeño tiene más éxito
+What does the writer recommend? | Starting small | Running a marathon | Joining a gym in March | Making more promises | Diez minutos al día bastan para empezar | La maratón es el ejemplo de lo contrario
+$ Homework divides families more than football. Supporters say it creates good habits. Critics reply that it mainly measures who has a quiet room and a parent with free time. Both may be right, which is why the question is not whether to set homework, but what kind.
+What is the critics' argument? | Homework is unfair | Homework is too easy | Homework creates good habits | Homework is fun | Depende de las condiciones de cada casa | Los buenos hábitos son el argumento de los defensores
+What is the writer's own position? | The type of homework matters | Homework must disappear | Homework should double | Football is more important | «Not whether… but what kind» | Reconoce parte de razón a los dos lados
+What does «divides» mean here? | Causes disagreement | Shares | Helps | Separates into numbers | Provoca discusiones | La comparación con el fútbol es humorística
+$ We are told to follow our passion. It is lovely advice, as long as your passion pays the rent. Mine at eighteen was drawing dragons. I became an accountant. I still draw dragons, on Sundays, and nobody can tell me they have to be finished by Friday.
+What is the tone of the text? | Humorous | Angry | Scientific | Tragic | Usa la ironía con cariño | «It is lovely advice, as long as…» ya lo anuncia
+What does the writer suggest about hobbies? | They can be better without the pressure of work | They should always become a job | They are a waste of time | They end at eighteen | Nadie le exige plazos los domingos | No se arrepiente de haber separado las dos cosas
+## lectura 1 Reports and science
+$ A study followed 2,000 commuters for a year. Those who cycled reported feeling less stressed than drivers, even when their journey was longer. The authors warn, however, that happier people may simply be more likely to choose a bike.
+What did cyclists report? | Less stress | Shorter trips | More accidents | Higher salaries | Aunque tardaran más | «Commuter» es quien viaja cada día al trabajo
+What is the authors' warning? | The cause may be the opposite | Cycling is dangerous | The study was too short | Drivers lied | Quizá la gente feliz elige la bici | Correlación no es lo mismo que causa
+How long did the study last? | A year | A month | 2,000 days | A week | «For a year» | 2.000 es el número de personas
+$ Octopuses have three hearts and blue blood. They can open jars, recognise human faces and, in at least one aquarium, leave their tank at night to eat fish from another one. What they cannot do is live long: most species die before the age of five.
+What does the aquarium story show? | That octopuses are clever | That tanks are too small | That fish are dangerous | That guards were asleep | Salía, comía y volvía | También abren frascos y reconocen caras
+What limits an octopus's life? | Its short lifespan | Its blood colour | Its hearts | Its eyesight | La mayoría muere antes de los cinco años | «Lifespan» es la duración de la vida
+$ The report recommends planting trees along main roads. Apart from shade, they reduce noise and may lower the temperature by several degrees. The main obstacle is not the cost of planting, but the cost of watering them during the first three summers.
+What is the main difficulty? | Paying for water at the beginning | Buying the trees | Finding roads | The noise | Plantar no es lo más caro | «Obstacle» es el obstáculo
+Which benefit is NOT mentioned? | More parking | Less noise | Shade | Lower temperatures | El texto no habla de aparcar | «Apart from shade» quiere decir «además de sombra»
+What does «several degrees» mean? | Some degrees, more than two | Exactly one degree | No degrees | A hundred degrees | «Several» significa varios | No da una cifra exacta
+$ For decades, experts told parents that sugar made children hyperactive. Careful experiments found no such effect. What they did find was interesting: parents who believed their child had eaten sugar described the child as more active, even when the food was sugar-free.
+What did the experiments show about sugar? | It doesn't cause hyperactivity | It makes children sleepy | It is healthy | It works only at parties | «Found no such effect» | Eso no quiere decir que sea sano
+What influenced the parents' opinion? | What they believed | What the child ate | The doctor | The time of day | Veían lo que esperaban ver | Es un ejemplo de sesgo
+## lectura 2 Fiction and reviews
+$ The letter had been waiting under the door for three days. Nora stepped over it each morning as if it were a sleeping dog. She knew the handwriting. What she didn't know was whether she was ready to forgive it.
+Why doesn't Nora pick up the letter? | She isn't ready to face it | She hasn't seen it | It isn't for her | She is afraid of dogs | Reconoce la letra y duda si perdonar | El perro es solo una comparación
+What does «as if it were a sleeping dog» suggest? | That she avoids disturbing it | That she has a dog | That it is heavy | That it is funny | La rodea con cuidado | Es un símil
+What can we guess about the sender? | They hurt Nora in the past | They are a stranger | They are a postman | They live with her | Habla de perdonar | El texto lo sugiere, no lo dice
+$ The food arrived cold, the waiter forgot the wine and the music was far too loud. And yet I would go back tomorrow, just for the lemon tart. Some desserts forgive everything.
+What is the writer's overall opinion? | They would return for the dessert | They will never return | Everything was perfect | The wine was excellent | «And yet I would go back tomorrow» | A pesar de los fallos
+Which problem is NOT mentioned? | A dirty table | Cold food | Loud music | Forgotten wine | No habla de la limpieza | Los otros tres aparecen en la primera frase
+$ My father never said he was proud of me. He said the car needed oil, or that it was going to rain. It took me thirty years to learn his language.
+What does the narrator finally understand? | Their father showed love in an indirect way | Their father was a mechanic | Their father was foreign | Their father was cold | «His language» es su forma de expresar cariño | No se trata de un idioma de verdad
+How does the narrator feel about the father now? | Understanding | Furious | Afraid | Indifferent | Ha aprendido a interpretarlo | El tono es tierno
+What did the father talk about? | Practical things | His feelings | His childhood | Politics | El aceite del coche y la lluvia | Detrás había preocupación por su hijo o hija
+$ Critics have called it the novel of the year. It is certainly the longest. The first hundred pages are superb, the next four hundred need an editor, and the ending, which I will not reveal, made me miss my stop on the train.
+What does the critic think of the middle section? | It is too long | It is superb | It is missing | It is too short | «Need an editor»: habría que recortarla | Lo soberbio son las cien primeras páginas
+What does «made me miss my stop» tell us? | The ending was gripping | The book was boring | The train was late | The critic fell asleep | Estaba tan atento que no se bajó | «Gripping» es que engancha

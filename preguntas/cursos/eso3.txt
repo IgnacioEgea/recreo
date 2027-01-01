@@ -1,0 +1,394 @@
+# 3º de ESO. Real Decreto 217/2022
+## biologia 0 Células y nutrición
+= célula | unidad más pequeña que está viva por sí misma
+= tejido | conjunto de células parecidas que hacen el mismo trabajo
+= órgano | estructura formada por varios tejidos que cumple una función concreta
+= mitocondria | orgánulo que obtiene energía de los nutrientes
+= ribosoma | orgánulo que fabrica proteínas
+= alveolo | saquito del pulmón donde se intercambian el oxígeno y el dióxido de carbono
+= nefrona | unidad del riñón que filtra la sangre y forma la orina
+= enzima | proteína que acelera las reacciones químicas, como las de la digestión
+¿Dónde se absorbe la mayor parte de los nutrientes? | En el intestino delgado | En el estómago | En el esófago | En el intestino grueso | Sus vellosidades multiplican la superficie de absorción | El intestino grueso absorbe sobre todo agua y el estómago se ocupa de digerir
+¿Qué células de la sangre transportan el oxígeno? | Los glóbulos rojos | Los glóbulos blancos | Las plaquetas | Las neuronas | Llevan hemoglobina, que se une al oxígeno | Los glóbulos blancos defienden y las plaquetas taponan heridas
+¿Qué vaso sale del ventrículo izquierdo? | La arteria aorta | La vena cava | La arteria pulmonar | La vena pulmonar | Reparte la sangre con oxígeno por todo el cuerpo | La arteria pulmonar sale del ventrículo derecho, y las venas llegan a las aurículas
+> Ordena el camino de los alimentos | boca | faringe | esófago | estómago | intestino delgado | intestino grueso | x: el aparato digestivo es un tubo largo que empieza en la boca y termina en el ano
+> Ordena de lo más sencillo a lo más complejo | célula | tejido | órgano | aparato | organismo | x: cada nivel de organización está formado por unidades del anterior
+& Clasifica cada parte en su aparato | Respiratorio: tráquea, bronquio, pulmón | Excretor: riñón, uréter, vejiga | x: los dos eliminan desechos: uno expulsa dióxido de carbono y el otro forma orina
+## biologia 1 Relación y reproducción
+= neurona | célula que recibe y transmite los impulsos nerviosos
+= sinapsis | conexión por la que una célula nerviosa pasa la información a otra
+= hormona | sustancia que viaja por la sangre y regula el trabajo de otros órganos
+= insulina | sustancia del páncreas que baja la cantidad de glucosa en la sangre
+= acto reflejo | respuesta rápida e involuntaria ante un estímulo
+= fecundación | unión del óvulo y el espermatozoide
+= cigoto | primera célula del nuevo ser, resultado de la unión de los gametos
+= placenta | órgano que alimenta al feto y le da oxígeno durante el embarazo
+¿Qué parte del encéfalo coordina el equilibrio? | El cerebelo | El bulbo raquídeo | El hipotálamo | La hipófisis | Ajusta los movimientos y la postura | El bulbo raquídeo controla funciones automáticas, como la respiración
+¿Dónde suele producirse la unión del óvulo y el espermatozoide? | En una trompa de Falopio | En el útero | En el ovario | En la vagina | El óvulo sale del ovario y avanza por la trompa | Después el embrión baja hasta el útero y se implanta allí
+¿Qué método anticonceptivo protege también de las infecciones de transmisión sexual? | El preservativo | La píldora anticonceptiva | El DIU | El parche hormonal | Es una barrera que evita el contacto con los fluidos | Los otros métodos previenen el embarazo, pero no impiden el contagio
+> Ordena el recorrido de una respuesta nerviosa | estímulo | receptor | nervio sensitivo | médula o encéfalo | nervio motor | músculo | x: la información entra por el nervio sensitivo, se procesa y la orden sale por el nervio motor
+~ Une cada sentido con su receptor | vista = retina | oído = cóclea | olfato = pituitaria amarilla | gusto = papilas | x: cada receptor convierte un tipo de estímulo en impulsos nerviosos
+## biologia 2 Salud y enfermedad
+= patógeno | ser o partícula capaz de causar una enfermedad infecciosa
+= anticuerpo | proteína que se une a un invasor concreto para inutilizarlo
+= vacuna | preparado que enseña a las defensas a reconocer un microbio antes de sufrirlo
+= antibiótico | medicamento que combate las bacterias
+= epidemia | aumento rápido de los casos de una enfermedad en una zona
+= pandemia | enfermedad que se extiende por muchos países o continentes
+= vector | animal que transmite un microbio de un ser vivo a otro
+= adicción | dependencia de una sustancia o de una conducta que no se consigue controlar
+¿Por qué no se debe tomar antibiótico para la gripe? | Porque la gripe la causa un virus | Porque sube la fiebre | Porque la gripe no es contagiosa | Porque solo sirve para los hongos | Los antibióticos no actúan sobre los virus | Usarlos sin necesidad favorece que aparezcan bacterias resistentes
+¿Cuál de estas enfermedades no es infecciosa? | La diabetes | La tuberculosis | El sarampión | La malaria | No la causa un microbio, sino un problema con la insulina | La tuberculosis es bacteriana, el sarampión es vírico y la malaria la produce un protozoo
+¿Cuál es la primera barrera del cuerpo contra los microbios? | La piel | La fiebre | Los anticuerpos | Las vacunas | Impide que la mayoría entre | La fiebre y los anticuerpos actúan cuando el microbio ya ha pasado
+& ¿Qué es cada enfermedad? | Infecciosa: gripe, sarampión, salmonelosis | No infecciosa: asma, infarto, celiaquía | x: las infecciosas las causan microbios; las demás tienen otros orígenes, como la genética o los hábitos
+~ Une cada enfermedad con lo que la causa | sida = virus | tuberculosis = bacteria | malaria = protozoo | pie de atleta = hongo | x: saber la causa permite elegir el tratamiento adecuado
+## geologia 0 Minerales y rocas
+= mineral | sólido natural e inorgánico con una composición y una estructura interna ordenada
+= roca | agregado natural formado por uno o varios minerales
+= dureza | resistencia de un mineral a ser rayado
+= brillo | forma en que un mineral refleja la luz
+= raya | color del polvo que deja un mineral al frotarlo
+= exfoliación | tendencia de un mineral a romperse en láminas o caras planas
+= magma | roca fundida que está bajo la superficie
+= lava | roca fundida que sale al exterior y ha perdido gases
+¿Cuál es el mineral más blando de la escala de Mohs? | El talco | El yeso | El cuarzo | El diamante | Tiene dureza 1 y se raya con la uña | El yeso tiene dureza 2, el cuarzo 7 y el diamante 10
+¿Qué roca magmática se enfría despacio en el interior de la Tierra? | El granito | El basalto | La caliza | La pizarra | Por eso sus cristales se ven a simple vista | El basalto se enfría deprisa en la superficie, y las otras dos no son magmáticas
+¿Qué roca se forma cuando la caliza se transforma por presión y temperatura? | El mármol | La pizarra | La arenisca | El carbón | Es una roca metamórfica muy usada en escultura | La pizarra procede de las arcillas
+& Clasifica las rocas | Sedimentarias: caliza, arenisca, yeso | Magmáticas: granito, basalto, pumita | Metamórficas: mármol, pizarra, gneis | x: se clasifican según cómo se han formado
+> Ordena cómo nace una roca sedimentaria | erosión | transporte | sedimentación | compactación y cementación | x: los fragmentos se arrancan, viajan, se depositan y terminan unidos
+## geologia 1 El relieve que cambia
+= meteorización | alteración de las rocas en el lugar donde están, sin que se muevan
+= erosión | desgaste de las rocas con retirada de los materiales
+= sedimentación | depósito de los materiales cuando el agua o el viento pierden fuerza
+= meandro | curva pronunciada que forma un río en zonas llanas
+= delta | terreno que crece en la desembocadura con los sedimentos del río
+= morrena | acumulación de rocas que arrastra y deja un glaciar
+= duna | montículo de arena acumulada por el viento
+= karst | paisaje de cuevas y simas creado al disolverse la caliza
+¿Qué forma tiene un valle excavado por un glaciar? | De U | De V | De S | De T | El hielo desgasta el fondo y también las paredes | Los ríos en su curso alto excavan valles en forma de V
+¿De dónde sale la energía que mueve el viento, los ríos y las olas? | Del Sol | Del núcleo de la Tierra | De los volcanes | De la Luna | El Sol calienta el aire y el agua y los pone en movimiento | El calor interno de la Tierra levanta montañas, pero no mueve los ríos
+¿Cómo se llaman las columnas de roca que crecen desde el suelo de una cueva? | Estalagmitas | Estalactitas | Morrenas | Meandros | Se forman con la cal de las gotas que caen | Las estalactitas cuelgan del techo
+> Ordena el trabajo de un agente geológico | arranca fragmentos | los transporta | los deposita | x: cuando la corriente pierde energía, suelta lo que llevaba
+~ Une cada forma con el agente que la crea | duna = viento | morrena = glaciar | playa = mar | meandro = río | x: cada agente deja formas propias en el paisaje
+& ¿Qué tipo de meteorización es? | Mecánica: hielo que rompe una grieta, raíces que abren la roca | Química: caliza que se disuelve, hierro que se oxida | x: la mecánica rompe sin cambiar la composición; la química transforma los minerales
+## geologia 2 La Tierra por dentro
+= corteza | capa más fina y externa de la Tierra
+= manto | capa intermedia y más voluminosa de la Tierra
+= núcleo | parte central de la Tierra, rica en hierro
+= seísmo | vibración del terreno por la rotura brusca de rocas
+= hipocentro | punto del interior donde se origina un terremoto
+= epicentro | punto de la superficie situado justo encima del origen de un terremoto
+= sismógrafo | aparato que registra las vibraciones del terreno
+= placa litosférica | gran fragmento rígido de la capa externa de la Tierra, que se desplaza
+¿Qué escala mide la energía que libera un terremoto? | La de magnitud de momento | La de Mohs | La de Beaufort | La de Celsius | Sustituyó a la conocida escala de Richter | La de Mohs mide dureza, la de Beaufort viento y la Celsius temperatura
+¿Por qué hay volcanes en Canarias? | Por el magma que asciende desde el manto | Porque chocan dos continentes | Porque llueve poco | Porque el mar es poco profundo | La explicación más aceptada es un punto caliente bajo la placa africana | Las islas están en el interior de una placa, lejos de sus bordes
+¿Qué hay que hacer si un terremoto te pilla dentro de casa? | Protegerte bajo una mesa resistente | Usar el ascensor | Salir corriendo por la escalera | Asomarte a la ventana | Evita los golpes de los objetos que caen | El ascensor puede quedarse parado, y las escaleras y los cristales son peligrosos
+> Ordena las capas desde la superficie hasta el centro | corteza | manto | núcleo externo | núcleo interno | x: el núcleo externo es líquido y el interno, sólido
+~ Une cada parte del volcán con su descripción | cráter = abertura por la que sale la lava | chimenea = conducto por el que sube el magma | cono = montaña de materiales expulsados | cámara magmática = depósito interior de roca fundida | x: el magma sube desde la cámara por la chimenea hasta el cráter
+## fisica 0 Medir y moverse
+= magnitud | propiedad que se puede medir, como la masa o el tiempo
+= unidad | cantidad que se toma como referencia al medir
+= trayectoria | línea que describe un cuerpo al moverse
+= desplazamiento | distancia en línea recta entre la posición inicial y la final
+= velocidad | cambio de posición en cada unidad de tiempo
+= aceleración | cambio de velocidad en cada unidad de tiempo
+= sistema de referencia | punto desde el que se describe si algo se mueve
+% La velocidad media | v = e : t | v es la velocidad, e el espacio recorrido y t el tiempo
+% La aceleración media | a = ( v − v₀ ) : t | v es la velocidad final, v₀ la inicial y t el tiempo
+¿Cuál es la unidad de tiempo en el Sistema Internacional? | El segundo | La hora | El minuto | El día | Su símbolo es s, sin punto | Las demás se usan a diario, pero se definen a partir del segundo
+En una gráfica de posición y tiempo, ¿qué significa una línea horizontal? | Que el cuerpo está parado | Que va muy deprisa | Que frena | Que acelera | El tiempo pasa y la posición no cambia | Si el cuerpo avanzara, la línea subiría o bajaría
+Un coche pasa de 90 km/h a 50 km/h. ¿Qué signo tiene su aceleración si avanza en sentido positivo? | Negativo | Positivo | Es cero | No se puede saber | La velocidad final es menor que la inicial | Sería cero si no cambiara la velocidad
+~ Une cada magnitud con su unidad | longitud = metro | masa = kilogramo | temperatura = kelvin | corriente eléctrica = amperio | x: son unidades básicas del Sistema Internacional
+## fisica 1 Las fuerzas
+= fuerza | interacción capaz de deformar un cuerpo o de cambiar su movimiento
+= peso | fuerza con la que un planeta atrae un cuerpo
+= masa | cantidad de materia de un cuerpo, que no cambia al ir a la Luna
+= rozamiento | fuerza que se opone al deslizamiento entre dos superficies
+= inercia | tendencia de un cuerpo a mantener su estado de reposo o de movimiento
+= dinamómetro | aparato con un muelle que mide fuerzas
+= elástico | dicho de un material: que recupera su forma al dejar de estirarlo
+% El peso | P = m · g | m es la masa en kilogramos y g la gravedad, unos 9,8 m/s² en la Tierra
+% La segunda ley de Newton | F = m · a | F es la fuerza total, m la masa y a la aceleración
+% El alargamiento de un muelle, según la ley de Hooke | F = k · ∆l | k es la constante del muelle y ∆l lo que se estira
+¿En qué unidad se mide la fuerza? | En newtons | En kilogramos | En julios | En vatios | Un newton da a 1 kg una aceleración de 1 m/s² | El kilogramo mide masa, el julio energía y el vatio potencia
+Empujas una pared y la pared te empuja a ti. ¿Qué ley lo explica? | La tercera ley de Newton | La ley de Hooke | La ley de Ohm | La primera ley de Newton | A toda acción le corresponde una reacción igual y opuesta | La primera habla de la inercia y la de Hooke, de los muelles
+¿Por qué hay que ponerse el cinturón de seguridad? | Porque el cuerpo sigue avanzando cuando el coche frena | Porque aumenta tu peso | Porque quita el rozamiento | Porque el coche pesa menos | Es la inercia, y el cinturón te sujeta | El peso no cambia al frenar
+& ¿Qué tipo de fuerza es? | De contacto: empujar una caja, rozamiento, tensión de una cuerda | A distancia: peso, atracción de un imán, fuerza entre cargas | x: las fuerzas a distancia actúan sin que los cuerpos se toquen
+## fisica 2 Energía y electricidad
+= energía | capacidad de producir cambios
+= calor | energía que pasa de un cuerpo caliente a otro más frío
+= conductor | material que deja pasar la corriente eléctrica
+= aislante | material que apenas deja pasar la corriente eléctrica
+= intensidad | cantidad de carga que pasa por un cable en cada segundo
+= resistencia | oposición de un material al paso de la corriente
+= voltaje | energía que recibe cada unidad de carga entre dos puntos de un circuito
+% La ley de Ohm | V = I · R | V es el voltaje, I la intensidad y R la resistencia
+% La potencia eléctrica | P = V · I | V es el voltaje e I la intensidad
+% La energía consumida por un aparato | E = P · t | P es la potencia y t el tiempo que está encendido
+¿Cómo se conectan los aparatos de una casa para que uno funcione aunque apagues otro? | En paralelo | En serie | En cortocircuito | En fila | Cada aparato tiene su propio camino | En serie, al abrir un punto se apaga todo
+¿Cómo llega a la Tierra la energía del Sol? | Por radiación | Por conducción | Por convección | Por contacto | Puede viajar por el vacío | La conducción y la convección necesitan materia
+& Clasifica las fuentes de energía | Renovable: sol, viento, mareas | No renovable: carbón, petróleo, uranio | x: las renovables no se agotan con el uso
+~ Une cada aparato con la energía útil que da | ventilador = movimiento | estufa = calor | bombilla = luz | altavoz = sonido | x: todos transforman la energía eléctrica en otra forma de energía
+## quimica 0 La materia
+= mezcla | unión de varias sustancias que conservan sus propiedades
+= disolución | mezcla homogénea en la que no se distinguen los componentes
+= soluto | sustancia que se disuelve y está en menor cantidad
+= disolvente | sustancia en la que se disuelve otra
+= densidad | masa que corresponde a cada unidad de volumen
+= sublimación | paso directo de sólido a gas
+= condensación | paso de gas a líquido
+= fusión | paso de sólido a líquido
+¿Cómo están las partículas de un gas? | Muy separadas y moviéndose libremente | Fijas y ordenadas | Juntas y quietas | Pegadas en capas | Por eso un gas ocupa todo el recipiente | En un sólido están muy juntas y solo vibran
+¿Qué técnica separa dos líquidos que hierven a distinta temperatura? | La destilación | La filtración | La decantación | La imantación | Se evapora antes el que hierve a menos temperatura | La decantación separa líquidos que no se mezclan, como agua y aceite
+> Ordena de menor a mayor movimiento de las partículas | hielo | agua líquida | vapor de agua | x: al calentar, las partículas se mueven cada vez más
+& ¿Qué es cada cosa? | Sustancia pura: agua destilada, oro, oxígeno | Mezcla: aire, agua de mar, leche | x: las mezclas se pueden separar por métodos físicos
+~ Une cada mezcla con la forma de separarla | arena y agua = filtración | agua y aceite = decantación | hierro y arena = imán | agua y sal = evaporación | x: se elige el método según la propiedad en que se diferencian
+## quimica 1 Átomos y tabla periódica
+= protón | partícula con carga positiva
+= electrón | partícula con carga negativa que se mueve alrededor del núcleo
+= neutrón | partícula sin carga eléctrica del núcleo
+= número atómico | cantidad de protones que tiene un átomo
+= número másico | suma de protones y neutrones de un átomo
+= isótopos | átomos del mismo elemento con distinto número de neutrones
+= ion | átomo o grupo de átomos con carga eléctrica
+= elemento | sustancia formada por un solo tipo de átomos
+¿Qué científico descubrió el núcleo del átomo al lanzar partículas contra una lámina de oro? | Rutherford | Dalton | Thomson | Bohr | Algunas partículas rebotaban, así que había algo pequeño y denso | Thomson había descubierto antes el electrón
+¿Qué tienen en común los elementos de una misma columna de la tabla periódica? | Propiedades químicas parecidas | La misma masa | El mismo número de protones | El mismo color | Tienen los mismos electrones en la última capa, salvo excepciones como el helio | El número de protones es distinto en cada elemento
+Un átomo neutro pierde un electrón. ¿En qué se convierte? | En un ion positivo | En un ion negativo | En un isótopo | En otro elemento | Le queda un protón más que electrones | Para ser otro elemento tendría que cambiar el número de protones
+~ Une cada símbolo con su elemento | Na = sodio | K = potasio | Fe = hierro | Ag = plata | Au = oro | x: muchos símbolos vienen del nombre en latín
+> Ordena los modelos atómicos del más antiguo al más moderno | Dalton | Thomson | Rutherford | Bohr | x: cada modelo explicó algo que el anterior no podía explicar
+& Clasifica los elementos | Metales: hierro, cobre, sodio | No metales: oxígeno, cloro, azufre | x: los metales suelen ceder electrones y los no metales suelen ganarlos
+## quimica 2 Compuestos y reacciones
+= reactivo | sustancia que hay antes de una reacción química
+= producto | sustancia nueva que aparece en una reacción química
+= catalizador | sustancia que acelera una reacción sin gastarse
+= combustión | reacción rápida con oxígeno que desprende luz y calor
+= óxido | compuesto formado por oxígeno y otro elemento
+= molécula | grupo de átomos unidos entre sí
+= masa molecular | suma de las masas de todos los átomos de una fórmula
+= ajustar | colocar coeficientes para que haya los mismos átomos a cada lado
+¿Qué dice la ley de Lavoisier? | Que la masa total no cambia en una reacción | Que los gases no pesan | Que siempre se desprende calor | Que los átomos desaparecen | Los átomos solo se reorganizan | Por eso hay que ajustar las ecuaciones químicas
+¿Qué compuesto es CO₂? | Dióxido de carbono | Monóxido de carbono | Carbonato | Óxido de cobalto | El prefijo «di» indica dos átomos de oxígeno | El monóxido de carbono, CO, tiene solo uno y es muy tóxico
+¿Qué hace que una pastilla efervescente se disuelva más deprisa? | Triturarla | Usar agua muy fría | Usar menos agua | Dejarla entera | Hay más superficie en contacto con el agua | El frío hace más lentas las reacciones
+& ¿Qué cambio es? | Físico: romper un vaso, derretir hielo, doblar papel | Químico: quemar papel, oxidarse un clavo, hacer la digestión | x: en un cambio químico aparecen sustancias nuevas
+> Monta la reacción en la que se forma agua | 2 H₂ | + | O₂ | → | 2 H₂O | x: hay cuatro átomos de hidrógeno y dos de oxígeno a cada lado
+~ Une cada fórmula con su nombre | H₂O = agua | NH₃ = amoniaco | NaCl = cloruro de sodio | CH₄ = metano | x: la fórmula dice qué átomos hay y en qué proporción
+## lengua 0 Palabras y oraciones
+= morfema | unidad mínima de la lengua que tiene significado
+= lexema | parte de la palabra que lleva el significado principal
+= palabra derivada | la que se forma añadiendo un prefijo o un sufijo
+= palabra compuesta | la que se forma uniendo dos o más raíces
+= complemento directo | función que se puede sustituir por «lo», «la», «los» o «las»
+= atributo | función que acompaña a «ser», «estar» o «parecer» y se sustituye por «lo»
+= sujeto | función que concuerda con el verbo en número y persona
+= complemento agente | función que dice quién hace la acción en una oración pasiva
+¿Qué función hace «a mi prima» en «Di el libro a mi prima»? | Complemento indirecto | Complemento directo | Sujeto | Atributo | Se sustituye por «le»: «Le di el libro» | El complemento directo es «el libro»: «Lo di»
+¿Cuál de estas palabras es parasintética? | Enrojecer | Rojizo | Pelirrojo | Rojo | Lleva a la vez un prefijo y un sufijo, y no existe «rojecer» | «Rojizo» solo tiene sufijo y «pelirrojo» es compuesta
+¿Qué oración es impersonal? | Ha llovido toda la noche | Juegan en el parque mis primos | Me gusta el cine | Ana canta bien | Los verbos de fenómenos meteorológicos no tienen sujeto | En «Me gusta el cine» el sujeto es «el cine»
+& ¿Cómo se ha formado cada palabra? | Derivada: panadero, infeliz, florista | Compuesta: sacacorchos, lavavajillas, bocacalle | x: las derivadas llevan afijos y las compuestas unen raíces
+> Ordena la oración | Los alumnos | entregaron | el trabajo | a su profesora | ayer | x: el orden más habitual es sujeto, verbo y complementos
+? Escribe con su tilde, si la lleva: «arbol» | árbol | es llana y termina en «l», por eso lleva tilde
+## lengua 1 Textos y comunicación
+= coherencia | propiedad por la que un texto trata un tema con ideas bien ordenadas
+= cohesión | propiedad por la que las partes de un texto están bien enlazadas
+= adecuación | propiedad por la que un texto se ajusta a la situación y al destinatario
+= conector | palabra o expresión que enlaza ideas, como «sin embargo»
+= tesis | idea que se defiende en una argumentación
+= editorial | artículo sin firma que da la opinión del periódico
+= noticia | relato objetivo de un hecho reciente de interés
+= hiperónimo | palabra de significado amplio que incluye a otras, como «flor»
+¿Qué indica «no obstante»? | Contraste | Causa | Consecuencia | Orden | Equivale a «sin embargo» | Para la causa se usa «porque» y para la consecuencia, «por tanto»
+¿Qué tipo de texto es una receta de cocina? | Instructivo | Narrativo | Argumentativo | Descriptivo | Explica los pasos que hay que seguir | El narrativo cuenta hechos y el argumentativo defiende una idea
+¿Cuál de estas lenguas de España no procede del latín? | El euskera | El gallego | El catalán | El castellano | Su origen es anterior a los romanos y no se le conoce parentesco seguro | Las otras tres son lenguas románicas
+~ Une cada conector con lo que expresa | además = suma | sin embargo = contraste | por tanto = consecuencia | por ejemplo = aclaración | x: los conectores guían al lector
+> Ordena las partes de una argumentación | introducción | tesis | argumentos | conclusión | x: es el orden más habitual, aunque la tesis también puede ir al final
+& ¿Qué registro es? | Formal: le ruego que me disculpe, un cordial saludo | Coloquial: qué pasada, ahora mismo voy pitando | x: el registro se elige según con quién hablamos y dónde
+## lengua 2 De la Edad Media al Barroco
+= juglar | artista que recitaba y cantaba de pueblo en pueblo
+= cantar de gesta | poema que cuenta las hazañas de un héroe medieval
+= mester de clerecía | escuela de poetas cultos medievales que usaban la cuaderna vía
+= soneto | poema de catorce versos endecasílabos: dos cuartetos y dos tercetos
+= romance | poema de versos octosílabos con rima asonante en los pares
+= novela picaresca | relato de un protagonista pobre que cuenta su vida y sus mañas
+= culteranismo | estilo barroco de lenguaje muy adornado, propio de Góngora
+= conceptismo | estilo barroco de ideas ingeniosas y dobles sentidos, propio de Quevedo
+¿Quién escribió «Coplas por la muerte de su padre»? | Jorge Manrique | Garcilaso de la Vega | Gonzalo de Berceo | Lope de Vega | Es una elegía del siglo XV | Garcilaso es ya del Renacimiento y Berceo, del siglo XIII
+¿Quién es el autor de «El Lazarillo de Tormes»? | No se sabe con seguridad | Miguel de Cervantes | Francisco de Quevedo | Fernando de Rojas | Se publicó como anónimo en 1554 | Quevedo escribió otra novela picaresca, «El Buscón»
+¿Qué obra escribió Lope de Vega? | Fuenteovejuna | La Celestina | El Quijote | La vida es sueño | Cuenta la rebelión de un pueblo contra el comendador | «La vida es sueño» es de Calderón y «La Celestina», de Fernando de Rojas
+> Ordena las obras de la más antigua a la más moderna | Cantar de mio Cid | La Celestina | El Lazarillo de Tormes | El Quijote | x: van del siglo XIII al XVII
+~ Une cada obra con su autor | El Quijote = Cervantes | La vida es sueño = Calderón | El Buscón = Quevedo | Milagros de Nuestra Señora = Berceo | x: los tres primeros vivieron en el Siglo de Oro y Berceo en la Edad Media
+## mates 0 Números y progresiones
+= número racional | el que se puede escribir como fracción de dos enteros
+= número irracional | el que tiene infinitos decimales que no se repiten en periodo
+= fracción irreducible | la que ya no se puede simplificar más
+= notación científica | forma de escribir números muy grandes o muy pequeños con potencias de 10
+= sucesión | lista ordenada de números que sigue una regla
+= progresión aritmética | lista en la que siempre se suma la misma cantidad
+= progresión geométrica | lista en la que siempre se multiplica por la misma cantidad
+= error absoluto | diferencia entre el valor real y el aproximado, sin signo
+% El producto de potencias de la misma base | aᵐ · aⁿ = aᵐ⁺ⁿ | se deja la base y se suman los exponentes
+% El término general de una progresión aritmética | aₙ = a₁ + ( n − 1 ) · d | a₁ es el primer término y d lo que se suma cada vez
+% El término general de una progresión geométrica | aₙ = a₁ · rⁿ⁻¹ | a₁ es el primer término y r la razón por la que se multiplica
+¿Cuánto vale una potencia de exponente 0, si la base no es 0? | 1 | 0 | La propia base | 10 | Al dividir una potencia entre sí misma queda a⁰, y el resultado es 1 | El exponente 1 es el que deja la propia base
+¿Qué significa un exponente negativo? | El inverso de la potencia positiva | Un número negativo | Una resta | Una raíz | Por ejemplo, 2⁻³ es 1 entre 2³ | El resultado de 2⁻³ es pequeño, pero positivo
+& Clasifica los números | Racional: 3/4, 0,5, −2 | Irracional: √2, π, √5 | x: los racionales tienen decimales finitos o periódicos
+## mates 1 Álgebra y funciones
+= monomio | expresión con un número y letras que solo se multiplican, como 3x²
+= polinomio | suma de varios monomios
+= ecuación | igualdad con letras que solo es cierta para algunos valores
+= identidad | igualdad con letras que es cierta para cualquier valor
+= función | relación que da a cada valor de x un único valor de y
+= pendiente | número que dice cuánto sube o baja una recta al avanzar una unidad
+= dominio | conjunto de valores de x para los que existe la función
+% El cuadrado de una suma | ( a + b )² = a² + 2ab + b² | cuadrado del primero, doble del primero por el segundo y cuadrado del segundo
+% La suma por diferencia | ( a + b ) · ( a − b ) = a² − b² | el resultado es una diferencia de cuadrados
+% Las soluciones de una ecuación de segundo grado | x = ( −b ± √(b² − 4ac) ) : 2a | a, b y c son los coeficientes de ax² + bx + c = 0
+% La ecuación de una recta | y = m · x + n | m es la pendiente y n el punto donde corta al eje vertical
+Si el discriminante b² − 4ac es negativo, ¿cuántas soluciones reales tiene la ecuación? | Ninguna | Una | Dos | Infinitas | No hay raíz cuadrada real de un número negativo | Con discriminante positivo hay dos, y con cero, una doble
+¿Qué método para resolver sistemas consiste en despejar una incógnita y llevarla a la otra ecuación? | Sustitución | Reducción | Igualación | Gráfico | Así queda una sola ecuación con una incógnita | En igualación se despeja la misma incógnita en las dos
+> Ordena los pasos para resolver una ecuación con denominadores | quitar denominadores | quitar paréntesis | agrupar términos | despejar la incógnita | x: se simplifica poco a poco hasta dejar la letra sola
+## mates 2 Geometría y azar
+= mediatriz | recta perpendicular a un segmento por su punto medio
+= bisectriz | semirrecta que divide un ángulo en dos partes iguales
+= traslación | movimiento que desplaza una figura sin girarla
+= media | suma de todos los datos dividida entre cuántos son
+= mediana | dato que queda en el centro al ordenarlos
+= moda | dato que más se repite
+= experimento aleatorio | prueba cuyo resultado no se puede saber de antemano
+% El teorema de Pitágoras | a² = b² + c² | a es la hipotenusa, y b y c los catetos
+% El volumen de un cilindro | V = π · r² · h | r es el radio de la base y h la altura
+% El volumen de una esfera | V = 4/3 · π · r³ | r es el radio
+% El volumen de un cono | V = 1/3 · π · r² · h | es la tercera parte del cilindro con la misma base y altura
+% La regla de Laplace | P = casos favorables : casos posibles | sirve si todos los resultados son igual de probables
+¿Cuánto vale la probabilidad de un suceso seguro? | 1 | 0 | 100 | 0,5 | Ocurre siempre, es decir, el 100 % de las veces | Cero es la probabilidad del suceso imposible
+¿Qué medida indica si los datos están muy separados de la media? | La desviación típica | La moda | La mediana | La frecuencia | Cuanto mayor es, más dispersos están | La moda y la mediana resumen el centro, no la dispersión
+## ingles 0 Everyday life
+= used to | expression for past habits that are not true now
+= although | word that joins two contrasting ideas
+= borrow | to take something and give it back later
+= lend | to give something to someone for a time
+= neighbour | a person who lives near you
+= journey | the act of travelling from one place to another
+= crowded | full of people
+= reliable | that you can trust or depend on
+I ___ TV when the phone rang. | was watching | watched | am watching | have watched | Acción en curso interrumpida por otra: past continuous | «Watched» contaría la acción completa, no lo que estaba pasando
+She has lived here ___ 2015. | since | for | ago | during | «Since» va con el momento en que empezó | «For» va con una duración: for ten years
+If it rains, we ___ at home. | will stay | would stay | stayed | had stayed | Primer condicional: if + presente, will + infinitivo | «Would stay» es del segundo condicional
+> Ordena la frase | Have | you | ever | been | to | Scotland? | x: en present perfect, «ever» va delante del participio
+~ Une cada verbo con su participio | write = written | go = gone | eat = eaten | buy = bought | x: son irregulares y se usan en el present perfect
+? Escribe en inglés el pasado simple de «teach» | taught | es un verbo irregular: teach, taught, taught
+## ingles 1 Opinions and plans
+= environment | the natural world around us
+= waste | things that people throw away
+= improve | to make something better
+= advice | an opinion about what someone should do
+= skill | the ability to do something well
+= disappointed | sad because something was not as good as expected
+= exhausted | extremely tired
+= choose | to decide which thing you want
+You ___ see a doctor. You look ill. | should | must to | ought | shouldn't | «Should» sirve para dar consejos | «Must» nunca lleva «to» detrás, y «ought» sí lo necesita
+This is the boy ___ won the race. | who | which | whose | where | «Who» se refiere a personas | «Which» es para cosas y «whose» indica posesión
+English ___ all over the world. | is spoken | speaks | is speaking | spoke | Pasiva: to be + participio | El inglés no habla: lo hablan las personas
+I'm not used to ___ up early. | getting | get | got | have got | Después de «be used to» el verbo va en -ing | No lo confundas con «used to get», que es un hábito del pasado
+> Ordena la frase | If | I | were | you, | I | would | apologise | x: «If I were you» se usa para dar consejos
+& ¿Contable o incontable? | Countable: idea, job, suitcase | Uncountable: advice, information, luggage | x: los incontables no llevan «a» ni plural
+## ingles 2 Phrasal verbs and reporting
+= give up | to stop doing something
+= look after | to take care of someone
+= find out | to discover information
+= put off | to delay something until later
+= get on with | to have a good relationship with someone
+= turn down | to refuse an offer
+= run out of | to have no more of something
+= look forward to | to feel happy about something that is going to happen
+«I am tired», she said. → She said that she ___ tired. | was | is | has been | will be | En estilo indirecto, el presente pasa a pasado | «Is» repetiría las palabras tal cual
+He asked me where I ___. | lived | did I live | do I live | I lived | En preguntas indirectas el orden es sujeto y verbo | No se usa «do» ni «did»
+I wish I ___ more free time. | had | have | will have | am having | «Wish» + pasado expresa un deseo sobre el presente | El presente no funciona porque no es real
+~ Une cada phrasal verb con su significado | set off = start a journey | carry on = continue | break down = stop working | grow up = become an adult | x: la partícula cambia por completo el significado del verbo
+> Ordena la frase | She | told | me | not | to | open | the | window | x: las órdenes negativas se cuentan con «not to» + infinitivo
+## geografia 0 Población y ciudades
+= densidad de población | habitantes que hay de media en cada kilómetro cuadrado
+= natalidad | número de nacimientos en relación con la población
+= mortalidad | número de defunciones en relación con la población
+= emigrante | persona que se marcha de su lugar de origen
+= inmigrante | persona que llega a vivir a un lugar
+= éxodo rural | marcha masiva del campo a la ciudad
+= despoblación | pérdida continuada de habitantes en una zona
+= conurbación | conjunto de ciudades que crecen hasta juntarse
+¿Cómo se llama el gráfico que muestra la población por edad y sexo? | Pirámide de población | Climograma | Plano | Perfil topográfico | Una base ancha indica que hay muchos niños | El climograma muestra temperaturas y lluvias
+¿Cuál es el país más poblado del mundo? | India | China | Estados Unidos | Indonesia | Superó a China en 2023, según la ONU | China ocupó el primer puesto durante siglos
+¿Qué es el crecimiento natural de la población? | Nacimientos menos defunciones | Inmigrantes menos emigrantes | Nacimientos más inmigrantes | Habitantes entre superficie | No tiene en cuenta las migraciones | Los habitantes entre la superficie dan la densidad
+& ¿Qué es cada zona de la ciudad? | Centro histórico: catedral, calles estrechas, plaza mayor | Periferia: polígono industrial, centro comercial, urbanización | x: las ciudades europeas crecieron desde el centro hacia fuera
+~ Une cada país con su capital | Canadá = Ottawa | Australia = Canberra | Brasil = Brasilia | Turquía = Ankara | x: en estos países la capital no es la ciudad más poblada
+## geografia 1 La economía
+= sector primario | actividades que obtienen recursos de la naturaleza
+= sector secundario | actividades que transforman las materias primas
+= sector terciario | actividades que prestan servicios
+= importación | compra de productos a otros países
+= exportación | venta de productos a otros países
+= PIB | valor de todo lo que produce un país en un año
+= globalización | proceso que conecta las economías y las culturas de todo el mundo
+= deslocalización | traslado de una fábrica a otro país para gastar menos
+¿Qué agricultura busca producir mucho en poca superficie? | La intensiva | La extensiva | La de subsistencia | La itinerante | Usa riego, abonos o invernaderos | La extensiva ocupa mucho terreno con menos gasto por hectárea
+¿Qué sector emplea a más personas en España? | El de servicios | La agricultura | La industria | La construcción | Incluye comercio, turismo, sanidad y educación | Ocurre en casi todas las economías desarrolladas
+¿Qué es una materia prima? | Un recurso natural sin transformar | Un producto terminado | Un servicio | Un impuesto | Por ejemplo, el algodón o el hierro | Con ellas la industria fabrica los productos
+& ¿De qué sector es cada trabajo? | Primario: pescadora, agricultor, minero | Secundario: albañil, obrera textil, soldadora | Terciario: médica, camarero, profesora | x: la minería suele contarse en el primario, porque extrae recursos
+> Ordena el camino de una camiseta | cultivar algodón | hacer el hilo | tejer la tela | coser la prenda | venderla en la tienda | x: pasa por los tres sectores económicos
+## geografia 2 Retos del planeta
+= desarrollo sostenible | progreso que cubre las necesidades de hoy sin perjudicar a las generaciones futuras
+= efecto invernadero | retención del calor por algunos gases de la atmósfera
+= huella ecológica | superficie necesaria para producir lo que consumimos y absorber los residuos
+= desertificación | degradación de las tierras secas por el clima y la acción humana
+= refugiado | persona que huye de su país por guerra o persecución
+= comercio justo | intercambio que garantiza un pago digno a quien produce
+= ONG | organización privada sin ánimo de lucro que trabaja por el bien común
+= biodiversidad | variedad de seres vivos de un lugar
+¿Cuántos Objetivos de Desarrollo Sostenible aprobó la ONU en 2015? | 17 | 10 | 7 | 27 | Forman la Agenda 2030 | Veintisiete son los países de la Unión Europea
+¿Qué mide el IDH? | Salud, educación e ingresos | Solo el dinero | La contaminación | El número de habitantes | Es el índice de desarrollo humano de la ONU | El PIB solo mide la producción económica
+¿Qué gas de efecto invernadero aumenta sobre todo al quemar combustibles fósiles? | El dióxido de carbono | El oxígeno | El nitrógeno | El helio | Es la principal causa del calentamiento actual | El nitrógeno y el oxígeno forman casi todo el aire, pero no retienen ese calor
+& ¿Ayuda al clima o lo empeora? | Ayuda: ir en bici, reparar la ropa, plantar árboles | Empeora: quemar carbón, talar selvas, tirar comida | x: reducir emisiones y residuos frena el cambio climático
+~ Une cada organismo con su tarea | Unicef = infancia | OMS = salud | FAO = alimentación | Unesco = educación y cultura | x: todos forman parte de las Naciones Unidas
+## historia 0 El siglo XVI
+= humanismo | movimiento que puso al ser humano en el centro del pensamiento
+= Renacimiento | etapa artística que recuperó los modelos de Grecia y Roma
+= mecenas | persona rica que protege y paga a los artistas
+= Reforma | movimiento religioso que Lutero inició en 1517
+= Contrarreforma | respuesta de la Iglesia católica al protestantismo
+= monarquía autoritaria | forma de gobierno en la que el rey refuerza su poder sobre la nobleza
+= carabela | barco ligero que usaron los navegantes ibéricos
+= encomienda | sistema por el que un colono recibía el trabajo o los tributos de indígenas
+¿Quién completó la primera vuelta al mundo? | Juan Sebastián Elcano | Cristóbal Colón | Vasco da Gama | Hernán Cortés | Volvió en 1522 con la nao Victoria | Magallanes comenzó el viaje, pero murió en Filipinas
+¿Qué imperio conquistó Hernán Cortés? | El azteca | El inca | El romano | El otomano | Tomó Tenochtitlan en 1521 | El inca lo conquistó Pizarro en Perú
+¿Qué reino se unió a la monarquía de Felipe II en 1580? | Portugal | Francia | Inglaterra | Nápoles | La unión duró hasta 1640 | Nápoles ya pertenecía a la Corona
+> Ordena los hechos del más antiguo al más moderno | llegada a América | Reforma de Lutero | vuelta al mundo de Elcano | batalla de Lepanto | Armada Invencible | x: sucedieron en 1492, 1517, 1522, 1571 y 1588
+~ Une cada artista con su obra | Leonardo = La Gioconda | Miguel Ángel = la Capilla Sixtina | Botticelli = El nacimiento de Venus | El Greco = El entierro del conde de Orgaz | x: los tres primeros trabajaron en Italia y el Greco, en Toledo
+## historia 1 El siglo XVII
+= valido | persona de confianza del rey que gobernaba en su nombre
+= absolutismo | sistema en el que el monarca concentra todos los poderes
+= parlamentarismo | sistema en el que una asamblea limita el poder del rey
+= mercantilismo | doctrina que mide la riqueza de un país por su oro y su plata
+= Barroco | estilo de contrastes, movimiento y emoción del siglo XVII
+= claroscuro | contraste fuerte entre luces y sombras en un cuadro
+= morisco | musulmán convertido al cristianismo, expulsado de España desde 1609
+= tercio | unidad de infantería de la monarquía hispánica
+¿Quién fue el valido de Felipe IV? | El conde-duque de Olivares | El duque de Lerma | Godoy | El duque de Alba | Quiso que todos los reinos pagaran soldados, con la Unión de Armas | Lerma lo fue de Felipe III
+¿Qué paz puso fin a la guerra de los Treinta Años? | La de Westfalia | La de Utrecht | La de Versalles | La de los Pirineos | Se firmó en 1648 | La de los Pirineos, de 1659, acabó la guerra entre España y Francia
+¿Qué rey francés representa el absolutismo? | Luis XIV | Luis XVI | Enrique IV | Napoleón | Lo llamaban el Rey Sol y vivió en Versalles | Luis XVI fue el rey de la Revolución francesa
+> Ordena a los reyes de la casa de Austria en España | Carlos I | Felipe II | Felipe III | Felipe IV | Carlos II | x: reinaron desde 1516 hasta 1700
+~ Une cada pintor con su cuadro | Velázquez = Las meninas | Rembrandt = La ronda de noche | Zurbarán = Agnus Dei | Murillo = Niños comiendo uvas y melón | x: todos son pintores barrocos
+& ¿Quién formaba cada grupo de la sociedad? | Privilegiados: nobleza, clero | No privilegiados: campesinos, artesanos, burgueses | x: los privilegiados apenas pagaban impuestos
+## historia 2 El siglo XVIII
+= Ilustración | movimiento que confiaba en la razón y la educación para mejorar la sociedad
+= despotismo ilustrado | gobierno que aplica reformas sin contar con el pueblo
+= Enciclopedia | obra francesa que reunió los saberes de la época
+= división de poderes | idea de separar quien hace las leyes, quien gobierna y quien juzga
+= fisiocracia | doctrina que ve en la agricultura el origen de la riqueza
+= soberanía nacional | principio que dice que el poder pertenece al conjunto de los ciudadanos
+= estamento | grupo social en el que se entraba sobre todo por nacimiento
+= neoclasicismo | estilo sobrio que volvió a imitar el arte antiguo en el siglo XVIII
+¿Qué filósofo defendió separar los poderes del Estado? | Montesquieu | Voltaire | Rousseau | Descartes | Lo explicó en «El espíritu de las leyes» | Rousseau defendió la soberanía popular
+¿Qué dinastía llegó a España después de la guerra de Sucesión? | Los Borbones | Los Austrias | Los Trastámara | Los Saboya | Felipe V fue el primero | Los Austrias acabaron con la muerte de Carlos II, sin hijos
+¿Qué hicieron los Decretos de Nueva Planta? | Suprimir las instituciones propias de la Corona de Aragón | Repartir tierras | Abolir la Inquisición | Crear el Parlamento | Felipe V unificó las leyes según el modelo de Castilla | La Inquisición no desapareció del todo hasta 1834
+> Ordena a los reyes Borbones del siglo XVIII | Felipe V | Fernando VI | Carlos III | Carlos IV | x: Carlos III, hijo de Felipe V, fue hermanastro de Fernando VI
+& ¿Qué defendían? | Ilustrados: educación para todos, crítica a la superstición, división de poderes | Absolutistas: poder divino del rey, privilegios de la nobleza | x: las ideas ilustradas prepararon las revoluciones
+~ Une cada hecho con su año | independencia de Estados Unidos = 1776 | Revolución francesa = 1789 | paz de Utrecht = 1713 | x: las dos revoluciones acabaron con el Antiguo Régimen en sus territorios

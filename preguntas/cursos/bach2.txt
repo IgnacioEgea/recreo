@@ -1,0 +1,691 @@
+# 2º de Bachillerato, ciencias y letras. Real Decreto 243/2022
+## mates 0 Matrices, determinantes y sistemas
+= matriz | tabla de números ordenados en filas y columnas
+= determinante | número asociado a una matriz cuadrada
+= rango | número de filas linealmente independientes de una matriz
+= matriz traspuesta | la que se obtiene al cambiar filas por columnas
+= matriz identidad | la que tiene unos en la diagonal principal y ceros en el resto
+= sistema compatible determinado | el que tiene una única solución
+= sistema incompatible | el que no tiene solución
+= matriz inversa | la que multiplicada por la original da la identidad
+% El determinante de orden 2 | |A| = a · d − b · c | a y b forman la primera fila, y c y d la segunda
+% La inversa de una matriz | A⁻¹ = ( 1 : |A| ) · Adj(A)ᵗ | solo existe si el determinante no es cero
+% El determinante de un producto | |A · B| = |A| · |B| | vale para matrices cuadradas del mismo orden
+% La traspuesta de un producto | (A · B)ᵗ = Bᵗ · Aᵗ | el orden de los factores se invierte
+Según el teorema de Rouché-Frobenius, ¿cuándo es compatible un sistema? | Cuando coinciden los rangos de la matriz y la ampliada | Cuando el determinante es 0 | Cuando hay más ecuaciones que incógnitas | Siempre | Si además coinciden con el número de incógnitas, la solución es única | Si los rangos son distintos, no hay solución
+¿Cuándo se puede multiplicar A por B? | Cuando las columnas de A son tantas como las filas de B | Cuando tienen el mismo tamaño | Siempre | Cuando las dos son cuadradas de distinto orden | Cada fila de A se multiplica por cada columna de B | Tener el mismo tamaño es la condición para sumar
+& ¿Tiene inversa? | Sí: determinante 3, determinante −1 | No: determinante 0, matriz de dos filas y tres columnas | x: hace falta una matriz cuadrada con determinante distinto de cero
+## mates 1 Derivadas e integrales
+= función derivable | la que tiene recta tangente no vertical en cada punto
+= función convexa | dicho de y = x²: la que tiene la segunda derivada positiva
+= punto de inflexión | punto donde cambia la curvatura
+= optimizar | buscar el valor máximo o mínimo de una función
+= primitiva | función cuya derivada es la función dada
+= integral definida | número que mide el área con signo bajo una curva entre dos puntos
+= integración por partes | método que procede de la derivada de un producto
+% La regla de la cadena | (f(g(x)))' = f'(g(x)) · g'(x) | se deriva lo de fuera y se multiplica por la derivada de lo de dentro
+% La regla de Barrow | ∫ₐᵇ f = F(b) − F(a) | F es una primitiva de f
+% La integración por partes | ∫ u dv = u · v − ∫ v du | conviene elegir u para que su derivada sea más sencilla
+% La integral de una potencia | ∫ xⁿ dx = xⁿ⁺¹ : ( n + 1 ) + C | vale si n no es −1
+¿Qué asegura el teorema de Bolzano? | Que una función continua que cambia de signo se anula en algún punto intermedio | Que toda función tiene máximo | Que toda función es derivable | Que la integral es positiva | Sirve para demostrar que una ecuación tiene solución | Si la función no es continua, puede saltar de negativo a positivo sin pasar por cero
+¿Para qué se usa la regla de L'Hôpital? | Para límites indeterminados del tipo 0/0 o ∞/∞ | Para derivar productos | Para calcular áreas | Para resolver sistemas | Se deriva por separado el numerador y el denominador | No es lo mismo que derivar el cociente
+¿Cuánto vale ∫ 1/x dx? | ln |x| + C | −1/x² + C | x + C | eˣ + C | Es el caso que no cubre la fórmula de las potencias | −1/x² es la derivada de 1/x
+> Ordena los pasos para optimizar | escribir la función | derivar | igualar a cero | comprobar si es máximo o mínimo | interpretar el resultado | x: no olvides mirar también los extremos del intervalo
+## mates 2 Espacio y probabilidad
+= producto vectorial | vector perpendicular a otros dos
+= producto mixto | número que da el volumen del paralelepípedo formado por tres vectores, salvo el signo
+= vector normal | el que es perpendicular a un plano
+= rectas que se cruzan | las que no se cortan ni son paralelas
+= probabilidad condicionada | la de un suceso sabiendo que ha ocurrido otro
+= sucesos incompatibles | los que no pueden ocurrir a la vez
+= distribución binomial | la que cuenta éxitos en intentos independientes
+% El módulo del producto vectorial | |u × v| = |u| · |v| · sen α | es el área del paralelogramo que forman
+% La ecuación general del plano | A · x + B · y + C · z + D = 0 | (A, B, C) es un vector perpendicular al plano
+% El teorema de Bayes | P(A|B) = P(B|A) · P(A) : P(B) | permite pasar del efecto a la causa
+% La probabilidad de la unión | P(A∪B) = P(A) + P(B) − P(A∩B) | se resta lo que se ha contado dos veces
+% La probabilidad binomial | P(X=k) = C(n,k) · pᵏ · qⁿ⁻ᵏ | C(n,k) cuenta las formas de colocar los k éxitos
+Tres vectores tienen producto mixto cero. ¿Cómo son? | Coplanarios | Perpendiculares entre sí | Iguales | De módulo 1 | El volumen que forman es nulo | Son linealmente dependientes
+& ¿Qué posición tienen en el espacio? | Pueden ser dos rectas: se cruzan, son paralelas, se cortan | Pueden ser dos planos: coinciden, se cortan en una recta | x: dos planos distintos o son paralelos o se cortan en una recta
+## fisica 0 Campo gravitatorio
+= campo | región en la que una magnitud tiene un valor en cada punto
+= intensidad gravitatoria | fuerza que actúa por unidad de masa
+= momento angular | magnitud que se conserva cuando la fuerza es central
+= fuerza central | la que apunta siempre hacia un mismo punto
+= velocidad de escape | la mínima para alejarse para siempre de un astro
+= velocidad orbital | la que mantiene a un satélite en su órbita circular
+= geoestacionario | dicho de un satélite: que gira al ritmo de la Tierra y parece quieto
+% El campo gravitatorio | g = G · M : r² | M es la masa del astro y r la distancia a su centro
+% La energía potencial gravitatoria | Ep = −G · M · m : r | es cero en el infinito
+% La velocidad de escape | vₑ = √( 2 · G · M : R ) | no depende de la masa del cuerpo que escapa
+% La tercera ley de Kepler | T² = k · r³ | T es el periodo y r el radio de la órbita o su semieje mayor
+¿Dónde se mueve más deprisa un planeta? | Cerca del Sol, en el perihelio | Lejos del Sol, en el afelio | Siempre igual | A media distancia | Lo dice la segunda ley de Kepler: barre áreas iguales en tiempos iguales | Se debe a que se conserva el momento angular
+¿Por qué flotan los astronautas en la Estación Espacial? | Porque caen alrededor de la Tierra a la vez que la nave | Porque no hay gravedad | Porque no tienen masa | Porque hay aire a presión | Están en caída libre continua | A esa altura la gravedad es casi el 90 % de la de la superficie
+& ¿Qué signo tiene la energía mecánica de su órbita? | Negativa: satélite en órbita circular, planeta en órbita elíptica | Positiva: cometa en órbita hiperbólica | x: con energía negativa el cuerpo está ligado; con positiva, escapa
+## fisica 1 Electromagnetismo
+= campo eléctrico | fuerza que actúa por unidad de carga positiva
+= potencial eléctrico | energía potencial por unidad de carga
+= superficie equipotencial | la que tiene el mismo potencial en todos sus puntos
+= flujo magnético | medida de las líneas de campo que atraviesan una superficie
+= inducción | aparición de corriente al variar el flujo magnético
+= alternador | máquina que produce corriente alterna al girar una espira
+= transformador | aparato que cambia el voltaje de una corriente alterna
+% La ley de Coulomb | F = K · q₁ · q₂ : r² | K vale 9 · 10⁹ N·m²/C² en el vacío
+% La fuerza de Lorentz | F = q · v · B · sen α | α es el ángulo entre la velocidad y el campo
+% La fuerza sobre un cable con corriente | F = I · L · B · sen α | L es la longitud del cable
+% La ley de Faraday-Lenz | ε = −∆Φ : ∆t | el signo menos indica que la corriente se opone al cambio
+¿Qué le hace un campo magnético uniforme a una carga que entra perpendicular a él? | La hace girar en círculo | La frena | La acelera en línea recta | No le afecta | La fuerza es siempre perpendicular a la velocidad | Por eso no cambia su rapidez
+Acercas un imán a una espira y luego lo dejas quieto dentro. ¿Cuándo hay corriente? | Solo mientras se mueve | Solo cuando está quieto | Siempre | Nunca | Hace falta que cambie el flujo | Un flujo constante no induce corriente
+& ¿Eléctrico o magnético? | Campo eléctrico: líneas abiertas de la carga positiva a la negativa, actúa sobre cargas en reposo | Campo magnético: líneas cerradas, no tiene polos aislados conocidos | x: un campo variable de un tipo genera el otro
+## fisica 2 Ondas, luz y física moderna
+= longitud de onda | distancia entre dos puntos seguidos en el mismo estado de vibración
+= refracción | cambio de dirección de una onda al pasar a otro medio
+= difracción | desviación de una onda al encontrar un obstáculo o una rendija
+= reflexión total | fenómeno por el que la luz no sale de un medio, como en la fibra óptica
+= fotón | partícula de luz
+= efecto fotoeléctrico | emisión de electrones por un metal iluminado
+= semivida | tiempo en el que se desintegra la mitad de los núcleos
+= fusión nuclear | unión de núcleos ligeros que libera energía
+% La velocidad de una onda | v = λ · f | λ es la longitud de onda y f la frecuencia
+% La ley de Snell | n₁ · sen i = n₂ · sen r | n es el índice de refracción de cada medio
+% La energía de un fotón | E = h · f | h es la constante de Planck
+% La relación entre masa y energía | E = m · c² | c es la velocidad de la luz en el vacío
+% La longitud de onda de De Broglie | λ = h : ( m · v ) | toda partícula en movimiento tiene una onda asociada
+¿Qué le pasa al tono de una ambulancia que se acerca? | Se oye más agudo | Se oye más grave | No cambia | Desaparece | Es el efecto Doppler: llegan más ondas por segundo | Al alejarse se oye más grave
+Según la relatividad especial, ¿qué es igual para todos los observadores inerciales? | La velocidad de la luz en el vacío | El tiempo | La longitud | La simultaneidad | Es el segundo postulado de Einstein | El tiempo y la longitud dependen del observador
+> Ordena las ondas de menor a mayor frecuencia | radio | microondas | infrarrojo | luz visible | ultravioleta | rayos X | x: a mayor frecuencia, más energía tiene cada fotón
+& ¿Transversal o longitudinal? | Transversal: luz, onda en una cuerda | Longitudinal: sonido en el aire, muelle que se comprime | x: en la longitudinal se vibra en la misma dirección en que avanza la onda
+## quimica 0 Estructura y enlace
+= cuantización | idea de que la energía solo puede tomar ciertos valores
+= principio de incertidumbre | límite de Heisenberg para conocer a la vez posición y momento
+= número cuántico | valor que describe el estado de un electrón
+= hibridación | mezcla de orbitales de un átomo para formar enlaces
+= energía reticular | la que se intercambia al formarse un cristal iónico a partir de sus iones gaseosos
+= fuerzas de Van der Waals | atracciones débiles entre moléculas
+= paramagnético | dicho de un átomo: que tiene electrones desapareados
+= teoría de bandas | modelo que explica por qué los metales conducen
+% La energía de un fotón emitido | ∆E = h · c : λ | λ es la longitud de onda de la luz
+¿Qué forma tiene la molécula de metano, CH₄? | Tetraédrica | Plana cuadrada | Lineal | Angular | Cuatro pares de electrones enlazantes se alejan lo máximo posible | El agua es angular por sus dos pares no compartidos
+¿Por qué el CO₂ es apolar si sus enlaces son polares? | Porque es lineal y las polaridades se anulan | Porque no tiene electrones | Porque es un gas | Porque es iónico | Los dos momentos dipolares son iguales y opuestos | En el agua, como es angular, no se anulan
+¿Qué dice la regla de Hund? | Que los electrones ocupan orbitales de igual energía de uno en uno antes de emparejarse | Que caben diez electrones en un orbital | Que los orbitales s son esféricos | Que el núcleo no tiene carga | Quedan con espines paralelos | En un orbital caben como máximo dos electrones
+> Ordena de menor a mayor punto de ebullición | metano | dióxido de azufre | agua | cloruro de sodio | x: crecen las fuerzas: dispersión, dipolos, enlaces de hidrógeno y enlace iónico
+~ Une cada molécula con su geometría | BF₃ = triangular plana | NH₃ = pirámide trigonal | CO₂ = lineal | H₂O = angular | x: los pares de electrones sin compartir también ocupan espacio
+& ¿Qué hibridación tiene el carbono? | sp³: metano, etano | sp²: eteno, benceno | sp: etino | x: depende de cuántos átomos lo rodean
+## quimica 1 Energía, velocidad y equilibrio
+= entalpía | magnitud cuyo cambio es el calor de una reacción a presión constante
+= entropía | magnitud relacionada con el desorden de un sistema
+= proceso espontáneo | el que ocurre sin ayuda en unas condiciones dadas
+= energía de activación | la mínima necesaria para que los choques den productos
+= orden de reacción | suma de los exponentes de la ecuación de velocidad
+= equilibrio químico | estado en el que las dos reacciones opuestas van a la misma velocidad
+= cociente de reacción | valor que se compara con K para saber hacia dónde avanza un sistema
+% La energía de Gibbs | ∆G = ∆H − T · ∆S | si es negativa, el proceso es espontáneo
+% La ecuación de Arrhenius | k = A · e^(−Ea/RT) | relaciona la velocidad con la temperatura
+% La relación entre las constantes de equilibrio | Kp = Kc · (RT)^∆n | ∆n es el cambio en los moles de gas
+% La entalpía de una reacción | ∆H = ΣHf productos − ΣHf reactivos | cada entalpía de formación se multiplica por su coeficiente
+¿Qué hace un catalizador? | Baja la energía de activación | Cambia la constante de equilibrio | Aumenta la entalpía | Se consume | Hace que el equilibrio se alcance antes | No cambia ni K ni la energía de la reacción
+En N₂ + 3 H₂ ⇌ 2 NH₃, ¿qué pasa si se aumenta la presión reduciendo el volumen? | Se forma más amoniaco | Se forma menos amoniaco | No cambia nada | Se para la reacción | El sistema va hacia donde hay menos moles de gas | Es el principio de Le Châtelier
+& ¿Siempre espontáneo o nunca? | Siempre: ∆H negativa y ∆S positiva | Nunca: ∆H positiva y ∆S negativa | x: en los otros casos depende de la temperatura
+## quimica 2 Ácidos, redox y orgánica
+= ácido de Brønsted | sustancia que cede protones
+= base de Brønsted | sustancia que acepta protones
+= disolución reguladora | la que apenas cambia su pH al añadir un poco de ácido o de base
+= valoración | técnica para hallar una concentración desconocida
+= oxidante | sustancia que gana electrones
+= reductor | sustancia que pierde electrones
+= cátodo | electrodo donde se produce la reducción
+= ánodo | electrodo donde se produce la oxidación
+% El pH | pH = −log [H₃O⁺] | cada unidad multiplica o divide por diez la concentración
+% El producto iónico del agua | Kw = [H₃O⁺] · [OH⁻] | vale 10⁻¹⁴ a 25 °C
+% El potencial de una pila | E°pila = E°cátodo − E°ánodo | si es positivo, la pila funciona sola
+% La ley de Faraday de la electrolisis | m = M · I · t : ( n · F ) | n son los electrones y F vale unos 96.500 C/mol
+¿Qué pH tiene una disolución de sal de amonio, NH₄Cl? | Ácido | Básico | Neutro | No tiene | El ion amonio procede de una base débil y cede protones al agua | El cloruro, de un ácido fuerte, no reacciona con el agua
+¿Qué reacción une muchas moléculas de eteno para dar polietileno? | Polimerización por adición | Esterificación | Combustión | Eliminación | Se abren los dobles enlaces | La esterificación une un ácido y un alcohol, y suelta agua
+~ Une cada reacción orgánica con lo que ocurre | adición = se rompe un enlace múltiple | eliminación = aparece un enlace múltiple | sustitución = un átomo ocupa el lugar de otro | x: reconocerlas permite predecir el producto
+## biologia 0 Biomoléculas
+= bioelemento | elemento químico que forma parte de los seres vivos
+= monosacárido | azúcar más sencillo, como la glucosa
+= polisacárido | cadena larga de azúcares, como el almidón
+= lípido | biomolécula insoluble en agua, como las grasas y el colesterol
+= aminoácido | unidad que forma las proteínas
+= desnaturalización | pérdida de la forma de una proteína
+= enlace peptídico | unión entre aminoácidos
+= coenzima | molécula orgánica que ayuda a una enzima
+¿Qué propiedad del agua permite que suba por el xilema? | La cohesión entre sus moléculas | Su color | Su baja densidad como vapor | Su sabor | Se debe a los enlaces de hidrógeno | También ayuda la adhesión a las paredes
+¿Qué enlace une los monosacáridos? | El O-glucosídico | El peptídico | El éster | El fosfodiéster | Se forma con pérdida de una molécula de agua | El peptídico une aminoácidos y el fosfodiéster, nucleótidos
+¿Qué sucede si se supera mucho la temperatura óptima de una enzima? | Pierde su forma y deja de funcionar | Trabaja cada vez más | Se convierte en azúcar | Cambia de sustrato | Se desnaturaliza | Por eso la fiebre muy alta es peligrosa
+& Clasifica las biomoléculas | Glúcidos: celulosa, lactosa, glucógeno | Lípidos: colesterol, cera, fosfolípido | Proteínas: hemoglobina, colágeno, amilasa | x: cada grupo tiene sus unidades y sus enlaces
+> Ordena los niveles de estructura de una proteína | secuencia de aminoácidos | hélice o lámina | forma tridimensional | unión de varias cadenas | x: son las estructuras primaria, secundaria, terciaria y cuaternaria
+~ Une cada vitamina con la enfermedad que causa su falta | C = escorbuto | D = raquitismo | B₁ = beriberi | A = ceguera nocturna | x: las necesitamos en cantidades pequeñas, pero son imprescindibles
+## biologia 1 Célula y metabolismo
+= metabolismo | conjunto de reacciones químicas de una célula
+= catabolismo | reacciones que rompen moléculas y liberan energía
+= anabolismo | reacciones que construyen moléculas y gastan energía
+= ATP | molécula que sirve de moneda de energía en la célula
+= ósmosis | paso de agua a través de una membrana semipermeable
+= transporte activo | paso de sustancias contra gradiente con gasto de energía
+= glucólisis | ruta que rompe la glucosa en dos moléculas de ácido pirúvico
+= fermentación | obtención de energía sin oxígeno ni cadena respiratoria
+¿Dónde tiene lugar el ciclo de Krebs en una célula eucariota? | En la matriz mitocondrial | En el citosol | En el núcleo | En el estroma del cloroplasto | Allí se completa la oxidación de la materia orgánica | La glucólisis ocurre en el citosol y el ciclo de Calvin, en el estroma
+¿Qué le pasa a un glóbulo rojo en agua destilada? | Se hincha y estalla | Se arruga | No cambia | Se divide | El agua entra porque fuera hay menos solutos | En una disolución muy salada se arruga
+¿De dónde procede el oxígeno que liberan las plantas en la fotosíntesis? | Del agua | Del dióxido de carbono | De la glucosa | Del nitrato | El agua se rompe en la fase luminosa | El dióxido de carbono aporta el carbono de los azúcares
+> Ordena la respiración aerobia de la glucosa | glucólisis | formación de acetil-CoA | ciclo de Krebs | cadena de electrones | x: la mayor parte del ATP se obtiene en el último paso
+& ¿Anabólico o catabólico? | Anabólico: fotosíntesis, síntesis de proteínas | Catabólico: glucólisis, fermentación, respiración | x: el ATP conecta los dos tipos de rutas
+~ Une cada orgánulo con su función | lisosoma = digestión celular | ribosoma = síntesis de proteínas | aparato de Golgi = empaquetado y envío | cloroplasto = fotosíntesis | x: la célula eucariota reparte el trabajo en compartimentos
+## biologia 2 Genética, biotecnología y defensas
+= replicación | copia del ADN antes de la división celular
+= transcripción | síntesis de ARN a partir de ADN
+= traducción | síntesis de proteínas a partir del ARN mensajero
+= codón | grupo de tres nucleótidos que indica un aminoácido
+= PCR | técnica que hace millones de copias de un fragmento de ADN
+= transgénico | organismo al que se ha introducido un gen de otra especie
+= antígeno | molécula que activa una respuesta de las defensas
+= linfocito B | célula que, al activarse, fabrica anticuerpos
+¿Qué significa que la replicación del ADN es semiconservativa? | Que cada copia lleva una hebra antigua y otra nueva | Que solo se copia la mitad | Que se conserva en frío | Que una copia es toda nueva | Lo demostraron Meselson y Stahl | La idea contraria se llamaba modelo conservativo
+¿Qué permite hacer la técnica CRISPR-Cas9? | Cortar y editar el ADN en un punto elegido | Ver el ADN al microscopio | Medir la tensión | Fabricar antibióticos sin genes | Una guía de ARN lleva la enzima hasta su diana | El español Francis Mojica describió esas secuencias en microorganismos
+¿Qué tipo de inmunidad da una vacuna? | Activa y artificial | Pasiva y artificial | Activa y natural | Pasiva y natural | El propio cuerpo fabrica las defensas y la memoria | Un suero con anticuerpos da inmunidad pasiva
+& ¿Inmunidad innata o adaptativa? | Innata: piel, fagocitos, inflamación | Adaptativa: anticuerpos, linfocitos T, memoria | x: la innata es rápida y general; la adaptativa es específica y recuerda
+~ Une cada problema del sistema inmunitario con lo que pasa | alergia = reacción exagerada ante algo inofensivo | enfermedad autoinmune = ataque a células propias | inmunodeficiencia = defensas insuficientes | x: tanto el exceso como el defecto causan enfermedades
+> Ordena una PCR | separar las hebras con calor | unir los cebadores | copiar con la polimerasa | repetir el ciclo | x: en cada ciclo se duplica el número de copias
+## geologia 0 Minerales y rocas a fondo
+= polimorfos | minerales de igual composición y distinta estructura, como grafito y diamante
+= isomorfos | minerales de estructura parecida y distinta composición
+= celda unidad | bloque más pequeño que se repite en un cristal
+= cristalización fraccionada | separación de minerales de un magma según se enfría
+= foliación | disposición en láminas de algunas rocas metamórficas
+= metamorfismo de contacto | el que causa el calor de un magma en las rocas vecinas
+= roca detrítica | sedimentaria formada por fragmentos de otras
+= viscosidad | resistencia de un fluido, como la lava, a correr
+¿Qué magma produce erupciones más explosivas? | El ácido, rico en sílice | El básico, pobre en sílice | El que no tiene gases | El más fluido | Es viscoso y retiene los gases | El basáltico sale en coladas tranquilas
+¿Cómo se reconoce la calcita en el campo? | Burbujea con ácido clorhídrico diluido | Atrae los imanes | Raya el vidrio | Sabe salada | Desprende dióxido de carbono | La magnetita atrae los imanes, el cuarzo raya el vidrio y la halita es salada
+¿Qué roca es la equivalente volcánica del granito? | La riolita | El basalto | El gabro | La caliza | Tiene la misma composición, pero se enfrió deprisa | El basalto es el equivalente volcánico del gabro
+> Ordena las rocas detríticas de grano más fino a más grueso | lutita | arenisca | conglomerado | x: el tamaño del grano indica la energía de la corriente que lo llevó
+~ Une cada roca de partida con su roca metamórfica | caliza = mármol | arenisca de cuarzo = cuarcita | arcilla = pizarra | x: la composición manda en el resultado
+& ¿Félsico o máfico? | Félsico: cuarzo, feldespato potásico, moscovita | Máfico: olivino, piroxeno, biotita | x: los máficos son oscuros y ricos en hierro y magnesio
+## geologia 1 La Tierra dinámica
+= ciclo de Wilson | apertura y cierre repetidos de los océanos
+= arco de islas | cadena de volcanes paralela a una fosa oceánica
+= prisma de acreción | sedimentos amontonados en una zona de subducción
+= buzamiento | ángulo que forma una capa con la horizontal
+= estratovolcán | volcán de capas alternas de lava y fragmentos
+= licuefacción | comportamiento líquido de un suelo durante un terremoto
+= permafrost | suelo que permanece helado todo el año
+= drumlin | colina alargada formada bajo un glaciar
+¿Qué motor principal mueve las placas? | El tirón de la placa que subduce junto con la convección del manto | El viento | Las mareas | La rotación de la Luna | La litosfera fría y densa arrastra al resto | Las mareas apenas influyen
+¿Qué tipo de falla acorta el terreno? | La inversa | La normal | La de desgarre | Ninguna | El bloque de techo sube por compresión | La normal aparece por distensión
+¿Dónde ocurre la mayoría de los terremotos profundos? | En las zonas de subducción | En las dorsales | En los desiertos | En los puntos calientes | La placa que se hunde sigue rompiéndose a gran profundidad | En las dorsales son superficiales
+> Ordena el ciclo de Wilson | rift continental | océano estrecho | océano amplio | subducción | colisión de continentes | x: un ejemplo de cada etapa: África oriental, mar Rojo, Atlántico, Pacífico e Himalaya
+& ¿De qué ambiente es cada forma? | Glaciar: morrena, valle en U | Litoral: tómbolo, flecha, rasa marina | Kárstico: dolina, lapiaz | x: el clima y el tipo de roca controlan el relieve
+~ Une cada comportamiento de las rocas con su resultado | frágil = falla | plástico = pliegue | elástico = vuelve a su forma | x: depende de la presión, la temperatura y el tiempo
+## geologia 2 Recursos y medio ambiente
+= yacimiento | concentración natural de un mineral que interesa explotar
+= reserva | parte de un recurso que se puede explotar con beneficio
+= mena | mineral del que se obtiene un metal
+= ganga | mineral sin valor que acompaña al que se busca
+= acuífero | roca que almacena agua y la deja pasar
+= nivel freático | superficie superior del agua de un acuífero libre
+= eutrofización | exceso de nutrientes que deja el agua sin oxígeno
+= lixiviado | líquido contaminante que gotea de un vertedero
+¿Qué ocurre si se extrae demasiada agua de un acuífero costero? | Entra agua de mar | Se congela | Aumenta su calidad | Se forma petróleo | Se llama intrusión salina | Ocurre en muchas zonas del Mediterráneo
+¿Qué causa la lluvia ácida? | Los óxidos de azufre y de nitrógeno | El oxígeno | El helio | El vapor de agua puro | Vienen de quemar combustibles y forman ácidos en el aire | Daña bosques, lagos y monumentos
+¿Qué gases destruyeron parte de la capa de ozono? | Los CFC | El dióxido de carbono | El metano | El nitrógeno | El Protocolo de Montreal los limitó desde 1987 | El dióxido de carbono y el metano calientan el clima
+> Ordena la gestión de residuos de la mejor a la peor opción | prevenir | reutilizar | reciclar | valorizar con energía | llevar al vertedero | x: es la jerarquía de residuos de la Unión Europea
+& ¿Renovable o no renovable? | Renovable: geotérmica, eólica, biomasa bien gestionada | No renovable: gas natural, carbón, uranio | x: los combustibles fósiles tardan millones de años en formarse
+~ Une cada mineral con lo que se obtiene | galena = plomo | hematites = hierro | calcopirita = cobre | cinabrio = mercurio | x: en Almadén, Ciudad Real, estuvo la mayor mina de mercurio del mundo
+## lengua 0 Análisis de la lengua
+= subordinada sustantiva | oración que hace la función de un nombre
+= subordinada de relativo | oración que complementa a un antecedente
+= estilo directo | reproducción literal de las palabras de alguien
+= estilo indirecto | reproducción de lo dicho con un verbo y «que»
+= antonimia | relación entre palabras de significado opuesto
+= hiponimia | relación entre una palabra concreta y otra más general
+= campo semántico | conjunto de palabras de la misma categoría con un rasgo común de significado
+= connotación | valor subjetivo o emocional de una palabra
+En «Es necesario que descanses», ¿qué función hace «que descanses»? | Sujeto | Complemento directo | Atributo | Complemento de régimen | Se sustituye por «eso»: «Eso es necesario» | El atributo es «necesario»
+¿Qué tipo de subordinada es «Aunque llueva, saldré»? | Concesiva | Causal | Final | Consecutiva | Presenta una dificultad que no impide la acción | La causal respondería a «por qué»
+¿Cómo se forma la palabra «desalmado»? | Por parasíntesis | Por composición | Por acortamiento | Es una sigla | Lleva prefijo y sufijo a la vez sobre «alma» | No existen «desalma» ni «almado» con ese valor
+¿Qué oración indica que se durmieron todos los niños? | Los niños, que estaban cansados, se durmieron. | Los niños que estaban cansados se durmieron. | Se durmieron los niños que estaban cansados. | Solo se durmieron los niños cansados. | Entre comas, la oración es explicativa y habla de todos | Sin comas es especificativa: solo se durmieron los que estaban cansados
+& ¿Qué relación hay entre las dos palabras? | Antonimia: subir y bajar, vivo y muerto | Sinonimia: empezar y comenzar, veloz y rápido | x: los antónimos se oponen y los sinónimos significan casi lo mismo
+~ Une cada oración con el tipo de subordinada | Me gusta que cantes = sustantiva | La casa donde nací = de relativo | Estudio para aprobar = final | Tanto corrió que se cayó = consecutiva | x: el nexo ayuda, pero lo que decide es la función
+? Completa con «sino» o «si no»: «No quiero té, ___ café» | sino | corrige lo anterior; «si no» separado equivale a «en caso de que no»
+## lengua 1 Textos, español y lenguas
+= texto expositivo | el que informa y explica con claridad
+= texto argumentativo | el que defiende una opinión con razones
+= estructura inductiva | la que deja la tesis para el final
+= estructura deductiva | la que presenta la tesis al principio
+= marcador discursivo | expresión que guía la interpretación, como «en resumen»
+= norma culta | uso de la lengua que se considera modelo
+= español de América | conjunto de variedades del español habladas al otro lado del Atlántico
+= contraargumento | razón que rebate otra
+¿Qué rasgo comparten las hablas de Canarias y las de América? | El seseo | La conjugación con «vosotros» | El ceceo general | La distinción entre s y z | Junto con el uso de «ustedes» en lugar de «vosotros» | La mayor parte de la península distingue s y z
+¿Qué es el voseo? | Usar «vos» en lugar de «tú» | Usar «usted» con los amigos | Decir «vosotros» | No usar pronombres | Es propio de Argentina, Uruguay y otras zonas de América | En España es normal «vosotros» para el plural
+¿Qué artículo de la Constitución trata de las lenguas de España? | El artículo 3 | El artículo 1 | El artículo 14 | El artículo 155 | Declara oficial el castellano y cooficiales las demás según los Estatutos | El 14 habla de la igualdad ante la ley
+& ¿Objetivo o subjetivo? | Objetivo: datos, tercera persona, verbos en indicativo | Subjetivo: adjetivos valorativos, primera persona, exclamaciones | x: los textos periodísticos suelen mezclar rasgos, pero conviene distinguirlos
+> Ordena un comentario de texto | leer con atención | resumir el contenido | señalar el tema | analizar la estructura y los recursos | valorar de forma crítica | x: la opinión llega al final y se apoya en el análisis
+~ Une cada tipo de argumento con su ejemplo | de autoridad = según la OMS… | de datos = el 80 % de los casos… | de experiencia = a mí me ocurrió… | de analogía = es como construir sin cimientos | x: combinar varios convence más
+## lengua 2 Literatura desde 1875
+= novecentismo | movimiento intelectual y europeísta de hacia 1914, con Ortega y Gasset
+= greguería | frase ingeniosa creada por Ramón Gómez de la Serna
+= tremendismo | narrativa de la posguerra que muestra los aspectos más duros de la vida
+= poesía social | la que denuncia las injusticias de la posguerra
+= literatura del exilio | la escrita por autores que salieron de España tras la Guerra Civil
+= nivola | nombre que Unamuno dio a sus novelas
+= intrahistoria | vida callada de la gente corriente, según Unamuno
+= boom latinoamericano | éxito internacional de la narrativa de América desde los años sesenta
+¿Quién creó a Max Estrella, el poeta ciego de «Luces de bohemia»? | Ramón María del Valle-Inclán | Pío Baroja | Federico García Lorca | Antonio Buero Vallejo | Es la obra en la que define el esperpento | Buero escribió «Historia de una escalera»
+¿Qué autor ganó el Premio Nobel de Literatura en 1989? | Camilo José Cela | Miguel Delibes | Vicente Aleixandre | Juan Ramón Jiménez | Escribió «La colmena» y «La familia de Pascual Duarte» | Aleixandre lo ganó en 1977 y Juan Ramón, en 1956
+¿Qué novela de Luis Martín-Santos renovó la narrativa en 1962? | Tiempo de silencio | El Jarama | Cinco horas con Mario | La colmena | Introdujo técnicas como el monólogo interior | «El Jarama», de Sánchez Ferlosio, es objetivista
+> Ordena las obras de la más antigua a la más moderna | Campos de Castilla | Romancero gitano | Nada | Tiempo de silencio | Soldados de Salamina | x: son de 1912, 1928, 1945, 1962 y 2001
+~ Une a cada autora con su obra | María Teresa León = Memoria de la melancolía | Carmen Martín Gaite = Entre visillos | Ana María Matute = Primera memoria | Mercè Rodoreda = La plaza del Diamante | x: Rodoreda la escribió en catalán
+& ¿Qué género cultivaron sobre todo? | Poesía: Gloria Fuertes, Blas de Otero, Ángel González | Teatro: Buero Vallejo, Alfonso Sastre, Jardiel Poncela | x: muchos autores escribieron en varios géneros
+## historia 0 De Hispania al Antiguo Régimen
+= romanización | adopción en Hispania de la lengua y la cultura romanas
+= al-Ándalus | territorio de la península bajo dominio musulmán
+= taifa | reino independiente surgido al romperse el califato
+= repoblación | ocupación de tierras por los reinos cristianos
+= fuero | conjunto de leyes y privilegios de un lugar
+= Mesta | asociación de ganaderos de Castilla
+= Inquisición | tribunal que perseguía las ideas contrarias a la fe católica
+= regalismo | defensa de los derechos del rey frente a la Iglesia
+¿Qué hizo el rey visigodo Recaredo en el año 589? | Se convirtió al catolicismo | Venció en Covadonga | Expulsó a los judíos | Fundó Córdoba | Lo hizo en el III Concilio de Toledo | A los judíos los expulsaron los Reyes Católicos en 1492
+¿Qué batalla de 1212 abrió a los cristianos el camino del Guadalquivir? | Las Navas de Tolosa | Guadalete | Sagrajas | Covadonga | Los reinos cristianos vencieron a los almohades | Guadalete, en 711, fue la derrota de los visigodos
+¿Qué sublevación se enfrentó a Carlos I en Castilla? | La de las Comunidades | La de los segadores | La de las Alpujarras | El motín de Esquilache | Acabó en Villalar en 1521 | El motín de Esquilache fue contra un ministro de Carlos III
+> Ordena las etapas de al-Ándalus | emirato dependiente de Damasco | emirato independiente | califato de Córdoba | reinos de taifas | reino nazarí de Granada | x: duró desde 711 hasta 1492
+& ¿De qué Corona formaban parte? | Corona de Castilla: León, Galicia, Murcia | Corona de Aragón: Valencia, Mallorca, Cataluña | x: los Reyes Católicos unieron las dos dinastías, pero cada reino conservó sus leyes
+~ Une cada rey con un hecho | Carlos I = herencia del Imperio alemán | Felipe II = capital en Madrid | Felipe III = expulsión de los moriscos | Felipe IV = separación de Portugal | x: son los Austrias mayores y los dos primeros menores
+## historia 1 El siglo XIX español
+= afrancesado | partidario de José I Bonaparte
+= carlismo | movimiento que apoyaba a don Carlos y los fueros
+= pronunciamiento | levantamiento militar para cambiar el gobierno
+= desamortización | venta por el Estado de bienes de la Iglesia y los municipios
+= caciquismo | control de los votos por personas poderosas de cada zona
+= turnismo | reparto pactado del poder entre conservadores y liberales
+= cantonalismo | movimiento que quería dividir el país en territorios casi independientes
+= regeneracionismo | corriente que proponía reformas para modernizar España
+¿Qué rey derogó la Constitución de Cádiz en 1814? | Fernando VII | Carlos IV | José I | Alfonso XII | Volvió a imponer el absolutismo | La aceptó de nuevo, obligado, durante el Trienio Liberal
+¿Quién diseñó el sistema de la Restauración? | Cánovas del Castillo | Sagasta | Mendizábal | Prim | Quería estabilidad con dos grandes partidos | Sagasta dirigió el partido que se turnaba con el suyo
+¿Qué colonias perdió España en 1898? | Cuba, Puerto Rico y Filipinas | México, Perú y Chile | Marruecos y Guinea | Nápoles y Sicilia | Tras la guerra con Estados Unidos | La mayor parte de América continental se había independizado antes de 1825
+> Ordena las etapas del siglo XIX | guerra de la Independencia | reinado de Fernando VII | reinado de Isabel II | Sexenio Democrático | Restauración | x: el Sexenio comenzó con la revolución de 1868
+~ Une cada Constitución con su época | 1812 = Cortes de Cádiz | 1845 = moderados con Isabel II | 1869 = Sexenio Democrático | 1876 = Restauración | x: cada partido en el poder quería la suya
+& ¿Qué desamortización es? | Mendizábal, 1836: bienes de las órdenes religiosas, pagar la guerra carlista | Madoz, 1855: bienes de los municipios, financiar el ferrocarril | x: las dos pusieron tierras en venta, pero apenas beneficiaron a los campesinos pobres
+## historia 2 España en los siglos XX y XXI
+= Semana Trágica | revuelta de Barcelona en 1909 contra el envío de tropas a Marruecos
+= dictadura de Primo de Rivera | régimen militar de 1923 a 1930
+= Frente Popular | coalición de izquierdas que ganó en febrero de 1936
+= maquis | guerrilla que luchó contra el franquismo
+= tecnócrata | ministro experto que impulsó la apertura económica desde 1957
+= Pactos de la Moncloa | acuerdos económicos y políticos de 1977
+= ETA | organización terrorista que se disolvió en 2018
+= Estatuto de Autonomía | norma básica de una comunidad autónoma
+¿Qué reforma de la Segunda República repartía tierras? | La agraria | La militar | La educativa | La territorial | Fue lenta y creó mucha tensión en el campo | La educativa creó miles de escuelas
+¿Qué plan de 1959 acabó con la autarquía? | El Plan de Estabilización | El Plan Marshall | El Plan Ibarretxe | El Plan E | Abrió la economía al exterior | España quedó fuera del Plan Marshall
+¿Quién presidía el Gobierno cuando se aprobó la Constitución de 1978? | Adolfo Suárez | Felipe González | Leopoldo Calvo-Sotelo | Carlos Arias Navarro | Ganó las elecciones de 1977 con la UCD | González llegó al Gobierno en 1982
+> Ordena los hechos | proclamación de la Segunda República | golpe de Estado de 1936 | fin de la Guerra Civil | muerte de Franco | primeras elecciones democráticas de la Transición | x: ocurrieron en 1931, 1936, 1939, 1975 y 1977
+& ¿En qué bando estuvieron en la Guerra Civil? | Republicano: Negrín, Largo Caballero, Brigadas Internacionales | Sublevado: Franco, Mola, Legión Cóndor | x: la Unión Soviética ayudó a la República, y Alemania e Italia, a los sublevados
+~ Une a cada mujer con su papel | Clara Campoamor = voto femenino | Victoria Kent = reforma de las prisiones | Federica Montseny = primera ministra de España | Dolores Ibárruri = dirigente comunista | x: las cuatro destacaron en la política de los años treinta
+## filosofia 0 Antigua y medieval
+= arjé | principio del que proceden todas las cosas
+= sofista | maestro que enseñaba retórica a cambio de dinero
+= mayéutica | método de Sócrates que ayuda a sacar las ideas con preguntas
+= teoría de las ideas | doctrina de Platón sobre un mundo perfecto e inmutable
+= sustancia | lo que existe por sí mismo, unión de materia y forma para Aristóteles
+= eudaimonía | felicidad o vida plena para los griegos
+= escolástica | filosofía medieval que usa la razón para explicar la fe
+= ataraxia | tranquilidad del alma que buscaban los epicúreos
+¿Qué elemento era el origen de todo para Tales de Mileto? | El agua | El fuego | El aire | Los átomos | Está presente en la vida y cambia de estado | El aire era la respuesta de Anaxímenes, y los átomos, la de Demócrito
+¿Quién debía gobernar la ciudad ideal de Platón? | Los filósofos | Los guerreros | Los comerciantes | Todos por sorteo | Conocen la idea del bien | Los guerreros la defienden y los productores la mantienen
+¿Con qué autor se relacionan las cinco vías para demostrar la existencia de Dios? | Tomás de Aquino | Agustín de Hipona | Guillermo de Ockham | Averroes | Parte de la experiencia, como Aristóteles | Agustín se apoya más en Platón y en el interior del alma
+> Ordena a los filósofos del más antiguo al más moderno | Tales de Mileto | Sócrates | Platón | Aristóteles | Agustín de Hipona | Tomás de Aquino | x: entre el primero y el último pasan unos 1.800 años
+~ Une cada escuela con su consejo | estoicismo = acepta lo que no depende de ti | epicureísmo = busca placeres moderados | escepticismo = suspende el juicio | cinismo = vive con lo mínimo | x: nacieron en una época de inseguridad política
+& ¿Platón o Aristóteles? | Platón: mundo de las ideas, alma inmortal, mito de la caverna | Aristóteles: la forma está en las cosas, acto y potencia, lógica del silogismo | x: Aristóteles fue discípulo de Platón y criticó su separación de los dos mundos
+## filosofia 1 Moderna e Ilustración
+= cogito | primera verdad segura que encuentra Descartes
+= duda metódica | rechazo provisional de todo lo que no sea seguro
+= impresión | percepción viva e inmediata, según Hume
+= estado de naturaleza | situación imaginaria de los humanos sin Estado
+= voluntad general | interés común que expresa el pueblo, según Rousseau
+= fenómeno | lo que aparece ante nosotros y podemos conocer, según Kant
+= noúmeno | la cosa en sí, que no podemos conocer, según Kant
+= juicio sintético a priori | el que amplía el conocimiento sin depender de la experiencia
+¿Qué dice Hume sobre la causalidad? | Que nace de la costumbre de ver dos hechos seguidos | Que es evidente para la razón | Que la pone Dios | Que no existen los hechos | Nunca vemos la conexión necesaria, solo la sucesión | Descartes confiaba en demostrar esa conexión con la razón
+¿Qué significa «sapere aude»? | Atrévete a saber | Conócete a ti mismo | Aprovecha el momento | Obedece la ley | Es el lema de la Ilustración según Kant | «Conócete a ti mismo» estaba escrito en el templo de Delfos
+¿Qué dice el imperativo categórico de Kant? | Obra de modo que tu norma pueda valer para todos | Haz lo que te dé más placer | Busca el término medio | Obedece siempre al rey | Es un mandato de la razón, sin condiciones | El término medio es la ética de Aristóteles
+> Ordena el camino de Descartes | dudar de todo | «pienso, luego existo» | demostrar que Dios existe | confiar en el mundo exterior | x: busca una base firme para todo el saber
+~ Une cada obra con su autor | Discurso del método = Descartes | Leviatán = Hobbes | Emilio = Rousseau | Crítica de la razón pura = Kant | x: cubren los siglos XVII y XVIII
+& ¿Cómo ven el estado de naturaleza? | Hobbes: guerra de todos contra todos, miedo constante | Rousseau: inocencia, igualdad antes de la propiedad | x: por eso justifican Estados muy distintos
+## filosofia 2 Contemporánea
+= alienación | pérdida de uno mismo por el trabajo explotado, según Marx
+= plusvalía | valor que crea el obrero y no se le paga
+= materialismo histórico | teoría que explica la historia por la economía
+= superhombre | ser que crea sus propios valores, según Nietzsche
+= nihilismo | pérdida de sentido de los valores tradicionales
+= raciovitalismo | filosofía de Ortega que une razón y vida
+= juegos del lenguaje | usos de las palabras en contextos distintos, según Wittgenstein
+= razón poética | forma de conocimiento que propone María Zambrano
+¿Qué quiere decir Ortega con «Yo soy yo y mi circunstancia»? | Que no se entiende a nadie sin su mundo | Que solo importa el yo | Que todo está escrito | Que hay que aislarse | La vida es lo que hacemos con lo que nos rodea | Añadía: «y si no la salvo a ella no me salvo yo»
+¿Qué significa «No se nace mujer: se llega a serlo»? | Que lo femenino es en gran parte una construcción social | Que todas las niñas son iguales | Que la biología lo decide todo | Que hay que esperar a ser adulta | Es de Simone de Beauvoir en «El segundo sexo» | Fue clave para el feminismo del siglo XX
+¿Qué analiza Hannah Arendt con «la banalidad del mal»? | Que personas corrientes pueden participar en crímenes sin pensar en lo que hacen | Que el mal no existe | Que todos los culpables son monstruos | Que el mal es divertido | La expresión surgió en el juicio a Eichmann | Por eso insistía en la importancia de pensar por uno mismo
+> Ordena las tres transformaciones del espíritu en Nietzsche | camello | león | niño | x: carga con las normas, se rebela y crea valores nuevos
+~ Une a cada pensador con una idea | Marx = lucha de clases | Nietzsche = muerte de Dios | Sartre = la existencia precede a la esencia | Mill = utilitarismo | x: marcaron los siglos XIX y XX
+& ¿Filósofo de la sospecha o del lenguaje? | Sospecha: Marx, Nietzsche, Freud | Lenguaje: Wittgenstein, Russell, Frege | x: la expresión «maestros de la sospecha» es de Paul Ricoeur
+## ingles 0 Grammar for the exam
+= provided that | only if something happens
+= rather than | instead of
+= no longer | not any more
+= as if | expression used to make a comparison with an imaginary situation
+= whatever | no matter what
+= nevertheless | in spite of what has just been said
+= hence | for this reason, in formal English
+= likewise | in the same way
+She speaks English as if she ___ born in London. | had been | has been | is | would be | «As if» + past perfect: situación irreal del pasado | No nació en Londres, así que no se usa el presente
+Hardly ___ home when it began to snow. | had we arrived | we had arrived | we arrived | did we arrived | Tras «hardly» al principio se invierten sujeto y auxiliar | Equivale a «As soon as we arrived home…»
+The more you practise, ___ you get. | the better | better | the best | more better | Estructura «the + comparativo, the + comparativo» | «More better» no existe
+He would have come if he ___ invited. | had been | was | has been | would be | Tercer condicional en voz pasiva | Significa que nadie lo invitó
+> Ordena la frase | It | was | not | until | midnight | that | they | arrived | x: con esta estructura se destaca el momento
+& ¿Causa o resultado? | Cause: because of, due to, since | Result: so, therefore, as a result | x: enlazan dos ideas en direcciones opuestas
+## ingles 1 Vocabulary for essays
+= lifestyle | the way in which a person lives
+= drawback | a disadvantage
+= benefit | a good effect or advantage
+= widespread | existing in many places or among many people
+= achievement | something good you have done through effort
+= shortage | a situation in which there is not enough of something
+= ageing | the process of becoming older
+= gap | a difference between two groups or things
+Which word completes the phrase: «to ___ a decision»? | make | do | put | give | Se dice «make a decision», y también «take a decision» en inglés británico | «Do» se usa con tareas: «do homework»
+Which word completes the phrase: «to pay ___»? | attention | a look | care | a favour | «Pay attention» es prestar atención | Con «take» se dice «take care» y «take a look»
+Which is the best ending for a formal essay? | In conclusion, … | Well, that's it! | Bye for now! | See you! | Resume y cierra la opinión | Las demás son propias de mensajes informales
+~ Une cada palabra con su sinónimo | begin = commence | help = assist | buy = purchase | enough = sufficient | x: la segunda de cada pareja es más formal
+> Ordena las partes de un ensayo de opinión | introduction with your opinion | first argument with an example | second argument with an example | conclusion | x: cada párrafo desarrolla una sola idea
+& ¿A favor o en contra? | In favour: one advantage is, a major benefit is | Against: on the downside, a serious drawback is | x: sirven para escribir un texto de pros y contras
+## ingles 2 Nuance and style
+= to some extent | partly, but not completely
+= in the long run | after a long period of time
+= take for granted | to never think about how lucky you are to have something
+= raise awareness | to make people know more about a problem
+= cope with | to deal successfully with a difficult situation
+= bring about | to cause a change
+= rule out | to decide that something is not possible
+= stand for | to represent or mean
+Which sentence is correct? | She made me laugh. | She made me to laugh. | She made me laughing. | She made that I laughed. | «Make» + persona + infinitivo sin «to» | En pasiva sí aparece: «I was made to laugh»
+Which sentence is the most formal? | I am writing to enquire about the course. | I want to know stuff about the course. | Tell me about the course! | What's the course like? | «Enquire» es propio de cartas formales | Las otras sirven para hablar con amigos
+I'd sooner you ___ anyone. | didn't tell | don't tell | not tell | won't tell | «Would sooner» + persona + pasado expresa preferencia | Funciona igual que «would rather»
+~ Une cada expresión con su significado | see eye to eye = agree | get the picture = understand | be in two minds = not be sure | pull your weight = do your part | x: dan naturalidad, pero no conviene usarlas en un texto formal
+> Ordena la frase | Were | I | to | win, | I | would | travel | the | world | x: es una condicional formal sin «if»
+& ¿Formal o informal? | Formal: furthermore, regarding, I look forward to hearing from you | Informal: by the way, loads of, cheers | x: el registro debe ser el mismo en todo el texto
+## geografia 0 Relieve, clima y agua
+= meseta | llanura elevada, como la del centro de la península
+= cuenca hidrográfica | territorio cuyas aguas van a un mismo río
+= caudal | cantidad de agua que lleva un río por segundo
+= estiaje | nivel más bajo de un río
+= anticiclón | zona de altas presiones que suele dar tiempo estable
+= borrasca | zona de bajas presiones que suele traer lluvia
+= dehesa | bosque aclarado de encinas o alcornoques usado para el ganado
+= insolación | horas de sol que recibe un lugar
+¿Qué anticiclón influye más en el clima de España? | El de las Azores | El siberiano | El de Groenlandia | El de Hawái | En verano sube de latitud y trae tiempo seco | En invierno puede llegar aire frío del siberiano, pero con menos frecuencia
+¿En qué sistema montañoso está el Mulhacén, el pico más alto de la península? | En el Sistema Bético | En los Pirineos | En el Sistema Central | En la cordillera Cantábrica | Está en Sierra Nevada y mide 3.479 m | El pico más alto de España es el Teide, en Tenerife
+¿Qué roca predomina en el oeste peninsular? | La silícea, como el granito | La caliza | La arcillosa | La volcánica | Forma berrocales y dehesas | La caliza domina en los Pirineos, la cordillera Cantábrica y el Sistema Ibérico
+& ¿En qué mar desembocan? | Mediterráneo: Ebro, Júcar, Segura | Atlántico: Duero, Tajo, Guadiana | Cantábrico: Nalón, Bidasoa | x: los atlánticos son largos porque la Meseta se inclina hacia el oeste
+~ Une cada clima con una ciudad | oceánico = Bilbao | mediterráneo seco = Almería | mediterráneo de interior = Madrid | subtropical = Las Palmas | x: el relieve y la distancia al mar explican las diferencias
+> Ordena los ríos de norte a sur | Duero | Tajo | Guadiana | Guadalquivir | x: los separan cordilleras como el Sistema Central y Sierra Morena
+## geografia 1 Población y ciudades de España
+= España vaciada | expresión para las zonas del interior que pierden habitantes
+= saldo migratorio | inmigrantes menos emigrantes
+= esperanza de vida | años que se espera que viva una persona al nacer
+= índice de envejecimiento | relación entre la población mayor y la joven
+= ensanche | barrio ordenado del siglo XIX fuera de las murallas
+= área metropolitana | gran ciudad y los municipios unidos a ella
+= gentrificación | llegada a un barrio de vecinos con más dinero que desplaza a los anteriores
+= PGOU | plan que ordena el suelo de un municipio
+¿Dónde vive la mayoría de la población española? | En la costa, las islas y Madrid | En los Pirineos | En el interior de Castilla y León | En Extremadura | El interior, salvo Madrid y otras ciudades, está poco poblado | Soria o Teruel tienen menos de diez habitantes por km²
+¿Quién diseñó el Ensanche de Barcelona? | Ildefonso Cerdá | Arturo Soria | Antoni Gaudí | Carlos María de Castro | Tiene manzanas con esquinas recortadas | Castro hizo el de Madrid y Soria, la Ciudad Lineal
+¿Qué comunidad está coloreada en el mapa? | Extremadura | Andalucía | Castilla-La Mancha | Aragón | Limita con Portugal | Tiene dos provincias: Cáceres y Badajoz | img=ccaa:Extremadura
+¿Qué comunidad está coloreada en el mapa? | Aragón | Cataluña | La Rioja | Navarra | Limita con Francia por los Pirineos | La forman Huesca, Zaragoza y Teruel | img=ccaa:Aragón
+> Ordena las etapas de la ciudad española | casco antiguo | ensanche | barrios obreros de la periferia | urbanizaciones de chalés | x: la ciudad crece desde el centro hacia fuera
+& ¿Qué consecuencias tiene la falta de nacimientos? | Presentes en un país envejecido: más gasto en pensiones, más demanda de cuidados | Presentes en un país joven: más colegios, más población que llegará a trabajar | x: la estructura por edades decide los servicios necesarios
+~ Une cada tipo de plano con su ejemplo | irregular = Toledo | ortogonal = Ensanche de Barcelona | lineal = Ciudad Lineal de Madrid | radiocéntrico = Vitoria | x: el plano cuenta la historia de la ciudad
+## geografia 2 Economía, territorio y Europa
+= PAC | política de la Unión Europea que ayuda a la agricultura
+= reconversión industrial | reducción y modernización de sectores en crisis, como la siderurgia
+= estacionalidad | concentración del turismo en unos meses
+= acuicultura | cría de peces, mariscos o algas
+= polígono industrial | zona preparada para instalar empresas
+= fondos de cohesión | dinero europeo para reducir las diferencias entre territorios
+= parque nacional | espacio de gran valor con la máxima protección
+= parcela | trozo de terreno de un solo propietario o cultivo
+¿En cuántas comunidades autónomas se organiza España? | 17 | 50 | 19 | 15 | Además hay dos ciudades autónomas: Ceuta y Melilla | Cincuenta es el número de provincias
+¿Qué significa que los invernaderos de Almería practican agricultura intensiva? | Que obtienen mucha producción en poco terreno | Que no usan agua | Que dependen de la lluvia | Que dejan descansar la tierra un año | Usan riego, plásticos y trasplantes | La que deja descansar la tierra es la de barbecho
+¿Cuál es la principal fuente de ingresos exteriores por servicios de España? | El turismo | La pesca | La minería | La banca | España está entre los países más visitados del mundo | La pesca y la minería no son servicios
+> Ordena las divisiones del territorio de menor a mayor | municipio | provincia | comunidad autónoma | España | Unión Europea | x: cada nivel tiene sus instituciones
+~ Une cada sede europea con su ciudad | Comisión Europea = Bruselas | Banco Central Europeo = Fráncfort | Tribunal de Justicia = Luxemburgo | sede oficial del Parlamento = Estrasburgo | x: las instituciones están repartidas entre varios países
+& ¿Qué paisaje agrario es? | Interior seco: trigo, olivo, viñedo | Húmedo del norte: prados, maíz, ganado vacuno | Regadío mediterráneo: naranjos, hortalizas | x: el clima y el agua explican cada paisaje
+## arte 0 Antigüedad y Edad Media
+= canon | proporción ideal del cuerpo humano
+= arquitrabe | pieza horizontal que se apoya en las columnas
+= friso | banda decorada situada encima del arquitrabe
+= bóveda de cañón | cubierta de medio cilindro
+= tímpano | espacio decorado sobre la puerta de una iglesia
+= arbotante | arco exterior que lleva el empuje al contrafuerte
+= mosaico | obra hecha con piezas pequeñas de piedra o vidrio
+= mihrab | nicho de la mezquita que señala la dirección de la oración
+¿Qué orden griego tiene el capitel con hojas de acanto? | El corintio | El dórico | El jónico | El toscano | Es el más decorado | El jónico lleva volutas y el dórico es el más sencillo
+¿Quién esculpió el «Discóbolo»? | Mirón | Fidias | Policleto | Praxíteles | Representa a un atleta a punto de lanzar el disco | Policleto hizo el «Doríforo»
+¿Qué catedral guarda el Pórtico de la Gloria? | La de Santiago de Compostela | La de León | La de Burgos | La de Toledo | Es una obra románica del maestro Mateo | Las de León, Burgos y Toledo son góticas
+& ¿Románico o gótico? | Románico: arco de medio punto, muros gruesos, poca luz | Gótico: arco apuntado, grandes vidrieras, arbotantes | x: el gótico levantó edificios más altos y luminosos
+> Ordena los estilos de la escultura griega | arcaico | clásico | helenístico | x: se pasa de la rigidez al equilibrio y después a la emoción
+~ Une cada monumento con su arte | Partenón = griego | Panteón = romano | Mezquita de Córdoba = califal | Santa Sofía = bizantino | x: cada uno es una obra maestra de su época
+## arte 1 Del Renacimiento a Goya
+= perspectiva lineal | técnica que crea profundidad con líneas que van a un punto de fuga
+= sfumato | técnica de Leonardo que difumina los contornos
+= tenebrismo | estilo con fuertes contrastes de luz, propio de Caravaggio
+= contrapposto | postura en la que el peso cae sobre una pierna
+= fresco | pintura sobre el enlucido húmedo de una pared
+= columna salomónica | la que gira sobre sí misma en espiral
+= rococó | estilo delicado y cortesano del siglo XVIII
+= bodegón | pintura de objetos y alimentos
+¿Quién construyó la cúpula de la catedral de Florencia? | Brunelleschi | Miguel Ángel | Bramante | Palladio | La terminó en 1436 | Miguel Ángel diseñó la de San Pedro del Vaticano
+¿Qué pintora barroca es autora de «Judit decapitando a Holofernes»? | Artemisia Gentileschi | Sofonisba Anguissola | Clara Peeters | Luisa Roldán | Siguió el estilo de Caravaggio con gran fuerza | Peeters pintó bodegones y Luisa Roldán fue escultora
+¿Qué representa «Los fusilamientos» de Goya? | La represión francesa tras el 2 de mayo de 1808 | La guerra carlista | La batalla de Bailén | La muerte de un torero | Lo pintó en 1814 | El foco de luz ilumina a las víctimas
+~ Une cada escultura con su autor | David de mármol de 1504 = Miguel Ángel | Apolo y Dafne = Bernini | El rapto de las sabinas = Giambolonga | Amor y Psique = Canova | x: van del Renacimiento al neoclasicismo
+> Ordena las obras de la más antigua a la más moderna | El nacimiento de Venus | La Gioconda | Las meninas | La familia de Carlos IV | x: se pintaron entre 1485 y 1800, aproximadamente
+& ¿Renacimiento o Barroco? | Renacimiento: equilibrio, calma, formas geométricas | Barroco: movimiento, diagonales, dramatismo | x: el Barroco quería emocionar a quien mira
+## arte 2 Siglos XIX, XX y XXI
+= impresionismo | pintura que capta la luz de un instante con pinceladas sueltas
+= expresionismo | arte que deforma la realidad para mostrar emociones
+= cubismo | movimiento que muestra un objeto desde varios puntos de vista
+= abstracción | arte que no representa objetos reconocibles
+= pop art | arte que usa imágenes de la publicidad y el consumo
+= ready-made | objeto cotidiano que un artista presenta como arte
+= instalación | obra que ocupa un espacio y envuelve al espectador
+= land art | arte que interviene directamente en el paisaje
+¿Qué cuadro dio nombre al impresionismo? | Impresión, sol naciente | La noche estrellada | El grito | Olympia | Es de Monet y se expuso en 1874 | «La noche estrellada» es de Van Gogh y «El grito», de Munch
+¿Qué denuncia el «Guernica» de Picasso? | El bombardeo de una villa vasca en 1937 | La Primera Guerra Mundial | La batalla de Trafalgar | Una corrida de toros | Lo pintó para la Exposición de París | Se conserva en el Museo Reina Sofía
+¿Qué escuela alemana unió arte, diseño y función? | La Bauhaus | La de Barbizon | La de Chicago | Fluxus | La fundó Gropius en 1919 | La escuela de Chicago levantó los primeros rascacielos
+~ Une cada arquitecto con su edificio | Gaudí = Casa Milà | Frank Lloyd Wright = Casa de la Cascada | Le Corbusier = Villa Saboya | Zaha Hadid = Pabellón Puente de Zaragoza | x: cambiaron la forma de entender el espacio
+> Ordena los movimientos | Romanticismo | Realismo | Impresionismo | Cubismo | Pop art | x: van desde comienzos del siglo XIX hasta los años sesenta del XX
+& ¿De qué movimiento son? | Surrealismo: Dalí, Magritte, Remedios Varo | Expresionismo abstracto: Pollock, Rothko, Joan Mitchell | x: unos pintan sueños y otros, gestos y manchas de color
+## latin 0 Sintaxis avanzada
+= ablativo absoluto | construcción de sustantivo y participio sin relación gramatical con la frase principal
+= oración de infinitivo | la que lleva su sujeto en acusativo
+= consecutio temporum | norma que relaciona los tiempos de la principal y la subordinada
+= gerundio | sustantivo verbal con casos distintos del nominativo
+= gerundivo | adjetivo verbal que indica obligación
+= voz pasiva | forma verbal en la que el sujeto recibe la acción
+= complemento agente | función que en latín se expresa con a o ab y ablativo
+= subjuntivo | modo de los deseos, las posibilidades y muchas subordinadas
+¿Cómo se traduce «His rebus gestis»? | Hechas estas cosas | Haciendo cosas | Para hacer estas cosas | Estas cosas hacen | Es un ablativo absoluto con participio de perfecto | También vale «cuando se hizo esto»
+¿Qué valor tiene «ut» con subjuntivo en «Venit ut videat»? | Final | Temporal | Comparativo | Causal | «Viene para ver» | Con indicativo, «ut» suele significar «como» o «cuando»
+¿Cómo se traduce «Dicunt Caesarem venisse»? | Dicen que César ha venido | César dice que viene | Dicen a César que venga | César vino y habló | «Caesarem» es el sujeto en acusativo de «venisse» | En español usamos «que» y un verbo conjugado
+~ Une cada nexo con su valor | quia = causal | si = condicional | cum con indicativo = temporal | quamquam = concesivo | x: el modo del verbo ayuda a distinguir valores
+> Ordena la frase latina | Delenda | est | Carthago | x: «Cartago debe ser destruida»; el gerundivo con «est» indica obligación
+& ¿Activa o pasiva? | Activa: amat, amabant, amavit | Pasiva: amatur, amabantur, amatus est | x: la -r final delata la pasiva en los tiempos de presente
+## latin 1 Literatura latina
+= comedia palliata | la de tema y vestimenta griegos
+= elegía | poema de tema amoroso o triste en dísticos
+= epigrama | poema breve e ingenioso, como los de Marcial
+= sátira | género que critica vicios con humor
+= fábula | relato breve con moraleja y animales
+= historiografía | género que narra los hechos del pasado
+= filípicas | discursos de Cicerón contra Marco Antonio
+= hexámetro | verso de seis pies propio de la épica
+¿Qué autor de Bílbilis, en Hispania, escribió epigramas? | Marcial | Lucano | Quintiliano | Séneca | Nació cerca de la actual Calatayud | Lucano y Séneca eran de Córdoba, y Quintiliano, de Calahorra
+¿Qué cuenta Ovidio en «Las metamorfosis»? | Mitos en los que alguien se transforma | La fundación de Roma | Las guerras de César | La agricultura | Por ejemplo, Dafne convertida en laurel | La agricultura es el tema de las «Geórgicas» de Virgilio
+¿Quién escribió las «Catilinarias»? | Cicerón | Salustio | Tácito | César | Son discursos contra la conjuración de Catilina | Salustio contó la misma conjuración como historiador
+~ Une cada obra con su autor | Anfitrión = Plauto | Odas = Horacio | Anales = Tácito | Farsalia = Lucano | x: muchas han inspirado a escritores modernos
+& ¿Poesía o prosa? | Poesía: Catulo, Horacio, Propercio | Prosa: César, Tito Livio, Cicerón | x: la prosa alcanzó su mejor momento en el siglo I antes de Cristo
+> Ordena a los autores del más antiguo al más moderno | Plauto | Cicerón | Virgilio | Séneca | Marcial | x: abarcan unos tres siglos de literatura
+## latin 2 Derecho, léxico y legado
+= ius civile | derecho propio de los ciudadanos romanos
+= ius gentium | derecho común a todos los pueblos
+= habeas corpus | derecho de un detenido a pasar pronto ante un juez
+= in dubio pro reo | principio que favorece al acusado si hay dudas
+= pretor | magistrado que administraba justicia
+= herencia | bienes que se transmiten al morir una persona
+= damnatio memoriae | castigo que borraba el recuerdo de una persona
+= testamento | documento con la última voluntad de alguien
+¿Qué significa «dura lex, sed lex»? | La ley es dura, pero es la ley | La ley no dura siempre | La ley cambia | Sin ley no hay paz | Recuerda que hay que cumplirla aunque cueste | «Dura» es aquí un adjetivo, no el verbo durar
+¿Qué recopilación de leyes ordenó Justiniano? | El Corpus Iuris Civilis | La Ley de las Doce Tablas | El Código de Hammurabi | Las Partidas | Influyó en casi todo el derecho europeo | Las Doce Tablas son mil años anteriores
+¿Qué significa «sine die»? | Sin fecha fijada | Todos los días | De un día para otro | Hace un día | Se usa cuando algo se aplaza sin decir hasta cuándo | «Die» es ablativo de «dies», día
+~ Une cada expresión con su significado | de facto = de hecho | ad hoc = para este caso | ex aequo = en igualdad | sui generis = muy particular | x: aparecen a menudo en textos jurídicos y periodísticos
+~ Une cada palabra con su origen latino | derecho = directum | cadena = catenam | siete = septem | año = annum | x: cada evolución sigue reglas conocidas
+& ¿Qué evolución tuvo la palabra? | Patrimonial: cátedra que dio cadera, frígido que dio frío | Culta: cátedra, frígido, óculo | x: los dobletes muestran los dos caminos desde una misma palabra
+## griego 0 Morfología y sintaxis
+= genitivo absoluto | construcción griega de participio con su sujeto en genitivo
+= optativo | modo griego que expresa deseo o posibilidad
+= voz media | la que indica que el sujeto se implica en la acción
+= aumento | vocal que marca el pasado en el indicativo griego
+= reduplicación | repetición de la consonante inicial en el perfecto
+= artículo | palabra que el griego tiene y el latín clásico no
+= dual | número gramatical para dos elementos
+= enclítica | palabra que se apoya en el acento de la anterior
+¿Qué caso latino no existe en griego antiguo? | El ablativo | El dativo | El genitivo | El acusativo | Sus funciones las asumen el genitivo y el dativo | El griego tiene cinco casos, contando el vocativo
+¿Qué forma es «ἔλυον»? | Un pasado en imperfecto | Un futuro | Un presente | Un imperativo | La ε- inicial es el aumento | El presente es «λύω», desato
+¿Qué significa «γνῶθι σεαυτόν»? | Conócete a ti mismo | Solo sé que no sé nada | El hombre es la medida | Todo fluye | Estaba en el templo de Apolo en Delfos | «Todo fluye» se atribuye a Heráclito
+~ Une cada palabra griega con su significado | λόγος = palabra o razón | δῆμος = pueblo | θεός = dios | φίλος = amigo | x: están en «lógica», «democracia», «teología» y «filosofía»
+& ¿Con qué se construye? | Genitivo: complemento del nombre, origen | Dativo: complemento indirecto, instrumento | x: el dativo griego hace parte del trabajo del ablativo latino
+> Ordena las últimas letras del alfabeto | φ | χ | ψ | ω | x: fi, ji, psi y omega
+## griego 1 Literatura griega
+= aedo | cantor que recitaba poemas acompañado de la lira
+= epíteto | adjetivo fijo de un héroe, como «Aquiles, el de los pies ligeros»
+= lírica | poesía que se cantaba con acompañamiento musical
+= coro | grupo que comenta la acción en el teatro griego
+= catarsis | purificación de las emociones del público en la tragedia
+= hybris | exceso de orgullo que los dioses castigan
+= ditirambo | canto en honor de Dioniso
+= logógrafo | escritor de discursos por encargo
+¿Qué poeta de Lesbos escribió poemas de amor en el siglo VII-VI a. C.? | Safo | Aspasia | Hipatia | Corina | Platón la llamó, según la tradición, la décima musa | Hipatia fue matemática y filósofa en Alejandría
+¿A quién se llama el «padre de la historia»? | A Heródoto | A Tucídides | A Jenofonte | A Plutarco | Narró las guerras médicas | Tucídides contó la guerra del Peloponeso
+¿Qué obra critica la guerra mediante una huelga de mujeres? | Lisístrata | Medea | Antígona | Las nubes | Es una comedia de Aristófanes | «Medea» es una tragedia de Eurípides
+~ Une cada obra con su autor | Orestíada = Esquilo | Edipo en Colono = Sófocles | Medea = Eurípides | Las nubes = Aristófanes | x: los tres primeros son los grandes trágicos
+> Ordena a los autores del más antiguo al más moderno | Homero | Safo | Esquilo | Eurípides | Plutarco | x: van del siglo VIII antes de Cristo al II después de Cristo
+& ¿Ilíada u Odisea? | Ilíada: cólera de Aquiles, muerte de Héctor | Odisea: cíclope Polifemo, Penélope y su telar, Circe | x: una es un poema de guerra y la otra, de viaje
+## griego 2 Mitos, ciencia y legado
+= titán | dios de la generación anterior a Zeus
+= ninfa | divinidad menor de la naturaleza
+= héroe | hijo de una divinidad y un mortal, o mortal extraordinario
+= musas | nueve diosas de las artes y los saberes
+= gimnasio | lugar para entrenar el cuerpo y aprender
+= estadio | pista de carreras
+= Olimpiada | periodo de cuatro años entre dos juegos
+= ágora | plaza del mercado y de la vida pública
+¿Quién robó el fuego a los dioses para dárselo a los humanos? | Prometeo | Ícaro | Sísifo | Orfeo | Zeus lo castigó encadenándolo | Ícaro voló demasiado cerca del Sol
+¿Quién calculó el tamaño de la Tierra con sombras? | Eratóstenes | Arquímedes | Euclides | Hipócrates | Comparó las sombras de Siena y Alejandría | Euclides ordenó la geometría e Hipócrates, la medicina
+¿Qué ciudad griega estaba en la actual Girona? | Emporion, hoy Empúries | Saguntum | Gades | Hispalis | Era una colonia de origen foceo | Gades, Cádiz, la fundaron los fenicios
+~ Une cada héroe con su hazaña | Teseo = mató al Minotauro | Perseo = cortó la cabeza de Medusa | Heracles = hizo los doce trabajos | Jasón = buscó el vellocino de oro | x: sus mitos llenan museos y películas
+& ¿De qué mito viene la expresión? | Héroes: talón de Aquiles, trabajo hercúleo | Castigos: suplicio de Tántalo, tarea de Sísifo | x: la mitología sigue viva en nuestra lengua
+> Ordena las generaciones divinas | Urano y Gea | Crono y Rea | Zeus y Hera | Apolo y Atenea | x: cada generación de padres teme perder el poder ante sus hijos
+## economia 0 La empresa y su entorno
+= empresario individual | persona que lleva un negocio a su nombre
+= sociedad limitada | empresa con capital dividido en participaciones
+= sociedad anónima | empresa con capital dividido en acciones
+= responsabilidad social corporativa | compromiso de una empresa con la sociedad y el medio ambiente
+= economías de escala | ahorro por unidad al producir más cantidad
+= pyme | empresa pequeña o mediana
+= multinacional | empresa que trabaja en varios países
+= franquicia | acuerdo para usar la marca y el sistema de otra empresa
+¿Qué arriesga quien tiene responsabilidad ilimitada? | También sus bienes personales | Solo lo que aportó | Nada | El dinero de sus clientes | Es la norma general del empresario individual, con excepciones | En una sociedad limitada se responde solo con el capital aportado
+¿Qué significa I+D+i? | Investigación, desarrollo e innovación | Ingresos, deudas e inversión | Industria, diseño e imagen | Idea, dinero e interés | Permite crear productos y procesos nuevos | La i minúscula es la innovación
+¿Qué fuerza NO forma parte de las cinco de Porter? | El tiempo atmosférico | Los clientes | Los proveedores | Los productos sustitutivos | Porter añade los competidores actuales y los posibles nuevos | Sirven para saber si un sector es atractivo
+& ¿Entorno general o específico? | General: leyes, tipos de interés, tecnología | Específico: proveedores, clientes, competidores | x: el específico afecta de forma directa a cada empresa
+> Ordena de menor a mayor plantilla | microempresa | pequeña empresa | mediana empresa | gran empresa | x: los límites europeos son 10, 50 y 250 trabajadores
+~ Une cada tipo de crecimiento con su ejemplo | interno = abrir otra tienda propia | fusión = dos empresas se convierten en una | absorción = una compra a otra y la integra | x: crecer no siempre hace más eficiente a una empresa
+## economia 1 Producir, vender y organizar
+= marketing | conjunto de técnicas para conocer y satisfacer al cliente
+= segmentación | división del mercado en grupos parecidos
+= propuesta de valor | lo que hace que un cliente te elija
+= organigrama | dibujo de la estructura de una empresa
+= motivación | impulso que lleva a una persona a trabajar mejor
+= nicho de mercado | grupo pequeño de clientes con una necesidad poco atendida
+= existencias | productos o materiales almacenados
+= valor añadido | diferencia entre el valor de lo producido y lo gastado en materiales
+¿Cuáles son las cuatro P del marketing? | Producto, precio, punto de venta y promoción | Personas, planes, pagos y pedidos | Publicidad, prensa, premios y pósteres | Producción, patente, pago y plazo | Forman el marketing mix | La publicidad es solo una parte de la promoción
+¿Qué es el lienzo de modelo de negocio? | Un esquema de nueve bloques que resume cómo funciona una empresa | Un cuadro para la oficina | Un contrato | Una factura | Es obra de Alexander Osterwalder | Incluye clientes, propuesta de valor, costes e ingresos
+¿Qué nivel de la pirámide de Maslow es la base? | Las necesidades fisiológicas | La autorrealización | El reconocimiento | La amistad | Comer y dormir van antes que lo demás | La autorrealización está en la cima
+% El punto muerto o umbral de rentabilidad | Q = CF : ( p − CVu ) | CF son los costes fijos, p el precio y CVu el coste variable de cada unidad
+% La productividad global | P = valor de la producción : valor de los factores | compara lo obtenido con lo empleado
+% La cuota de mercado | CM = ventas de la empresa : ventas del sector · 100 | dice qué parte del mercado tiene
+% El margen de cada unidad | m = p − CVu | con él se van cubriendo los costes fijos
+> Ordena el ciclo de vida de un producto | introducción | crecimiento | madurez | declive | x: las ventas suben, se estabilizan y bajan
+& ¿Coste fijo o variable? | Fijo: alquiler del local, seguro | Variable: harina de una panadería, envases | x: el variable crece con la producción
+## economia 2 Cuentas e inversiones
+= activo | bienes y derechos de una empresa
+= pasivo | deudas de una empresa
+= patrimonio neto | diferencia entre lo que se tiene y lo que se debe
+= balance | documento que muestra el patrimonio en una fecha
+= cuenta de resultados | documento que recoge ingresos y gastos de un periodo
+= liquidez | capacidad de pagar las deudas a corto plazo
+= leasing | alquiler de un bien con opción de compra
+= crowdfunding | financiación con pequeñas aportaciones de muchas personas
+¿Dónde se anota el dinero que nos debe un cliente? | En el activo | En el pasivo | En el patrimonio neto | En los gastos | Es un derecho de cobro | Lo que debemos a un proveedor va en el pasivo
+¿Qué inversión se debería aceptar según el VAN? | La que tiene un VAN positivo | La que tiene un VAN negativo | La más larga | La más cara | Significa que crea valor una vez descontado el paso del tiempo | Entre dos, interesa la de mayor VAN si son comparables
+% El patrimonio neto | PN = activo − pasivo | son los fondos propios de la empresa, a grandes rasgos
+% El fondo de maniobra | FM = activo corriente − pasivo corriente | conviene, en general, que sea positivo
+% El valor actual neto | VAN = −D + Σ Fₜ : (1 + k)ᵗ | D es el desembolso, F los flujos y k el tipo de descuento
+% La rentabilidad económica | RE = BAII : activo total · 100 | BAII es el beneficio antes de intereses e impuestos
+% La rentabilidad financiera | RF = beneficio neto : patrimonio neto · 100 | mide lo que ganan los propietarios
+& ¿Activo o pasivo? | Activo: maquinaria, dinero en caja, mercaderías | Pasivo: préstamo bancario, deuda con proveedores | x: el activo es lo que se tiene y el pasivo, lo que se debe
+> Ordena el método Lean Startup | crear un producto mínimo | medir la reacción de los clientes | aprender | mejorar o cambiar de rumbo | x: se repite el ciclo cuanto antes y con poco gasto
+## matesl 0 Matrices y programación lineal
+= matriz | tabla de números en filas y columnas
+= dimensión | número de filas y de columnas de una tabla de números
+= matriz cuadrada | la que tiene tantas filas como columnas
+= restricción | condición que deben cumplir las variables de un problema
+= función objetivo | la que se quiere hacer máxima o mínima
+= región factible | conjunto de puntos que cumplen todas las condiciones
+= sistema homogéneo | el que tiene todos los términos independientes iguales a cero
+% El determinante de orden 2 | |A| = a · d − b · c | producto de la diagonal principal menos el de la otra
+% La solución de un sistema con matrices | X = A⁻¹ · B | vale si la matriz A tiene inversa
+% La función objetivo de un problema lineal | z = a · x + b · y | x e y son las cantidades que se deciden
+% La inversa de un producto | (A · B)⁻¹ = B⁻¹ · A⁻¹ | el orden se invierte
+¿Dónde se alcanza el óptimo de un problema lineal con solución y región poligonal? | En un vértice o en un lado de la región | Siempre en el origen | En el centro | Fuera de la región | Por eso basta con evaluar los vértices | Si dos vértices empatan, valen todos los puntos del lado que los une
+¿Por qué A · B puede ser distinto de B · A? | Porque el producto de matrices no es conmutativo | Porque hay un error | Porque las matrices no son números reales positivos | Porque A es mayor | A veces uno de los dos ni siquiera existe | Con la identidad sí se puede cambiar el orden
+> Ordena los pasos de la programación lineal | definir las variables | escribir las restricciones | dibujar la región factible | hallar los vértices | evaluar la función objetivo | x: el resultado hay que interpretarlo en el problema
+## matesl 1 Análisis para tomar decisiones
+= coste marginal | derivada de la función de coste total
+= asíntota horizontal | recta que describe a qué valor tiende una función cuando x crece mucho
+= función cóncava | dicho de y = −x²: la que tiene la segunda derivada negativa
+= extremo absoluto | valor más alto o más bajo de una función en todo un intervalo
+= primitiva | función que al derivarse da la función inicial
+= área | superficie que se calcula con una integral definida
+= discontinuidad | punto donde una función da un salto o no está definida
+% La regla de Barrow | ∫ₐᵇ f = F(b) − F(a) | F es una primitiva de f
+% La integral de una potencia | ∫ xⁿ dx = xⁿ⁺¹ : ( n + 1 ) + C | vale si n no es −1
+% La derivada de la exponencial | (eᵘ)' = u' · eᵘ | u es una función de x
+% La derivada del logaritmo | (ln u)' = u' : u | u es una función positiva de x
+En un máximo interior de una función derivable, ¿cuánto vale la derivada? | Cero | Uno | Infinito | El valor del máximo | La tangente es horizontal | También es cero en los mínimos, así que hay que comprobar qué punto es
+Si la segunda derivada es positiva en un punto con derivada cero, ¿qué hay? | Un mínimo relativo | Un máximo relativo | Una asíntota | Un salto | La curva tiene forma de taza | Con segunda derivada negativa habría un máximo
+> Ordena cómo se calcula el área entre dos curvas | hallar los puntos de corte | restar las funciones | buscar una primitiva | aplicar la regla de Barrow | x: se resta la de abajo a la de arriba para que el área sea positiva
+## matesl 2 Probabilidad e inferencia
+= muestreo aleatorio simple | el que da a todos la misma probabilidad de ser elegidos
+= muestreo estratificado | el que reparte la muestra entre grupos de la población
+= parámetro | valor que describe a toda la población
+= estadístico | valor que se calcula con los datos de la muestra
+= intervalo de confianza | rango de valores que contiene el parámetro con una seguridad dada
+= nivel de confianza | porcentaje de intervalos que contendrían el valor verdadero
+= probabilidad a posteriori | la que se calcula después de conocer un resultado
+% El teorema de la probabilidad total | P(B) = Σ P(Aᵢ) · P(B|Aᵢ) | suma todos los caminos que llevan a B
+% El teorema de Bayes | P(A|B) = P(A) · P(B|A) : P(B) | da la probabilidad de una causa conocido el efecto
+% El error máximo al estimar una media | E = z · σ : √n | n es el tamaño de la muestra
+% El intervalo de confianza para la media | IC = x̄ ± z · σ : √n | x̄ es la media de la muestra
+¿Cómo se consigue un intervalo más estrecho sin perder confianza? | Aumentando el tamaño de la muestra | Reduciendo la muestra | Subiendo el nivel de confianza | Cambiando la media | El error baja al crecer n | Para reducir el error a la mitad hace falta una muestra cuatro veces mayor
+Una encuesta da un 52 % con un error de ±3 puntos. ¿Qué se puede asegurar? | Que no está claro que supere el 50 % | Que hay mayoría segura | Que el resultado real es 52 % | Que la encuesta está mal hecha | El valor puede estar entre el 49 % y el 55 % | Por eso hay que mirar siempre el margen de error
+& ¿Parámetro o estadístico? | Parámetro: media de toda la población, proporción real de votantes | Estadístico: media de 200 encuestados, proporción en una muestra | x: con el estadístico se estima el parámetro

@@ -29,5 +29,3 @@ const bancoDe = e => 'x' + e.replace(/^(eso4|bach\d)[cl]$/, '$1');
 const SEPARADAS = { 'eso/biologia': ['naturales', [2, 0, 99]], 'eso/geologia': ['naturales', [0, 0, 99], [1, 0, 99]], 'eso2/fisica': ['naturales', [1, 0, 99], [2, 0, 23]], 'eso2/quimica': ['naturales', [0, 0, 99], [2, 24, 99]] };
 // Estrellas que ya tenía quien jugó antes de separarlas: clave nueva ← clave antigua.
 const HEREDA = { 'geologia-0': 'naturales-0', 'geologia-1': 'naturales-1', 'biologia-0': 'naturales-2', 's-quimica-0': 's-naturales-0', 's-fisica-0': 's-naturales-1', 's-fisica-1': 's-naturales-2' };
-// Cursos que aún se están escribiendo: no se enseñan.
-for (const e of ['eso3', 'eso4c', 'eso4l', 'bach1c', 'bach1l', 'bach2c', 'bach2l', 'enb1', 'enb2', 'enc1', 'enc2', 'enpro']) delete CURSOS[e];

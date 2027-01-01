@@ -1,0 +1,212 @@
+# English C2. Common European Framework descriptors
+## vocabulario 0 Fine distinctions
+= taciturn | saying very little
+= garrulous | talking too much about unimportant things
+= magnanimous | generous towards an enemy or a loser
+= fastidious | very hard to please about details or cleanliness
+= obsequious | too eager to please someone powerful
+= capricious | changing mood or behaviour without reason
+= candour | honesty, even about uncomfortable things
+= hubris | excessive pride that leads to failure
+= apathy | lack of interest or concern
+= empathy | the ability to share another person's feelings
+& Talkative or quiet? | Talkative: loquacious, chatty, verbose | Quiet: reticent, reserved, tight-lipped | x: «verbose» is usually a criticism
+~ Match the word with its opposite | benevolent = malicious | frugal = extravagant | timid = bold | lucid = confused | x: opposites help to fix the exact meaning
+## vocabulario 1 Argument and thought
+= fallacy | a mistaken belief or a false argument
+= corroborate | to support a statement with more evidence
+= refute | to prove that a statement is wrong
+= conjecture | an opinion based on incomplete information
+= paradox | a statement that seems impossible but may be true
+= ephemeral | lasting a very short time
+= quintessential | being the perfect example of something
+= tenuous | very weak, as a link or an argument
+= cogent | clear, logical and convincing
+= spurious | false, although it seems genuine
+& Strong or weak argument? | Strong: compelling, sound, watertight | Weak: flimsy, shaky, unfounded | x: many of these adjectives come from building
+~ Match the noun with its verb | refusal = refuse | analysis = analyse | proof = prove | perception = perceive | x: formal writing often prefers the noun
+## vocabulario 2 Change, power and style
+= burgeoning | growing very quickly
+= entrenched | so firmly established that it is hard to change
+= unprecedented | that has never happened before
+= curtail | to reduce or limit something
+= relinquish | to give up power or a claim
+= usurp | to take power without the right to it
+= terse | using few words, in a way that may seem rude
+= euphemism | a mild expression for something unpleasant
+= hyperbole | exaggeration used for effect
+= understatement | a description that makes something seem smaller than it is
+& Increase or decrease? | Increase: escalate, proliferate, amplify | Decrease: abate, wane, subside | x: «wane» is also used for the moon
+~ Match the euphemism with the reality | pass away = die | let go = dismiss from a job | between jobs = unemployed | economical with the truth = lying | x: euphemisms soften or hide facts
+## gramatica 0 Subtle modality
+You ___ well be right, but I doubt it. | may | must | should | shall | «May well» means it is quite possible | It fits with the doubt that follows
+He ___ needs to be reminded of his duty. | hardly | hard | nearly to | barely not | «Hardly needs» means he already knows it | «Hard» is not a negative adverb
+She ___ have been more helpful; she did everything for us. | couldn't | shouldn't | mustn't | needn't | It means she was as helpful as possible | It looks negative, but it is praise
+Try as he ___, he couldn't open it. | might | would to | must | should have | «Try as he might» means however hard he tried | It is a fixed concessive pattern
+I ___ as well have been talking to the wall. | might | should | must | would | «Might as well» here shows frustration | Nobody listened
+___ that as it may, we must decide today. | Be | Is | Was | Being | «Be that as it may» means «even so» | It is an old subjunctive that is still used
+Far be it from me ___, but is that wise? | to criticise | criticising | criticise | that I criticise | The phrase introduces a criticism politely | «Be» is a subjunctive
+She insisted that he ___ present. | be | is being | to be | being | The mandative subjunctive uses the base form | «Should be» is a common British alternative
+> Order the sentence | Come | what | may, | I | will | finish | it | x: «come what may» means whatever happens
+& Fixed subjunctive or ordinary present? | Subjunctive: God save the King, long live the republic, suffice it to say | Ordinary: he saves money, they live in Leeds | x: the subjunctive has no -s in the third person
+? Complete with one word: «If ___ be, I'll do it myself.» | need | «If need be» means «if it is necessary»
+## gramatica 1 Ellipsis, fronting and reference
+«Will she come?» «I expect ___.» | so | it | yes | that | «So» replaces a whole positive clause | The negative is «I don't expect so»
+Strange ___ it may seem, I enjoyed it. | as | like | than | that | Adjective + as + subject + verb expresses contrast | It means «although it may seem strange»
+He asked me to help and I said I ___. | would | had | am | do | The verb after the auxiliary is left out | The missing words are «help»
+Gone ___ the days when letters took weeks. | are | is | have | has | The subject «the days» is plural | «Gone» is fronted for effect
+___ to say, nobody believed him. | Needless | Useless | Needed | Without | «Needless to say» means obviously | It usually goes at the beginning
+She can't swim, and ___ can I. | neither | so | either | not | «Neither» + auxiliary + subject | «I can't either» has normal order
+On the hill ___ a ruined castle. | stood | it stood | did stand | standing | After a place expression, the verb can come first | It is typical of descriptions
+The reason ___ he left remains unknown. | why | because | which | for | «The reason why» introduces a relative clause | «The reason is because» is often criticised
+> Order the sentence | Such | was | his | anger | that | he | left | the | room | x: «such» at the front causes inversion
+& Can these words replace a whole clause? | Yes: I think so, I hope not | No: I like it, I want this | x: «so» and «not» can stand for a complete idea
+? Complete with one word: «He may be rich, but happy he is ___.» | not | the adjective is fronted, and «not» stays at the end
+## gramatica 2 Style and accuracy
+Which sentence has a dangling participle? | Walking home, the rain started. | Walking home, I got wet. | As I walked home, it rained. | I got wet walking home. | The rain wasn't walking home | The participle must refer to the subject
+Which sentence is ambiguous? | I saw the man with the telescope. | I saw the man, who had a telescope. | I used a telescope to see the man. | The man I saw had a telescope. | Who has the telescope? | The other versions make it clear
+Which is the most concise? | Although late, she was calm. | Despite the fact that she was late, she was calm. | In spite of being in a situation of lateness, she was calm. | She was late, and in spite of that fact, she was calm. | It uses an elliptical clause | Long connectors often add nothing
+Neither of the answers ___ correct. | is | are both | were being | be | In careful formal English, «neither» takes a singular verb | The plural is common in informal speech
+The data ___ that the trend is real. | suggest | suggests to | is suggesting us | has suggest | In scientific English, «data» is often plural | «Suggests» is also accepted in general use
+There ___ several reasons for the delay. | were | was being | has been | is | The verb agrees with «reasons» | «There's several» is only informal
+I'd appreciate ___ if you could reply soon. | it | that | you | this to | «Appreciate» needs an object before the «if» clause | It is a typical line in formal letters
+He is one of those people who never ___. | give up | gives up | giving up | is giving up | The verb agrees with «people who» | The singular is often heard, but the plural is the careful choice
+> Order the sentence | The | proposal, | flawed | though | it | is, | deserves | attention | x: adjective + though + subject + be expresses contrast
+& Formal writing or conversation? | Formal writing: the results indicate, it was concluded that | Conversation: you know what I mean, sort of | x: good style means choosing the right register
+? Complete with one word: «The more, the ___.» | merrier | a fixed phrase that means more people are welcome
+## expresiones 0 Idioms with history
+= cross the Rubicon | to take a step that cannot be undone
+= a Pyrrhic victory | a win that costs too much
+= an Achilles heel | a small but fatal weakness
+= a red herring | something that takes attention away from the real issue
+= the writing on the wall | signs that something bad will happen
+= a wild goose chase | a search that is a waste of time
+= a white elephant | something expensive and useless
+= Hobson's choice | a situation with only one real option
+He decided to throw in the ___ after the third defeat. | towel | shirt | glove | coat | It comes from boxing and means to give up | «Throw down the glove» would be to challenge someone
+Don't look a gift ___ in the mouth. | horse | dog | lion | king | Don't criticise a present | A horse's age can be seen in its teeth
+~ Match the idiom with its meaning | turn a blind eye = pretend not to notice | bury the hatchet = make peace | burn your bridges = make return impossible | pass the buck = give responsibility to others | x: each one hides a small story
+> Order the proverb | A | stitch | in | time | saves | nine | x: solving a problem early avoids more work later
+## expresiones 1 Collocations for precise writing
+= abject poverty | being extremely poor
+= a scathing review | very severe criticism of a book or show
+= a tall order | something very difficult to do
+= a sweeping generalisation | a statement about everyone without enough evidence
+= a glaring error | a mistake that is very easy to see
+= a moot point | a question that is open to debate
+= a sneaking suspicion | a small doubt that won't go away
+= a resounding success | something that worked extremely well
+The minister gave a ___ denial. | flat | low | round | long | «A flat denial» is complete and direct | «A strong denial» is also possible
+They ___ an unlikely friendship. | struck up | struck down | struck off | struck out | «Strike up» means to begin | It also goes with «a conversation»
+& Which adverb fits best? | Bitterly: cold, disappointed, opposed | Blissfully: happy, unaware, ignorant | x: «blissfully unaware» is often ironic
+~ Match the verb with its noun | pose = a threat | wreak = havoc | levy = a tax | harbour = a grudge | x: these verbs rarely go with other nouns
+## expresiones 2 Hedging, irony and rhetoric
+= to put it mildly | words that show the truth is stronger than what you say
+= so to speak | words that show you are using an expression in an unusual way
+= tongue in cheek | meant as a joke, although it sounds serious
+= take it with a pinch of salt | to not believe something completely
+= by the same token | for the same reason
+= it stands to reason | it is logical
+= a case in point | a good example of what is being discussed
+= if anything | words that suggest the opposite may be true
+He was «a little tired» after running 100 km. What device is this? | Understatement | Hyperbole | Metaphor | Euphemism for death | The speaker says much less than the truth | It is very common in British humour
+«I've told you a million times». What device is this? | Hyperbole | Irony | Simile | Understatement | It is a clear exaggeration | Nobody takes the number literally
+& Hedging or certainty? | Hedging: it would appear, arguably, to some extent | Certainty: undeniably, beyond doubt, without question | x: academic writers hedge to avoid claiming too much
+> Order the sentence | To | add | insult | to | injury, | it | began | to | snow | x: the idiom introduces a second misfortune
+## escucha 0 Lectures
+! The word «deadline» was once literal. In the prison camps of the American Civil War it was a line on the ground; any prisoner who crossed it was shot. We have kept the word and, mercifully, dropped the penalty, although some editors I know regret that.
+What was a deadline originally? | A line prisoners couldn't cross | A date for an article | A prison wall | A type of weapon | Crossing it meant death | The meaning about time came later
+What is the tone of the final remark? | Darkly humorous | Serious | Apologetic | Sad | Editors would like to punish late writers | It is obviously a joke
+! Economists love the phrase «all other things being equal». It is a beautiful phrase and it describes no place on Earth. That doesn't make it useless. A map without hills is also false, and I'd still rather have one in my pocket than not.
+What is the speaker's view of economic models? | They are imperfect but useful | They are worthless | They are always accurate | They are like hills | The map comparison defends them | They simplify in order to guide
+What does the phrase «describes no place on Earth» mean? | It never happens in reality | It is about space | It is badly written | It refers to the sea | In real life many things change at once | The speaker admits this weakness
+What is the purpose of the map example? | To defend simplification | To talk about travel | To criticise maps | To praise mountains | A simple map still helps | So does a simple model
+! What we call a dead language is usually nothing of the sort. Latin didn't die; it had children. The languages that truly die are those whose last speaker has nobody to argue with.
+What does «it had children» mean? | Latin developed into other languages | Children spoke Latin | Latin was taught at school | Romans had big families | Spanish, French and Italian come from it | It is a metaphor
+When does a language really die, for the speaker? | When nobody is left to talk to | When books are lost | When it changes | When it isn't official | «Nobody to argue with» | Language needs at least two people
+! I've been asked to predict the future of reading. I decline. Every generation has announced the death of the book, generally in a book.
+Why is the last sentence funny? | The prophecy contradicts itself | Books are expensive | Nobody reads | The speaker sells books | They used a book to say books were dead | The contradiction is the joke
+What does the speaker refuse to do? | Make a prediction | Read aloud | Write a book | Answer in English | «I decline» means no, politely | Past predictions have failed
+What does the speaker suggest about books? | They will survive | They are already dead | They are too long | They should be free | Their death has been announced many times | And they are still here
+## escucha 1 Voices and attitudes
+! Oh, he's a marvellous listener. He never interrupts, he nods in all the right places, and the following day he asks you the same question again.
+What is the speaker really saying? | He doesn't listen at all | He is a great friend | He is deaf | He asks clever questions | The repeated question proves it | The praise is ironic
+Which detail reveals the irony? | Asking the same question again | Never interrupting | Nodding | Being marvellous | If he had listened, he wouldn't ask | The other details sound positive
+! Forty years I taught in that school. They gave me a clock. I suppose someone thought that what I needed, having finally stopped running to a bell, was something else that rings.
+How does the speaker feel about the present? | It was badly chosen | It was perfect | It was too expensive | It was stolen | A clock reminds them of the school bell | The speaker jokes about it with some bitterness
+What has just happened to the speaker? | They have retired | They have been promoted | They have been late | They have bought a clock | «Finally stopped» after forty years | The clock is a farewell present
+! I wouldn't call it a disagreement. She had an opinion, I had an opinion, and only one of us had read the contract.
+What does the speaker imply? | They were right and she was wrong | They both were right | The contract was lost | They are good friends | The speaker had read the contract | It is left for us to work out
+What is the tone? | Smug and amused | Frightened | Apologetic | Confused | The speaker enjoys having been right | «I wouldn't call it a disagreement» is ironic
+What was the discussion probably about? | A legal or work matter | A film | A recipe | A holiday photo | There is a contract | It would settle the question
+! Did I enjoy the opera? I enjoyed the interval enormously. The sandwiches were sung beautifully, if you see what I mean.
+Did the speaker like the opera? | No | Yes, very much | They didn't go | Only the singer | They only praise the break | «If you see what I mean» invites us to understand the joke
+What is unusual about the phrase about the sandwiches? | It mixes food with singing | It is ungrammatical | It is a quotation | It is literal | It is absurd on purpose | The food was better than the music
+! If I had a pound for every time someone told me to smile, I'd have bought the company and changed the music in the lift.
+What annoys the speaker? | Being told to smile | Being poor | The lift being slow | The music being loud only at night | It has happened far too often | «If I had a pound for every time» is a set phrase
+What does the speaker want to show? | That it happens all the time | That they are rich | That they like music | That they own a company | The sum of money would be huge | The lift is an extra joke
+## escucha 2 Complex reasoning
+! If a painting turns out to be a forgery, nothing on the canvas changes. The colours that moved us yesterday are still there. What has vanished is a story, and it seems we had been paying for the story all along.
+What is the speaker's argument? | We value the story behind art | Forgeries are ugly | Colours fade | Paintings should be free | The object is the same, but its value falls | So the value was not only in the object
+What changes when a forgery is discovered? | Our beliefs about it | Its colours | Its size | Its material | «Nothing on the canvas changes» | The story of its origin disappears
+What does «all along» mean? | From the beginning | In a line | At the side | Too much | We had been doing it without knowing | The discovery makes it visible
+! We say machines «understand» us, and perhaps that is harmless. We also say the sun rises. But nobody has ever signed a mortgage because of the sunrise.
+Why does the speaker mention the sunrise? | As another phrase that isn't literally true | To talk about astronomy | To describe the morning | To praise machines | The Earth moves, not the Sun | Some inaccurate phrases do no harm
+What is the speaker worried about? | Making important decisions based on a loose word | Bad weather | Old computers | The price of houses | The mortgage stands for serious decisions | If we think machines understand, we may trust them too much
+What does «perhaps that is harmless» introduce? | A point that will be questioned | A final conclusion | A joke about the sun | A piece of advice | The speaker concedes, then objects with «but» | It is a common structure in arguments
+! The argument that we have always done it this way is not an argument at all. It is a description. It tells me where we have been, which is useful, but it is silent on whether we should have gone.
+What does the speaker criticise? | Using tradition as a justification | Describing places | Travelling | Being silent | Habit doesn't prove something is right | A fact about the past is not a reason
+What is useful about tradition, for the speaker? | It shows what happened | It proves what is right | It saves money | It avoids discussion | «It tells me where we have been» | It does not tell us if it was a good idea
+! It is fashionable to distrust experts, until one's tooth aches. I have yet to meet the sceptic who settles that matter by asking around at work.
+What is the speaker's point? | People trust experts when it really matters | Dentists are expensive | Sceptics have good teeth | Workmates give good advice | With real pain we go to a dentist | The distrust is only a pose
+What does «I have yet to meet» mean? | I have never met | I will meet tomorrow | I have just met | I don't want to meet | It is a formal way to say «not so far» | It suggests such a person doesn't exist
+What is the tone? | Ironic | Tragic | Neutral | Romantic | The toothache deflates the fashion | The example is ordinary and effective
+## lectura 0 Criticism
+$ The novel is four hundred pages long and contains, by my count, one idea. It is a good idea. One wishes only that the author had trusted us to understand it the first time.
+What is the critic's complaint? | The book is repetitive | The book is too short | The idea is bad | The author is unknown | One idea is repeated for 400 pages | The critic admits that the idea is good
+What does «trusted us» imply? | The author underestimates readers | The author lies | The readers are friends | The author is shy | Everything is explained again and again | Readers could have understood sooner
+$ As an actor he has two expressions, and in this film he generously lends one of them to his co-star.
+What is the critic saying? | Both actors have a limited range | The actor is generous | The film is full of emotion | The actors exchange clothes | Two expressions, one each | «Generously» is pure sarcasm
+What does the sentence rely on? | Sarcasm | Statistics | Nostalgia | Plain description | It sounds like praise, but it isn't | The joke depends on the word «lends»
+$ It would be unfair to say that nothing happens in this play. In the second act, somebody opens a window. I am told the director fought to keep it in.
+What does the critic think of the play? | It is very dull | It is full of action | The window is dangerous | The director is unfair | Opening a window is its great event | The fair tone makes the attack funnier
+What is the function of «I am told»? | To add mock seriousness | To give a real source | To show doubt about the act | To quote an actor | It imitates a journalist reporting a fact | The «fact» is ridiculous
+What does «keep it in» refer to? | The moment with the window | The actor | The second act's music | The audience | The director supposedly defended that scene | It is the only thing that happens
+$ The biographer has read everything and forgiven everything. One closes the book knowing what the great man had for breakfast, and nothing about why his children changed their name.
+What is the biography's weakness? | It avoids uncomfortable facts | It has no details | It is too critical | It is badly printed | It gives trivial details and hides the serious ones | «Forgiven everything» hints at bias
+What does the detail about the children suggest? | There was a serious family conflict | They were famous | They had breakfast together | They moved abroad | People rarely drop a famous name without reason | The biographer should have explained it
+What does «great man» sound like in this context? | Ironic | Affectionate | Neutral | Religious | The children's action casts doubt on his greatness | The critic borrows the biographer's voice
+## lectura 1 Philosophy and science
+$ A river is a strange thing to name. By the time we have said «Thames», the water has gone. What we christen is not a thing but a habit: the tendency of water to pass just here.
+What is the writer's idea? | A river is a process rather than an object | Rivers should have no name | The Thames is dry | Water has habits like people | The water always changes | Only the pattern stays
+What does «christen» mean here? | Give a name to | Clean | Cross | Drink | It extends the religious meaning | The name goes to the pattern, not the water
+$ To explain a joke is to dissect a frog: you learn a good deal, and the frog dies. Philosophers of humour have accepted this risk for two thousand years, and it must be said that the frogs have shown great patience.
+What is a joke compared to? | A frog | A philosopher | A risk | A lesson | Analysis kills the humour | The comparison is a well-known one in studies of humour
+What does the last clause do? | It continues the joke | It gives a date | It praises animals | It ends the argument seriously | The frogs cannot be patient: they are dead | The writer jokes while analysing jokes
+What is suggested about analysing humour? | It teaches something but spoils the fun | It is impossible | It is new | It is illegal | «You learn a good deal, and the frog dies» | There is a gain and a loss
+$ The telescope did not merely enlarge the sky; it moved us out of the middle of it. Every instrument since has continued the same quiet demotion, and it is to our credit that we keep building them.
+What did the telescope change? | Our idea of our place in the universe | The size of the sky | The number of stars | The price of science | It showed that we are not at the centre | «Merely» introduces something bigger
+What does «quiet demotion» mean? | A gradual loss of importance | A silent machine | A lower salary | A secret meeting | Each discovery makes us less central | «Demotion» is the opposite of «promotion»
+Why is it «to our credit»? | We seek the truth even when it makes us smaller | We pay for the instruments | We are the best species | We like being important | The writer admires this courage | «To someone's credit» means it deserves praise
+$ Memory is not an archive but a restaurant: the dish is prepared each time it is ordered, with whatever is in the kitchen that day, and served with complete confidence.
+What does the metaphor say about memory? | We rebuild memories each time | We store memories perfectly | We forget when we are hungry | We remember only food | The ingredients change, and so does the memory | An archive would keep an exact copy
+What does «served with complete confidence» warn us about? | Feeling sure doesn't mean being right | Waiters are rude | Memory is always correct | Restaurants are expensive | We don't notice the changes | This matters, for example, with witnesses
+What would an archive represent? | Exact and permanent storage | A creative process | A busy kitchen | A false memory | The writer rejects this idea of memory | «Not… but…» marks the contrast
+## lectura 2 Voices in prose
+$ It was the sort of village where nothing was locked and everything was known.
+What does the sentence suggest about the village? | People were trusting but had no privacy | It was dangerous | It was empty | It was modern | Doors were open, and so were secrets | The balance between the two halves creates the effect
+What is the effect of «everything was known»? | It adds a hint of threat | It praises the school | It shows people were educated | It explains the locks | Safety has a price | The same structure is repeated with a twist
+$ I come from a long line of people who did not talk about it. When my uncle's leg came back from the war without him, we said he had been delayed.
+What family trait is described? | Avoiding painful subjects | Being late | Telling the truth | Loving war | They hide a tragedy behind a small phrase | «It» is never explained, which proves the point
+What does «delayed» illustrate? | An extreme euphemism | A transport problem | A hope of promotion | A spelling mistake | It replaces «dead» or «badly injured» | The black humour carries the pain
+What is the narrator's tone? | Dry and sad at the same time | Cheerful and light | Technical | Angry at the uncle | Humour is used to speak of grief | The narrator, at last, is talking about it
+$ She forgave him everything except his punctual kindness, which arrived every birthday like a bill.
+What does «like a bill» suggest? | His kindness felt like an obligation | He sent her money | He forgot her birthday | He was poor | A bill is regular and unwelcome | The warmth is missing
+What does she really resent? | The lack of real feeling | His mistakes | His lateness | Birthdays in general | «Punctual» makes kindness sound mechanical | She could forgive anything more human
+$ The old sailor lied about the storms, the whales and the women, but never about the cold. When he spoke of the cold, he put down his glass.
+How do we know he tells the truth about the cold? | His behaviour changes | He swears it | He shows a photo | He laughs | He puts down his glass and becomes serious | A gesture says more than words
+What does the contrast achieve? | It makes the cold seem terrible | It makes him seem stupid | It proves the whales existed | It makes the story comic only | Everything else was exaggerated | Only the cold needed no invention
+$ They had been married so long that they argued in chapters, and either of them could have taken over the other's part.
+What does «argued in chapters» mean? | Their quarrels were long and familiar | They wrote books | They argued about novels | They never argued | The same discussion continues over the years | The image comes from reading
+What does the second half add? | They know each other perfectly | They are actors | They want to separate | They are strangers | Each could say the other's lines | There is tenderness in the criticism
+What is the tone? | Affectionate and amused | Hostile | Scientific | Terrified | The writer smiles at a long marriage | No real anger appears

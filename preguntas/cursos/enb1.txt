@@ -1,0 +1,205 @@
+# Inglés B1. Descriptores del Marco Común Europeo de Referencia
+## vocabulario 0 Home and people
+= relative | a member of your family
+= flatmate | a person who shares a flat with you
+= rent | money you pay to live in a place you don't own
+= housework | jobs like cleaning and cooking at home
+= cheerful | happy and positive
+= shy | nervous about talking to other people
+= generous | happy to give money, help or time to others
+= bald | with no hair on the head
+= rubbish | things you throw away
+= kettle | a thing you use to boil water
+& Put the words in the right room | Kitchen: fridge, oven, sink | Bedroom: pillow, blanket, wardrobe | x: agrupar palabras por lugares ayuda a recordarlas
+~ Match the opposites | tidy = messy | quiet = noisy | polite = rude | brave = afraid | x: aprende los adjetivos en parejas
+## vocabulario 1 Travel and food
+= luggage | the bags you take on a trip
+= delay | a situation when something happens later than planned
+= fare | the money you pay for a bus, train or taxi
+= sightseeing | visiting interesting places as a tourist
+= recipe | instructions for making a dish
+= raw | not cooked
+= spicy | with a strong, hot taste
+= thirsty | needing something to drink
+= crossroads | a place where two roads meet
+= receipt | a piece of paper that shows you have paid
+& Where do you find these things? | Airport: gate, boarding pass, runway | Restaurant: menu, waiter, tip | x: son palabras muy útiles para viajar
+> Put the steps of a flight in order | check in | go through security | wait at the gate | board the plane | land | x: «board» es embarcar y «land», aterrizar
+## vocabulario 2 Work, health and nature
+= salary | the money you get every month for your job
+= retire | to stop working because of your age
+= unemployed | without a job
+= cough | to push air out of your throat with a noise
+= bandage | a piece of cloth you put around an injury
+= prescription | a paper from a doctor that lets you get medicine
+= flood | a lot of water covering dry land
+= drought | a long time without rain
+= endangered | at risk of disappearing forever
+= recycle | to use materials again to make new things
+~ Match each person with their place of work | chemist = pharmacy | judge = court | librarian = library | chef = kitchen | x: «library» es biblioteca; librería se dice «bookshop»
+& Health problem or natural disaster? | Health problem: flu, headache, sore throat | Disaster: earthquake, flood, hurricane | x: son dos grupos frecuentes en los exámenes de B1
+## gramatica 0 Present and past
+Look! It ___. | is raining | rains | rained | rain | Ocurre ahora mismo: present continuous | «Rains» describe algo habitual
+She ___ coffee every morning. | drinks | is drinking | drink | has drunk | Costumbre: present simple, con -s en tercera persona | «Is drinking» sería solo ahora
+I ___ to Rome in 2019. | went | have gone | go | was go | Fecha terminada: past simple | Con una fecha concreta no se usa el present perfect
+I ___ my keys. I can't find them. | have lost | lose | was losing | am losing | Tiene efecto en el presente: present perfect | No importa cuándo ocurrió
+We ___ dinner when you called. | were having | had | have | are having | Acción en curso interrumpida: past continuous | «Had» diría que empezamos a cenar al llamar tú
+I've known Tom ___ ten years. | for | since | from | during | «For» + duración | «Since» + momento de inicio
+Did you ___ the match? | see | saw | seen | seeing | Con «did», el verbo va en infinitivo | El pasado ya está en «did»
+They haven't finished ___. | yet | already | still | just | «Yet» va al final en negativas y preguntas | «Already» se usa sobre todo en afirmativas
+> Order the sentence | I | didn't | use | to | like | fish | x: en negativa, «use to» pierde la -d
+? Write the past simple of «bring» | brought | es irregular: bring, brought, brought
+~ Match each verb with its past | think = thought | fall = fell | wear = wore | catch = caught | x: conviene memorizar los irregulares más frecuentes
+## gramatica 1 Future, conditionals and modals
+Look at those clouds! It ___ rain. | is going to | will to | goes to | is going | Hay señales de lo que va a pasar: going to | «Will» se usa más para predicciones sin pruebas a la vista
+«The phone's ringing.» «I ___ it!» | 'll get | get | 'm going to get | got | Decisión tomada en el momento: will | «Going to» es para planes previos
+If you heat ice, it ___. | melts | would melt | melted | will melting | Hecho siempre cierto: condicional cero | «Would» es para situaciones imaginarias
+If I ___ rich, I'd travel. | were | am | will be | would be | Segundo condicional: if + pasado | «Were» se usa con todas las personas, aunque también se oye «was»
+You ___ smoke here. It's forbidden. | mustn't | don't have to | needn't | couldn't | Prohibición | «Don't have to» significa que no es necesario
+You ___ come if you don't want to. | don't have to | mustn't | can't | shouldn't to | No es obligatorio | «Mustn't» sería una prohibición
+When I ___ home, I'll call you. | get | will get | got | am getting | Tras «when» con sentido futuro se usa presente | El futuro ya está en «I'll call»
+___ you help me, please? | Could | Should | Must | May | Petición educada | «May I…?» pide permiso para uno mismo
+> Order the sentence | What | would | you | do | if | you | won | the | lottery? | x: pregunta con segundo condicional
+& Obligation or advice? | Obligation: must, have to | Advice: should, ought to | x: la fuerza del mensaje cambia con el modal
+~ Match each sentence with its use | I can swim = ability | You may go = permission | It might snow = possibility | You should rest = advice | x: un modal añade una actitud al verbo
+## gramatica 2 Building sentences
+This car is ___ than mine. | more expensive | expensiver | most expensive | more expensiver | Adjetivo largo: more + adjetivo | Los cortos añaden -er: cheaper
+He's ___ person I know. | the funniest | the most funny | funnier | the funnier | Superlativo: the + -est | Los acabados en -y cambian a -iest
+It's ___ hot to go out. | too | enough | very much | so much | «Too» indica exceso | «Enough» va detrás del adjetivo: hot enough
+I'm interested ___ history. | in | on | for | about | «Interested in» se aprende como un bloque | En español decimos «por», pero en inglés no
+I enjoy ___ films. | watching | to watch | watch | watched | «Enjoy» va con -ing | «Want», en cambio, va con «to»
+The Mona Lisa ___ by Leonardo. | was painted | painted | is painting | has painted | Voz pasiva en pasado | El cuadro no pinta: lo pintaron
+There isn't ___ milk left. | much | many | a few | few | «Milk» es incontable | «Many» va con contables en plural
+Do you know where ___? | the station is | is the station | does the station | station is | En una pregunta indirecta no hay inversión | La directa sería «Where is the station?»
+> Order the sentence | He | asked | me | to | close | the | door | x: «ask someone to do something»
+& Countable or uncountable? | Countable: chair, apple, suitcase | Uncountable: furniture, bread, money | x: con incontables usamos «a piece of»
+? Complete: «I'm good ___ maths» (one word) | at | se dice «good at», «bad at»
+## expresiones 0 Everyday conversation
+= never mind | don't worry, it isn't important
+= hurry up | be quicker
+= well done | you did that very well
+= help yourself | take what you want
+= it's up to you | you can decide
+= hang on | wait a moment
+= cheer up | don't be sad
+= no wonder | it is not surprising
+Someone says «Thank you very much». You say: | You're welcome. | Of nothing. | Please. | Welcome you. | Es la respuesta habitual | «De nada» no se traduce palabra por palabra
+Someone says «How do you do?» in a formal meeting. You say: | How do you do? | I'm a teacher. | Yes, I do. | Very much. | Es un saludo formal que se contesta igual | No pregunta qué haces
+~ Match the phrase with the situation | Bless you! = someone sneezes | Cheers! = people have a drink | Congratulations! = a friend passes a test | Mind your head! = a low door | x: son fórmulas fijas
+> Order the sentence | Would | you | mind | opening | the | window? | x: «Would you mind» va con -ing
+## expresiones 1 Phrasal verbs
+= get up | to leave your bed
+= turn up | to make the volume louder
+= look for | to try to find
+= try on | to put clothes on to see if they fit
+= put on | to start wearing something
+= pick up | to collect someone by car
+= fill in | to write information on a form
+= switch off | to stop a machine with a button
+We ___ milk. Can you buy some? | have run out of | have run away from | have run into | have run over | Se ha acabado | «Run into» es encontrarse con alguien
+The plane ___ at 6 o'clock. | took off | took up | took after | took out | «Take off» es despegar | También significa quitarse la ropa
+& Travel or relationships? | Travel: set off, check in, get off | Relationships: get on with, fall out, break up | x: el contexto ayuda a adivinar el significado
+~ Match each phrasal verb with its meaning | give back = return | go on = continue | find out = discover | call off = cancel | x: suelen tener un verbo formal equivalente
+## expresiones 2 Collocations and idioms
+= once in a while | sometimes, but not often
+= on purpose | because you wanted to, not by accident
+= by heart | from memory
+= in advance | before something happens
+= out of order | not working
+= on the other hand | words that introduce a different point of view
+= at least | not less than
+= as soon as possible | without waiting
+Can you ___ me a favour? | do | make | give | have | «Do someone a favour» | «Make» va con «a mistake» o «a noise»
+I ___ a mistake in the test. | made | did | had | took | «Make a mistake» | «Do» va con tareas: «do homework»
+& Make or do? | Make: a cake, a noise, friends | Do: homework, exercise, the shopping | x: «make» suele crear algo y «do» suele ser una tarea
+~ Match the idioms | I'm broke = I have no money | It rings a bell = It sounds familiar | I'm all ears = I'm listening carefully | It's on me = I'll pay | x: no se entienden palabra por palabra
+## escucha 0 Short messages
+! Hi, this is Anna. I'm going to be about twenty minutes late because my bus hasn't arrived. Please start dinner without me. Could you save me some soup?
+Why is Anna late? | Her bus hasn't come | She is cooking | She missed the soup | She is at work | Dice «my bus hasn't arrived» | La sopa es lo que pide que le guarden
+What does Anna want her friends to do? | Begin eating | Wait for her | Pick her up | Buy soup | «Start dinner without me» significa que empiecen | No pide que la esperen ni que la recojan
+How late will she be? | About twenty minutes | Two hours | Twelve minutes | One hour | Dice «about twenty minutes» | «Twenty» es 20 y «twelve», 12
+! Attention, please. The ten fifteen train to Brighton will now leave from platform four, not platform nine. We are sorry for the change.
+Where does the train leave from now? | Platform four | Platform nine | Platform ten | Platform fifteen | El andén ha cambiado del nueve al cuatro | Diez quince es la hora de salida
+What time does the train leave? | At 10:15 | At 10:50 | At 9:00 | At 4:10 | «Ten fifteen» es 10:15 | 10:50 sería «ten fifty»
+! Good morning. The swimming pool is closed this week for repairs. The gym and the café are open as usual. We hope to open the pool again next Monday.
+What can't people use this week? | The pool | The gym | The café | The whole centre | Está cerrada por reparaciones | El gimnasio y la cafetería abren como siempre
+When should the pool open again? | Next Monday | This evening | Next month | On Sunday | «Next Monday» es el lunes que viene | Dice «we hope», así que no es totalmente seguro
+! Hello, I'd like to change a pair of shoes. I bought them on Saturday, but they're too small. I've got the receipt here. Do you have them in a size forty-one?
+What's the problem with the shoes? | They are too small | They are too expensive | They are broken | They are the wrong colour | «Too small» significa demasiado pequeños | No habla del precio ni del color
+What does the customer want? | A bigger size | Their money back | A different brand | A repair | Pide la talla 41 | Devolver el dinero sería «get a refund»
+Where is this conversation? | In a shop | At a station | In a library | At the doctor's | Habla de un recibo y de tallas | Las otras opciones no encajan con «receipt»
+## escucha 1 People talking
+! I started learning the guitar when I was twelve. At first I hated it because my fingers hurt, but my grandfather told me to keep trying. Now I play in a band with two friends and we give a concert every month.
+How did the speaker feel about the guitar at first? | They didn't like it | They loved it | They were bored | They were proud | «I hated it» porque le dolían los dedos | Después cambió de opinión
+Who told the speaker to continue? | Their grandfather | Their teacher | Two friends | Their mother | «My grandfather told me to keep trying» | Los amigos aparecen más tarde, en el grupo
+How often does the band play concerts? | Once a month | Every week | Twice a year | Every day | «Every month» equivale a «once a month» | Dos es el número de amigos
+! Last summer we wanted to go camping in Scotland, but the weather forecast was terrible, so we went to Portugal instead. We stayed in a small hotel near the beach. The only problem was the food: I ate so much that my trousers don't fit any more!
+Why didn't they go to Scotland? | Because of the weather | Because it was expensive | Because they hate camping | Because the hotel was full | La previsión del tiempo era muy mala | «Instead» indica que cambiaron de plan
+Where did they stay? | In a hotel | In a tent | With friends | In a flat | «A small hotel near the beach» | Querían acampar, pero en Escocia
+What does the speaker joke about? | Eating too much | The cold sea | Losing their trousers | The noisy hotel | Ya no le caben los pantalones | No los perdió: «don't fit» es que no le quedan bien
+! Doctor, I've had a headache since Monday. I'm sleeping only four or five hours because I have exams. I drink a lot of coffee to stay awake.
+How long has the patient had a headache? | Since Monday | Since last month | For five hours | For one day | «Since Monday» indica el comienzo | Cinco horas es lo que duerme
+What might be the cause? | Not enough sleep | Too much sport | A fall | The wrong glasses | Duerme poco y toma mucho café | No menciona deporte ni caídas
+! My new job is great. I work from home three days a week and go to the office on Tuesdays and Thursdays. The salary isn't higher than before, but I have more free time.
+On which days does the speaker go to the office? | Tuesday and Thursday | Monday and Friday | Every day | Only Wednesday | Lo dice al final de la segunda frase | Los otros tres días trabaja en casa
+What is better than in the old job? | The free time | The salary | The office | The boss | «I have more free time» | El sueldo «isn't higher than before»
+## escucha 2 News and talks
+! The city council has decided to close the old market next year. A new one will be built near the river, with more space for parking. Some shop owners are worried because they think older customers will stop coming.
+What will happen to the old market? | It will close | It will be painted | It will become a car park | It will be sold this year | «Close the old market next year» | El aparcamiento estará en el nuevo
+Why are some shop owners worried? | They may lose older customers | The river is dangerous | There will be less parking | The rent is higher | Creen que los clientes mayores dejarán de ir | Habrá más aparcamiento, no menos
+! Many people believe that we use only ten per cent of our brain. This is not true. Scientists have shown that we use almost all of it, even when we are asleep.
+What does the speaker say about the «ten per cent» idea? | It is false | It is proven | It is true only at night | Scientists invented it | «This is not true» | La ciencia ha mostrado lo contrario
+When is the brain active? | Even during sleep | Only when we study | Only in the morning | Ten per cent of the day | «Even when we are asleep» | «Even» añade algo que sorprende
+! If you want to save energy at home, start with small things. Turn off the lights when you leave a room, wash your clothes in cold water and don't leave your phone charging all night. These habits can cut your bill by about ten per cent.
+What is the talk about? | Using less energy | Cleaning clothes | Buying a phone | Paying online | «Save energy at home» | La ropa y el móvil son ejemplos
+What does the speaker recommend? | Washing with cold water | Charging the phone at night | Buying new lights | Having fewer rooms | «Wash your clothes in cold water» | Cargar el móvil toda la noche es lo que no hay que hacer
+How much can you save? | About 10% | About 50% | Nothing | About 1% | «By about ten per cent» | «By» indica la diferencia
+! Our guest today cycled from Spain to China. The journey took fourteen months. She says the hardest part wasn't the mountains or the cold, but being alone for so many days.
+How did the guest travel? | By bike | On foot | By train | By car | «Cycled» viene de «cycle», ir en bici | A pie sería «walked»
+What was the most difficult thing? | Being alone | The mountains | The cold weather | The food | «Being alone for so many days» | Las montañas y el frío se descartan con «wasn't»
+How long was the trip? | Fourteen months | Forty months | Four months | Fourteen weeks | «Fourteen» es 14 | 40 es «forty», con el acento al principio
+## lectura 0 Signs and short texts
+$ LOST CAT. Black and white, answers to «Milo». Last seen on Park Street on Friday evening. He is friendly but scared of dogs. Please call 555 0182. Reward.
+What is this text for? | Finding a pet | Selling a cat | Giving away a dog | Advertising a shop | «Lost cat» significa gato perdido | «Reward» es la recompensa
+What is Milo afraid of? | Dogs | People | Cars | The dark | «Scared of dogs» | Con las personas es «friendly»
+What will the person who finds Milo get? | Something in return | Another cat | A phone | Nothing | «Reward» es recompensa | No dice cuánto
+$ Dear neighbours, I'm having a birthday party on Saturday. It may be a bit noisy until midnight. If the music bothers you, just knock on my door, or even better, come and join us! Laura, flat 3B.
+Why did Laura write this note? | To warn about noise | To complain about noise | To ask for money | To sell her flat | Avisa antes de la fiesta | Quejarse sería protestar por el ruido de otros
+What are the neighbours invited to do? | Go to the party | Bring music | Leave the building | Phone the police | «Come and join us» es una invitación | «Join» es unirse
+$ KITCHEN RULES. Wash your own dishes. Put your name on your food. Empty the bin when it is full. Never leave the oven on. Thank you!
+Where would you see this? | In a shared flat | In a shop window | On a plane | In a garden | Son normas para quienes comparten cocina | Por eso hay que poner el nombre en la comida
+What should you do when the bin is full? | Take out the rubbish | Buy a new one | Write your name on it | Leave it | «Empty the bin» es vaciar la basura | «Empty» aquí es un verbo
+$ FLAT TO SHARE. One sunny room in a quiet area, five minutes from the university. £450 a month, bills included. No smokers. Available from September.
+What is included in the price? | The bills | The food | The university fees | A car park | «Bills included»: los gastos van incluidos | «Bills» son las facturas de luz, agua, etc.
+Who can't rent the room? | Smokers | Students | Pet lovers | Workers | «No smokers» | No dice nada de mascotas
+When can someone move in? | From September | Today | In five minutes | In May | «Available from September» | Cinco minutos es la distancia a la universidad
+## lectura 1 Emails and stories
+$ Hi Ben, thanks for your email. I'm sorry I couldn't come to your football match, but I had to look after my little sister. My parents were at a wedding. Did you win? Let's meet on Sunday if you're free. We could try that new pizza place. Love, Zoe
+Why didn't Zoe go to the match? | She was taking care of her sister | She was at a wedding | She was ill | She forgot | «Look after» es cuidar | En la boda estaban sus padres
+What does Zoe suggest? | Eating pizza together | Playing football | Going to a wedding | Visiting her parents | «We could try that new pizza place» | «We could» sirve para sugerir
+What does Zoe want to know? | The result of the match | The time of the wedding | Ben's address | The price of a pizza | Pregunta «Did you win?» | No pregunta por precios
+$ It was already dark when Marta reached the village. The only hotel was closed, and her phone had no battery. Then she saw a light in a small house. An old man opened the door, looked at her wet clothes and, without asking any questions, put another plate on the table.
+How was Marta when she arrived at the house? | Wet | Hungry and angry | Happy | Injured | «Her wet clothes» | No se dice que esté herida ni enfadada
+What did the old man do? | Offered her dinner | Called the hotel | Closed the door | Asked who she was | «Put another plate on the table» quiere decir que la invitó a cenar | No le hizo preguntas
+Why couldn't Marta call anyone? | Her phone was dead | She had lost her phone | There was no light | She was too tired | «Had no battery» | «Dead» se usa también para una batería agotada
+$ For me, the best thing about living in a small town is that I know everybody. The worst thing is exactly the same! If I buy a new jacket in the morning, my grandmother knows the colour and the price before lunch.
+What does the writer think of knowing everybody? | It has a good and a bad side | It is always wonderful | It is dangerous | It is impossible | Es lo mejor y lo peor a la vez | «Exactly the same» juega con esa idea
+What does the example of the jacket show? | That news travels fast | That clothes are expensive | That the grandmother sells jackets | That the writer shops too much | Su abuela se entera en unas horas | Es un ejemplo con humor
+$ Dear Sir or Madam, I stayed at your hotel from 3 to 5 May. I asked for a quiet room, but mine was above the kitchen and I couldn't sleep. I would like to receive part of my money back. Yours faithfully, James Cole
+What kind of text is this? | A complaint | An invitation | A job application | A thank-you note | Expresa un problema y pide una solución | El tono es formal
+What does James want? | A partial refund | A free night | A new bed | A kitchen | «Part of my money back» | «Refund» es la devolución del dinero
+## lectura 2 Articles
+$ Sleep is not a waste of time. While we rest, the brain organises what we have learned during the day. Students who sleep eight hours before an exam usually remember more than those who study all night. So, if you have a test tomorrow, close the book and go to bed.
+What is the writer's main message? | Sleeping helps learning | Exams are unfair | Students study too little | Books make us sleepy | El cerebro organiza lo aprendido al dormir | El consejo final lo resume
+Who usually remembers more? | Those who sleep well | Those who study all night | Those who close their books early in the year | Those who sleep four hours | Ocho horas antes del examen | «Those who» significa «quienes»
+What does «a waste of time» mean? | Time used badly | Time to relax | A short time | Free time | «Waste» es desperdicio | El autor dice que dormir NO lo es
+$ In 1999, a company in Japan made the first phone with a built-in camera. People laughed: who needed to take photos with a phone? Twenty-five years later, most of the photos in the world are taken that way.
+How did people react at first? | They thought it was silly | They all bought one | They were afraid | They didn't notice | «People laughed» | No entendían para qué servía
+What is true today? | Most photos are taken with phones | Cameras are not sold any more | Phones don't have cameras | Only Japan makes phones | «That way» se refiere a hacerlas con el teléfono | No dice que ya no se vendan cámaras
+$ The library of the future may not have many books. In some cities you can already borrow tools, musical instruments and even umbrellas. «People don't need to own everything», says one librarian. «They need to use it twice a year and then give it back.»
+What can people borrow in some libraries? | Tools and instruments | Cars and houses | Only books | Money | También paraguas | «Borrow» es tomar prestado
+What does the librarian think? | Sharing is better than owning things you rarely use | People should buy more | Books are useless | Umbrellas are expensive | «Use it twice a year and then give it back» | «Own» significa poseer
+$ Volunteering abroad sounds exciting, but ask some questions first. Who gets the money you pay? Will you do a job that local people could do? Good projects answer these questions clearly. If nobody replies to your email, look for another one.
+What does the writer advise? | To check the project before going | Never to travel | To pay more | To send fewer emails | Hay que hacerse varias preguntas antes | No dice que no se viaje
+What is a bad sign? | That nobody answers you | That the project is abroad | That local people work there | That it is exciting | «If nobody replies… look for another one» | «Reply» es responder
+Who might lose out in a bad project? | Local workers | Airlines | The writer | Other volunteers | Un voluntario puede ocupar su puesto | Por eso pregunta si lo podrían hacer ellos

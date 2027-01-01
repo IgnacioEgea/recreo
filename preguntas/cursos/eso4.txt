@@ -1,0 +1,537 @@
+# 4º de ESO, ciencias y letras. Real Decreto 217/2022
+## biologia 0 La célula y el ADN
+= cromosoma | estructura que forma el ADN cuando se compacta para la división
+= gen | fragmento de ADN con las instrucciones de un carácter
+= nucleótido | pieza con la que se construyen el ADN y el ARN
+= mitosis | división que da dos núcleos iguales al original
+= meiosis | división que reduce a la mitad el número de cromosomas
+= interfase | etapa en la que la célula crece y copia su ADN
+= citocinesis | reparto del citoplasma entre las células hijas
+= ARN mensajero | molécula que lleva la información desde el núcleo hasta los ribosomas
+¿Qué base del ADN se empareja siempre con la adenina? | La timina | La guanina | La citosina | El uracilo | Adenina y timina se unen con dos enlaces de hidrógeno | La guanina se une a la citosina, y el uracilo está en el ARN
+¿Cuántas células salen de una meiosis? | Cuatro | Dos | Ocho | Una | Hay dos divisiones seguidas | En la mitosis, en cambio, salen dos
+¿Cuántos cromosomas tiene una célula humana del cuerpo? | 46 | 23 | 48 | 92 | Son 23 parejas | Solo los óvulos y los espermatozoides tienen 23
+> Ordena las fases de la mitosis | profase | metafase | anafase | telofase | x: los cromosomas se condensan, se alinean, se separan y forman dos núcleos
+> Ordena cómo se fabrica una proteína | ADN | ARN mensajero | ribosoma | proteína | x: la transcripción copia el ADN en ARN y la traducción lo convierte en proteína
+& ¿ADN o ARN? | ADN: doble cadena, timina, desoxirribosa | ARN: una cadena, uracilo, ribosa | x: el ADN guarda la información y el ARN la transporta y la traduce
+## biologia 1 La herencia
+= genotipo | conjunto de genes que tiene un individuo
+= fenotipo | conjunto de rasgos que se observan en un individuo
+= alelo | cada una de las versiones de un mismo gen
+= homocigoto | individuo con dos copias iguales de un gen
+= heterocigoto | individuo con dos copias distintas de un gen
+= dominante | versión de un gen que se manifiesta aunque solo haya una copia
+= recesivo | versión de un gen que solo se manifiesta si hay dos copias
+= mutación | cambio en la secuencia o en la estructura del ADN
+Al cruzar dos plantas Aa, ¿qué proporción de descendientes muestra el carácter recesivo? | Una cuarta parte | La mitad | Ninguno | Todos | Solo lo muestran las aa, una de cada cuatro | El resto, AA y Aa, muestra el dominante
+¿Con qué planta hizo Mendel sus experimentos más conocidos? | Con el guisante | Con el maíz | Con el trigo | Con la rosa | Se cultiva rápido y tiene caracteres fáciles de distinguir | El maíz lo estudió Barbara McClintock un siglo después
+¿Qué cromosomas sexuales suele tener un hombre? | XY | XX | YY | XO | El espermatozoide que aporta la Y determina el sexo | Las mujeres suelen tener XX
+¿Por qué el daltonismo es más frecuente en hombres? | Porque su gen está en el cromosoma X | Porque su gen está en el cromosoma Y | Porque es contagioso | Porque lo causan las hormonas | Ellos solo tienen una X, así que basta con un alelo recesivo | Una mujer necesita el alelo en sus dos X para ser daltónica
+& Clasifica los genotipos | Homocigoto: AA, aa, bb | Heterocigoto: Aa, Bb | x: en un homocigoto las dos letras son iguales
+## biologia 2 Evolución
+= evolución | cambio de las especies a lo largo de las generaciones
+= selección natural | proceso por el que los individuos mejor adaptados dejan más descendientes
+= adaptación | característica heredada que favorece la supervivencia en un ambiente
+= especiación | formación de una especie nueva a partir de otra
+= fósil | resto o huella de un ser vivo del pasado conservado en las rocas
+= órganos homólogos | los que tienen el mismo origen aunque hagan funciones distintas
+= órganos análogos | los que cumplen la misma función, pero tienen distinto origen
+= fijismo | idea de que las especies nunca cambian
+¿Qué científico propuso la selección natural a la vez que Darwin? | Alfred Russel Wallace | Gregor Mendel | Louis Pasteur | Carlos Linneo | Sus trabajos se presentaron juntos en 1858 | Mendel descubrió las leyes de la herencia
+¿Qué defendía Lamarck? | Que los caracteres adquiridos se heredan | Que las especies no cambian | Que todo cambio es por azar | Que no existen los fósiles | Pensaba que el uso de un órgano lo desarrollaba y eso pasaba a los hijos | Hoy se sabe que el cambio en la vida de un individuo no se hereda de ese modo
+¿Qué añade el neodarwinismo a la teoría de Darwin? | La genética | La generación espontánea | El fijismo | La tectónica de placas | Explica que la variabilidad viene de las mutaciones y la recombinación | Darwin no conocía el origen de las diferencias
+> Ordena cómo actúa la selección natural | hay individuos diferentes | el ambiente favorece a algunos | esos se reproducen más | el rasgo se hace frecuente | x: la población cambia aunque cada individuo no cambie
+& ¿Homólogos o análogos? | Homólogos: brazo humano y aleta de ballena, pata de caballo y ala de murciélago | Análogos: ala de mosca y ala de águila | x: los homólogos indican un antepasado común
+~ Une cada prueba de la evolución con su ejemplo | fósiles = restos de Archaeopteryx | anatomía = huesos parecidos en patas y alas | bioquímica = ADN compartido entre especies | x: pruebas muy distintas apuntan a lo mismo
+## geologia 0 La Tierra que se mueve
+= tectónica de placas | teoría que explica el movimiento de los fragmentos de la litosfera
+= dorsal oceánica | cordillera submarina donde se crea corteza nueva
+= subducción | hundimiento de una placa debajo de otra
+= falla transformante | borde donde dos placas se deslizan de lado
+= orógeno | cordillera formada por el choque de placas
+= punto caliente | zona con magmatismo que puede estar lejos de los bordes de placa
+= litosfera | capa rígida formada por la corteza y la parte superior del manto
+¿Quién propuso la deriva continental en 1912? | Alfred Wegener | Charles Lyell | Inge Lehmann | James Hutton | Pensaba que los continentes estuvieron unidos en Pangea | Lehmann descubrió el núcleo interno en 1936
+¿Qué cordillera se formó por el choque de dos continentes? | El Himalaya | Los Andes | La dorsal atlántica | Las islas de Hawái | India chocó contra Eurasia | Los Andes nacen por subducción de una placa oceánica
+¿Qué prueba usó Wegener para unir Sudamérica y África? | Fósiles iguales en los dos continentes | Fotos de satélite | La edad del fondo oceánico | Medidas de GPS | También encajan sus costas y sus rocas | Las fotos, el GPS y los datos del fondo del mar llegaron mucho después
+~ Une cada tipo de borde con lo que ocurre | divergente = las placas se separan | convergente = las placas chocan | transformante = las placas se deslizan de lado | x: en todos son frecuentes los terremotos
+& ¿Borde divergente o convergente? | Divergente: dorsal atlántica, Rift africano | Convergente: Andes, Himalaya, fosa de las Marianas | x: en los divergentes nace corteza y en los convergentes se destruye o se pliega
+> Ordena la apertura de un océano | un continente se estira | se abre un rift | entra el agua del mar | se ensancha el océano | x: así se abrió el Atlántico
+## geologia 1 Historia de la Tierra
+= estrato | capa de roca sedimentaria
+= superposición | principio que dice que las capas de abajo son más antiguas
+= actualismo | principio que dice que los procesos del pasado son como los de hoy
+= fósil guía | resto de una especie que vivió poco tiempo y en muchas zonas
+= datación absoluta | método que da la edad de una roca en años
+= datación relativa | método que ordena los hechos sin decir cuántos años tienen
+= discontinuidad | superficie que indica una interrupción en el depósito de capas
+¿Qué edad aproximada tiene la Tierra? | 4.600 millones de años | 13.800 millones de años | 65 millones de años | 6.000 años | Se sabe por la datación de meteoritos | 13.800 millones es la edad del universo
+¿Qué ocurrió hace unos 66 millones de años? | La extinción de los dinosaurios no avianos | La aparición de los trilobites | El origen de la Tierra | La aparición de nuestra especie | Coincide con el impacto de un gran meteorito en México | Nuestra especie apareció hace unos 300.000 años
+Una falla corta tres capas de roca. ¿Qué es más reciente? | La falla | La capa de abajo | La capa de arriba | Las tres capas | Lo que corta es posterior a lo cortado | Es el principio de relaciones cruzadas
+> Ordena las eras de la más antigua a la más reciente | Paleozoico | Mesozoico | Cenozoico | x: antes de ellas está el Precámbrico, que ocupa casi toda la historia de la Tierra
+~ Une cada era con sus seres vivos | Paleozoico = trilobites | Mesozoico = dinosaurios | Cenozoico = expansión de los mamíferos | x: cada era tiene fósiles característicos
+& ¿Datación relativa o absoluta? | Relativa: superposición de capas, fósiles guía | Absoluta: carbono 14, uranio y plomo | x: la absoluta usa elementos radiactivos
+## geologia 2 El universo y los riesgos
+= galaxia | conjunto enorme de estrellas, gas y polvo
+= planeta enano | cuerpo redondo que gira alrededor del Sol, pero no ha limpiado su órbita
+= cometa | cuerpo de hielo y polvo que forma una cola cerca del Sol
+= asteroide | cuerpo rocoso menor que un planeta
+= astrobiología | ciencia que estudia el origen de la vida y su posible existencia fuera de la Tierra
+= riesgo geológico | posibilidad de que un proceso de la Tierra cause daños
+= prevención | medidas que se toman antes de una catástrofe
+¿Qué teoría explica el origen del universo? | El Big Bang | La deriva continental | El geocentrismo | La selección natural | El universo se expande desde un estado muy denso y caliente | El geocentrismo ponía a la Tierra en el centro
+¿Entre qué planetas está el cinturón principal de asteroides? | Entre Marte y Júpiter | Entre la Tierra y Marte | Entre Júpiter y Saturno | Entre Venus y la Tierra | Allí también está el planeta enano Ceres | Separa los planetas rocosos de los gigantes
+¿Qué hace peligroso construir en una rambla? | Puede inundarse de repente | Hay volcanes | El suelo es demasiado duro | Hay muy poca luz | Lleva agua solo cuando llueve mucho | Los mapas de riesgo señalan estas zonas
+& Clasifica los planetas | Rocosos: Mercurio, Venus, Marte | Gigantes: Júpiter, Saturno, Neptuno | x: la Tierra es rocosa y Urano, gigante
+> Ordena de menor a mayor | Luna | Tierra | Sol | sistema solar | Vía Láctea | x: la Vía Láctea tiene más de cien mil millones de estrellas
+~ Une cada riesgo con su medida de prevención | terremoto = edificios sismorresistentes | inundación = no edificar en cauces | volcán = plan de evacuación | desprendimiento = mallas en la ladera | x: no se puede evitar el fenómeno, pero sí reducir los daños
+## fisica 0 Movimientos
+= MRU | movimiento en línea recta con velocidad constante
+= MRUA | movimiento en línea recta con aceleración constante
+= caída libre | movimiento de un cuerpo que solo sufre la atracción de la Tierra
+= magnitud vectorial | la que necesita módulo, dirección y sentido
+= magnitud escalar | la que queda definida con un número y su unidad
+= periodo | tiempo que tarda un móvil en dar una vuelta completa
+= frecuencia | número de vueltas que da un móvil en un segundo
+% La posición en el MRU | x = x₀ + v · t | x₀ es la posición inicial, v la velocidad y t el tiempo
+% La velocidad en el MRUA | v = v₀ + a · t | v₀ es la velocidad inicial y a la aceleración
+% La posición en el MRUA | x = x₀ + v₀ · t + ½ · a · t² | el último término aparece porque hay aceleración
+% La velocidad angular | ω = ∆φ : ∆t | ∆φ es el ángulo recorrido en radianes y ∆t el tiempo
+Sin aire, se sueltan a la vez una bola de plomo y una pluma. ¿Cuál llega antes? | Llegan a la vez | La bola de plomo | La pluma | Depende de la altura | La aceleración de la gravedad no depende de la masa | En el aire la pluma tarda más por el rozamiento
+En un movimiento circular uniforme, ¿por qué hay aceleración? | Porque cambia la dirección de la velocidad | Porque aumenta la rapidez | Porque disminuye el radio | No la hay | Se llama aceleración normal y apunta al centro | La rapidez no cambia, pero la velocidad es un vector
+& Clasifica las magnitudes | Escalar: masa, tiempo, temperatura | Vectorial: fuerza, velocidad, aceleración | x: las vectoriales se dibujan con una flecha
+## fisica 1 Fuerzas y fluidos
+= fuerza resultante | suma vectorial de todas las fuerzas que actúan sobre un cuerpo
+= normal | fuerza que ejerce una superficie sobre el cuerpo que se apoya en ella
+= tensión | fuerza que ejerce una cuerda estirada
+= presión | fuerza que se reparte por cada unidad de superficie
+= empuje | fuerza hacia arriba que sufre un cuerpo sumergido
+= barómetro | aparato que mide la presión de la atmósfera
+= equilibrio | situación en la que las fuerzas se anulan
+% La presión | P = F : S | F es la fuerza y S la superficie sobre la que actúa
+% La presión dentro de un líquido | P = d · g · h | d es la densidad del líquido, g la gravedad y h la profundidad
+% El empuje, según Arquímedes | E = d · V · g | d es la densidad del fluido y V el volumen sumergido
+% La gravitación universal | F = G · m₁ · m₂ : r² | m₁ y m₂ son las masas y r la distancia entre ellas
+¿Por qué se usan esquís anchos para andar sobre la nieve? | Porque reparten el peso en más superficie | Porque reducen la masa | Porque quitan la gravedad | Porque calientan la nieve | A mayor superficie, menor presión | El peso es el mismo con esquís o sin ellos, salvo lo que pesan los esquís
+Si se duplica la distancia entre dos planetas, ¿qué pasa con su atracción? | Se divide entre cuatro | Se divide entre dos | Se duplica | No cambia | La fuerza depende del inverso del cuadrado de la distancia | Si se duplicara una de las masas, la fuerza se duplicaría
+¿Qué principio explica la prensa hidráulica? | El de Pascal | El de Arquímedes | El de inercia | El de Lavoisier | La presión se transmite igual a todo el líquido | El de Arquímedes explica la flotación
+~ Une cada situación con la ley de Newton que la explica | sigues hacia delante al frenar el autobús = primera | un carro vacío acelera más que uno lleno = segunda | un cohete sube al expulsar gases = tercera | x: inercia, fuerza y aceleración, y acción y reacción
+## fisica 2 Trabajo y energía
+= trabajo | energía que se transfiere cuando una fuerza desplaza un cuerpo
+= potencia | energía transferida en cada segundo
+= energía cinética | la que tiene un cuerpo por moverse
+= energía potencial | la que tiene un cuerpo por su altura
+= energía mecánica | suma de la cinética y la potencial
+= julio | unidad de energía del Sistema Internacional
+= vatio | unidad de potencia del Sistema Internacional
+% La energía cinética | Ec = ½ · m · v² | m es la masa y v la velocidad
+% La energía potencial gravitatoria | Ep = m · g · h | h es la altura respecto al nivel de referencia
+% El trabajo de una fuerza constante | W = F · d · cos α | α es el ángulo entre la fuerza y el desplazamiento
+% El calor que cambia la temperatura de un cuerpo | Q = m · c · ∆T | c es el calor específico y ∆T el cambio de temperatura
+Un coche duplica su velocidad. ¿Qué pasa con su energía cinética? | Se multiplica por cuatro | Se duplica | No cambia | Se reduce a la mitad | La velocidad está elevada al cuadrado | Por eso la distancia de frenado crece tanto
+Sostienes una mochila sin moverla. ¿Qué trabajo mecánico haces sobre ella? | Ninguno | Mucho | El mismo que al levantarla | Depende del tiempo | No hay desplazamiento | Te cansas porque los músculos gastan energía, pero no se la pasas a la mochila
+& ¿Qué energía es? | Cinética: viento, bala en vuelo | Potencial: agua embalsada, muelle comprimido, libro en la estantería | x: la cinética necesita movimiento y la potencial depende de la posición o de la forma
+> Ordena la transformación en una central hidroeléctrica | agua en lo alto | agua que cae | turbina que gira | generador | electricidad | x: la energía potencial pasa a cinética y luego a eléctrica
+## quimica 0 Átomos y enlaces
+= configuración electrónica | reparto de los electrones de un átomo en niveles y subniveles
+= electrones de valencia | los de la última capa, que participan en los enlaces
+= enlace iónico | unión por atracción entre iones de carga opuesta
+= enlace covalente | unión en la que dos átomos comparten electrones
+= enlace metálico | unión con electrones que se mueven entre iones positivos
+= electronegatividad | tendencia de un átomo a atraer los electrones del enlace
+= gas noble | elemento del grupo 18, muy poco reactivo
+= orbital | zona donde es más probable encontrar un electrón
+¿Qué dice la regla del octeto? | Que muchos átomos tienden a tener ocho electrones en su última capa | Que hay ocho elementos metálicos | Que un átomo tiene ocho protones | Que la tabla tiene ocho grupos | Así consiguen la configuración de un gas noble | La tabla periódica tiene 18 grupos y 7 periodos
+¿Por qué la sal conduce la electricidad cuando se disuelve en agua? | Porque sus iones pueden moverse | Porque se convierte en metal | Porque desaparece | Porque el agua se calienta | En el cristal sólido los iones están fijos | Ni sólida ni seca conduce, aunque contenga cargas
+¿Cuál es la configuración electrónica del sodio, con 11 electrones? | 1s² 2s² 2p⁶ 3s¹ | 1s² 2s² 2p⁷ | 1s² 2s² 2p⁶ 3p¹ | 2s² 2p⁶ 3s² 3p¹ | El último electrón ocupa el 3s | En un subnivel p caben seis electrones como máximo
+& ¿Qué enlace tienen? | Iónico: NaCl, KBr | Covalente: H₂O, O₂, CH₄ | Metálico: Fe, Cu | x: el iónico une un metal con un no metal y el covalente, no metales
+> Ordena cómo se llenan los orbitales | 1s | 2s | 2p | 3s | 3p | 4s | x: se llenan de menor a mayor energía
+## quimica 1 Moles y disoluciones
+= mol | cantidad de sustancia que contiene 6,022 · 10²³ partículas
+= masa molar | gramos que tiene un mol de una sustancia
+= molaridad | moles de soluto que hay en cada litro de disolución
+= disolución saturada | la que no admite más soluto a esa temperatura
+= solubilidad | máxima cantidad de soluto que se disuelve a una temperatura
+= anión | ion con carga negativa
+= catión | ion con carga positiva
+% La cantidad de sustancia en moles | n = m : M | m es la masa en gramos y M la masa molar
+% La concentración molar | c = n : V | n son los moles de soluto y V los litros de disolución
+% La ecuación de los gases ideales | P · V = n · R · T | T se pone en kelvin y R es una constante
+% El porcentaje en masa | % = m soluto : m disolución · 100 | se compara el soluto con el total de la mezcla
+¿Cuál es la masa molar del agua si H = 1 y O = 16? | 18 g/mol | 17 g/mol | 16 g/mol | 32 g/mol | Dos hidrógenos y un oxígeno: 2 + 16 | 17 sería si solo hubiera un hidrógeno
+¿Cómo se nombra Fe₂O₃? | Trióxido de dihierro | Óxido de trihierro | Dióxido de hierro | Hierro de oxígeno | Hay dos átomos de hierro y tres de oxígeno | También se llama óxido de hierro(III)
+~ Une cada fórmula con su nombre | H₂SO₄ = ácido sulfúrico | HNO₃ = ácido nítrico | NaOH = hidróxido de sodio | CaCO₃ = carbonato de calcio | x: son compuestos muy usados en la industria
+## quimica 2 Reacciones y carbono
+= estequiometría | cálculo de las cantidades que participan en una reacción
+= reacción exotérmica | la que desprende calor
+= reacción endotérmica | la que absorbe calor
+= neutralización | reacción entre un ácido y una base que forma sal y agua
+= hidrocarburo | compuesto formado solo por carbono e hidrógeno
+= grupo funcional | conjunto de átomos que da sus propiedades a una molécula orgánica
+= polímero | molécula muy larga que repite una misma unidad
+= pH | escala que mide lo ácida o básica que es una disolución
+¿Qué pH tiene una disolución ácida a 25 °C? | Menor que 7 | Igual a 7 | Mayor que 7 | Siempre 14 | Cuanto más bajo, más ácida | El 7 es neutro y por encima está lo básico
+Según la teoría de colisiones, ¿por qué al calentar aumenta la velocidad de reacción? | Porque hay más choques y son más energéticos | Porque hay más átomos | Porque baja la presión | Porque se gasta el catalizador | Más partículas superan la energía de activación | El número de átomos no cambia
+¿Cuál es el hidrocarburo más sencillo? | El metano | El propano | El benceno | El etanol | Su fórmula es CH₄ | El etanol no es un hidrocarburo, porque contiene oxígeno
+> Monta la combustión ajustada del metano | CH₄ | + | 2 O₂ | → | CO₂ | + | 2 H₂O | x: a cada lado hay un carbono, cuatro hidrógenos y cuatro oxígenos
+& ¿Ácido o básico? | Ácido: limón, vinagre, jugo gástrico | Básico: lejía, amoniaco, jabón | x: los ácidos tienen pH menor que 7 y las bases, mayor
+~ Une cada compuesto con su familia | etanol = alcohol | metano = alcano | ácido acético = ácido carboxílico | eteno = alqueno | x: la familia depende del grupo funcional o de los enlaces
+## mates 0 Números, álgebra y logaritmos
+= número real | cualquier número racional o irracional
+= intervalo | conjunto de números comprendidos entre dos extremos
+= logaritmo | exponente al que hay que elevar la base para obtener un número
+= racionalizar | quitar las raíces del denominador
+= inecuación | desigualdad con letras, como 2x + 1 > 5
+= raíz de un polinomio | valor de x que lo hace igual a cero
+= factorizar | escribir una expresión como producto de otras más sencillas
+% El logaritmo de un producto | log ( a · b ) = log a + log b | el producto se convierte en suma
+% El logaritmo de un cociente | log ( a : b ) = log a − log b | el cociente se convierte en resta
+% El logaritmo de una potencia | log aⁿ = n · log a | el exponente pasa delante multiplicando
+% La potencia de exponente fraccionario | aᵐ⁄ⁿ = ⁿ√aᵐ | el denominador es el índice de la raíz
+¿Qué dice el teorema del resto? | El resto de dividir P(x) entre x − a es P(a) | El resto siempre es cero | El resto es igual al divisor | Todo polinomio tiene raíz | Permite saber si hay división exacta sin hacerla | El resto solo es cero cuando a es raíz del polinomio
+¿Qué le pasa a una desigualdad si multiplicas los dos lados por −1? | Cambia de sentido | No cambia | Se convierte en igualdad | Desaparece | Por ejemplo, 2 < 5, pero −2 > −5 | Al multiplicar por un número positivo se mantiene
+& ¿A qué conjunto más pequeño pertenece cada número? | Naturales: 7, 25 | Enteros: −3, −12 | Racionales: 0,75, 2/3 | Irracionales: √3, π | x: cada conjunto, salvo el de los irracionales, contiene a los anteriores
+## mates 1 Trigonometría y rectas
+= hipotenusa | lado más largo de un triángulo rectángulo
+= cateto | cada uno de los lados que forman el ángulo recto
+= radián | ángulo cuyo arco mide lo mismo que el radio
+= vector | segmento con dirección y sentido
+= seno | cociente entre el cateto opuesto y la hipotenusa
+= coseno | cociente entre el cateto contiguo y la hipotenusa
+= tangente | cociente entre el cateto opuesto y el contiguo
+% La relación fundamental de la trigonometría | sen² α + cos² α = 1 | sale de aplicar Pitágoras a un triángulo con hipotenusa 1
+% La tangente a partir del seno y el coseno | tg α = sen α : cos α | no existe cuando el coseno es cero
+% La distancia entre dos puntos | d = √( (x₂ − x₁)² + (y₂ − y₁)² ) | es el teorema de Pitágoras con coordenadas
+% La pendiente de una recta que pasa por dos puntos | m = ( y₂ − y₁ ) : ( x₂ − x₁ ) | lo que sube dividido entre lo que avanza
+¿Cómo son las pendientes de dos rectas paralelas no verticales? | Iguales | Opuestas | Inversas | Suman cero | Tienen la misma inclinación | En las perpendiculares, el producto de las pendientes es −1
+¿Cuánto vale el seno de 30°? | 1/2 | √3/2 | √2/2 | 1 | En un triángulo con ese ángulo, el cateto opuesto es la mitad de la hipotenusa | √3/2 es el seno de 60° y √2/2, el de 45°
+~ Une cada ángulo en grados con sus radianes | 180° = π | 90° = π/2 | 60° = π/3 | 360° = 2π | x: media vuelta son π radianes
+## mates 2 Funciones y probabilidad
+= función exponencial | la que tiene la variable en el exponente
+= asíntota | recta a la que se acerca una gráfica sin llegar a confundirse con ella
+= función periódica | la que repite sus valores cada cierto intervalo
+= variaciones | agrupaciones en las que importa el orden y no entran todos los elementos
+= permutaciones | formas de ordenar todos los elementos de un conjunto
+= combinaciones | agrupaciones en las que no importa el orden
+= sucesos independientes | aquellos en los que uno no influye en el otro
+% Las permutaciones de n elementos | P = n ! | n factorial es el producto de todos los números desde n hasta 1
+% Las combinaciones de m elementos tomados de n en n | C = m! : ( n! · (m − n)! ) | se divide entre n! porque el orden no cuenta
+% La probabilidad condicionada | P(A|B) = P(A∩B) : P(B) | es la probabilidad de A cuando sabemos que ha ocurrido B
+% La tasa de variación media | TVM = ( f(b) − f(a) ) : ( b − a ) | mide cuánto cambia la función entre a y b
+¿Qué forma tiene la gráfica de y = x²? | Una parábola | Una recta | Una hipérbola | Una onda | Su vértice está en el origen | La hipérbola corresponde a funciones como y = 1/x
+Si dos variables tienen un coeficiente de correlación cercano a 1, ¿qué se puede decir? | Que hay una relación lineal fuerte y creciente | Que una causa la otra | Que no hay relación | Que la relación es decreciente | La nube de puntos se parece a una recta que sube | Correlación no significa causa
+& ¿Importa el orden? | Importa: clave de un móvil, podio de una carrera | No importa: elegir tres delegados iguales, mano de cartas | x: si importa se usan variaciones o permutaciones, y si no, combinaciones
+## matesl 0 Números y dinero
+= porcentaje | parte de una cantidad dividida en cien
+= interés | dinero que se paga o se recibe por un préstamo o un depósito
+= capital | cantidad de dinero que se presta o se invierte
+= proporcionalidad directa | relación en la que al doble de una cantidad le corresponde el doble de la otra
+= proporcionalidad inversa | relación en la que al doble de una cantidad le corresponde la mitad de la otra
+= intervalo | conjunto de números comprendidos entre dos extremos
+= estimación | cálculo aproximado de una cantidad
+% El interés simple | I = C · r · t | C es el capital, r el tipo anual en tanto por uno y t los años
+% El capital final con interés compuesto | Cf = C · ( 1 + r )ᵗ | los intereses de cada año producen nuevos intereses
+% El precio después de una rebaja | Pf = P · ( 1 − r ) | r es el descuento en tanto por uno; para el 20 %, 0,20
+% El precio después de una subida | Pf = P · ( 1 + r ) | r es el aumento en tanto por uno
+Un precio sube un 10 % y después baja un 10 %. ¿Cómo queda? | Un poco más bajo que al principio | Igual | Más alto | No se puede saber | La bajada se aplica a una cantidad mayor: 1,10 × 0,90 = 0,99 | Los porcentajes no se compensan porque no parten de la misma cantidad
+¿Qué diferencia al interés compuesto del simple? | Que los intereses se suman al capital | Que no hay intereses | Que solo dura un año | Que siempre es menor | Por eso crece cada vez más deprisa | En el simple se calcula siempre sobre el capital inicial
+& ¿Directa o inversa? | Directa: kilos de fruta y precio, horas y sueldo | Inversa: velocidad y tiempo de viaje, obreros y días de obra | x: en la inversa, si una crece la otra disminuye
+## matesl 1 Ecuaciones y funciones
+= variable independiente | la que elegimos y se representa en el eje horizontal
+= variable dependiente | la que cambia según el valor de la otra
+= función lineal | aquella cuya gráfica es una recta
+= función cuadrática | aquella cuya gráfica es una parábola
+= vértice | punto más alto o más bajo de una parábola
+= creciente | dicho de una función: que aumenta cuando aumenta x
+= sistema de ecuaciones | conjunto de igualdades que deben cumplirse a la vez
+% La ecuación de una recta | y = m · x + n | m es la pendiente y n el valor cuando x es cero
+% El vértice de una parábola | x = −b : 2a | a y b son los coeficientes de y = ax² + bx + c
+% La proporcionalidad inversa | y = k : x | k es una constante
+% La tasa de variación media | TVM = ( f(b) − f(a) ) : ( b − a ) | mide el cambio medio entre a y b
+Un taxi cobra 3 € por subir y 1 € por kilómetro. ¿Qué función da el precio? | y = x + 3 | y = 3x | y = 3x + 1 | y = x − 3 | El 3 es fijo y el kilómetro multiplica a 1 | y = 3x + 1 cobraría 3 € por kilómetro
+¿Qué significa que dos rectas se corten en un punto? | Que el sistema tiene una solución | Que no tiene solución | Que tiene infinitas soluciones | Que son paralelas | El punto cumple las dos ecuaciones | Si fueran paralelas distintas, no habría solución
+~ Une cada función f(x) con su gráfica | 2x = recta que pasa por el origen | x² = parábola | 1/x = hipérbola | 4 = recta horizontal | x: la forma de la expresión dice cómo es la gráfica
+## matesl 2 Datos y azar
+= población | conjunto total que se quiere estudiar
+= muestra | parte del total que se analiza en un estudio
+= variable cualitativa | la que describe cualidades, no cantidades
+= variable cuantitativa | la que se expresa con números
+= nube de puntos | gráfico que representa parejas de datos de dos variables
+= cuartil | cada uno de los valores que dividen los datos ordenados en cuatro partes iguales
+= suceso | resultado o grupo de resultados de un experimento aleatorio
+% La media | x̄ = suma de datos : número de datos | reparte el total por igual
+% El rango | R = máximo − mínimo | dice la distancia entre los extremos
+% La regla de Laplace | P = casos favorables : casos posibles | vale si todos los casos son igual de probables
+% La probabilidad del suceso contrario | P(no A) = 1 − P(A) | entre los dos suman 1
+Se pregunta solo a los socios de un gimnasio si hacen deporte. ¿Qué falla en la muestra? | No es representativa | Es demasiado aleatoria | No tiene media | Es una población | Casi todos dirán que sí | Habría que elegir personas al azar de toda la población
+Si hay un dato muy extremo, ¿qué medida resume mejor el centro? | La mediana | La media | El rango | El máximo | No le afecta un valor exagerado | La media se desplaza hacia el dato extremo
+& Clasifica las variables | Cualitativa: color de ojos, deporte favorito | Cuantitativa: edad, número de hermanos, altura | x: con las cuantitativas se pueden hacer cálculos como la media
+> Ordena los pasos de un estudio estadístico | plantear la pregunta | elegir la muestra | recoger los datos | analizarlos | sacar conclusiones | x: una mala muestra estropea todo lo demás
+## lengua 0 Oraciones compuestas
+= oración compuesta | la que tiene dos o más verbos en forma personal o predicados
+= coordinadas | oraciones unidas que están al mismo nivel
+= subordinada | oración que depende de otra
+= yuxtapuestas | oraciones unidas sin nexo, solo con signos de puntuación
+= nexo | palabra que enlaza oraciones
+= antecedente | nombre al que se refiere un pronombre relativo
+= perífrasis verbal | unión de un verbo auxiliar y una forma no personal que funciona como un solo verbo
+= locución | grupo de palabras que equivale a una sola
+En «Quiero que vengas», ¿qué función hace «que vengas»? | Complemento directo | Sujeto | Atributo | Complemento circunstancial | Se sustituye por «lo»: «Lo quiero» | El sujeto es «yo», que no aparece escrito
+¿Qué tipo de oración es «El libro que me prestaste es genial»? | Compuesta con subordinada de relativo | Simple | Coordinada adversativa | Yuxtapuesta | «Que me prestaste» acompaña a «libro» como un adjetivo | El antecedente es «libro»
+¿Cuál es una perífrasis de obligación? | Tengo que irme | Voy a salir | Suele llover | Sigo leyendo | «Tener que» + infinitivo expresa obligación | «Voy a salir» es de futuro y «suele llover», de costumbre
+& ¿Coordinada o subordinada? | Coordinada: Canta y baila, Ven o llámame | Subordinada: Dice que vendrá, Saldré cuando termine | x: la subordinada no se entiende sin la otra
+~ Une cada nexo con su valor | y = copulativo | pero = adversativo | porque = causal | aunque = concesivo | x: el nexo indica la relación entre las ideas
+? Completa con la palabra correcta, cuidando la tilde: «No sé ___ hora es» | qué | es interrogativo, aunque la pregunta sea indirecta
+## lengua 1 Textos y medios
+= aposición | nombre o grupo nominal que explica a otro, como «Madrid, la capital»
+= deixis | señalamiento de personas, lugares o tiempos con palabras como «aquí» o «ayer»
+= modalización | presencia de la opinión o la actitud del autor en un texto
+= columna | artículo de opinión firmado que se publica de forma periódica
+= crónica | relato de un hecho por un periodista, con información y valoración
+= reportaje | texto periodístico extenso que investiga un tema
+= polisemia | hecho de que una palabra tenga varios significados relacionados
+= homonimia | coincidencia de forma entre palabras de origen distinto
+¿Qué es un argumento de autoridad? | El que cita a una persona experta | El que grita más | El que cuenta una anécdota | El que repite la tesis | Da fuerza a lo que se defiende | Contar una experiencia es un argumento de ejemplo
+¿Cuál de estas señales ayuda a detectar un bulo? | No cita ninguna fuente fiable | Lleva fecha y autor | Aparece en varios medios serios | Explica sus datos | Conviene comprobar quién lo dice y dónde | Las otras tres dan confianza
+¿Qué conector expresa consecuencia? | Por consiguiente | A pesar de ello | Asimismo | En cambio | Equivale a «por tanto» | «En cambio» y «a pesar de ello» expresan contraste
+& ¿Informa u opina? | Informa: noticia, reportaje | Opina: editorial, columna, carta al director | x: la crónica mezcla los dos propósitos
+> Ordena el proceso de escribir | planificar | redactar un borrador | revisar | editar la versión final | x: revisar mejora las ideas y la ortografía
+? Escribe con su tilde, si la lleva: «exámen» | examen | es llana y termina en «n», así que no lleva tilde
+## lengua 2 Del Romanticismo al siglo XX
+= Romanticismo | movimiento del siglo XIX que exalta el sentimiento y la libertad
+= Realismo | movimiento que retrata la sociedad de forma fiel y detallada
+= Naturalismo | corriente que muestra al ser humano marcado por la herencia y el ambiente
+= Modernismo | movimiento que busca la belleza y la musicalidad, con Rubén Darío
+= Generación del 98 | grupo de escritores preocupados por España tras perder las últimas colonias
+= Generación del 27 | grupo de poetas que unió tradición y vanguardia
+= vanguardias | movimientos que rompieron con el arte anterior a comienzos del siglo XX
+= esperpento | género de Valle-Inclán que deforma la realidad para criticarla
+¿Quién escribió las «Rimas» y las «Leyendas»? | Gustavo Adolfo Bécquer | José de Espronceda | Antonio Machado | Benito Pérez Galdós | Se publicaron juntas tras su muerte | Espronceda escribió «Canción del pirata»
+¿Qué novela escribió Leopoldo Alas, «Clarín»? | La Regenta | Fortunata y Jacinta | Nada | Luces de bohemia | Transcurre en Vetusta, una ciudad inspirada en Oviedo | «Fortunata y Jacinta» es de Galdós
+¿Quién ganó el primer Premio Nadal con «Nada»? | Carmen Laforet | Ana María Matute | Carmen Martín Gaite | Miguel Delibes | Fue en 1945, con 23 años | Delibes lo ganó unos años después con «La sombra del ciprés es alargada»
+> Ordena los movimientos del más antiguo al más moderno | Romanticismo | Realismo | Modernismo | Generación del 27 | x: van desde la primera mitad del XIX hasta los años veinte y treinta del XX
+~ Une cada obra con su autor o autora | Campos de Castilla = Antonio Machado | Bodas de sangre = Federico García Lorca | Don Juan Tenorio = José Zorrilla | Los pazos de Ulloa = Emilia Pardo Bazán | x: son obras muy leídas en el instituto
+& ¿De qué generación son? | Generación del 98: Unamuno, Baroja, Azorín | Generación del 27: Lorca, Alberti, Cernuda | x: el 98 destaca por la prosa y el 27, por la poesía
+## ingles 0 Conditionals and habits
+= unless | except if
+= in case | because something might happen
+= would rather | expression for what someone prefers
+= get used to | to become familiar with something new
+= workmate | a person who has a job at the same place as you
+= hire | to give someone a job
+= deadline | the last moment to finish some work
+= degree | the qualification you get at university
+If I had known, I ___ you. | would have told | would tell | will tell | had told | Tercer condicional: if + past perfect, would have + participio | Habla de algo que ya no se puede cambiar
+You won't pass ___ you study. | unless | if | because | when | «Unless» equivale a «if not» | Con «if» la frase diría lo contrario
+By the time we arrived, the film ___. | had started | has started | starts | was start | Past perfect: pasó antes que otra acción del pasado | El present perfect no encaja con «arrived»
+> Ordena la frase | I | have | never | been | so | happy | x: «never» se coloca entre el auxiliar y el participio
+~ Une cada palabra con su contrario | success = failure | increase = decrease | allow = forbid | strength = weakness | x: aprender palabras por parejas ayuda a recordarlas
+? Escribe en inglés el participio de «choose» | chosen | es irregular: choose, chose, chosen
+## ingles 1 Passive and modals
+= whereas | word that compares two different facts
+= in spite of | expression of contrast followed by a noun or -ing
+= raise | to lift something or make it higher
+= law | an official rule of a country
+= witness | a person who sees a crime or an accident
+= witty | funny in a clever way
+= stubborn | not willing to change your mind
+= headline | the title of a story in a newspaper
+The bridge ___ in 1890. | was built | built | has built | is building | Pasiva en pasado: was/were + participio | El puente no construyó nada: lo construyeron
+He ___ be at home; the lights are on. | must | can't | shouldn't | mustn't | «Must» expresa que estamos casi seguros | «Can't» diría que es imposible
+You ___ have told me! I was so worried. | should | must | can | will | «Should have» + participio es un reproche | «Must have» sería una suposición
+I had my hair ___ yesterday. | cut | cutting | to cut | cuts | «Have something done»: otra persona lo hace por ti | Si te lo cortas tú, sería «I cut my hair»
+> Ordena la frase | The | letters | will | be | delivered | tomorrow | x: pasiva en futuro: will be + participio
+& ¿Con -ing o con to? | Verb + -ing: enjoy, avoid, finish | Verb + to: decide, promise, hope | x: hay que aprender cada verbo con la forma que lo sigue
+## ingles 2 Media and society
+= fake news | false stories that look like real information
+= trustworthy | that deserves your confidence
+= come up with | to think of an idea
+= take part in | to join an activity
+= make up your mind | to take a decision
+= once in a blue moon | very rarely
+= a piece of cake | something very easy
+= under the weather | slightly ill
+«Did you lock the door?» → He asked me ___ I had locked the door. | if | that | what | did | Las preguntas de sí o no se cuentan con «if» o «whether» | «That» se usa para afirmaciones
+The woman ___ son won the prize is my teacher. | whose | who | which | that's | Indica de quién es el hijo | «Who» no expresa posesión
+She denied ___ the money. | taking | to take | take | took | «Deny» va seguido de -ing | «Refuse», en cambio, lleva «to»
+~ Une cada expresión con su significado | break the ice = start a conversation | hit the books = study hard | cost a fortune = be very expensive | call it a day = stop working | x: las expresiones hechas no se traducen palabra por palabra
+> Ordena la frase | Not only | did | he | win, | but | he | also | broke | the | record | x: tras «not only» al principio se invierte el orden de sujeto y auxiliar
+& ¿Suma o contrasta? | Adds: moreover, furthermore, in addition | Contrasts: however, nevertheless, although | x: los conectores ordenan un texto de opinión
+## historia 0 Revoluciones del siglo XIX
+= Antiguo Régimen | sistema con rey absoluto, sociedad estamental y economía agraria
+= liberalismo | ideología que defiende la libertad individual y limita el poder del rey
+= nacionalismo | ideología que defiende que cada nación tenga su propio Estado
+= proletariado | clase social de los obreros de las fábricas
+= burguesía | clase dueña de negocios, fábricas y bancos
+= sindicato | asociación de trabajadores que defiende sus derechos
+= socialismo | ideología que busca una sociedad más igualitaria y critica el capitalismo
+= sufragio censitario | voto reservado a quienes tienen cierta riqueza
+¿Qué hecho simboliza el inicio de la Revolución francesa? | La toma de la Bastilla | La ejecución de Luis XVI | La batalla de Waterloo | El Congreso de Viena | Ocurrió el 14 de julio de 1789 | Luis XVI fue guillotinado en 1793
+¿En qué país empezó la Revolución Industrial? | En Gran Bretaña | En Francia | En España | En Alemania | Tenía carbón, capital, mano de obra y colonias | Después se extendió al continente
+¿Qué Constitución española se conoce como «la Pepa»? | La de 1812 | La de 1978 | La de 1931 | La de 1876 | Se aprobó en Cádiz el 19 de marzo, día de San José | Reconocía la soberanía nacional
+> Ordena los hechos | toma de la Bastilla | Napoleón, emperador | batalla de Waterloo | revoluciones de 1848 | unificación de Alemania | x: ocurrieron en 1789, 1804, 1815, 1848 y 1871
+~ Une cada inventor con su invento | James Watt = máquina de vapor mejorada | George Stephenson = locomotora | Alexander Graham Bell = patente del teléfono | Thomas Edison = bombilla comercial | x: cambiaron la industria, los viajes y la vida diaria
+& ¿De qué Revolución Industrial es? | Primera: carbón, vapor, algodón | Segunda: petróleo, electricidad, acero | x: la segunda empezó hacia 1870
+## historia 1 Guerras y totalitarismos
+= imperialismo | dominio político y económico de unas potencias sobre otros territorios
+= fascismo | régimen nacionalista, violento y antidemocrático de Mussolini
+= nazismo | régimen racista y totalitario de Hitler
+= Holocausto | asesinato organizado de millones de judíos por la Alemania nazi
+= guerra de trincheras | combate desde zanjas que dejó los frentes casi inmóviles
+= New Deal | plan de Roosevelt para salir de la crisis de 1929
+= sufragismo | movimiento que luchó por el voto de las mujeres
+= sóviet | consejo de obreros, soldados o campesinos en Rusia
+¿Qué suceso desencadenó la Primera Guerra Mundial? | El asesinato del archiduque Francisco Fernando | La invasión de Polonia | El ataque a Pearl Harbor | La caída del Muro de Berlín | Ocurrió en Sarajevo en 1914 | La invasión de Polonia inició la Segunda, en 1939
+¿Qué tratado castigó a Alemania en 1919? | El de Versalles | El de Roma | El de Maastricht | El de Utrecht | Le impuso pagos, pérdida de territorios y límites militares | Los de Roma y Maastricht forman parte de la construcción europea
+¿Quién defendió el voto femenino en las Cortes españolas de 1931? | Clara Campoamor | Concepción Arenal | Federica Montseny | Emilia Pardo Bazán | Las españolas votaron por primera vez en unas generales en 1933 | Federica Montseny fue ministra de Sanidad durante la Guerra Civil
+> Ordena los hechos | Primera Guerra Mundial | Revolución rusa | crac de Nueva York | Hitler llega al poder | Segunda Guerra Mundial | x: empezaron en 1914, 1917, 1929, 1933 y 1939
+& ¿En qué bando estuvieron en la Segunda Guerra Mundial? | Aliados: Reino Unido, Estados Unidos, Unión Soviética | Eje: Alemania, Italia, Japón | x: la URSS se unió a los Aliados cuando Alemania la invadió en 1941
+~ Une cada país con su dirigente | Italia = Mussolini | Alemania = Hitler | Unión Soviética = Stalin | Reino Unido = Churchill | x: los cuatro gobernaban durante la Segunda Guerra Mundial
+## historia 2 El mundo actual y España
+= Guerra Fría | enfrentamiento entre Estados Unidos y la URSS sin combate directo entre ellos
+= descolonización | proceso por el que las colonias se hicieron independientes
+= apartheid | sistema de segregación racial de Sudáfrica
+= transición | paso de la dictadura a la democracia en España
+= autarquía | intento de un país de abastecerse sin comprar fuera
+= Estado de las autonomías | organización territorial de España desde 1978
+= ONU | organización creada en 1945 para mantener la paz
+= OTAN | alianza militar creada en 1949 por países occidentales
+¿Cuándo cayó el Muro de Berlín? | En 1989 | En 1961 | En 1975 | En 1945 | Abrió el camino a la reunificación alemana de 1990 | En 1961 fue cuando se construyó
+¿Cuándo entró España en la Comunidad Económica Europea? | En 1986 | En 1978 | En 2002 | En 1957 | Entró a la vez que Portugal | En 1957 se fundó, y en 2002 circularon los billetes y monedas de euro
+¿Qué fue el 23-F? | Un intento de golpe de Estado | Las primeras elecciones democráticas | La aprobación de la Constitución | La muerte de Franco | Guardias civiles asaltaron el Congreso el 23 de febrero de 1981 | Las primeras elecciones fueron en junio de 1977
+> Ordena los hechos de la historia de España | Segunda República | Guerra Civil | dictadura de Franco | Constitución de 1978 | entrada en la Comunidad Europea | x: la República se proclamó en 1931 y la dictadura duró hasta 1975
+~ Une a cada persona con su causa | Nelson Mandela = fin del apartheid | Gandhi = independencia de la India | Martin Luther King = derechos civiles en Estados Unidos | Malala Yousafzai = educación de las niñas | x: lucharon sobre todo por medios pacíficos, aunque Mandela apoyó un tiempo la lucha armada
+& ¿De qué bloque eran en la Guerra Fría? | Occidental: Estados Unidos, Francia, Reino Unido | Oriental: Unión Soviética, Polonia, Alemania Oriental | x: el bloque oriental se organizó en el Pacto de Varsovia
+## latin 0 La lengua latina
+= caso | forma que toma una palabra latina según su función
+= nominativo | caso del sujeto
+= acusativo | caso del complemento directo
+= genitivo | caso del complemento del nombre
+= dativo | caso del complemento indirecto
+= ablativo | caso de muchos complementos circunstanciales
+= vocativo | caso que se usa para llamar a alguien
+= declinación | grupo de nombres que comparten terminaciones
+¿Cómo se enuncia un sustantivo latino? | Nominativo y genitivo | Nominativo y acusativo | Singular y plural | Masculino y femenino | Por ejemplo, rosa, rosae; el genitivo indica la declinación | El acusativo no permite distinguirla con seguridad
+¿Qué significa «Puella rosam amat»? | La niña ama la rosa | La rosa ama a la niña | Las niñas aman las rosas | La niña es una rosa | «Rosam», acabada en -m, es el complemento directo | El sujeto, «puella», está en nominativo
+¿De qué lengua anterior procede el latín? | Del indoeuropeo | Del griego | Del árabe | Del castellano | El griego y el sánscrito tienen el mismo origen | El castellano nació del latín, no al revés
+> Ordena la frase latina con el verbo al final | Agricola | terram | arat | x: «El agricultor ara la tierra»; en latín es frecuente que el verbo cierre la oración
+~ Une cada palabra latina con su significado | aqua = agua | bellum = guerra | puer = niño | via = camino | x: de «bellum» viene «bélico» y de «puer», «pueril»
+& ¿De qué declinación son? | Primera: rosa, aqua, puella | Segunda: dominus, bellum, puer | x: el genitivo singular acaba en -ae en la primera y en -i en la segunda
+## latin 1 Del latín a nuestras palabras
+= cultismo | palabra latina que ha cambiado muy poco, como «auricular»
+= palabra patrimonial | palabra latina que ha cambiado por el uso continuo, como «oreja»
+= doblete | pareja de palabras con el mismo origen latino, como «clave» y «llave»
+= latinismo | expresión latina que usamos tal cual
+= etimología | estudio del origen de las palabras
+= latín vulgar | lengua hablada de la que nacieron las lenguas románicas
+= romanización | adopción de la lengua y las costumbres de Roma
+¿Qué significa «a priori»? | Antes de comprobarlo | Después de comprobarlo | Con prioridad | Sin importancia | Lo contrario es «a posteriori» | No tiene que ver con dar prioridad
+¿Qué le pasó a la f inicial de «farina»? | Se perdió y quedó la h de «harina» | Se hizo g | Se hizo p | No cambió | Ocurrió lo mismo en «filium», hijo, y «ferrum», hierro | En gallego y catalán se conservó: fariña, farina
+¿Qué expresión significa que algo está como antes? | Statu quo | Ipso facto | Grosso modo | Motu proprio | Es el estado de las cosas en un momento dado | «Ipso facto» significa inmediatamente
+~ Une cada latinismo con su significado | grosso modo = más o menos | in situ = en el lugar | carpe diem = aprovecha el momento | alter ego = otro yo | x: muchos se usan en la prensa y en la ciencia
+& ¿Viene o no viene del latín? | Lengua románica: francés, italiano, rumano | Otra familia: inglés, alemán, euskera | x: el inglés y el alemán son lenguas germánicas
+~ Une cada palabra latina con su evolución | noctem = noche | oculum = ojo | plorare = llorar | terram = tierra | x: los cambios se repiten: ct da ch y pl da ll
+## latin 2 Roma y su legado
+= república | etapa en la que gobernaban dos cónsules elegidos cada año
+= senado | asamblea de ciudadanos influyentes de Roma
+= patricio | miembro de las familias nobles de Roma
+= plebeyo | ciudadano romano que no era de familia noble
+= domus | casa de una familia rica
+= ínsula | edificio romano de varios pisos
+= acueducto | construcción que lleva agua a una ciudad
+= foro | plaza principal de la ciudad romana
+¿Según la leyenda, quiénes fundaron Roma? | Rómulo y Remo | Eneas y Dido | César y Augusto | Júpiter y Juno | Una loba los amamantó | Eneas es el antepasado troyano de la leyenda
+¿Qué emperador romano nació en Hispania? | Trajano | Nerón | Augusto | Calígula | Nació en Itálica, cerca de Sevilla | Su sucesor, Adriano, también estaba ligado a Itálica
+¿Quién escribió «La Eneida»? | Virgilio | Ovidio | Cicerón | Séneca | Cuenta el viaje de Eneas desde Troya hasta Italia | Ovidio escribió «Las metamorfosis»
+> Ordena las etapas de Roma | monarquía | república | imperio | x: comienzan en el 753, el 509 y el 27 antes de Cristo
+~ Une cada dios romano con su nombre griego | Júpiter = Zeus | Venus = Afrodita | Neptuno = Poseidón | Minerva = Atenea | x: los romanos identificaron sus dioses con los griegos
+~ Une cada ciudad romana con la actual | Caesaraugusta = Zaragoza | Emerita Augusta = Mérida | Tarraco = Tarragona | Hispalis = Sevilla | x: muchas conservan restos romanos
+## economia 0 Elegir con recursos escasos
+= economía | ciencia que estudia cómo se usan recursos escasos para cubrir necesidades
+= escasez | situación en la que no hay recursos para todo lo que se desea
+= coste de oportunidad | valor de la mejor opción a la que se renuncia al elegir
+= bien | objeto que satisface una necesidad
+= servicio | actividad que satisface una necesidad sin ser un objeto
+= demanda | cantidad que los compradores quieren comprar a cada precio
+= oferta | cantidad que los vendedores quieren vender a cada precio
+= mercado | lugar o medio en el que se encuentran compradores y vendedores
+¿Cuáles son los tres agentes económicos? | Familias, empresas y Estado | Bancos, tiendas y fábricas | Oro, plata y dinero | Agricultura, industria y servicios | Se relacionan en el flujo circular de la renta | Agricultura, industria y servicios son sectores
+Si sube el precio de un producto y lo demás no cambia, ¿qué suele ocurrir con la cantidad que se demanda? | Baja | Sube | No cambia nunca | Se hace infinita | Es la ley de la demanda | La cantidad ofrecida, en cambio, suele subir
+¿Cómo se llama el mercado con un solo vendedor? | Monopolio | Oligopolio | Competencia perfecta | Cooperativa | Puede influir mucho en el precio | En un oligopolio hay unos pocos vendedores
+& ¿Bien o servicio? | Bien: bicicleta, libro, pan | Servicio: clase de música, corte de pelo, viaje en tren | x: un servicio no se puede guardar en una caja
+~ Une cada factor de producción con su ejemplo | tierra = un yacimiento de hierro | trabajo = el esfuerzo de una electricista | capital = una máquina de coser | x: con ellos se producen bienes y servicios
+## economia 1 Tu dinero
+= presupuesto | plan que calcula los ingresos y los gastos
+= ahorro | parte de los ingresos que no se gasta
+= préstamo | dinero que se recibe y hay que devolver, normalmente con intereses
+= tipo de interés | porcentaje que se paga por usar dinero ajeno
+= inflación | subida general y continuada de los precios
+= impuesto | pago obligatorio para financiar los gastos públicos
+= seguro | contrato que cubre un riesgo a cambio de una prima
+= nómina | documento que detalla el sueldo de un trabajador
+¿Qué tarjeta descuenta el dinero de tu cuenta en el momento? | La de débito | La de crédito | La de fidelización | La de visita | Solo gastas lo que tienes | Con la de crédito pagas más tarde, y puede haber intereses
+¿Qué significa TAE? | El coste o rendimiento anual de un producto financiero | El total de ahorros de una empresa | Una clase de tarjeta | Un impuesto sobre la renta | Sirve para comparar, porque incluye intereses y ciertos gastos | El impuesto sobre la renta es el IRPF
+Si los precios suben un 5 % y tu sueldo un 2 %, ¿qué pasa? | Puedes comprar menos cosas | Puedes comprar más | Todo queda igual | Tu sueldo baja en euros | Pierdes poder adquisitivo | Ganas más euros, pero cada euro compra menos
+& ¿Gasto fijo o variable? | Fijo: alquiler, cuota del gimnasio | Variable: ropa, cine, comida fuera | x: los variables son más fáciles de recortar
+~ Une cada impuesto con lo que grava | IVA = el consumo | IRPF = la renta de las personas | impuesto de sociedades = los beneficios de las empresas | x: con ellos se pagan la sanidad o la educación públicas
+## economia 2 Emprender
+= emprendedor | persona que pone en marcha un proyecto y asume sus riesgos
+= prototipo | primera versión de un producto para probarlo
+= beneficio | diferencia positiva entre ingresos y gastos
+= autónomo | persona que trabaja por cuenta propia
+= cooperativa | empresa cuyos socios deciden de forma democrática
+= economía circular | modelo que reutiliza y recicla para evitar residuos
+= patente | derecho exclusivo a explotar un invento durante un tiempo
+= competencia | empresas que ofrecen productos parecidos al tuyo
+¿Qué analiza un DAFO? | Debilidades, amenazas, fortalezas y oportunidades | Dinero, ahorro, facturas y ofertas | Datos, anuncios, fotos y objetivos | Deudas, activos, fondos y oro | Ayuda a decidir la estrategia | Las fortalezas y debilidades son internas; lo demás viene de fuera
+¿Qué es la misión de una empresa? | La razón por la que existe | El sueldo del director | El número de socios | El local donde está | Explica qué hace y para quién | La visión dice adónde quiere llegar
+¿Qué derecho tiene quien compra por internet en la Unión Europea, salvo excepciones? | Devolver el producto en 14 días sin dar motivos | No pagar nunca | Usarlo un año gratis | Cambiar el precio | Es el derecho de desistimiento | Hay excepciones, como los productos hechos a medida
+% El beneficio | B = ingresos − costes | si sale negativo, hay pérdidas
+% Los ingresos por ventas | I = precio · cantidad | se multiplica lo que se cobra por las unidades vendidas
+% El coste total | CT = costes fijos + costes variables | los fijos no dependen de cuánto se produce
+% El coste medio de cada unidad | Cm = coste total : cantidad | reparte el gasto entre todo lo producido
+> Ordena los pasos de un proyecto | detectar un problema | buscar ideas | crear un prototipo | probarlo con usuarios | mejorarlo | x: probar pronto permite corregir con poco gasto
+## filosofia 0 Pensar y argumentar
+= filosofía | búsqueda racional de respuestas a las grandes preguntas
+= mito | relato que explica el mundo por medio de dioses y seres fantásticos
+= argumento | conjunto de razones que apoyan una conclusión
+= premisa | afirmación de la que se parte en un razonamiento
+= falacia | razonamiento que parece válido, pero no lo es
+= duda | punto de partida de quien no acepta algo sin examinarlo
+= dogmatismo | actitud de quien cree tener la verdad y no admite discusión
+= escepticismo | postura que desconfía de que podamos alcanzar un saber seguro
+¿Qué frase se atribuye a Sócrates? | Solo sé que no sé nada | Pienso, luego existo | Dios ha muerto | Todo fluye | Reconocer la ignorancia es el primer paso para aprender | «Pienso, luego existo» es de Descartes
+«No hagas caso a Luis, que va mal vestido». ¿Qué falacia es? | Ataque a la persona | Apelación a la autoridad | Falsa causa | Generalización apresurada | Se critica a quien habla, no lo que dice | La apelación a la autoridad sería creerlo solo porque lo dice alguien famoso
+¿Qué significa la palabra «filosofía»? | Amor a la sabiduría | Estudio de la naturaleza | Arte de hablar | Ciencia de los dioses | Viene del griego philo y sophia | El arte de hablar bien es la retórica
+> Ordena el razonamiento | Todos los seres humanos son mortales | Sócrates es un ser humano | Sócrates es mortal | x: es un silogismo: de dos premisas se sigue una conclusión
+& ¿Mito o explicación racional? | Mito: el rayo lo lanza Zeus, el Sol es un carro | Razón: el rayo es una descarga eléctrica, el eclipse se puede predecir | x: la filosofía griega empezó al buscar causas naturales
+~ Une cada rama de la filosofía con su pregunta | ética = ¿qué debo hacer? | estética = ¿qué es la belleza? | epistemología = ¿qué podemos conocer? | lógica = ¿es correcto este razonamiento? | x: cada rama estudia un tipo de problema
+## filosofia 1 Ser persona
+= identidad | conjunto de rasgos que hacen que alguien sea quien es
+= socialización | proceso por el que aprendemos las normas de nuestra sociedad
+= cultura | conjunto de costumbres, saberes y valores de un grupo
+= etnocentrismo | actitud de juzgar otras culturas creyendo que la propia es mejor
+= relativismo cultural | idea de que cada cultura debe entenderse desde sus propios valores
+= emoción | reacción afectiva intensa y breve, como el miedo
+= inconsciente | parte de la mente que no conocemos, según Freud
+= libertad | capacidad de elegir y actuar por decisión propia
+¿Qué defiende el determinismo? | Que nuestros actos tienen causas que los hacen inevitables | Que siempre somos libres | Que no existen las normas | Que todo es casualidad | Según esta idea, la libertad sería una ilusión | Sartre defendía lo contrario: estamos condenados a ser libres
+¿Quién dijo que el ser humano es «un animal político»? | Aristóteles | Platón | Freud | Marx | Quería decir que vivimos por naturaleza en sociedad | Platón fue su maestro
+¿Qué dos partes distingue el dualismo en el ser humano? | Cuerpo y alma | Brazos y piernas | Hombre y mujer | Niñez y madurez | Lo defendieron Platón y Descartes | El monismo materialista dice que solo hay cuerpo
+& ¿Innato o aprendido? | Innato: llorar al nacer, parpadear | Aprendido: montar en bici, hablar inglés, usar cubiertos | x: la naturaleza y la cultura se combinan en cada persona
+~ Une cada agente de socialización con lo que aporta | familia = primeras normas | escuela = conocimientos y convivencia | amigos = trato entre iguales | medios = modas e información | x: la familia es el agente primario
+## filosofia 2 Ética y política
+= ética | reflexión racional sobre cómo debemos actuar
+= moral | conjunto de normas que una persona o un grupo considera buenas
+= justicia | valor que pide dar a cada uno lo que le corresponde
+= democracia | sistema en el que el pueblo decide y elige a sus gobernantes
+= derechos humanos | los que tiene toda persona por el hecho de serlo
+= contrato social | acuerdo imaginario que da origen al Estado
+= utopía | sociedad ideal que no existe
+= legalidad | cualidad de lo que se ajusta a las leyes
+¿Qué defiende el utilitarismo? | Buscar la mayor felicidad para el mayor número | Cumplir siempre las promesas | Obedecer al más fuerte | Vivir sin placeres | Lo desarrollaron Bentham y Mill | Kant, en cambio, daba más importancia al deber
+¿Cuándo se aprobó la Declaración Universal de los Derechos Humanos? | En 1948 | En 1789 | En 1978 | En 1919 | La aprobó la ONU tras la Segunda Guerra Mundial | En 1789 se aprobó en Francia la Declaración de los Derechos del Hombre y del Ciudadano
+¿Qué es la desobediencia civil? | Incumplir una ley injusta de forma pública y pacífica | Robar sin que te vean | No votar | Dar un golpe de Estado | Quien la practica acepta las consecuencias | La usaron Gandhi y Martin Luther King
+> Ordena de menos a más personas que gobiernan | monarquía absoluta | oligarquía | democracia | x: gobierna uno, unos pocos o todos
+~ Une a cada pensador con su idea | Kant = actúa por deber | Epicuro = busca placeres sencillos | Aristóteles = la virtud es el término medio | Hobbes = el Estado evita la guerra de todos contra todos | x: son respuestas distintas a cómo vivir bien
+& ¿Qué poder del Estado es? | Legislativo: Congreso, Senado | Ejecutivo: presidente del Gobierno, ministras | Judicial: juezas, Tribunal Supremo | x: separarlos evita abusos de poder

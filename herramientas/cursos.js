@@ -7,6 +7,8 @@
 //   & instrucción | Grupo: a, b, c | Grupo: d, e | x: explicación   → clasificar
 //   ~ instrucción | a = b | c = d | … | x: explicación           → unir parejas
 //   @ 936 : 4                                                  → cuenta a mano, con + − × o :
+//   $ texto                  → las preguntas siguientes van con esta lectura (inglés)
+//   ! texto                  → las preguntas siguientes van con esta grabación: la voz lo lee y el texto no se ve hasta responder
 //   ? pregunta | respuesta / otra válida | explicación           → escribir
 // Como el progreso guarda la posición, lo nuevo va siempre al final de su nivel y no se borra ni se cambia de orden nada.
 const fs = require('fs'), path = require('path'), dir = path.join(__dirname, '../preguntas/cursos/');
@@ -14,11 +16,12 @@ const mayus = s => s[0].toUpperCase() + s.slice(1), punto = s => { s = /^[a-zá�
 module.exports = () => {
   const B = {}, mal = [];
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.txt')).sort() : []) {
-    const b = 'x' + f.slice(0, -4).split('_')[0], en = b.startsWith('xen'); let n = null, mat = '';
+    const b = 'x' + f.slice(0, -4).split('_')[0], en = b.startsWith('xen'); let n = null, mat = '', pas = null;
     fs.readFileSync(dir + f, 'utf8').split('\n').forEach((l, i) => {
       const err = t => mal.push(`${f}:${i + 1} ${t}: ${l.slice(0, 90)}`);
-      if (l.startsWith('## ')) { const [, a, k, nom] = l.match(/^## (\S+) (\d)(?: (.+))?$/) || []; if (!a) return err('cabecera'); mat = a; n = ((B[b] ||= {})[a] ||= [])[k] ||= { nombre: nom || 'Nivel ' + (+k + 1), q: [], g: [] }; return; }
+      if (l.startsWith('## ')) { const [, a, k, nom] = l.match(/^## (\S+) (\d)(?: (.+))?$/) || []; if (!a) return err('cabecera'); mat = a; pas = null; n = ((B[b] ||= {})[a] ||= [])[k] ||= { nombre: nom || 'Nivel ' + (+k + 1), q: [], g: [] }; return; }
       if (!l.trim() || l.startsWith('#')) return; if (!n) return err('sin cabecera');
+      if (/^[$!] /.test(l)) { pas = [l[0] === '$' ? 'lee' : 'oye', l.slice(2).trim()]; return; }
       const ing = en || mat === 'ingles', tipo = /^[=%>&~?@] /.test(l) ? l[0] : '', c = (tipo ? l.slice(2) : l).split(' | ').map(s => s.trim());
       if (c.some(s => !s)) return err('columna vacía');
       const ex = () => { const u = c.at(-1); if (!/^x: /.test(u)) { err('falta x:'); return ''; } c.pop(); return punto(u.slice(3)); };
@@ -26,7 +29,7 @@ module.exports = () => {
         let img; if (/^img=/.test(c.at(-1))) img = c.pop().slice(4);
         if (c.length !== 7) return err(c.length + ' columnas');
         if (new Set(c.slice(1, 5)).size < 4) return err('opciones iguales');
-        n.q.push([c[0], c.slice(1, 5), punto(c[5]), { m: punto(c[6]), ...(img && { img }) }]);
+        n.q.push([c[0], c.slice(1, 5), punto(c[5]), { m: punto(c[6]), ...(img && { img }), ...(pas && { [pas[0]]: pas[1] }) }]);
       } else if (tipo === '=') { if (c.length !== 2) return err('término'); n.g.push(c); n.q.push({ def: c, ing }); }
       else if (tipo === '%') { if (c.length !== 3) return err('fórmula'); (n.f ||= []).push(c); n.q.push({ form: c }, [`Monta la fórmula: ${min(c[0])}`, 0, punto(c[2]), { t: 'orden', junto: 1, pz: c[1].split(' ') }]); }
       else if (tipo === '>') { const x = ex(), flecha = !ing && !/frase|oración|verso/i.test(c[0]); if (c.length < 4) return err('pocas piezas'); n.q.push([c[0], 0, x, { t: 'orden', pz: c.slice(1), ...(flecha && { flecha: 1 }) }]); }

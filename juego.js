@@ -95,9 +95,11 @@ const hayVoz = HABLA.puede;
 const hablaSola = () => yo.sonido && hayVoz && yo.vol.voz > 0;
 const callar = () => HABLA.callar();
 const decir = (t, l) => HABLA.decir(t, l, yo.voz, (yo.vol.voz || 100) / 100);
+// Las grabaciones de inglés se leen frase a frase, y en los diálogos cada persona tiene su voz.
+const oirTexto = t => { let quien = yo.voz; (t.match(/[^.!?…:]+[.!?…:]+[»"]?/g) || [t]).forEach(f => { const h = f.trim().match(/^(Man|Woman|Interviewer|Guest):$/); if (h) { quien = /^(Man|Guest)$/.test(h[1]) ? 'hombre' : 'mujer'; return; } HABLA.decir(f.trim(), 'en-GB', quien, (yo.vol.voz || 100) / 100); }); };
 const leerPregunta = () => {
-  const it = partida.items[partida.i], q = leer(...it.id), mini = esMini(it.id[0]), d = partida.dada, si = { mini, ingles: deClave(it.id[0])[1] === 'ingles', orden: it.orden }; callar();
-  (d === null ? LECTURA.antes(q, si) : LECTURA.despues(q, { mini, acierto: d === q.bien, nombre: tocado(q) })).forEach(f => decir(...f));
+  const it = partida.items[partida.i], q = leer(...it.id), mini = esMini(it.id[0]), d = partida.dada, si = { mini, ingles: deClave(it.id[0])[1] === 'ingles', nuevo: it.id[0].startsWith('x') && (esIngles(yo.etapa) || deClave(it.id[0])[1] === 'ingles') ? yo.etapa : '', orden: it.orden }; callar();
+  (d === null ? LECTURA.antes(q, si) : LECTURA.despues(q, { ...si, acierto: d === q.bien, nombre: tocado(q) })).forEach(f => decir(...f));
 };
 // Mientras el niño piensa, se descarga lo que puede oír después.
 const prepararVoz = () => {
@@ -158,6 +160,7 @@ const ICONOS = {
 const barra = (n, max, que) => `<span class="medida" role="img" aria-label="${n} de ${max} ${que}"><i style="width:${max ? 100 * n / max : 0}%"></i></span>`;
 const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 
+const SALA = '<svg viewBox="0 0 128 80" aria-hidden="true"><rect width="128" height="80" fill="#36b37e"/><path d="M0 52q32-16 64 0t64 0v28H0z" fill="#2a9a69"/><g transform="rotate(-8 40 40)"><rect x="18" y="18" width="42" height="42" rx="9" fill="#fff"/><g fill="#1847aa"><circle cx="29" cy="29" r="4.500"/><circle cx="49" cy="29" r="4.500"/><circle cx="39" cy="39" r="4.500"/><circle cx="29" cy="49" r="4.500"/><circle cx="49" cy="49" r="4.500"/></g></g><path d="M72 24h14a7 7 0 1 1 13 0h13v14a7 7 0 1 0 0 13v13H72V51a7 7 0 1 1 0-13z" fill="#ffd034"/></svg>';
 const PANTALLAS = {
   entrada() {
     pintar(`<form class="entrada" id="alta"><h1>${yo.nombre ? 'Cambia tu personaje' : 'Recreo'}</h1>${yo.nombre ? '' : '<p>Salta por la rayuela acertando preguntas de clase. Elige quién vas a ser.</p>'}
@@ -202,7 +205,7 @@ const PANTALLAS = {
     pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>${CURSOS[yo.etapa][2]}</h1><button class="salir" data-ir="cursos" aria-label="Cambiar de curso">Cambiar</button></div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : hablaSola() ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido y la voz arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
       ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), nombreDe(yo.etapa, a), tres(estrellasDe(nivelDe(clave(yo.etapa, a), 0).mejor)))).join('')
       : PLAN[yo.etapa].map(a => { const h = superados(yo.etapa, a); return zona(a, ESCENAS[a], nombreDe(yo.etapa, a), `<span class="est" role="img" aria-label="${h} de 3 niveles superados">${h}/3</span>`); }).join('')}</div>
-      ${conCuadro(yo.etapa) ? `<button class="mi-cuadro" data-ir="cuadro">${CUADRO.pintar(cuadrosDe(yo.etapa).at(-1))}<span><b>Mi cuadro</b><small>${pinceladas(yo.etapa) ? `Tienes ${plural(pinceladas(yo.etapa), 'pincelada', 'pinceladas')} para pintar` : 'Cada estrella te da una pincelada'}</small></span></button>` : ''}
+      <div class="extras">${conCuadro(yo.etapa) ? `<button class="mi-cuadro" data-ir="cuadro">${CUADRO.pintar(cuadrosDe(yo.etapa).at(-1))}<span><b>Mi cuadro</b><small>${pinceladas(yo.etapa) ? `Tienes ${plural(pinceladas(yo.etapa), 'pincelada', 'pinceladas')} para pintar` : 'Cada estrella te da una pincelada'}</small></span></button>` : ''}<button class="mi-cuadro" data-ir="juegos">${SALA}<span><b>Juegos</b><small>${sinLeer(yo.etapa) ? 'Rompecabezas y parejas' : 'Ahorcado, sopa de letras, parejas y puzles'}</small></span></button></div>
       ${f ? `<div class="repaso"><div><h2>Repasa tus fallos</h2><p>${f === 1 ? 'Tienes 1 pregunta' : `Tienes ${f} preguntas`} para volver a intentar.</p></div><button class="boton" data-repaso="1">Repasar</button></div>` : ''}`);
   },
   asignatura() {
@@ -213,6 +216,7 @@ const PANTALLAS = {
       return `<button class="nivel" data-nivel="${i}" ${ok ? '' : 'disabled'}><span class="num">${i + 1}</span><span><h3>${n.nombre}</h3><small>${!ok ? 'Supera antes el nivel ' + i : d.veces ? `Tu mejor resultado: ${d.mejor} de 10. Has visto ${vistas} de ${n.ids.length} preguntas` : `${n.ids.length} preguntas. Sin jugar todavía`}</small></span>${ok ? tres(estrellasDe(d.mejor)) : ''}</button>`;
     }).join('') + '</div></div></div>');
   },
+  juegos() { if (!yo.etapa) return ir('cursos'); JUGAR.sala(volver('patio', CURSOS[yo.etapa][2])); },
   cuadro() {
     const e = yo.etapa; if (!conCuadro(e)) return ir('patio');
     const l = cuadrosDe(e), q = l.at(-1), n = pinceladas(e), lleno = Object.keys(q.c).length === CUADRO.TOTAL, hechos = l.filter(x => Object.keys(x.c).length === CUADRO.TOTAL), libres = Object.keys(CARAS);
@@ -250,7 +254,7 @@ let brocha = '0';
 const I_BROCHA = svg(24, 24, '<path d="M20 3q-9 4-12 10l3 3q6-3 9-13z" fill="#ffd034" stroke="#10214a" stroke-width="1.600" stroke-linejoin="round"/><path d="M8 13q-4 0-4 4 0 2-2 3 7 3 9-4z" fill="#f2643d" stroke="#10214a" stroke-width="1.600" stroke-linejoin="round"/>');
 const conCuadro = e => /^(infantil5?|p\d)$/.test(e);
 const cuadrosDe = e => (yo.cuadros ||= {})[e] ||= [{ a: yo.avatar in CARAS ? yo.avatar : 'zorro', c: {} }];
-const pinceladas = e => Math.max(0, resumen(e).est + Math.floor((yo.reparos?.[e] || 0) / 3) - suma(cuadrosDe(e).map(q => Object.keys(q.c).length)));
+const pinceladas = e => Math.max(0, resumen(e).est + Math.floor((yo.reparos?.[e] || 0) / 3) + Math.floor((yo.juegos?.[e] || 0) / 2) - suma(cuadrosDe(e).map(q => Object.keys(q.c).length)));
 pantalla.addEventListener('click', ev => {
   const g = ev.target.closest('.lienzo.activo .parte'); if (!g) return;
   const e = yo.etapa, q = cuadrosDe(e).at(-1), i = g.dataset.parte, nueva = !(i in q.c); if (nueva && !pinceladas(e)) return;
@@ -311,7 +315,7 @@ const corregir = q => {
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
   if (q.tarde) { const l = $('.lamina'); l.innerHTML = lamina(q, d); l.classList.add('descubre'); }
   const h = $('.hueco'); if (h) h.textContent = q.o?.[q.bien] ?? '';
-  $('#pizarra')?.remove();
+  $('#pizarra')?.remove(); $('.oye')?.classList.add('abierto'); $('#ver-texto')?.remove();
   $('.juego').classList.remove('nueva'); $('.juego').classList.add('vista-r'); $('.carta').insertAdjacentHTML('beforeend', explicacion(q));
   if (esMini(partida.items[i].id[0]) && hablaSola()) leerPregunta();
 };
@@ -321,7 +325,7 @@ const pregunta = () => {
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
   pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${rayuela()}
-    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}
+    <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
     ${conPizarra(q, it.id) && d === null ? `<button type="button" class="salir abre-pizarra" id="pizarra">${I_LAPIZ}${laCuenta(q) ? 'Hacer la cuenta en la pizarra' : 'Abrir la pizarra'}</button>` : ''}
     ${q.t ? PIEZAS.pintar(q) : `<div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>`}
     ${d === null ? '' : explicacion(q)}</div></div>`);
@@ -382,6 +386,9 @@ const seguir = () => {
 };
 
 // ---------- Eventos ----------
+const JUGAR = JUEGOS({ pintar, esc, yo, sonar, guardar, decir: (t, l) => { if (hablaSola()) decir(t, l); }, ayuda: {
+  conCuadro: () => conCuadro(yo.etapa), cara: () => CARAS[yo.avatar] || CARAS.zorro, caras: CARAS, mapas: () => bajar('mapas'),
+  niveles: e => [...Object.values(BANCO[bancoDe(e)] || {})].flat().filter(Boolean) } });
 document.addEventListener('click', e => {
   if (hayMusica() && !e.target.closest('.mesa')) EFECTOS.musica(true); // los navegadores solo dejan sonar tras el primer toque
   const b = e.target.closest('button'); if (!b || b.disabled) return;
@@ -391,8 +398,11 @@ document.addEventListener('click', e => {
   else if (d.nivel) conPreguntas(() => empezar(+d.nivel));
   else if (d.repaso) conPreguntas(repasar);
   else if (d.op) responder(+d.op);
+  else if (d.juego) conPreguntas(() => { ruta = 'juegos'; callar(); JUGAR.abrir(d.juego); });
+  else if (b.id === 'ver-texto') { $('.oye').classList.add('abierto'); b.remove(); }
   else if (b.id === 'seguir') seguir();
   else if (b.id === 'voz') leerPregunta();
+  else if (b.id === 'oir') { callar(); oirTexto(leer(...partida.items[partida.i].id).oye); }
   else if (b.id === 'pizarra') { const it = partida.items[partida.i], q = leer(...it.id); PIZARRA.abrir(it.id.join('/'), q.p.replace('___', '…'), laCuenta(q)); }
   else if (d.brocha !== undefined) { brocha = d.brocha; document.querySelectorAll('[data-brocha]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
   else if (d.cuadro) { const l = cuadrosDe(yo.etapa); l.push({ a: d.cuadro, c: {} }); guardar(); PANTALLAS.cuadro(); }

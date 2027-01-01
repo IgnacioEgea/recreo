@@ -1,0 +1,254 @@
+# Inglés profesional
+## empresa 0 The company
+= headquarters | the main office of a company
+= branch | a local office or shop of a larger company
+= board of directors | the group of people who control a company
+= shareholder | a person who owns part of a company
+= supplier | a company that provides goods to another
+= competitor | a company that sells similar products
+= turnover | the total sales of a company in a period
+= start-up | a new company, often in technology
+Who runs the whole company day to day? | The CEO | The intern | The receptionist | The customer | «Chief Executive Officer» equivale a director general | El «intern» es un becario
+Which department hires staff? | Human Resources | Accounts | Marketing | Logistics | Se abrevia HR | «Accounts» es contabilidad
+~ Match the department with its job | Marketing = promote the product | Finance = control the money | IT = look after the computers | Logistics = move the goods | x: «IT» significa information technology
+& Who works for the company and who doesn't? | Inside: employee, manager, trainee | Outside: client, supplier, shareholder | x: un accionista es dueño de una parte, aunque no trabaje allí
+## empresa 1 Meetings and negotiation
+= agenda | the list of subjects to discuss in a meeting
+= minutes | the written record of a meeting
+= chairperson | the person who leads a meeting
+= postpone | to change a meeting to a later date
+= compromise | an agreement in which each side gives up something
+= bottom line | the most important fact, or the final profit
+= win-win | good for both sides
+= break-even point | the moment when income equals costs
+How do you politely interrupt in a meeting? | Sorry, may I come in here? | Shut up, please. | I speak now. | Stop it. | «May I come in here?» pide la palabra | Las otras resultan bruscas
+What do you say to move to the next topic? | Let's move on to the next point. | Let's go to the next question of the day's order. | We pass of theme. | Change now. | «Move on to» es pasar a | «Orden del día» se dice «agenda»
+What does «Let's take this offline» mean? | Let's discuss it privately later | Let's turn off the computer | Let's cancel it | Let's write it down | Se trata fuera de la reunión | No se refiere a internet
+> Put the stages of a meeting in order | welcome everyone | go through the agenda | agree on actions | set the next date | close the meeting | x: las acciones acordadas se escriben en las «minutes»
+## empresa 2 Results and presentations
+= forecast | a statement about what is likely to happen
+= quarter | a period of three months
+= market share | the part of total sales that one company has
+= stakeholder | anyone affected by what a company does
+= assets | things of value that a company owns
+= liabilities | the debts of a company
+= merger | the joining of two companies into one
+= layoff | the act of ending jobs because there isn't enough work
+Sales went from 10,000 to 30,000. Sales ___. | tripled | fell | levelled off | halved | Se multiplicaron por tres | «Level off» es estabilizarse
+How do you introduce a graph? | As you can see in this chart, … | Look the graphic. | Here is a graphic very good. | See it! | «Chart» o «graph» es gráfico | «Graphic» suele ser una ilustración
+How do you finish a presentation? | Thank you. I'm happy to take any questions. | I have finished, goodbye. | No more. | That is all the thing. | Invita a preguntar con naturalidad | También se dice «Any questions?»
+> Put the parts of a presentation in order | greet the audience | say what you will cover | develop the main points | sum up | take questions | x: anunciar la estructura ayuda a seguir la charla
+& Going up or going down? | Up: rise, grow, increase | Down: drop, decline, decrease | x: «rise» y «drop» pueden ser verbo y nombre
+## correos 0 Starting and finishing
+= attachment | a file sent with an email
+= subject line | the words that say what an email is about
+= recipient | the person who gets a message
+= forward | to send a message you received to another person
+= signature | your name and details at the end of an email
+= draft | a version of a text that isn't finished
+= inbox | the place where new emails arrive
+= reply all | to answer everyone who got the message
+You don't know the name of the person. How do you start a formal email? | Dear Sir or Madam, | Hello friend, | Dear Unknown, | Hey! | Es el saludo formal sin nombre | Si sabes el departamento: «Dear Hiring Manager»
+You start with «Dear Ms Lee». How do you finish in British style? | Yours sincerely, | Yours faithfully, | Love, | Bye-bye, | Con nombre se usa «sincerely» | «Faithfully» se usa con «Dear Sir or Madam»
+What does «cc» do? | Sends a copy to another person | Deletes the email | Hides the address | Marks it as urgent | Viene de «carbon copy» | Para ocultar la dirección se usa «bcc»
+> Put the parts of an email in order | subject | greeting | reason for writing | details and request | closing | signature | x: el motivo debe verse en las primeras líneas
+& Formal or friendly? | Formal: Dear Mr Khan, Kind regards, Yours faithfully | Friendly: Hi Tom, Cheers, Take care | x: «Kind regards» sirve para casi todo
+## correos 1 Requests and answers
+= enquiry | a request for information
+= confirm | to say that something is definitely true or arranged
+= at your earliest convenience | as soon as you can, in formal emails
+= follow up | to contact someone again about something
+= on behalf of | as the representative of someone
+= with reference to | about, when you mention a previous message
+= apologise | to say you are sorry
+= look forward to | to wait for something with pleasure
+I look forward to ___ from you. | hearing | hear | heard | be hearing | «Look forward to» va con -ing | Es un cierre muy habitual
+Please find ___ the invoice. | attached | joined | put | enclosing | «Please find attached» = adjunto | «Enclosed» se usa en cartas en papel
+I am writing ___ enquire about your prices. | to | for | for to | in | La finalidad se expresa con «to» + infinitivo | «For to» no existe en inglés actual
+Which request is the most polite? | Could you please send me the report? | Send me the report. | I want the report. | The report, now. | «Could you please…» suaviza la petición | Un imperativo puede sonar a orden
+> Order the sentence | Please | let | me | know | if | you | have | any | questions | x: es una frase muy útil para cerrar un correo
+~ Match the phrase with its purpose | I'm afraid that… = give bad news | I'd be grateful if… = make a request | Thank you for your patience = answer after a delay | Just a quick reminder = ask again | x: cada correo tiene sus fórmulas
+## correos 2 Problems and tone
+= complaint | a message saying that you are not satisfied
+= refund | money that is given back to a customer
+= overdue | not paid or done by the expected date
+= misunderstanding | a situation in which people don't understand each other correctly
+= urgent | needing attention immediately
+= inconvenience | a problem that causes trouble
+= reschedule | to arrange a new time
+= courtesy | polite behaviour
+Which sentence sounds less aggressive? | There seems to be a mistake in the invoice. | You made a mistake. | Your invoice is wrong! | You never do it right. | «There seems to be» no acusa a nadie | Es mejor hablar del problema que de la persona
+How do you apologise for a delay? | I'm sorry for the late reply. | I'm sorry of be late. | Excuse the lateness me. | I feel it. | «Sorry for» + nombre | «Lo siento» no se traduce por «I feel it»
+What does «ASAP» mean? | As soon as possible | At six and a half p.m. | Always send a paper | After seeing a person | Significa lo antes posible | Puede sonar exigente, así que conviene usarlo poco
+& Too direct or polite? | Too direct: I need this today, You forgot the file | Polite: Would it be possible to have it today?, I can't find the file | x: las preguntas y los verbos suaves cuidan la relación
+> Order the sentence | We | apologise | for | any | inconvenience | caused | x: es una disculpa formal muy común
+? Complete with one word: «Thank you in ___ for your help.» | advance | «Thanks in advance» es gracias de antemano
+## entrevista 0 Your CV
+= CV | a document that lists your education and experience
+= cover letter | a letter that explains why you want a job
+= work experience | the jobs you have done before
+= references | people who can speak about your work
+= qualification | an official exam or course you have passed
+= vacancy | a job that is free
+= full-time | working all the normal hours of a week
+= internship | a period of work to learn a job
+Which word fits? «I am ___ in Spanish and English.» | fluent | fluid | talking | flowing | «Fluent in» = con fluidez | «Fluid» se usa para líquidos o movimientos
+How do you say «carné de conducir» on a CV? | Driving licence | Driving card | Car permission | Conductor paper | En Estados Unidos es «driver's license» | «Conductor» en inglés es director de orquesta o revisor
+Which is a good action verb for a CV? | Managed | Was | Had | Did things | Muestra lo que hiciste | Otros verbos útiles son «led», «created» e «improved»
+& Hard skill or soft skill? | Hard skill: coding, accounting, welding | Soft skill: teamwork, patience, leadership | x: las «soft skills» tienen que ver con el trato y la organización
+> Put the steps in order | find a vacancy | adapt your CV | send the application | prepare the interview | go to the interview | x: conviene adaptar el CV a cada puesto
+## entrevista 1 Answering questions
+= strength | something you are good at
+= weakness | something you need to improve
+= challenge | a difficult task that tests your abilities
+= background | your past education and experience
+= team player | a person who works well with others
+= self-starter | a person who works without being told what to do
+= availability | the days and hours when you can work
+= achievement | something you have done successfully
+What is a good answer to «Tell me about yourself»? | A short summary of your experience | Your whole life story | Your favourite food | «I don't know» | Dos minutos bastan | Conviene relacionarlo con el puesto
+What is a good answer to «What is your weakness?» | I used to be disorganised, so now I plan my week. | I have no weaknesses. | I hate working. | I am weak. | Reconoce algo y explica cómo mejora | Decir que no tienes ninguna resulta poco creíble
+«I have worked here ___ three years.» | for | since | from | during | Duración: for | «Since» necesita una fecha: since 2022
+~ Match the STAR method letters | S = situation | T = task | A = action | R = result | x: sirve para contar un ejemplo de tu experiencia
+> Order the sentence | I | am | particularly | interested | in | this | role | because | I | love | design | x: explica el motivo con «because»
+? Complete with one word: «I am responsible ___ a team of five.» | for | se dice «responsible for»
+## entrevista 2 Conditions and offers
+= wage | money paid by the hour, day or week
+= bonus | extra money for good work
+= notice period | the time between saying you will leave and leaving
+= trial period | the first weeks of a job, when both sides can decide
+= holiday entitlement | the number of paid days off you have
+= overtime | extra hours worked
+= benefits | extras such as insurance or a company car
+= permanent | a word for contracts: without an end date
+How do you ask about pay politely? | Could you tell me the salary range for this position? | How much? | I want a lot of money. | Is it good paid? | «Salary range» es la banda salarial | Lo correcto es «well paid», no «good paid»
+Which question is good to ask the interviewer? | What does a typical day look like? | What does this company do? | Can I leave early on Fridays? | Is it over? | Muestra interés por el trabajo | Preguntar qué hace la empresa revela que no te has informado
+How do you accept an offer? | I am delighted to accept the position. | Okay, whatever. | I take it, no problem. | I am agree. | Es una respuesta formal y positiva | «I am agree» es incorrecto: se dice «I agree»
+& Good or bad idea before an interview? | Good: research the company, prepare examples, test your camera | Bad: arrive late, invent experience | x: prepararse reduce los nervios
+> Order the sentence | When | can | I | expect | to | hear | from | you? | x: pregunta por los siguientes pasos
+## viajes 0 Airport and hotel
+= boarding pass | the document you need to get on a plane
+= gate | the door at the airport where you get on the plane
+= carry-on | a small bag you take inside the plane
+= connecting flight | a second plane you take to reach your destination
+= customs | the place where officers check goods entering a country
+= single room | a hotel bedroom for one person
+= wake-up call | a phone call to get you out of bed
+= lobby | the area inside the entrance of a hotel
+At the airport: «Aisle or window?» What are they asking about? | Your seat | Your food | Your passport | Your bag | «Aisle» es pasillo, y la «s» no se pronuncia | La ventanilla es «window»
+You want to register at the hotel. You say: | I'd like to check in, please. | I want to enter. | I make the check. | I come to sleep. | «Check in» es registrarse | Al irte: «check out»
+Your bag didn't arrive. You say: | My luggage is missing. | My luggage is losing. | I miss my luggage forever. | My baggage are late. | «Missing» significa perdido o que falta | «I miss» expresa nostalgia
+> Put your trip in order | pack your suitcase | go through security | board the plane | collect your luggage | take a taxi | x: «collect your luggage» es recoger las maletas
+& Airport or hotel? | Airport: runway, departure lounge, security | Hotel: reception, room service, key card | x: «departure lounge» es la sala de embarque
+## viajes 1 Getting around and eating
+= return ticket | a ticket for a trip there and back
+= timetable | a list of the times when trains leave and arrive
+= roundabout | a circular road where several streets meet
+= pedestrian | a person who is walking
+= itinerary | the plan of a trip
+= starter | the first and smaller part of a meal
+= bill | the paper that shows how much you must pay in a restaurant
+= tip | extra money you leave for a waiter
+How do you ask for directions? | Excuse me, how do I get to the station? | Where the station? | How I go to station? | Say me the station. | «How do I get to…?» es lo más natural | «Say me» es incorrecto: se dice «tell me»
+How do you order food? | I'll have the soup, please. | I eat soup. | Put me a soup. | Give soup. | «I'll have…» es lo habitual | «Ponme» no se traduce por «put me»
+You are allergic to nuts. You say: | Does this contain nuts? | Is this nuts? | Has nuts this? | Are you nuts? | Pregunta por los ingredientes | «Are you nuts?» significa ¿estás loco?
+~ Match British and American words | underground = subway | bill = check | lift = elevator | petrol = gas | x: las dos formas son correctas en su país
+> Order the sentence | Could | we | have | the | bill, | please? | x: es la forma educada de pedir la cuenta
+## viajes 2 Business trips
+= jet lag | tiredness after a flight across time zones
+= travel expenses | money spent on a trip for work
+= venue | the place where an event happens
+= exhibition stand | the place where a company shows its products at a fair
+= business card | a small card with your name and job
+= small talk | polite conversation about unimportant things
+= host | the person who receives guests
+= shuttle | a bus that goes back and forth between two places
+Which is a good small talk topic with a new client? | The journey or the weather | Their salary | Their religion | Their age | Son temas neutros | El sueldo, la religión y la edad pueden incomodar
+You want to pay for the meal. You say: | It's on me. | It's under me. | I invite it. | It's for my pocket. | «It's on me» = invito yo | «I invite you» se usa para proponer un plan, no al pagar
+How do you introduce a colleague? | May I introduce my colleague, Ana Ruiz? | This is a colleague thing. | I present you to Ana. | She is called colleague. | «Introduce» es presentar personas | «Present» se usa para trabajos o premios
+& Keep or avoid in a first meeting? | Keep: a smile, your full name, a firm voice | Avoid: jokes about countries, checking your phone | x: cada cultura tiene sus normas, así que observa primero
+> Order the sentence | It | was | a | pleasure | doing | business | with | you | x: es una despedida profesional
+## tecnologia 0 Computers and internet
+= download | to copy a file from the internet to your device
+= upload | to send a file from your device to the internet
+= username | the name you use to enter a website
+= browser | a program used to look at websites
+= backup | a copy of your files kept in case of problems
+= bug | a mistake in a computer program
+= keyboard | the part of a computer with letters and numbers
+= wireless | without cables
+What does «The server is down» mean? | It isn't working | It is on the floor | It is cheap | It is sad | «Down» = caído, sin funcionar | Cuando vuelve, se dice «it's up again»
+Your computer doesn't respond. You say: | My computer has frozen. | My computer is cold. | My computer is stopped of work. | My computer sleeps me. | «Freeze» es quedarse colgado | Su participio es «frozen»
+Which of these is the safest password? | A long phrase with numbers and symbols | 123456 | Your name | «password» | Cuanto más larga e impredecible, mejor | Las otras son las primeras que se prueban en un ataque
+~ Match the symbol with its name | @ = at | # = hash | _ = underscore | / = slash | x: los necesitas para dictar una dirección
+& Hardware or software? | Hardware: screen, mouse, printer | Software: app, operating system, antivirus | x: el hardware se puede tocar
+## tecnologia 1 Working with data and teams
+= spreadsheet | a program with rows and columns for numbers
+= database | organised information stored in a computer
+= cloud | servers on the internet where you store files
+= user-friendly | easy to use
+= troubleshoot | to look for the cause of a technical problem
+= feature | a particular function of a product
+= release | a new version of a program for the public
+= open source | a word for programs: with code that anyone can read and change
+What does «Let's deploy it on Friday» mean? | Let's put the new version into use | Let's delete it | Let's sell it | Let's discuss it | «Deploy» es desplegar o poner en producción | Muchos equipos evitan hacerlo un viernes
+Your teammate says «I'm stuck». What does it mean? | They can't continue | They are angry | They have finished | They are sleeping | Necesita ayuda con un problema | Puedes responder «Can I help you with that?»
+«Can you share your screen?» What should you do? | Show your computer display to the others | Lend your monitor | Send a photo | Clean the screen | Es habitual en videollamadas | «Share» es compartir
+> Put the work on a bug in order | report it | reproduce it | find the cause | fix it | test the solution | x: «reproduce» es conseguir que el error vuelva a ocurrir
+& Before or after launching a product? | Before: design, prototype, testing | After: maintenance, customer support, updates | x: un producto digital sigue cambiando después de salir
+## tecnologia 2 Security, AI and innovation
+= phishing | fake messages that try to steal your data
+= encryption | turning information into a secret code
+= firewall | a system that protects a network from attacks
+= data breach | a situation in which private information is exposed
+= machine learning | a method by which computers improve by finding patterns in data
+= algorithm | a set of steps to solve a problem
+= wearable | a small computer you put on your body, like a smartwatch
+= cutting-edge | extremely modern and advanced
+An email asks for your password «urgently». What should you do? | Report it and not answer | Reply quickly | Forward it to friends | Open the attachment | Puede ser phishing | Las empresas serias no piden contraseñas por correo
+What does «AI bias» mean? | Unfair results caused by the data or the design | A very fast computer | A robot's opinion about music | A type of virus | El sistema repite desequilibrios de los datos | «Bias» es sesgo
+What does «scalable» describe? | Something that can grow without problems | Something you can climb | Something heavy | Something very small | Un sistema escalable admite muchos más usuarios | Trepar es «climb»
+~ Match the abbreviation with its meaning | AI = artificial intelligence | VPN = virtual private network | URL = web address | 2FA = two-step login | x: la verificación en dos pasos protege mucho las cuentas
+> Order the sentence | Never | share | your | verification | code | with | anyone | x: ni siquiera con quien diga ser del servicio técnico
+## salud 0 The body and symptoms
+= fever | a body temperature that is higher than normal
+= rash | red spots on the skin
+= sore throat | pain when you swallow
+= bruise | a blue or purple mark after a knock
+= dizzy | feeling that everything is turning around you
+= sneeze | to push air suddenly out of your nose
+= swollen | bigger than normal because of an injury
+= itchy | making you want to scratch your skin
+How do you ask about a problem? | What seems to be the matter? | What do you have of bad? | What passes you? | Which is your matter? | Es la pregunta típica de una consulta | También se dice «What's wrong?»
+«My back hurts» means the same as: | I've got a backache. | I've got a bad hand. | I'm back. | I hurt my friend. | «Backache» es dolor de espalda | «Ache» se une también a «head», «tooth» y «stomach»
+Which word is correct? «I ___ my ankle playing football.» | twisted | turned on | rolled up | bent over | «Twist your ankle» es torcerse el tobillo | «Turn on» es encender
+~ Match the body parts with Spanish | ankle = tobillo | wrist = muñeca | elbow = codo | chest = pecho | x: «wrist» se pronuncia sin la w
+& Symptom or treatment? | Symptom: cough, nausea, pain | Treatment: tablets, rest, physiotherapy | x: primero se describen los síntomas
+## salud 1 At the hospital
+= ward | a large room in a hospital with beds for patients
+= surgeon | a doctor who performs operations
+= nurse | a person trained to care for sick people
+= ambulance | a vehicle that takes people to hospital
+= appointment | an arranged time to see a doctor
+= side effect | an unwanted result of a medicine
+= injection | medicine put into the body with a needle
+= allergy | a bad reaction of the body to something usually harmless
+In an emergency in the UK you call: | 999 | 911 | 123 | 555 | También funciona el 112 | El 911 es el número de Estados Unidos
+«Take one tablet twice a day.» How many tablets a day? | Two | One | Three | Four | «Twice» significa dos veces | Tres veces sería «three times»
+What does «Are you allergic to anything?» ask about? | Your bad reactions | Your favourite food | Your temperature | Your family | Es una pregunta obligada antes de dar un medicamento | Puedes contestar «Yes, to penicillin»
+> Put a visit to A&E in order | give your details | see the triage nurse | wait to be called | be examined | get the results | x: «A&E» es urgencias en el Reino Unido; en Estados Unidos es «ER»
+& People or places? | People: midwife, paramedic, GP | Places: clinic, operating theatre, waiting room | x: «GP» es médico de cabecera
+## salud 2 Talking to patients
+= diagnosis | the name of an illness after an examination
+= chronic | lasting for a very long time
+= contagious | that can pass from one person to another
+= recovery | the process of getting better
+= stitches | threads used to close a cut
+= blood pressure | the force of the blood in your arteries
+= dose | the amount of medicine you take at one time
+= discharge | permission to leave the hospital
+How do you show empathy? | I understand this must be difficult for you. | It's nothing. | Don't exaggerate. | I have no time. | Reconoce lo que siente la otra persona | Quitarle importancia puede molestar
+How do you explain a procedure? | I'm going to take a blood sample. You'll feel a small scratch. | I take your blood now! | Don't move never. | Blood, please. | Anuncia qué harás y qué notará | «Don't move never» tiene doble negación
+How do you ask someone to lift their sleeve? | Could you roll up your sleeve, please? | Take your arm off. | Up the clothes. | Remove the arm. | «Roll up your sleeve» = súbete la manga | Las otras frases asustarían a cualquiera
+> Order the instruction | Breathe | in, | hold | it | and | breathe | out | x: «breathe» es el verbo y «breath», el nombre
+~ Match the everyday phrase with the medical term | high blood pressure = hypertension | heart attack = myocardial infarction | broken bone = fracture | cut = laceration | x: con los pacientes se usan palabras sencillas
