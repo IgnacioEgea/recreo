@@ -1,0 +1,266 @@
+# 3º de Primaria: más preguntas
+## mates 0
+@ 458 + 367
+@ 704 − 258
+@ 236 × 4
+@ 1345 + 2768
+* ¿Qué valor tiene la cifra 5 en el número {}? | 1.235 = 5 unidades | 1.352 = 50 unidades | 1.523 = 500 unidades | 5.123 = 5.000 unidades | x: en el {}, el 5 vale []
+* ¿Cómo se escribe con cifras {}? | dos mil trescientos = 2.300 | dos mil treinta = 2.030 | dos mil tres = 2.003 | cuatro mil quinientos doce = 4.512 | cinco mil cien = 5.100 | nueve mil noventa = 9.090 | siete mil seiscientos ocho = 7.608 | x: {} se escribe []
+* ¿Cuál es la centena más cercana a {}? | 198 = 200 | 312 = 300 | 489 = 500 | 615 = 600 | 872 = 900 | 704 = 700 | x: la centena más cercana a {} es []
+* ¿Cómo se llama {}? | cada número que se suma = sumando | el resultado de una suma = suma o total | el número del que se resta = minuendo | el número que se quita en una resta = sustraendo | el resultado de una resta = diferencia | cada número que se multiplica = factor | el resultado de multiplicar = producto | x: {} se llama []
+* ¿Cómo se escribe {} en números romanos? | 4 = IV | 6 = VI | 9 = IX | 11 = XI | 15 = XV | 20 = XX | 50 = L | x: {} se escribe []
+= decena | grupo de diez unidades
+= centena | grupo de cien unidades
+= unidad de millar | grupo de mil unidades
+= número par | el que acaba en 0, 2, 4, 6 u 8
+> Ordena de menor a mayor | 1.099 | 1.909 | 9.019 | 9.901 | x: empieza comparando los millares
+& ¿Es múltiplo de 5 o no? | Sí: 15, 40, 65 | No: 12, 33, 48 | x: la tabla del 5 acaba siempre en 0 o en 5
+En un teatro hay 350 butacas y están ocupadas 275. ¿Cuántas quedan libres? | 75 | 625 | 125 | 85 | 350 − 275 = 75 | 625 sale al sumar, y no puede haber más butacas libres que butacas en total
+## mates 1
+@ 428 × 7
+@ 903 − 467
+@ 95 : 5
+@ 72 : 6
+* ¿Cuánto es {}? | 7 × 8 == 56 | 6 × 7 == 42 | 8 × 9 == 72 | 9 × 7 == 63 | 6 × 8 == 48 | 9 × 9 == 81 | 8 × 8 == 64 | 7 × 7 == 49 | 9 × 6 == 54 | x: {} son []
+* ¿Cuánto es {}? | 24 : 3 == 8 | 36 : 4 == 9 | 42 : 7 == 6 | 35 : 5 == 7 | 20 : 4 == 5 | 27 : 9 == 3 | 32 : 8 == 4 | x: {} son []
+* ¿Qué operación resuelve el problema: «{}»? | Hay 6 bolsas con 8 canicas. ¿Cuántas canicas hay? = 6 × 8 | Reparto 48 canicas en 6 bolsas. ¿Cuántas van en cada una? = 48 : 6 | Tenía 48 canicas y pierdo 6. ¿Cuántas quedan? = 48 − 6 | Tenía 48 canicas y gano 6. ¿Cuántas tengo? = 48 + 6 | x: se resuelve con []
+* ¿Cómo se llama {} de la división? | el número que se reparte = dividendo | el número de partes = divisor | el resultado = cociente | lo que sobra = resto | x: {} se llama []
+* ¿Cuánto cuesta {}? | 3 cuadernos de 2,00 € == 6 € | 4 entradas de 7 € == 28 € | 5 bocadillos de 3 € == 15 € | 2 camisetas de 12 € == 24 € | 10 cromos de 50 céntimos == 5 € | x: {} cuestan []
+= doble | resultado de multiplicar por dos
+= triple | resultado de multiplicar por tres
+= mitad | resultado de dividir entre dos
+= tercio | cada una de las tres partes iguales de algo
+> Ordena los pasos para resolver un problema | leer el enunciado | pensar qué operación hace falta | calcular | comprobar el resultado | x: antes de calcular hay que entender la pregunta
+& ¿División exacta o con resto? | Exacta: 12 : 3, 20 : 5, 18 : 9 | Con resto: 13 : 3, 21 : 5, 19 : 9 | x: es exacta cuando no sobra nada
+Hay 26 niños y en cada coche caben 4. ¿Cuántos coches hacen falta? | 7 | 6 | 104 | 22 | 26 : 4 da 6 y sobran 2 niños, que necesitan otro coche | Con 6 coches solo van 24 niños y dos se quedarían sin sitio
+## mates 2
+@ 786 + 549
+@ 91 : 7
+@ 365 × 5
+@ 2004 − 876
+* ¿Cuánto es {}? | 3 metros en centímetros = 300 cm | 2 kilómetros en metros = 2.000 m | 5 litros en centilitros = 500 cl | 4 kilos en gramos = 4.000 g | 50 milímetros en centímetros = 5 cm | medio kilo en gramos = 500 g | medio metro en centímetros = 50 cm | x: {} es []
+* ¿Cómo se llama el triángulo {}? | que tiene los tres lados iguales = equilátero | que tiene solo dos lados iguales = isósceles | que tiene los tres lados distintos = escaleno | que tiene un ángulo recto = rectángulo | x: el triángulo {} se llama []
+* ¿Cómo se llama el polígono de {}? | 5 lados = pentágono | 6 lados = hexágono | 8 lados = octógono | 3 lados = triángulo | 4 lados = cuadrilátero | 7 lados = heptágono | x: el de {} se llama []
+* ¿Cuánto mide el perímetro de {}? | un cuadrado de 5 cm de lado = 20 cm | un cuadrado de 3 cm de lado = 12 cm | un rectángulo de 6 cm y 2 cm = 16 cm | un triángulo con lados de 3, 4 y 5 cm = 12 cm | un triángulo equilátero de 7 cm de lado = 21 cm | un rectángulo de 10 cm y 5 cm = 30 cm | x: el perímetro de {} es []
+* ¿Qué fracción es {}? | una de dos partes iguales = 1/2 | una de cuatro partes iguales = 1/4 | tres de cuatro partes iguales = 3/4 | dos de tres partes iguales = 2/3 | una de tres partes iguales = 1/3 | dos de cinco partes iguales = 2/5 | x: {} se escribe []
+& ¿Seguro, posible o imposible? | Seguro: sacar menos de 7 con un dado normal | Posible: sacar cara con una moneda, sacar un 3 con un dado | Imposible: sacar un 7 con un dado normal | x: un dado normal tiene los números del 1 al 6
+= lado | cada línea recta que forma un polígono
+= ángulo recto | el que forma la esquina de un cuadrado
+= circunferencia | línea curva y cerrada que está siempre a igual distancia del centro
+= eje de simetría | línea que divide una figura en dos mitades iguales como en un espejo
+> Ordena de menos a más peso | 1 gramo | 100 gramos | medio kilo | 1 kilo | x: un kilo son 1.000 gramos
+& ¿Cuerpo con caras planas o con superficie curva? | Solo caras planas: cubo, pirámide, prisma | Con superficie curva: esfera, cono, cilindro | x: los que tienen superficie curva pueden rodar
+El tren sale a las 10:15 y tarda 40 minutos. ¿A qué hora llega? | A las 10:55 | A las 11:15 | A las 10:40 | A las 9:35 | 15 + 40 = 55 minutos | Las 9:35 sería ir hacia atrás en el tiempo
+## lengua 0
+* ¿Qué clase de palabra es «{}»? | correr = verbo | montaña = sustantivo | valiente = adjetivo | las = artículo | yo = pronombre | x: «{}» es un []
+* ¿Qué sustantivo colectivo nombra {}? | muchos peces juntos = banco | muchas ovejas juntas = rebaño | muchos pájaros juntos = bandada | muchos árboles juntos = bosque | muchas abejas juntas = enjambre | muchos lobos juntos = manada | muchos barcos juntos = flota | x: {} es un o una []
+* ¿Cuál es el femenino de «{}»? | actor = actriz | emperador = emperatriz | príncipe = princesa | carnero = oveja | héroe = heroína | poeta = poetisa o poeta | alcalde = alcaldesa | x: el femenino de «{}» es «[]»
+* ¿Cómo se separa en sílabas «{}»? | caracola = ca-ra-co-la | carretera = ca-rre-te-ra | planta = plan-ta | bolsillo = bol-si-llo | excursión = ex-cur-sión | pueblo = pue-blo | x: «{}» se separa []
+* ¿De qué tiempo es el verbo en «{}»? | Mañana iremos al museo = futuro | Ahora leo un libro = presente | Ayer comí lentejas = pasado o pretérito | ¡Ven aquí! = ninguno: es una orden, en imperativo | x: «{}» está en []
+= nombre propio | el que nombra a una persona o lugar concreto, como «Lucía»
+= nombre común | el que nombra a cualquiera de su clase, como «niña»
+= plural | forma de la palabra que indica que hay varios
+= sílaba tónica | la que se pronuncia con más fuerza
+> Ordena las piezas para formar la oración | El cartero | trajo | una carta | para mi madre. | x: quién, qué hizo, qué y para quién
+& ¿Común o propio? | Común: río, ciudad, perro | Propio: Duero, Toledo, Toby | x: los propios se escriben con mayúscula
+& ¿Individual o colectivo? | Individual: oveja, árbol, pez | Colectivo: rebaño, arboleda, banco de peces | x: el colectivo nombra a muchos con una palabra en singular
+? Escribe el plural de «pez» | peces | la z cambia a c delante de e
+## lengua 1
+* ¿Qué palabra es sinónima de «{}»? | bonito = hermoso | rápido = veloz | gracioso = divertido | extraño = raro | tranquilo = sereno | pelo = cabello | cara = rostro | burro = asno | x: «{}» y «[]» significan casi lo mismo
+* ¿Cuál es el antónimo de «{}»? | antiguo = moderno | generoso = tacaño | fácil = difícil | ancho = estrecho | amigo = enemigo | útil = inútil | paciente = impaciente | x: el antónimo de «{}» es «[]»
+* ¿Por qué se escribe así «{}»? | campo = porque antes de p va siempre m | bombero = porque antes de b va siempre m | queso = porque el sonido k ante e se escribe qu | cigüeña = porque la diéresis hace que suene la u | Marta = porque es un nombre propio | x: «{}» se escribe así []
+* ¿Qué significa «{}»? | deshacer = hacer lo contrario de hacer | releer = volver a leer | invisible = que no se puede ver | submarino = que va bajo el agua | prehistoria = tiempo anterior a la historia escrita | injusto = que no es justo | x: «{}» significa []
+* ¿Qué signo falta en «{}»? | Cuándo vienes = ¿? | Qué susto me has dado = ¡! | Compré pan leche y huevos = una coma | El tren llegó tarde = un punto final | Trae lo siguiente un lápiz y una goma = dos puntos | x: en «{}» falta []
+= familia léxica | grupo de palabras que vienen de la misma, como pan, panadero y panadería
+= palabra derivada | la que se forma añadiendo algo a otra, como «panadero»
+= diccionario | libro que explica el significado de las palabras en orden alfabético
+= diéresis | los dos puntos que se ponen sobre la u en «pingüino»
+> Ordena estas palabras como en el diccionario | mano | mapa | mesa | mina | x: si empiezan igual, mira la segunda y la tercera letra
+& ¿Con b o con v? | Con b: cantaba, abuelo, burro | Con v: vaca, nueve, verano | x: los verbos en pasado como «cantaba» acaban en -aba
+& ¿Con ll o con y? | Con ll: lluvia, castillo, silla | Con y: yate, yogur, rayo | x: las palabras acabadas en -illo o -illa llevan ll
+? Escribe con su diéresis la palabra «pinguino» | pingüino | la diéresis hace que suene la u
+? Escribe el aumentativo de «casa» acabado en «-ota» | casota | quiere decir casa grande
+## lengua 2
+* ¿Qué significa el refrán «{}»? | Más vale tarde que nunca = es mejor hacerlo con retraso que no hacerlo | A quien madruga, Dios le ayuda = quien se esfuerza pronto consigue más | No por mucho madrugar amanece más temprano = las cosas llevan su tiempo | Perro ladrador, poco mordedor = quien mucho amenaza, poco hace | En boca cerrada no entran moscas = a veces es mejor callar | Quien tiene un amigo tiene un tesoro = la amistad vale mucho | x: «{}» significa que []
+* ¿Qué parte del cuento es «{}»? | Había una vez un pastor que vivía en la montaña = el planteamiento | De pronto, un lobo atacó al rebaño = el nudo | Desde entonces, todos vivieron tranquilos = el desenlace | La oveja perdida = el título | x: «{}» es []
+* ¿Qué recurso o juego de palabras hay en «{}»? | Tres tristes tigres tragaban trigo = un trabalenguas | Tus dientes son como perlas = una comparación | El viento cantaba una canción = una personificación | Te lo he dicho mil millones de veces = una exageración | Ding, dong = una palabra que imita un sonido | x: en «{}» hay []
+* ¿Qué personaje de la literatura {}? | confundió molinos con gigantes = don Quijote | montaba en burro junto a su señor = Sancho Panza | salió del País de Nunca Jamás = Peter Pan | cayó por la madriguera de un conejo = Alicia | vivía en un asteroide con una rosa = el Principito | era un burrito pequeño, peludo y suave = Platero | x: [] {}
+* ¿Qué texto es este: «{}»? | Querida tía: te escribo desde la playa… = una carta | Se necesitan 3 huevos y 200 g de harina = una receta | ¡Gran circo, este sábado, entradas a 5 €! = un anuncio | Lunes. Hoy he conocido a mi nueva profesora = un diario | Pulse el botón rojo para encender el aparato = unas instrucciones | x: «{}» es []
+= protagonista | personaje principal de una historia
+= diálogo | conversación entre dos o más personajes
+= estrofa | grupo de versos que se escriben juntos
+= cómic | historia contada con viñetas y bocadillos
+= moraleja | enseñanza que deja una fábula
+> Ordena las partes de una carta | fecha | saludo | mensaje | despedida | firma | x: la firma va al final
+& ¿Real o fantástico? | Real: un niño va al colegio, llueve en abril | Fantástico: un dragón habla, una alfombra vuela | x: los cuentos pueden mezclar las dos cosas
+& ¿Verso o prosa? | Verso: poema, letra de una canción | Prosa: noticia, cuento corriente | x: en verso cada línea es corta y suele haber rima
+## naturales 0
+* ¿A qué grupo de animales pertenece {}? | el delfín = a los mamíferos | el pingüino = a las aves | el tiburón = a los peces | la tortuga = a los reptiles | el sapo = a los anfibios | la abeja = a los insectos | el pulpo = a los moluscos | el cangrejo = a los crustáceos | la araña = a los arácnidos | x: {} pertenece []
+* ¿Cómo respira {}? | el pez = por branquias | el perro = por pulmones | el renacuajo = por branquias, aunque de adulto tendrá pulmones | la lombriz = por la piel | el saltamontes = por unos tubitos llamados tráqueas | x: {} respira []
+* ¿Qué hueso o parte del esqueleto {}? | protege el cerebro = el cráneo | protege el corazón y los pulmones = las costillas | recorre la espalda = la columna vertebral | va de la cadera a la rodilla = el fémur | se mueve al masticar = la mandíbula | x: [] {}
+* ¿Con qué órgano captamos {}? | los olores = con la nariz | los sabores = con la lengua | los sonidos = con el oído | la luz y los colores = con los ojos | el frío y el calor = con la piel | x: captamos {} []
+* ¿Qué rasgo tienen {}? | las aves = plumas, pico y dos alas | los mamíferos = pelo y crías que maman | los peces = escamas y aletas | los reptiles = piel con escamas secas y sangre fría | los anfibios = piel húmeda y cambios al crecer | los insectos = seis patas y antenas | x: {} tienen []
+= carnívoro | animal que se alimenta de otros animales
+= herbívoro | animal que se alimenta de plantas
+= mamífero | animal que toma leche de su madre al nacer
+= branquias | órganos con los que respiran los peces
+= metamorfosis | cambio grande de forma que sufren algunos animales al crecer
+= caries | agujero que se forma en los dientes por no limpiarlos bien
+> Ordena la vida de una mariposa | huevo | oruga | crisálida | mariposa adulta | x: a este cambio se le llama metamorfosis
+& ¿Vertebrado o invertebrado? | Vertebrado: rana, gorrión, sardina | Invertebrado: caracol, mosca, medusa | x: los vertebrados tienen columna vertebral
+## naturales 1
+* ¿Qué hace {}? | la raíz = sujeta la planta y toma agua del suelo | el tallo = sostiene la planta y lleva la savia | la hoja = fabrica el alimento con la luz | la flor = produce el fruto y las semillas | el fruto = protege las semillas | x: {} hace esto: []
+* ¿Qué necesita una planta tomar {}? | del suelo = agua y sales minerales | del sol = luz | del aire = dióxido de carbono | de un tutor si es trepadora = apoyo para subir | x: {} toma []
+* ¿Qué planta es {}? | un árbol = el roble | un arbusto = el romero | una hierba = la amapola | una planta sin flores = el helecho | una planta que guarda agua en el desierto = el cactus | x: {} es []
+* ¿Cómo viaja la semilla {}? | del diente de león = con el viento, gracias a su paracaídas | del coco = flotando en el agua | del cardo = enganchada al pelo de los animales | de la cereza = en el estómago de los pájaros que comen el fruto | x: la semilla {} viaja []
+* ¿Qué animal ayuda a {}? | llevar el polen de flor en flor = la abeja | comerse los pulgones del huerto = la mariquita | airear la tierra = la lombriz | controlar los ratones = la lechuza | limpiar el campo de animales muertos = el buitre | x: [] ayuda a {}
+= pétalo | hoja de color que rodea el centro de la flor
+= polen | polvillo que producen las flores
+= savia | líquido que recorre la planta y la alimenta
+= hoja perenne | la que se mantiene en el árbol todo el año
+= hoja caduca | la que se cae en otoño
+= hábitat | lugar donde vive un ser vivo
+= extinción | desaparición total de una especie
+> Ordena cómo se forma un fruto | flor | llega el polen | la flor se seca | crece el fruto | x: la abeja ayuda llevando el polen
+& ¿Fruto seco o fruto carnoso? | Seco: nuez, avellana, almendra | Carnoso: melocotón, sandía, uva | x: los carnosos tienen mucha agua
+## naturales 2
+* ¿Qué cambio de estado ocurre cuando {}? | se derrite un helado = fusión | se congela el agua = solidificación | se seca la ropa tendida = evaporación | se empaña el espejo del baño = condensación | x: cuando {} hay []
+* ¿Qué máquina simple es {}? | un balancín = una palanca | la rueda con cuerda de un pozo = una polea | una rampa = un plano inclinado | el tornillo = un plano inclinado enrollado | x: {} es []
+* ¿Qué propiedad tiene {}? | el cristal = es frágil y transparente | la goma = es elástica | el acero = es muy resistente | la lana = abriga porque guarda el calor | el corcho = flota porque pesa poco | x: {}: []
+* ¿Qué tipo de energía {}? | da una pila a un juguete = eléctrica | tiene un coche en marcha = de movimiento | llega del Sol y nos permite ver = luminosa | produce una estufa = calorífica | sale de un altavoz = sonora | guarda un bocadillo = química | x: la energía que {} es []
+* ¿Qué podemos hacer para {}? | reducir = comprar solo lo necesario | reutilizar = usar un bote de cristal como lapicero | reciclar = llevar el vidrio a su contenedor | reparar = arreglar un juguete roto | ahorrar energía = apagar la luz al salir | x: para {} podemos []
+= fuerza | empuje o tirón que mueve o deforma algo
+= imán | objeto que atrae el hierro
+= materia | todo aquello que ocupa un lugar y pesa
+= material natural | el que se obtiene de la naturaleza, como la lana o la madera
+= material artificial | el que fabrican las personas, como el plástico o el vidrio
+= condensación | paso de gas a líquido
+= satélite | astro que gira alrededor de un planeta, como la Luna
+> Ordena del Sol hacia fuera | Mercurio | Venus | Tierra | Marte | x: la Tierra es el tercer planeta
+& ¿Material natural o artificial? | Natural: madera, lana, piedra | Artificial: plástico, vidrio, papel | x: el papel se fabrica a partir de la madera
+& ¿Opaco o transparente? | Opaco: pared, cartón, madera | Transparente: aire, agua limpia, cristal | x: lo opaco no deja pasar la luz y hace sombra
+## ingles 0
+* What is the place? «{}» | You can see animals from all over the world = the zoo | You can swim there = the swimming pool | You can watch films there = the cinema | You can buy medicine there = the chemist's | You can catch a train there = the station | You can play on the swings there = the park | x: «{}»: es []
+* What does «{}» mean in Spanish? | turn left = gira a la izquierda | turn right = gira a la derecha | go straight on = sigue todo recto | stop here = para aquí | cross the road = cruza la calle | x: «{}» significa «[]»
+* Complete: «{}» | She ___ milk every day = drinks | I ___ milk every day = drink | He ___ like fish = doesn't | They ___ like fish = don't | ___ you like pizza? = Do | ___ she like pizza? = Does | x: en «{}» va «[]»
+* What job is it? «{}» | I help sick people in hospital = a nurse | I teach children = a teacher | I cook in a restaurant = a cook | I grow vegetables = a farmer | I drive a bus = a bus driver | I fly planes = a pilot | x: «{}» lo dice []
+= bank | a place where people keep money
+= museum | a place where you can see old and interesting things
+= supermarket | a big shop where you can buy food
+= sister | a girl who has the same parents as you
+= uncle | the brother of your mother or father
+> Ordena las palabras para formar la frase | There | is | a cat | on the chair. | x: «there is» significa «hay»
+& ¿«There is» o «there are»? | There is: a dog, one book | There are: two dogs, many books | x: «there are» se usa con varios
+## ingles 1
+* What time is it? «{}» | 3:00 = It's three o'clock | 4:30 = It's half past four | 5:15 = It's a quarter past five | 6:45 = It's a quarter to seven | 9:30 = It's half past nine | x: las {} se dice «[]»
+* When do you do it? «{}» | I have breakfast = in the morning | I have a snack after school = in the afternoon | I have dinner = in the evening | I sleep = at night | x: «{}» se hace []
+* What is the opposite of «{}»? | fast = slow | tall = short | clean = dirty | open = closed | young = old | empty = full | strong = weak | x: lo contrario de «{}» es «[]»
+* Which room or thing? «{}» | I have a shower here = the bathroom | I watch TV on it = the sofa | It keeps food cold = the fridge | I put my clothes in it = the wardrobe | I open it to go in = the door | x: «{}»: es []
+= lunch | the meal in the middle of the day
+= homework | school work that you do at home
+= weekend | Saturday and Sunday
+= shower | you use it to wash your body with water
+= mirror | you look at yourself in it
+> Ordena tu día en inglés | I get up | I have breakfast | I go to school | I have lunch | I go to bed | x: «get up» es levantarse y «go to bed», acostarse
+& ¿«in», «on» o «at»? | on: Monday, Friday | at: three o'clock, night | in: the morning, summer | x: «on» va con los días y «at» con las horas
+## ingles 2
+* What month is it? «{}» | The first month of the year = January | The last month of the year = December | The month after March = April | The month before September = August | The month after June = July | The month with Halloween = October | x: «{}»: es []
+* What are you doing if you say «{}»? | I'm reading = mirar un libro y entenderlo | I'm running = correr | I'm sleeping = dormir | I'm cooking = preparar comida | I'm painting = pintar | I'm singing = cantar | x: «{}» quiere decir []
+* Complete: «{}» | I ___ in Spain last summer = was | They ___ at home yesterday = were | She is ___ a book now = reading | A lion is ___ than a cat = bigger | I can ___ English = speak | x: en «{}» va «[]»
+* What do you need? «{}» | It's raining = an umbrella | It's very sunny at the beach = sunglasses | It's dark = a torch | I want to take a photo = a camera | I want to write = a pen | I'm thirsty = a glass of water | x: con «{}» necesitas []
+= winter | the coldest season of the year
+= birthday | the day you were born, every year
+= key | you use it to open a door
+= map | a drawing that shows you where places are
+= glasses | you wear them to see better
+> Ordena los meses en inglés | January | February | March | April | May | x: de enero a mayo
+& ¿Estación o mes? | Estación: spring, autumn, winter | Mes: March, June, October | x: las estaciones son spring, summer, autumn y winter
+## geografia 0
+* ¿Cómo se llama {}? | la parte más baja de una montaña = pie o falda | la parte más alta de una montaña = cima o cumbre | el costado de una montaña = ladera | la montaña que puede echar lava = volcán | la pared de roca junto al mar = acantilado | el lugar por donde se cruza entre dos montañas = puerto de montaña | x: {} se llama []
+* ¿Qué actividad es típica {}? | del paisaje de montaña = el esquí | del paisaje de costa = la pesca | del paisaje de llanura = el cultivo de cereales | del paisaje urbano = el trabajo en oficinas | x: es típica {} []
+* ¿Qué río pasa por {}? | Zaragoza = el Ebro | Sevilla = el Guadalquivir | Toledo = el Tajo | Valladolid = el Pisuerga | Mérida = el Guadiana | Zamora = el Duero | x: por {} pasa []
+* ¿Cómo puede ser el agua {}? | del mar = salada | de un río = dulce | de los polos = en forma de hielo | que está bajo el suelo = subterránea | que no se puede beber = no potable | x: el agua {} es o está []
+= cima | punto más alto de una montaña
+= ladera | lado inclinado de una montaña
+= lago | masa de agua dulce rodeada de tierra
+= cascada | caída de agua en un río
+= embalse | agua de un río guardada detrás de una presa
+= afluente | río que desemboca en otro río
+= orilla | borde de un río, lago o mar
+= agua potable | la que se puede beber sin peligro
+> Ordena el agua de un río | nacimiento | recorrido por el valle | desembocadura | x: el río nace en la montaña y acaba en el mar
+& ¿Agua dulce o salada? | Dulce: río, lago de montaña, glaciar | Salada: mar Mediterráneo, océano Atlántico | x: casi toda el agua del planeta es salada
+## geografia 1
+* ¿En qué comunidad autónoma está {}? | Sevilla = en Andalucía | Zaragoza = en Aragón | Oviedo = en el Principado de Asturias | Palma = en las Illes Balears | Santander = en Cantabria | Toledo = en Castilla-La Mancha | Valladolid = en Castilla y León | Barcelona = en Cataluña | Badajoz = en Extremadura | Vigo = en Galicia | Bilbao = en el País Vasco | Alicante = en la Comunitat Valenciana | x: {} está []
+* ¿Qué islas o ciudades están {}? | en el Mediterráneo, al este de la península = las Baleares | en el Atlántico, cerca de África = las Canarias | en la costa norte de África y son españolas = Ceuta y Melilla | frente a las costas de Vigo = las Cíes | x: [] están {}
+* ¿Qué hace {}? | el ayuntamiento = se ocupa de los servicios del municipio | el alcalde = dirige el municipio | la policía local = ordena el tráfico y ayuda a la gente | el servicio de limpieza = recoge la basura | la biblioteca municipal = presta libros | x: {} hace esto: []
+* ¿Cómo se llama {}? | quien vive en la misma escalera o barrio = vecino | quien habita en un pueblo = lugareño o habitante | quien es de un país = ciudadano | quien viaja para conocer lugares = turista | quien se va a vivir a otro país = emigrante | x: {} se llama []
+= municipio | territorio que gobierna un ayuntamiento
+= provincia | territorio formado por varios municipios
+= frontera | línea que separa dos países
+= bahía | entrada del mar en la costa, más pequeña que un golfo
+= archipiélago | conjunto de islas
+= impuesto | dinero que pagamos todos para los servicios públicos
+= elecciones | votación para elegir a los gobernantes
+> Ordena de norte a sur | Santander | Madrid | Sevilla | Santa Cruz de Tenerife | x: las Canarias están al suroeste, cerca de África
+& ¿Océano o continente? | Océano: Atlántico, Pacífico, Índico | Continente: África, Asia, Europa | x: los océanos son de agua y los continentes, de tierra
+## geografia 2
+* ¿En qué continente está {}? | España = en Europa | Egipto = en África | China = en Asia | Brasil = en América | Australia = en Oceanía | el Polo Sur = en la Antártida | x: {} está []
+* ¿A qué sector o grupo pertenece {}? | cultivar tomates = la agricultura | criar gallinas = la ganadería | capturar sardinas = la pesca | sacar carbón de la tierra = la minería | fabricar coches = la industria | vender ropa = el comercio | llevar viajeros en avión = el transporte | dar camas a los viajeros = el turismo | x: {} pertenece a []
+* ¿Qué símbolo de un mapa representa {}? | una línea azul = un río | una mancha azul grande = el mar o un lago | el color marrón oscuro = montañas altas | el color verde en un mapa de relieve = tierras bajas | un punto con un nombre = una ciudad | x: {} representa []
+* ¿Qué sirve para {}? | orientarse con una aguja = la brújula | encontrar una calle = el plano | saber cuántos kilómetros hay en un mapa = la escala | entender los colores de un mapa = la leyenda | llegar con la voz del móvil = el GPS | x: para {} sirve []
+= escala | relación entre el tamaño del mapa y el de la realidad
+= puntos cardinales | norte, sur, este y oeste
+= globo terráqueo | bola que representa la Tierra
+= materia prima | producto natural con el que se fabrican otros
+= producto elaborado | el que sale de una fábrica o un taller
+= artesano | persona que fabrica cosas a mano
+= contaminación | suciedad que daña el aire, el agua o el suelo
+> Ordena cómo se hace una camiseta | se recoge el algodón | se hace el hilo | se teje la tela | se cose la camiseta | x: el algodón es la materia prima
+& ¿Materia prima o producto elaborado? | Materia prima: lana, trigo, madera | Producto elaborado: jersey, pan, mesa | x: con la lana se hace el jersey
+& ¿Individual o público, el transporte? | Público: metro, autobús, tren | Privado: coche propio, moto propia | x: el transporte público contamina menos por persona
+## historia 0
+* ¿Cuánto dura {}? | un día = 24 horas | una semana = 7 días | un año = 365 días | un año bisiesto = 366 días | un siglo = 100 años | una década = 10 años | un trimestre = 3 meses | un semestre = 6 meses | x: {} dura []
+* ¿En qué siglo estamos o estábamos en {}? | 2026 = en el XXI | 1950 = en el XX | 1850 = en el XIX | 1492 = en el XV | 1605 = en el XVII | x: {} está [] 
+* ¿Qué nos da información sobre {}? | la vida de nuestros abuelos = lo que ellos nos cuentan y sus fotos | la vida en las cuevas = las pinturas y las herramientas de piedra | la época romana = los acueductos, las monedas y las estatuas | la Edad Media = los castillos y los libros escritos a mano | x: sobre {} nos informan []
+* ¿Qué significa {}? | a. C. = antes de Cristo | d. C. = después de Cristo | bisiesto = año con un día más en febrero | trimestre = periodo de tres meses | milenio = periodo de mil años | x: {} significa []
+= línea del tiempo | dibujo que coloca los hechos en orden
+= fuente histórica | objeto, texto o relato que da información del pasado
+= antepasado | familiar que vivió antes que nosotros
+= generación | conjunto de personas que nacieron más o menos en la misma época
+= historiador | persona que estudia el pasado de la humanidad
+= calendario | tabla con los días, las semanas y los meses del año
+= Edad Antigua | época de los egipcios, los griegos y los romanos
+= Edad Media | época de los castillos y los caballeros
+> Ordena las épocas | Prehistoria | Edad Antigua | Edad Media | Edad Moderna | Edad Contemporánea | x: hoy vivimos en la Edad Contemporánea
+& ¿Fuente escrita u objeto? | Escrita: carta, periódico, diario | Objeto: vasija, moneda, hacha de piedra | x: las dos nos ayudan a conocer el pasado
+## historia 1
+* ¿Para qué usaban en la Prehistoria {}? | el fuego = para calentarse, cocinar y alejar a los animales | las pieles = para abrigarse | el arco y las flechas = para cazar | las vasijas de barro = para guardar alimentos | las agujas de hueso = para coser | las cuevas = para refugiarse | x: {} se usaba o se usaban []
+* ¿En qué etapa {}? | se vivía solo de cazar y recoger frutos = en el Paleolítico | se empezó a cultivar y a criar animales = en el Neolítico | se hicieron herramientas de cobre y hierro = en la Edad de los Metales | empezó a usarse la escritura = en la Edad Antigua | x: {} []
+* ¿Dónde se encuentra {}? | la cueva de Altamira = en Cantabria | el yacimiento de Atapuerca = en Burgos | Stonehenge = en Inglaterra | la cueva de Lascaux = en Francia | el dolmen de Menga = en Antequera | x: {} se encuentra []
+* ¿Qué cambió cuando las personas {}? | aprendieron a cultivar = ya no tuvieron que ir de un lugar a otro | descubrieron el fuego = pudieron cocinar los alimentos | inventaron la rueda = pudieron llevar cargas más lejos | empezaron a escribir = pudieron dejar mensajes que aún leemos | x: cuando {}, []
+= cazador | persona que captura animales para comer
+= recolector | persona que recoge frutos, raíces y huevos
+= tribu | grupo de personas que viven juntas y se ayudan
+= poblado | conjunto de cabañas donde vivía un grupo
+= cerámica | objetos hechos de barro cocido
+= fósil | resto de un ser vivo antiguo conservado en la roca
+= yacimiento | lugar donde se encuentran restos del pasado
+= telar | máquina para hacer telas
+> Ordena los descubrimientos | el fuego | la agricultura | los metales | la escritura | x: el fuego se usa desde hace cientos de miles de años
+& ¿Paleolítico o Neolítico? | Paleolítico: vivir en cuevas, cazar mamuts | Neolítico: cultivar trigo, criar ovejas | x: con la agricultura nacieron los poblados
+## historia 2
+* ¿De qué época es {}? | el acueducto de Segovia = de la romana | el castillo de Loarre = de la Edad Media | las pinturas de Altamira = de la Prehistoria | el Museo Guggenheim de Bilbao = de la época actual | la torre de la Giralda en su parte musulmana = de la época de al-Ándalus | x: {} es []
+* ¿Quién inventó o descubrió {}? | la imprenta de letras móviles en Europa = Gutenberg | la penicilina = Alexander Fleming | el avión que voló en 1903 = los hermanos Wright | el submarino eléctrico con torpedos = Isaac Peral | la fregona de uso doméstico en España = Manuel Jalón | x: {} se debe a []
+* ¿Qué fiesta o tradición es de {}? | Valencia, con figuras de cartón que se queman = las Fallas | Pamplona, con encierros = los Sanfermines | Sevilla, con casetas y farolillos = la Feria de Abril | Buñol, con tomates = la Tomatina | Cataluña, con torres de personas = los castells | x: de {} son o es []
+* ¿Qué hacía antes {}? | el sereno = vigilar las calles de noche | el aguador = vender agua por las calles | el herrero = hacer herraduras y herramientas | el pregonero = anunciar las noticias en voz alta | la lavandera = lavar la ropa de otros | el molinero = convertir el trigo en harina | x: {} hacía esto: []
+= patrimonio | monumentos y costumbres valiosos que heredamos
+= excavación | trabajo de sacar restos de la tierra con cuidado
+= ruinas | restos de un edificio antiguo
+= estatua | figura de una persona o animal hecha en piedra o metal
+= archivo | lugar donde se guardan documentos
+= inventor | persona que crea algo que no existía
+= oficio | trabajo que se aprende y se practica
+= leyenda popular | historia fantástica que se cuenta desde hace mucho tiempo
+> Ordena los transportes del más antiguo al más moderno | carro | tren de vapor | avión | cohete | x: el tren de vapor es del siglo XIX y el cohete espacial, del XX
+& ¿Patrimonio de piedra o costumbre? | Monumento: catedral de Burgos, Alhambra | Costumbre: jota, flamenco, romería | x: las costumbres también son patrimonio

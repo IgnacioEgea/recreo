@@ -1,0 +1,187 @@
+# 1º de Primaria: más preguntas
+## mates 0
+@ 11 + 6
+@ 13 + 4
+@ 22 + 15
+@ 31 + 8
+* ¿Cómo se escribe con cifras el número {}? | once = 11 | doce = 12 | trece = 13 | catorce = 14 | quince = 15 | dieciséis = 16 | diecisiete = 17 | dieciocho = 18 | veinte = 20 | x: {} se escribe []
+* ¿Qué número va justo después del {}? | 9 = 10 | 12 = 13 | 15 = 16 | 18 = 19 | 20 = 21 | 24 = 25 | 29 = 30 | x: después del {} va el []
+* ¿Qué número va justo antes del {}? | 10 = 9 | 8 = 7 | 15 = 14 | 20 = 19 | 13 = 12 | 17 = 16 | x: antes del {} va el []
+* ¿Cuánto le falta a {} para llegar a 10? | 9 = 1 | 8 = 2 | 7 = 3 | 6 = 4 | 5 = 5 | 4 = 6 | 3 = 7 | 2 = 8 | x: {} más [] son 10
+* ¿Qué forma tiene {}? | una pelota = esfera | una caja de zapatos = prisma, con caras planas | un dado = cubo | un bote de refresco = cilindro | un cucurucho de helado = cono | una pirámide de Egipto = pirámide | x: {} tiene forma de []
+> Ordena de menor a mayor | 4 | 9 | 12 | 18 | x: 4 es el más pequeño y 18 el más grande
+> Ordena de menor a mayor | 2 | 6 | 11 | 20 | x: cuenta en voz alta y verás cuál sale primero
+& ¿Es mayor o menor que 10? | Menor que 10: 3, 7, 9 | Mayor que 10: 12, 15, 20 | x: cuando cuentas, los mayores que 10 se dicen después
+En el parque hay 5 niños y llegan 2 más. ¿Cuántos hay ahora? | 7 | 3 | 8 | 10 | Si llegan más, sumamos: 5 + 2 = 7 | Con 3 habríamos restado, y aquí nadie se ha ido
+Tengo 8 globos y se me escapan 3. ¿Cuántos me quedan? | 5 | 11 | 6 | 4 | Si se escapan, restamos: 8 − 3 = 5 | Con 11 habríamos sumado, y ahora tengo menos globos que antes
+## mates 1
+@ 42 + 36
+@ 51 + 27
+@ 29 − 14
+@ 47 − 25
+* ¿Cuántas decenas y unidades tiene el número {}? | 23 = 2 decenas y 3 unidades | 32 = 3 decenas y 2 unidades | 40 = 4 decenas y 0 unidades | 54 = 5 decenas y 4 unidades | 45 = 4 decenas y 5 unidades | 67 = 6 decenas y 7 unidades | 76 = 7 decenas y 6 unidades | x: {} tiene []
+* ¿Cómo se escribe con cifras el número {}? | veintiséis = 26 | treinta y uno = 31 | cuarenta y dos = 42 | cincuenta y cinco = 55 | sesenta y ocho = 68 | setenta = 70 | ochenta y cuatro = 84 | noventa y nueve = 99 | x: {} se escribe []
+* ¿Qué número sigue en la serie {}? | 2, 4, 6, 8 = 10 | 5, 10, 15, 20 = 25 | 10, 20, 30, 40 = 50 | 30, 32, 34, 36 = 38 | 1, 3, 5, 7 = 9 | 20, 19, 18, 17 = 16 | x: en la serie {} sigue el []
+* ¿Cuánto cuesta {}? | un lápiz de 1 € y una goma de 1 € == 2 € | un cuento de 5 € y un cromo de 1 € == 6 € | una pelota de 7 € y un yoyó de 3 € == 10 € | dos helados de 2 € == 4 € | un coche de juguete de 6 € y una pegatina de 2 € == 8 € | x: {} cuestan []
+* ¿Cuántas cosas hay en {}? | un par = 2 | una docena = 12 | media docena = 6 | una decena = 10 | un trío = 3 | x: en {} hay []
+> Ordena de mayor a menor | 90 | 61 | 47 | 16 | x: mira primero las decenas
+> Ordena de menor a mayor | 13 | 31 | 33 | 38 | x: si las decenas son iguales, mira las unidades
+& ¿Hay que sumar o restar? | Sumar: me regalan más, junto dos cajas | Restar: regalo algunos, se rompen dos | x: sumamos cuando hay más y restamos cuando quedan menos
+En un árbol hay 14 pájaros y se van 4. ¿Cuántos quedan? | 10 | 18 | 9 | 11 | Se van, así que restamos: 14 − 4 = 10 | 18 sería sumar, y los pájaros se han ido
+Ana tiene 20 cromos y su abuelo le da 15. ¿Cuántos tiene? | 35 | 5 | 30 | 25 | Le dan más, así que sumamos: 20 + 15 = 35 | 5 saldría al restar, y Ana ahora tiene más cromos
+## mates 2
+@ 63 + 24
+@ 78 − 35
+@ 89 − 46
+@ 15 + 72
+* ¿Qué número es {}? | el que tiene 8 decenas y 3 unidades = 83 | el que tiene 3 decenas y 8 unidades = 38 | el que va después del 99 = 100 | el que va entre el 69 y el 71 = 70 | el que tiene 6 decenas y 5 unidades = 65 | el que va antes del 60 = 59 | x: {} es []
+* ¿Qué mide {}? | el reloj = el tiempo | la regla = lo largo que es algo | la balanza = lo que pesa algo | el termómetro = el calor o la fiebre | x: {} mide []
+* ¿Qué hora marca el reloj si {}? | la aguja corta señala el 3 y la larga el 12 = las tres en punto | la aguja corta señala el 8 y la larga el 12 = las ocho en punto | la aguja corta pasa un poco del 5 y la larga señala el 6 = las cinco y media | la aguja corta pasa un poco del 9 y la larga señala el 6 = las nueve y media | las dos agujas señalan el 12 = las doce en punto | x: si {}, son []
+* ¿Cuánto es la suma de {}? | 20 y 30 = 50 | 40 y 40 = 80 | 10 y 50 = 60 | 30 y 60 = 90 | 20 y 20 = 40 | 50 y 50 = 100 | x: {} suman []
+* ¿Cuántos lados tiene {}? | un triángulo = 3 | un cuadrado = 4 | un círculo = ninguno | un pentágono = 5 | x: {} tiene este número de lados: []
+* ¿Cuál es el doble de {}? | 1 = 2 | 2 = 4 | 3 = 6 | 5 = 10 | 6 = 12 | 10 = 20 | 20 = 40 | x: el doble de {} es []
+> Ordena de menor a mayor | 17 | 70 | 71 | 77 | x: 17 solo tiene una decena
+> Ordena lo que dura cada cosa, de menos a más | un minuto | una hora | un día | una semana | x: una hora tiene 60 minutos y un día, 24 horas
+& ¿Tiene lados rectos? | Sí: triángulo, cuadrado, rectángulo | No: círculo, óvalo | x: el círculo es todo curvo
+En el autobús van 30 personas y se bajan 10. ¿Cuántas quedan? | 20 | 40 | 10 | 25 | Se bajan, así que restamos: 30 − 10 = 20 | 40 sería si se hubieran subido 10
+## lengua 0
+* ¿Por qué letra empieza la palabra «{}»? | mano = m | pato = p | sapo = s | luna = l | dedo = d | tomate = t | nube = n | foca = f | vaca = v | x: «{}» empieza por []
+* ¿Qué vocal falta en «{}»? | l_na (está en el cielo de noche) = u | p_n (se come en bocadillo) = a | s_l (da calor) = o | p_z (nada en el mar) = e | n_do (lo hacen los pájaros) = i | x: en «{}» falta la []
+* ¿Cuántas sílabas tiene la palabra «{}»? | sol = una | casa = dos | pelota = tres | mariposa = cuatro | x: «{}» tiene []
+* ¿Qué palabra rima con «{}»? | gato = pato | ratón = botón | luna = cuna | camisa = risa | oso = goloso | mesa = fresa | flor = color | x: «{}» rima con «[]»
+* ¿Cuál es la palabra que falta: {}? | El perro ___ muy fuerte = ladra | El pájaro ___ en la rama = canta | El pez ___ en el agua = nada | La rana ___ muy alto = salta | El niño ___ en su cama = duerme | x: {}: la palabra es «[]»
+> Ordena las palabras para formar la frase | El sol | sale | por | la mañana. | x: empieza con mayúscula y acaba en punto
+> Ordena las sílabas para formar una palabra | ca | ra | col | x: ca-ra-col
+> Ordena las sílabas para formar una palabra | pe | lo | ta | x: pe-lo-ta
+& ¿Lleva la letra «a»? | Sí: casa, pala, rana | No: pez, luz, sol | x: di la palabra despacio y escucha
+## lengua 1
+* ¿Cuál es lo contrario de «{}»? | alto = bajo | abierto = cerrado | lleno = vacío | arriba = abajo | dentro = fuera | rápido = lento | limpio = sucio | reír = llorar | x: lo contrario de «{}» es «[]»
+* ¿Cómo se dice «{}» si hay muchos? | flor = flores | gato = gatos | pez = peces | árbol = árboles | casa = casas | lápiz = lápices | tren = trenes | x: muchos: «[]»
+* ¿Cuál es el femenino de «{}»? | niño = niña | gallo = gallina | toro = vaca | rey = reina | caballo = yegua | padre = madre | león = leona | x: el femenino de «{}» es «[]»
+* ¿Qué palabra está bien escrita si hablamos de {}? | un insecto que hace miel = abeja | un mueble para dormir = cama | un animal que da leche = vaca | una fruta amarilla y alargada = plátano | lo que te pones en los pies = zapato | x: hablamos de «[]»
+* ¿Qué signo lleva la frase {}? | que es una pregunta = ¿ ? | que es un grito de alegría = ¡ ! | que termina sin más = . | que enumera varias cosas seguidas = , | x: la frase {} lleva []
+> Ordena las palabras para formar la frase | Mi perro | come | en | la cocina. | x: la primera palabra lleva mayúscula
+> Ordena las palabras para formar la pregunta | ¿Dónde | está | mi | mochila? | x: las preguntas llevan dos signos
+> Ordena las sílabas para formar una palabra | e | le | fan | te | x: e-le-fan-te
+& ¿Nombre de persona o de animal? | Persona: Lucía, Hugo, Marta | Animal: gato, tigre, vaca | x: los nombres de las personas empiezan con mayúscula
+& ¿Lleva «c» o «qu»? | Con c: casa, cuna, coche | Con qu: queso, quinto | x: delante de e y de i, el sonido «k» se escribe con «qu»
+## lengua 2
+* ¿Qué quiere decir «{}»? | estar en las nubes = estar distraído | tener sueño = tener ganas de dormir | ser un rayo = ser muy rápido | tener mucha hambre = querer comer ya | estar como un tomate = estar muy rojo | x: «{}» quiere decir []
+* ¿Qué es {}? | un cuento = una historia inventada | una carta = un mensaje que se envía a alguien | una receta = la explicación de cómo hacer una comida | una adivinanza = un juego para descubrir de qué se habla | una lista = un conjunto de cosas escritas en orden | una poesía = un texto con versos que suele rimar | x: {} es []
+* ¿Cómo se llama la persona que {}? | vende pan = panadera | apaga fuegos = bombero | conduce un autobús = conductora | cura a los enfermos = médica | enseña en el colegio = maestro | corta el pelo = peluquero | x: la persona que {} se llama «[]»
+* ¿Cómo se dice «{}» en pequeño? | casa = casita | perro = perrito | pez = pececito | flor = florecita | coche = cochecito | x: en pequeño: «[]»
+* ¿Qué letras faltan en «{}»? | ca__o (animal que galopa: caba…) = ball | __ave (abre la puerta) = ll | __ocolate (es dulce) = ch | pe__o (animal que ladra) = rr | __ijote (personaje de La Mancha) = Qu | x: en «{}» faltan las letras «[]»
+* ¿Quién {}? | llevaba una cesta a su abuela = Caperucita Roja | perdió un zapato de cristal = Cenicienta | mintió y le creció la nariz = Pinocho | comió una manzana envenenada = Blancanieves | hizo una casa de ladrillo = uno de los tres cerditos | tenía botas y ayudaba a su amo = el Gato con Botas | x: [] {}
+> Ordena las palabras para formar la frase | Ayer | fuimos | a la playa | con mis primos. | x: la frase empieza por «Ayer»
+> Ordena un cuento | Érase una vez un dragón triste. | Un día encontró a una niña. | Jugaron juntos. | Y fueron felices. | x: los cuentos empiezan con «Érase una vez»
+& ¿Es una pregunta? | Sí: ¿Vienes?, ¿Qué hora es? | No: ¡Hola!, Me gusta leer. | x: las preguntas llevan los signos ¿ ?
+## naturales 0
+* ¿Qué sonido hace {}? | el perro = guau | el gato = miau | la vaca = muu | la oveja = bee | el gallo = quiquiriquí | el pollito = pío | x: {} hace []
+* ¿Cómo se llama la cría {}? | de la gallina = pollito | del perro = cachorro | de la oveja = cordero | del caballo = potro | del cerdo = lechón | de la rana = renacuajo | x: la cría {} es el []
+* ¿De qué está cubierto el cuerpo {}? | del pájaro = de plumas | del pez = de escamas | del perro = de pelo | de la tortuga = de un caparazón | x: el cuerpo {} está cubierto []
+* ¿Qué nos da {}? | la vaca = leche | la gallina = huevos | la abeja = miel | la oveja = lana | el manzano = manzanas | el olivo = aceitunas | x: {} nos da []
+* ¿Para qué sirven {}? | los ojos = para ver | las orejas = para oír | las piernas = para andar | los dientes = para masticar | las manos = para coger cosas | x: {} sirven []
+> Ordena de más pequeño a más grande | hormiga | ratón | perro | elefante | x: la hormiga es la más pequeña
+> Ordena cómo crece una gallina | huevo | pollito | gallina | x: la gallina nace de un huevo
+& ¿Puede volar? | Vuela: águila, mosca, murciélago | No vuela: perro, pingüino, serpiente | x: el pingüino es un ave, pero no vuela
+& ¿Es un ser vivo? | Ser vivo: árbol, gato, seta | No es un ser vivo: piedra, silla, balón | x: los seres vivos nacen, crecen y mueren
+## naturales 1
+* ¿Qué parte del cuerpo usas para {}? | oler una flor = la nariz | probar un helado = la lengua | tocar algo suave = la piel de los dedos | escuchar música = los oídos | mirar un dibujo = los ojos | doblar el brazo = el codo | doblar la pierna = la rodilla | x: para {} usas []
+* ¿Qué hay que hacer {}? | antes de comer = lavarse las manos | después de comer = cepillarse los dientes | si hace mucho sol = ponerse crema y gorra | si estás cansado por la noche = dormir | si tienes sed = beber agua | para cruzar la calle = mirar a los dos lados | x: {} hay que []
+* ¿Dónde vive {}? | el pez = en el agua | el topo = bajo tierra | el camello = en el desierto | el oso polar = en el hielo | el mono = en la selva | la cabra montés = en la montaña | x: {} vive []
+* ¿Qué come {}? | la vaca = hierba | el león = carne | la ardilla = nueces y bellotas | la araña = insectos | el oso panda = bambú | x: {} come []
+* ¿De qué planta sale {}? | la bellota = de la encina | la uva = de la vid | la naranja = del naranjo | la aceituna = del olivo | la castaña = del castaño | el dátil = de la palmera | x: {} sale []
+> Ordena de arriba abajo | cabeza | cuello | tripa | rodillas | pies | x: los pies están abajo del todo
+& ¿Es saludable comerlo todos los días? | Cada día: fruta, verdura, agua | Solo a veces: caramelos, bollos, refrescos | x: los dulces tienen mucho azúcar
+& ¿Cuántas patas tiene? | Dos patas: gallina, pato | Cuatro patas: perro, vaca, caballo | x: las aves tienen dos patas y dos alas
+## naturales 2
+* ¿Qué parte de la planta {}? | está bajo tierra = la raíz | sostiene las hojas = el tallo | es verde y toma la luz = la hoja | tiene pétalos de colores = la flor | guarda las semillas = el fruto | x: [] {}
+* ¿De qué material suele ser {}? | una ventana = de vidrio | una camiseta = de algodón | un cuaderno = de papel | una llave = de metal | una botella de agua ligera = de plástico | una mesa de carpintero = de madera | un ladrillo = de barro | x: {} suele ser []
+* ¿A qué contenedor va {}? | un periódico = al azul | un tarro de cristal = al verde | un envase de yogur = al amarillo | una piel de plátano = al marrón | x: {} va []
+* ¿Qué le pasa {}? | al hielo si hace calor = que se derrite | al agua si hace muchísimo frío = que se hace hielo | al papel si se moja = que se rompe con facilidad | al agua cuando hierve = que sale vapor | a una planta si nadie la riega = que se seca | x: {}: le pasa esto: []
+* ¿Qué vemos en el cielo {}? | de día = el Sol | de noche, grande y blanca = la Luna | de noche, como puntitos de luz = las estrellas | cuando va a llover = nubes oscuras | cuando llueve y hace sol = el arcoíris | x: {} vemos []
+> Ordena la vida de una rana | huevo | renacuajo | renacuajo con patas | rana | x: el renacuajo nada y la rana salta
+> Ordena para plantar una judía | poner tierra | meter la semilla | regar | esperar a que crezca | x: sin agua, la semilla no crece
+& ¿Flota o se hunde en el agua? | Flota: corcho, pelota, hoja | Se hunde: piedra, llave, moneda | x: una pelota está llena de aire y por eso flota
+& ¿Es duro o blando? | Duro: piedra, hierro | Blando: algodón, plastilina | x: lo blando cambia de forma al apretarlo
+## geografia 0
+* ¿En qué lugar de la casa {}? | cocinamos = en la cocina | dormimos = en el dormitorio | nos duchamos = en el baño | vemos la tele con la familia = en el salón | se guarda el coche = en el garaje | x: {} []
+* ¿Dónde compras {}? | pan = en la panadería | carne = en la carnicería | pescado = en la pescadería | medicinas = en la farmacia | libros = en la librería | fruta = en la frutería | zapatos = en la zapatería | x: {} se compra []
+* ¿Quién es {}? | la madre de tu madre = tu abuela | el hermano de tu padre = tu tío | la hija de tu tío = tu prima | el padre de tu padre = tu abuelo | el hijo de tus padres que no eres tú = tu hermano | x: {} es []
+* ¿Qué te pones {}? | en la cabeza cuando hace frío = un gorro | en las manos cuando nieva = guantes | en el cuello en invierno = una bufanda | para bañarte en la piscina = el bañador | para dormir = el pijama | cuando llueve = el chubasquero | x: {} te pones []
+* ¿Qué se hace en {}? | la biblioteca = leer en silencio | el parque = jugar al aire libre | el cine = ver películas | la piscina = nadar | el colegio = aprender con los compañeros | x: en {} se hace esto: []
+> Ordena lo que haces al levantarte | despertarte | vestirte | desayunar | ir al colegio | x: así empieza un día de clase
+> Ordena lo que haces para cruzar | pararte | mirar a los dos lados | cruzar andando | x: nunca se cruza corriendo
+& ¿Se puede pasar? | Sí: semáforo de peatones en verde, paso de cebra sin coches | No: semáforo de peatones en rojo | x: aunque esté en verde, hay que mirar
+& ¿Va por el agua o por la tierra? | Agua: barco, velero, submarino | Tierra: coche, tren, bici | x: el avión va por el aire
+## geografia 1
+* ¿Quién {}? | reparte cartas = el cartero | cuida los jardines = la jardinera | arregla coches = la mecánica | cultiva la tierra = el agricultor | pesca en el mar = la pescadora | pone orden en el tráfico = la policía | hace muebles = el carpintero | cuida animales enfermos = el veterinario | x: [] {}
+* ¿Qué vehículo {}? | va por raíles = el tren | vuela con alas y motores = el avión | va por el mar = el barco | lleva enfermos al hospital = la ambulancia | lleva agua y escaleras para el fuego = el camión de bomberos | tiene dos ruedas y pedales = la bicicleta | va por debajo de la ciudad = el metro | x: [] {}
+* ¿Qué tiempo hace si {}? | necesitas paraguas = llueve | puedes hacer un muñeco blanco = nieva | vuelan las hojas y los sombreros = hace viento | no se ve bien lo que hay lejos = hay niebla | llevas gafas oscuras y gorra = hace sol | se ven rayos = hay tormenta | x: si {}, es que []
+* ¿Qué encuentras en {}? | la playa = arena y olas | el bosque = muchos árboles | la montaña = cumbres altas | la granja = vacas y gallinas | la ciudad = muchos edificios y coches | el río = agua que corre | x: en {} encuentras []
+* ¿Qué norma hay que cumplir en {}? | la biblioteca = hablar bajito | el coche = ponerse el cinturón | la bici = llevar casco | la fila = esperar el turno | la mesa = comer con los cubiertos | la clase = levantar la mano para hablar | x: en {} hay que []
+> Ordena cómo llega el pan a casa | el trigo crece | se hace harina | se amasa y se hornea | se compra en la panadería | x: la harina sale del trigo
+& ¿Está en el campo o en la ciudad? | Campo: tractor, prado, granero | Ciudad: rascacielos, metro, museo | x: el tractor trabaja la tierra
+& ¿Para qué sirve el agua? | Para beber y lavarse: grifo, ducha | Para regar: manguera del huerto, regadera | x: el agua hay que gastarla con cuidado
+## geografia 2
+* ¿En qué estación {}? | nacen muchas flores = en primavera | vamos a la playa por el calor = en verano | caen las hojas = en otoño | hace más frío y a veces nieva = en invierno | x: {} []
+* ¿Cómo se llama {}? | nuestro planeta = la Tierra | nuestro país = España | la capital de nuestro país = Madrid | el agua salada que rodea la tierra = el mar | el lugar donde vives con tu calle y tu número = la dirección | x: {} se llama []
+* ¿Qué está {}? | encima de tu cabeza cuando sales a la calle = el cielo | debajo de tus pies = el suelo | al lado de la cama para dejar cosas = la mesilla | dentro de la mochila = el estuche | detrás de ti si miras a la pizarra = el fondo de la clase | x: {} está []
+* ¿Qué podemos hacer para {}? | gastar menos agua = cerrar el grifo al cepillarnos | gastar menos luz = apagarla al salir | no ensuciar el parque = usar la papelera | contaminar menos = ir andando o en bici | no gastar tanto papel = escribir por las dos caras | x: para {} podemos []
+* ¿Qué se celebra {}? | en Carnaval = disfraces y desfiles | en Navidad = reuniones de familia y árbol con adornos | el 5 de enero por la tarde = la cabalgata de los Reyes Magos | en tu cumpleaños = los años que cumples | en Nochevieja = el final del año con doce uvas | x: {} hay []
+> Ordena las estaciones, empezando por el verano | verano | otoño | invierno | primavera | x: después del invierno llega la primavera
+> Ordena de más pequeño a más grande | tu habitación | tu casa | tu calle | tu ciudad | x: unas están dentro de otras
+& ¿Verano o invierno? | Verano: bañador, sandalias, helado | Invierno: abrigo, guantes, bufanda | x: nos vestimos según el tiempo que hace
+## historia 0
+* ¿Qué día va después del {}? | lunes = martes | martes = miércoles | miércoles = jueves | jueves = viernes | viernes = sábado | sábado = domingo | domingo = lunes | x: después del {} va el []
+* ¿Cuándo {}? | desayunas = por la mañana | cenas = por la noche | meriendas = por la tarde | comes al salir de clase = al mediodía | x: {} []
+* ¿Qué mes {}? | empieza el año = enero | termina el año = diciembre | es el más corto = febrero | viene después de marzo = abril | viene después de junio = julio | viene antes de octubre = septiembre | x: [] {}
+* Si hoy es {}, ¿qué día fue ayer? | lunes = domingo | martes = lunes | viernes = jueves | sábado = viernes | jueves = miércoles | x: si hoy es {}, ayer fue []
+> Ordena los días | lunes | martes | miércoles | jueves | viernes | x: después vienen el sábado y el domingo
+> Ordena de antes a después | ayer | hoy | mañana | x: ayer ya ha pasado y mañana aún no ha llegado
+> Ordena las comidas del día | desayuno | comida | merienda | cena | x: el desayuno es la primera
+& ¿Día de cole o fin de semana? | Cole: lunes, miércoles, viernes | Fin de semana: sábado, domingo | x: la semana tiene siete días
+& ¿Ya ha pasado o va a pasar? | Ya pasó: ayer, anoche | Va a pasar: mañana, dentro de un rato | x: ayer es pasado y mañana es futuro
+¿Cuántos días tiene una semana? | 7 | 5 | 10 | 12 | De lunes a domingo hay siete días | Cinco son solo los días de cole
+¿Cuántos meses tiene un año? | 12 | 7 | 10 | 4 | Va de enero a diciembre | Siete son los días de la semana y cuatro, las estaciones
+## historia 1
+* ¿Cómo era antes {}? | la luz en las casas = con velas y candiles | lavar la ropa = a mano en el río o el lavadero | ir de un pueblo a otro = andando, a caballo o en carro | escribir a alguien lejano = con una carta de papel | calentarse en casa = con el fuego de la chimenea | traer agua a casa = con cubos desde la fuente | x: antes, {} era []
+* ¿Qué usamos hoy en lugar de {}? | la vela = la bombilla | el carro de caballos = el coche | la carta de papel = el mensaje de móvil | la escoba de ramas = la aspiradora | el lavadero = la lavadora | la fresquera = la nevera | x: en lugar de {} usamos []
+* ¿Qué hace normalmente {}? | un bebé = gatear y tomar leche | un niño de seis años = aprender a leer | un adulto = trabajar y cuidar de otros | una persona muy mayor = contar historias de hace mucho tiempo | x: {} suele []
+* ¿Qué nos cuenta {}? | una foto antigua = cómo era la gente de antes | un abuelo = cómo vivía él de pequeño | un calendario = qué día es hoy | un reloj = qué hora es | un museo = cosas de hace mucho tiempo | x: {} nos cuenta []
+> Ordena tu vida | nacer | aprender a andar | ir al colegio | ser mayor | x: todos empezamos siendo bebés
+> Ordena lo que pasa en un cumpleaños | llegan los amigos | se encienden las velas | se soplan | se come la tarta | x: antes de comer la tarta se soplan las velas
+& ¿Lo puede usar un bebé? | Sí: chupete, sonajero, cuna | No: bicicleta grande, tijeras, moto | x: los bebés necesitan cosas seguras
+& ¿Es viejo o nuevo? | De hace mucho: castillo, pergamino | De ahora: ordenador, patinete eléctrico | x: los castillos se hicieron hace cientos de años
+## historia 2
+* ¿Quién vivía o trabajaba en {}? | el castillo = el rey y los caballeros | la cueva = las personas de la Prehistoria | el barco pirata = los piratas | la pirámide, enterrado = el faraón | el molino = el molinero | x: en {} estaba o estaban []
+* ¿Para qué servía {}? | la armadura = para protegerse en la batalla | el fuego en la cueva = para calentarse y cocinar | la espada = para luchar | la pluma de ave = para escribir | el molino de viento = para hacer harina | la antorcha = para alumbrar | x: {} servía []
+* ¿Con qué se hacía antes {}? | la ropa de las cuevas = con pieles de animales | la primera herramienta = con piedra | la pintura de las cuevas = con tierra de colores y carbón | el barco antiguo = con madera | la muralla = con grandes piedras | x: {} se hacía []
+* ¿Qué fue primero? Elige lo que se usó antes que {}. | el avión = el globo | el coche = el carro | la bombilla = la vela | el ordenador = el cuaderno | el móvil = el teléfono con cable | x: antes que {} se usó []
+> Ordena de lo más antiguo a lo más nuevo | cueva | castillo | casa con luz eléctrica | x: primero se vivió en cuevas
+> Ordena de lo más antiguo a lo más nuevo | teléfono con cable | móvil con botones | móvil con pantalla táctil | x: los móviles cambian muy deprisa
+& ¿Había en la época de los castillos? | Sí: caballos, espadas, velas | No: coches, tele, móviles | x: la electricidad en las casas llegó mucho después
+& ¿Prehistoria o ahora? | Prehistoria: hacha de piedra, vestido de piel | Ahora: tractor, gafas de sol | x: en la Prehistoria no había tiendas ni máquinas
+¿Cómo sabemos que hubo dinosaurios? | Porque se han encontrado sus huesos | Porque salen en fotos antiguas | Porque lo contaron los abuelos | Porque viven en el zoo | Los fósiles son huesos y huellas que quedaron en la roca | Cuando había dinosaurios no existían las personas ni las cámaras
+## ingles 0
+* ¿Cómo se dice «{}» en inglés? | rojo = red | azul = blue | verde = green | amarillo = yellow | negro = black | blanco = white | rosa = pink | naranja = orange | x: «{}» se dice «[]»
+* ¿Qué número es «{}»? | one = 1 | two = 2 | three = 3 | four = 4 | five = 5 | six = 6 | seven = 7 | eight = 8 | nine = 9 | ten = 10 | x: «{}» es el []
+* ¿Qué animal es «{}»? | dog = el perro | cat = el gato | bird = el pájaro | fish = el pez | cow = la vaca | duck = el pato | horse = el caballo | rabbit = el conejo | x: «{}» es []
+* ¿Qué dices en inglés para {}? | saludar = Hello! | despedirte = Goodbye! | dar las gracias = Thank you! | pedir algo con educación = Please | decir que sí = Yes | decir que no = No | x: para {} dices «[]»
+> Ordena los números en inglés | one | two | three | four | five | x: uno, dos, tres, cuatro y cinco
+& ¿Color o número? | Color: red, blue, green | Número: two, six, nine | x: los colores dicen cómo se ven las cosas
+## ingles 1
+* ¿Qué cosa de clase es «{}»? | book = el libro | pencil = el lápiz | chair = la silla | table = la mesa | bag = la mochila | rubber = la goma | pen = el bolígrafo | x: «{}» es []
+* ¿Qué parte del cuerpo es «{}»? | head = la cabeza | hand = la mano | foot = el pie | nose = la nariz | mouth = la boca | eyes = los ojos | ears = las orejas | arm = el brazo | x: «{}» es []
+* ¿Quién es «{}»? | mother = la madre | father = el padre | brother = el hermano | sister = la hermana | grandmother = la abuela | grandfather = el abuelo | x: «{}» es []
+* ¿Qué tienes que hacer si oyes «{}»? | Stand up = levantarte | Sit down = sentarte | Listen = escuchar | Look = mirar | Jump = saltar | Clap your hands = dar palmas | x: «{}» quiere decir []
+> Ordena los números en inglés | six | seven | eight | nine | ten | x: del 6 al 10
+& ¿Familia o cuerpo? | Familia: mother, brother, sister | Cuerpo: head, nose, hand | x: «brother» es hermano y «head» es cabeza
+## ingles 2
+* ¿Qué comida es «{}»? | apple = la manzana | bread = el pan | milk = la leche | cheese = el queso | egg = el huevo | banana = el plátano | water = el agua | rice = el arroz | x: «{}» es []
+* ¿Qué ropa es «{}»? | T-shirt = la camiseta | trousers = los pantalones | shoes = los zapatos | hat = el sombrero o gorro | coat = el abrigo | socks = los calcetines | x: «{}» es o son []
+* ¿Qué juguete es «{}»? | ball = la pelota | doll = la muñeca | car = el coche | bike = la bici | kite = la cometa | teddy bear = el osito de peluche | x: «{}» es []
+* ¿Cómo está alguien que dice «{}»? | I'm happy = contento | I'm sad = triste | I'm hungry = con hambre | I'm tired = cansado | I'm cold = con frío | x: «{}» quiere decir que está []
+> Ordena las palabras para formar la frase | I | like | apples. | x: «I like apples» significa «me gustan las manzanas»
+> Ordena las palabras para formar la frase | My | name | is | Leo. | x: «My name is…» sirve para decir cómo te llamas
+& ¿Comida o ropa? | Comida: bread, cheese, egg | Ropa: hat, coat, shoes | x: «coat» es abrigo y «cheese» es queso
