@@ -1,0 +1,277 @@
+# 6º de Primaria: más preguntas
+## mates 0
+@ 7458 × 304
+@ 86415 : 105
+@ 204003 − 87649
+@ 32760 : 78
+* ¿Cuánto es {}? | 2⁴ = 16 | 2⁵ = 32 | 7² = 49 | 9² = 81 | 10⁴ = 10.000 | 5³ = 125 | 12² = 144 | 4³ = 64 | x: {} es []
+* ¿Cuál es la raíz cuadrada de {}? | 25 = 5 | 36 = 6 | 64 = 8 | 81 = 9 | 100 = 10 | 121 = 11 | 49 = 7 | x: la raíz cuadrada de {} es []
+* ¿Cuál es el mínimo común múltiplo de {}? | 2 y 3 = 6 | 4 y 6 = 12 | 5 y 10 = 10 | 6 y 8 = 24 | 3 y 5 = 15 | 4 y 10 = 20 | 9 y 6 = 18 | x: el m.c.m. de {} es []
+* ¿Cuál es el máximo común divisor de {}? | 8 y 12 = 4 | 10 y 15 = 5 | 12 y 18 = 6 | 7 y 9 = 1 | 14 y 21 = 7 | 16 y 24 = 8 | 9 y 12 = 3 | x: el m.c.d. de {} es []
+* ¿Cuánto es {}? | 3 + 4 × 5 == 23 | (3 + 4) × 5 == 35 | 2² + 6 == 10 | 18 : (2 + 4) == 3 | 18 : 2 + 4 == 13 | 40 − 3 × 8 == 16 | 5 × (9 − 7) + 1 == 11 | x: {} es []
+* ¿Qué número entero representa «{}»? | 5 grados bajo cero = −5 | tercer piso = +3 | segundo sótano = −2 | deber 10 € = −10 | tener 10 € = +10 | el nivel del mar = 0 | x: «{}» se escribe []
+= valor absoluto | número sin tener en cuenta su signo
+= factorizar | escribir un número como producto de números primos
+= criterio de divisibilidad | regla para saber si un número divide a otro sin hacer la división
+> Ordena de menor a mayor | −8 | −3 | 0 | 2 | 7 | x: con los negativos, cuanto más lejos del cero, menor
+& ¿Primo o compuesto? | Primo: 17, 23, 31 | Compuesto: 27, 33, 51 | x: 27 es 3 × 9, 33 es 3 × 11 y 51 es 3 × 17
+Dos autobuses salen juntos a las 9:00. Uno pasa cada 10 minutos y otro cada 15. ¿Cuándo vuelven a coincidir? | A las 9:30 | A las 9:25 | A las 10:30 | A las 9:15 | El primer múltiplo común de 10 y 15 es 30 | 25 es la suma de 10 y 15, y a esa hora no pasa ninguno de los dos
+## mates 1
+@ 25080 : 132
+@ 4096 × 75
+@ 90000 − 46273
+@ 38304 : 72
+* ¿Cuánto es {}? | 1/2 + 1/4 == 3/4 | 1/3 + 1/6 == 1/2 | 2/3 × 3/5 == 2/5 | 1/2 : 1/4 == 2 | 3/4 − 1/2 == 1/4 | 4 × 2/3 == 8/3 | 1/2 × 1/3 == 1/6 | x: {} es []
+* ¿Cuál es la fracción irreducible de {}? | 6/8 = 3/4 | 10/15 = 2/3 | 12/24 = 1/2 | 9/12 = 3/4 | 20/25 = 4/5 | 14/21 = 2/3 | 18/30 = 3/5 | x: {} se simplifica a []
+* ¿Cuánto es {}? | 0,3 × 0,2 == 0,06 | 1,5 × 4 == 6 | 2,4 : 2 == 1,2 | 3,6 : 0,6 == 6 | 0,25 × 8 == 2 | 7,5 : 2,5 == 3 | 12,5 × 10 == 125 | x: {} es []
+* ¿Cuánto pago por {}? | un libro de 20 € con un 10 % de descuento = 18 € | un abrigo de 80 € con un 25 % de descuento = 60 € | un juego de 50 € con un 20 % de descuento = 40 € | una lámpara de 100 € más un 21 % de IVA = 121 € | una bici de 200 € con un 15 % de descuento = 170 € | x: por {} pago []
+* ¿Qué número falta en la proporción {}? | 2/3 = ?/9 == 6 | 1/4 = 5/? == 20 | 3/5 = ?/10 == 6 | 4/7 = 8/? == 14 | 5/6 = ?/18 == 15 | x: en {} falta []
+* Si 3 kilos de naranjas cuestan 6 €, ¿cuánto cuestan {}? | 5 kilos = 10 € | 1 kilo = 2 € | 6 kilos = 12 € | 10 kilos = 20 € | 4 kilos = 8 € | x: cada kilo cuesta 2 €, así que {} cuestan []
+= fracción inversa | la que se obtiene cambiando numerador y denominador
+= proporción | igualdad entre dos razones
+= regla de tres | método para hallar un dato en una proporción
+= descuento | cantidad que se resta de un precio
+= redondeo | aproximación de un número a otro cercano
+> Ordena de menor a mayor | 1/3 | 1/2 | 2/3 | 3/4 | x: valen 0,33; 0,5; 0,66 y 0,75
+> Ordena de menor a mayor | 0,205 | 0,25 | 0,5 | 0,52 | x: compara décimas, centésimas y milésimas
+& ¿Magnitudes directamente proporcionales? | Sí: kilos y precio, tiempo y distancia a velocidad fija | No: edad y altura, obreros y días de trabajo | x: son directas si al doblar una se dobla la otra
+En un mapa a escala 1:100.000, ¿cuánto es en la realidad 1 cm? | 1 km | 100 m | 10 km | 100 km | 100.000 cm son 1.000 m, es decir, 1 km | 100 m serían 10.000 cm
+## mates 2
+@ 41472 : 96
+@ 2009 × 308
+@ 120000 − 55555
+@ 60500 : 110
+* ¿Cuál es el volumen de {}? | un cubo de 2 cm de arista = 8 cm³ | un cubo de 3 cm de arista = 27 cm³ | una caja de 5 × 4 × 2 cm = 40 cm³ | una caja de 10 × 3 × 2 cm = 60 cm³ | un cubo de 10 cm de arista = 1.000 cm³ | una caja de 6 × 5 × 3 cm = 90 cm³ | x: el volumen de {} es []
+* ¿Cuánto mide, con π = 3,14, {}? | la circunferencia de radio 5 cm = 31,4 cm | la circunferencia de diámetro 2 cm = 6,28 cm | el área del círculo de radio 10 cm = 314 cm² | el área del círculo de radio 1 cm = 3,14 cm² | la circunferencia de radio 10 cm = 62,8 cm | x: {} mide []
+* ¿Cuánto es {}? | 1 dm³ en litros == 1 litro | 1 m³ en litros == 1.000 litros | 1 hectárea en metros cuadrados == 10.000 m² | 3 m² en decímetros cuadrados == 300 dm² | 2 horas y 15 minutos en minutos == 135 minutos | 2.500 cm² en decímetros cuadrados == 25 dm² | x: {} es []
+* ¿Cuántas caras, aristas o vértices? Di {}. | las aristas de un cubo = 12 | los vértices de un cubo = 8 | las caras de un cubo = 6 | los vértices de una pirámide de base cuadrada = 5 | las caras de un tetraedro = 4 | las caras de un dodecaedro = 12 | x: {}: son []
+* Datos: 3, 5, 5, 7, 10. ¿Cuál es {}? | la media = 6 | la moda o la mediana = 5 | el rango = 7 | el valor máximo = 10 | el valor mínimo = 3 | x: {} es []
+* ¿Cuál es la probabilidad de {}? | sacar un 4 con un dado = 1/6 | sacar par con un dado = 1/2 | sacar más de 4 con un dado = 1/3 | sacar un as en una baraja española de 40 cartas = 1/10 | sacar oros en una baraja española = 1/4 | sacar un 8 con un dado normal = 0 | x: la probabilidad de {} es []
+= círculo | superficie que queda dentro de una circunferencia
+= sector circular | parte del círculo entre dos radios
+= poliedro | cuerpo con todas las caras planas
+= volumen | cantidad de espacio que ocupa un cuerpo
+% El área del círculo | A = π × r² | r es el radio
+% La media | M = suma : número | se suman los datos y se divide entre cuántos hay
+> Ordena de menor a mayor | 1 ml | 1 cl | 1 dl | 1 l | 1 kl | x: el kilolitro son mil litros
+& ¿Poliedro o cuerpo redondo? | Poliedro: cubo, prisma, tetraedro | Cuerpo redondo: cilindro, cono, esfera | x: los cuerpos redondos tienen alguna superficie curva
+## naturales 0
+* ¿Qué parte del sistema nervioso {}? | controla el equilibrio = el cerebelo | recibe la información y piensa = el cerebro | controla el latido y la respiración = el bulbo raquídeo | lleva mensajes por dentro de la columna = la médula espinal | conecta con todo el cuerpo = los nervios | x: [] {}
+* ¿Qué parte del ojo o del oído {}? | deja pasar más o menos luz = la pupila | tiene color = el iris | recoge la imagen al fondo del ojo = la retina | vibra con el sonido = el tímpano | enfoca como una lente = el cristalino | transforma la vibración en señales para el cerebro = el oído interno | x: [] {}
+* ¿Qué tipo de articulación o unión es {}? | la rodilla = móvil | la unión de los huesos del cráneo = fija | la unión de las vértebras = semimóvil | una costilla unida al esternón = de cartílago, algo flexible | x: {} es []
+* ¿Qué hueso o músculo está {}? | en el muslo, el hueso más largo = el fémur | en la parte delantera del brazo = el bíceps | en la parte trasera del brazo = el tríceps | en la pantorrilla = los gemelos | en el centro del pecho, hueso plano = el esternón | en la espalda y es triangular = el omóplato | entre el hombro y el codo, hueso = el húmero | x: {} está o están []
+* ¿Qué hormona, glándula o sustancia {}? | ayuda a usar el azúcar = la insulina | nos prepara para huir de un peligro = la adrenalina | hace crecer los huesos = la hormona del crecimiento | nos hace sudar para refrescarnos = las glándulas sudoríparas | humedece los ojos = las glándulas lagrimales | x: [] {}
+= cerebelo | parte que controla el equilibrio y la coordinación
+= estímulo | señal que recibimos del exterior
+= ligamento | cordón que une dos huesos
+= cartílago | tejido flexible que protege los extremos de los huesos
+= retina | capa del ojo donde se forma la imagen
+= tímpano | membrana del oído que vibra con el sonido
+= hormona | sustancia que viaja por la sangre y regula el cuerpo
+= contracción | acortamiento de un músculo para producir movimiento
+> Ordena el camino del sonido | oreja | conducto auditivo | tímpano | huesecillos | oído interno | x: después el nervio lleva la señal al cerebro
+& ¿Sistema nervioso central o periférico? | Central: cerebro, cerebelo, médula | Periférico: nervio del brazo, nervio de la pierna | x: el central da las órdenes y el periférico las lleva
+## naturales 1
+* ¿Qué ocurre en {}? | la fecundación = se unen el óvulo y el espermatozoide | el embarazo = el bebé crece durante unos nueve meses | el parto = nace el bebé | la pubertad = el cuerpo cambia para poder reproducirse | la lactancia = el bebé se alimenta de leche | x: en {} []
+* ¿Qué órgano o parte {}? | produce los óvulos = el ovario | produce los espermatozoides = el testículo | une a la madre y al feto = el cordón umbilical | protege al feto con líquido = la bolsa amniótica | es el lugar donde crece el feto = el útero | x: [] {}
+* ¿Qué enfermedad o problema es {}? | una infección causada por un virus cada invierno = la gripe | un agujero en un diente = la caries | una reacción exagerada del cuerpo al polen = la alergia | una falta de hierro en la sangre = la anemia | un exceso de azúcar en la sangre = la diabetes | una dificultad para respirar por estrechamiento de los bronquios = el asma | x: {} es []
+* ¿Cómo se previene {}? | una enfermedad como el sarampión = con la vacuna | una insolación = con agua, sombra y gorra | la obesidad = con ejercicio y comida sana | la intoxicación por alimentos = conservándolos en frío y lavándolos | el cáncer de pulmón en muchos casos = no fumando | x: {} se previene []
+* ¿Qué hace en la sangre o en la circulación {}? | el plasma = lleva disueltas las sustancias | el glóbulo rojo = transporta el oxígeno | el glóbulo blanco = combate las infecciones | la plaqueta = tapona las heridas | la válvula del corazón = impide que la sangre retroceda | x: {} hace esto: []
+= ovario | órgano que produce los óvulos
+= testículo | órgano que produce los espermatozoides
+= plaqueta | parte de la sangre que ayuda a cerrar heridas
+= plasma | parte líquida de la sangre
+= vacuna | producto que enseña al cuerpo a defenderse de una enfermedad
+= contagio | paso de una enfermedad de una persona a otra
+= feto | bebé en desarrollo desde el tercer mes de embarazo
+= ventrículo | cavidad inferior del corazón que impulsa la sangre
+= aurícula | cavidad superior del corazón que recibe la sangre
+> Ordena el desarrollo antes de nacer | óvulo fecundado | embrión | feto | bebé recién nacido | x: dura unos nueve meses
+& ¿Enfermedad contagiosa o no? | Contagiosa: gripe, varicela, sarampión | No contagiosa: diabetes, asma | x: las contagiosas las causan microbios
+## naturales 2
+* ¿Qué velocidad lleva {}? | un coche que recorre 180 km en 2 horas = 90 km/h | un ciclista que recorre 60 km en 3 horas = 20 km/h | un tren que recorre 500 km en 2 horas = 250 km/h | una persona que anda 10 km en 2 horas = 5 km/h | un corredor que hace 100 m en 10 segundos = 10 m/s | x: {} lleva []
+* ¿Qué elemento de un circuito {}? | da la energía = la pila o generador | abre y cierra el paso = el interruptor | da luz = la bombilla | lleva la corriente = el cable | convierte la electricidad en giro = el motor | avisa con sonido = el timbre | x: [] {}
+* ¿Qué ocurre con {}? | dos imanes por el polo norte = se repelen | el polo norte y el polo sur de dos imanes = se atraen | un clavo rodeado de cable con corriente = se convierte en un electroimán | la bombilla si se abre el circuito = se apaga | un material aislante en un circuito = no deja pasar la corriente | x: con {} pasa esto: []
+* ¿Qué reacción química o cambio es {}? | un clavo que se llena de óxido = una oxidación | un tronco que arde = una combustión | el mosto que se convierte en vino = una fermentación | una fruta que se pudre = una putrefacción | un cubito que se derrite = un cambio físico | x: {} es []
+* ¿De qué color se ve una superficie que {}? | refleja toda la luz = blanca | no refleja casi nada de luz = negra | refleja solo la luz roja = roja | refleja solo la luz verde = verde | x: la que {} se ve []
+= corriente eléctrica | movimiento de cargas por un conductor
+= circuito en serie | el que tiene los elementos uno detrás de otro
+= electroimán | imán que funciona con electricidad
+= prisma óptico | pieza de cristal que separa la luz en colores
+= fermentación | cambio que producen los microbios, como en el yogur o el pan
+= inercia | tendencia de un cuerpo a seguir como está
+= aceleración | cambio de la velocidad en un tiempo
+= robot | máquina programada que realiza tareas
+= algoritmo | serie ordenada de pasos para resolver un problema
+> Ordena los colores del arcoíris desde fuera | rojo | amarillo | verde | azul | violeta | x: el naranja va entre el rojo y el amarillo
+> Ordena los pasos del método científico | observar | hacerse una pregunta | plantear una hipótesis | experimentar | sacar conclusiones | x: la hipótesis es una posible respuesta
+& ¿Conductor o aislante? | Conductor: cobre, hierro, aluminio | Aislante: plástico, madera seca, goma | x: por eso los cables llevan cobre dentro y plástico fuera
+## lengua 0
+* ¿Qué función hace «{}»? | a mi abuela en «llamé a mi abuela» = complemento directo | a mi abuela en «di un beso a mi abuela» = complemento indirecto | contenta en «mi abuela está contenta» = atributo | mi abuela en «vino mi abuela» = sujeto | en casa de mi abuela en «comí en casa de mi abuela» = complemento circunstancial de lugar | por mi abuela en «fue pintado por mi abuela» = complemento agente | x: «{}» es []
+* ¿En qué tiempo y modo está «{}»? | cante = presente de subjuntivo | cantara o cantase = pretérito imperfecto de subjuntivo | cantaba = pretérito imperfecto de indicativo | cantaré = futuro de indicativo | canta tú = imperativo | habré cantado = futuro perfecto de indicativo | x: «{}» está en []
+* ¿En qué voz o con qué tipo de predicado está «{}»? | El puente fue construido por los romanos = voz pasiva | Los romanos construyeron el puente = voz activa con predicado verbal | El puente es muy antiguo = predicado nominal | Llueve mucho = oración impersonal | x: «{}»: []
+* ¿Qué palabra de la frase «Ayer aquella niña leyó un cuento precioso» es {}? | un adverbio de tiempo = ayer | un demostrativo = aquella | un verbo = leyó | un artículo indeterminado = un | un adjetivo calificativo = precioso | un sustantivo femenino = niña | x: «[]» es {}
+* ¿Qué significado añade la conjunción de «{}»? | quiero ir, pero no puedo = oposición | pan y queso = suma | ¿vienes o te quedas? = elección | llueve, así que me quedo = consecuencia | no fui porque estaba enfermo = causa | x: en «{}» expresa []
+= complemento agente | quien realiza la acción en la voz pasiva
+= modo indicativo | modo del verbo que expresa hechos reales
+= participio | forma del verbo acabada en -ado o -ido
+= gerundio | forma del verbo acabada en -ando o -iendo
+= oración compuesta | la que tiene dos o más verbos en forma personal
+= sintagma | grupo de palabras que funciona como una unidad
+= determinante indefinido | el que indica cantidad imprecisa, como «algunos»
+> Ordena las piezas para formar la oración | Cuando terminó la clase, | el profesor | entregó | las notas | a los alumnos. | x: cuándo, quién, qué hizo, qué y a quién
+& ¿Oración simple o compuesta? | Simple: Los patos nadan en el lago, Hoy hace frío | Compuesta: Salí y cerré la puerta, Creo que tienes razón | x: cuenta los verbos en forma personal
+& ¿Verbo regular o irregular? | Regular: cantar, comer, partir | Irregular: ir, ser, tener | x: «partir» mantiene la raíz y «tener» la cambia: tengo, tuve
+## lengua 1
+* ¿Qué añade el prefijo o el sufijo de «{}»? | ilegal = lo contrario | posguerra = después | marinero = oficio | arboleda = conjunto | librería = lugar | blancura = cualidad | semicírculo = mitad | x: en «{}» añade la idea de «[]»
+* ¿Qué familia o campo forman {}? | mar, marinero y marea = familia de palabras | rojo, azul y verde = campo semántico de colores | médico, hospital y vacuna = campo léxico de la salud | subir, ascender y trepar = sinónimos | vivo y muerto = antónimos | x: {} forman o son []
+* ¿Qué palabra va en «{}»? | No sé ___ no has venido (con dos palabras y tilde) = por qué | No vine ___ estaba enfermo = porque | El ___ de su enfado es un misterio = porqué | ___ vienes, llámame = si | Él ___ marchó = se | Yo ___ nadar = sé | x: en «{}» va «[]»
+* ¿Qué palabra va en «{}»? | ___ niño es mi primo (el que está lejos) = aquel | Voy ___ cine (a + el) = al | Vengo ___ colegio (de + el) = del | Ha ___ la ventana (romper) = roto | He ___ una carta (escribir) = escrito | El pan está ___ (freír) = frito | x: en «{}» va «[]»
+* ¿Por qué lleva o no tilde «{}»? | tranvía = tiene un hiato con i tónica | después = es aguda acabada en s | cárcel = es llana acabada en l | teléfono = es esdrújula | examen = es llana acabada en n, así que no lleva | dio = es monosílaba, así que no lleva | x: «{}»: []
+* ¿De qué lengua viene «{}»? | fútbol = del inglés | pizza = del italiano | almohada = del árabe | cruasán = del francés | chocolate = del náhuatl de México | izquierda = posiblemente del euskera | agua = del latín | x: «{}» viene []
+= lexema | parte de la palabra que contiene su significado principal
+= morfema | parte de la palabra que añade género, número u otros matices
+= sigla | palabra formada por iniciales, como «ONU»
+= abreviatura | forma corta de escribir una palabra, como «Sr.»
+= triptongo | tres vocales seguidas en la misma sílaba
+= polisemia | hecho de que una palabra tenga varios significados
+= neologismo | palabra nueva en una lengua
+> Ordena de la más corta a la más larga en sílabas | sol | árbol | camino | mariposa | matemáticas | x: una, dos, tres, cuatro y cinco sílabas
+& ¿Con g o con j? | Con g: proteger, biología, urgente | Con j: dije, trajeron, conserje | x: los verbos en -ger y -gir van con g, salvo tejer y crujir
+& ¿Con b o con v? | Con b: amabilidad, escribir, iba | Con v: nuevo, lavar, tuve | x: «tuve» y los adjetivos en -avo, -evo, -ivo van con v
+& ¿Separado o junto? | Junto: también, tampoco, enseguida | Separado: a veces, de repente, o sea | x: «a veces» y «o sea» se escriben siempre separados
+? Escribe con su tilde la palabra «dificil» | difícil | es llana acabada en l
+? Escribe el participio de «abrir» | abierto | es un participio irregular
+## lengua 2
+* ¿Quién escribió «{}»? | La vida es sueño = Calderón de la Barca | Fuenteovejuna = Lope de Vega | Romancero gitano = Federico García Lorca | Canción del pirata = José de Espronceda | El camino = Miguel Delibes | Manolito Gafotas = Elvira Lindo | Lazarillo de Tormes = un autor desconocido | Harry Potter y la piedra filosofal = J. K. Rowling | x: «{}» es de []
+* ¿Qué recurso hay en «{}»? | el oro de tu pelo = metáfora | su pelo es como el oro = comparación | las estrellas nos miran = personificación | bajo el ala aleve del leve abanico = aliteración | es tan alto que toca las nubes = hipérbole | la noche clara y oscura = contraste o antítesis | x: en «{}» hay []
+* ¿Qué parte o tipo de texto periodístico es {}? | el que cuenta un hecho sin opinar = la noticia | el que da la opinión del periódico = el editorial | el que recoge preguntas y respuestas = la entrevista | el que investiga un tema a fondo = el reportaje | el que valora una película o un libro = la crítica | x: {} es []
+* ¿Qué estrofa tiene {}? | dos versos que riman entre sí = el pareado | tres versos = el terceto | cuatro versos de arte menor con rima abba = la redondilla | catorce versos de once sílabas = el soneto, que es un poema completo | diez versos de ocho sílabas = la décima | x: [] tiene {}
+* ¿Qué quiere decir «{}»? | buscar tres pies al gato = complicar algo sencillo | estar entre la espada y la pared = no tener buena salida | hacer la vista gorda = fingir que no se ve algo | irse por las ramas = no hablar de lo importante | poner el grito en el cielo = quejarse mucho | tomar el pelo = burlarse en broma | x: «{}» quiere decir []
+= argumento | resumen de lo que ocurre en una historia
+= clímax | momento de mayor tensión de una historia
+= soneto | poema de catorce versos de once sílabas
+= publicidad | mensajes que quieren convencer de comprar algo
+= estilo directo | forma de reproducir las palabras exactas de alguien
+= comedia | obra de teatro con final feliz
+= tragedia | obra de teatro con final desgraciado
+> Ordena los pasos para hacer un trabajo | elegir el tema | buscar información | hacer un guion | redactar | citar las fuentes | x: citar es decir de dónde sale la información
+& ¿Estilo directo o indirecto? | Directo: Ana dijo: «Ya voy» | Indirecto: Ana dijo que ya iba, Luis preguntó si llovía | x: el estilo directo copia las palabras exactas
+& ¿Fuente fiable o poco fiable? | Fiable: enciclopedia, web de un museo, libro de texto | Poco fiable: rumor de un chat, cadena de mensajes sin autor | x: conviene comprobar la información en varias fuentes
+## ingles 0
+* Complete: «{}» | I ___ dinner when the phone rang = was having | They ___ football when it started to rain = were playing | She has ___ been to London = never | Have you ___ eaten snails? = ever | He ___ just finished = has | x: en «{}» va «[]»
+* What is the past participle of «{}»? | see = seen | go = gone | write = written | eat = eaten | do = done | take = taken | break = broken | speak = spoken | x: el participio de «{}» es «[]»
+* What does «{}» mean in Spanish? | proud = orgulloso | embarrassed = avergonzado | worried = preocupado | bored = aburrido | scared = asustado | surprised = sorprendido | excited = emocionado | x: «{}» significa «[]»
+* Which question do you ask to know {}? | the reason = Why are you late? | the place = Where do you live? | the person = Who is that man? | the frequency = How often do you train? | the date = When is your birthday? | the distance = How far is the station? | x: para eso preguntas «[]»
+= scientist | a person who does experiments and studies nature
+= journalist | a person who writes news
+= lawyer | a person who knows the law and helps people in court
+= inventor | a person who creates new things
+= builder | a person who makes houses
+> Ordena las palabras para formar la pregunta | Have | you | ever | been | to France? | x: presente perfecto: «have» va delante de «you»
+& ¿Regular o irregular? | Regular: walk, clean, visit | Irregular: buy, run, think | x: los regulares forman el pasado con -ed
+## ingles 1
+* Complete: «{}» | If I am tired, I ___ to bed = go | If it rains, we ___ stay at home = will | He said he ___ happy = was | The man ___ lives next door is a doctor = who | The book ___ is on the table is mine = which | x: en «{}» va «[]»
+* Which health advice is right for «{}»? | I have a headache = You should rest in a dark room | I have a toothache = You should go to the dentist | I have a cough = You should drink warm water with honey | I'm always tired = You should sleep more | I cut my finger = You should wash it and put a plaster on it | x: para «{}» el consejo es «[]»
+* What does «{}» mean in Spanish? | healthy = sano | ill = enfermo | strong = fuerte | thirsty = sediento | dizzy = mareado | fit = en forma | hurt = herido | x: «{}» significa «[]»
+* Which part of the body? «{}» | It is between your head and your body = the neck | It is in the middle of your leg = the knee | It is in the middle of your arm = the elbow | You have ten of them on your hands = the fingers | You have ten of them on your feet = the toes | It is at the back of your body = the back | x: «{}»: es o son []
+= fever | a high body temperature when you are ill
+= exercise | physical activity that keeps you fit
+= skeleton | all the bones in your body
+> Ordena las palabras para formar la frase | You | should | brush | your teeth | twice a day. | x: «should» sirve para dar consejos
+& ¿Healthy or unhealthy? | Healthy: fruit, sleeping well, swimming | Unhealthy: too much sugar, smoking | x: «healthy» es sano y «unhealthy», poco sano
+## ingles 2
+* Complete: «{}» | This bridge ___ built in 1900 = was | Coffee ___ grown in Brazil = is | I used ___ play with dolls = to | He is interested ___ science = in | She is good ___ drawing = at | I'm afraid ___ spiders = of | x: en «{}» va «[]»
+* Which technology word is it? «{}» | You move it with your hand to control the computer = the mouse | You type on it = the keyboard | You look at it to see the image = the screen | You need it to open your account and nobody must know it = the password | You send it instead of a letter = an email | x: «{}»: es []
+* What is the noun? «{}» | invent = invention | discover = discovery | explore = exploration | happy = happiness | strong = strength | free = freedom | x: el sustantivo de «{}» es «[]»
+* Put it in reported speech: «{}» | «I am tired», she said = She said she was tired | «I like pizza», he said = He said he liked pizza | «I can swim», she said = She said she could swim | «I will help», he said = He said he would help | x: «{}» pasa a «[]»
+= headphones | you wear them to listen to music
+= battery | it gives power to your phone
+= website | a set of pages on the internet
+= spaceship | a vehicle that travels in space
+= ancient | very, very old
+> Ordena las palabras para formar la frase | The | telephone | was | invented | in | the 19th century. | x: «was invented» es voz pasiva: «fue inventado»
+& ¿Online safe or not safe? | Safe: use a strong password, tell an adult | Not safe: give your address to strangers, share your password | x: en internet no se comparten datos personales
+## geografia 0
+* ¿Cuál es la capital {}? | del Reino Unido = Londres | de Noruega = Oslo | de Dinamarca = Copenhague | de Hungría = Budapest | de Chequia = Praga | de Finlandia = Helsinki | de Rumanía = Bucarest | de Suiza = Berna | de Ucrania = Kiev | de Croacia = Zagreb | x: la capital {} es []
+* ¿Qué país europeo {}? | tiene forma de bota = Italia | tiene géiseres y volcanes y es una isla = Islandia | tiene la torre Eiffel = Francia | tiene el Partenón = Grecia | tiene fiordos = Noruega | tiene muchos molinos y tierras bajo el nivel del mar = Países Bajos | x: [] {}
+* ¿Qué institución de la Unión Europea {}? | es elegida por los ciudadanos y vota las leyes = el Parlamento Europeo | propone las leyes = la Comisión Europea | reúne a los jefes de Estado o de Gobierno = el Consejo Europeo | resuelve los conflictos sobre las leyes = el Tribunal de Justicia | se ocupa del euro = el Banco Central Europeo | x: [] {}
+* ¿Qué mar o accidente geográfico {}? | separa Europa de África = el estrecho de Gibraltar | está entre Italia y los Balcanes = el mar Adriático | está entre Suecia y Finlandia = el golfo de Botnia, en el Báltico | separa Francia de Inglaterra = el canal de la Mancha | está entre Grecia y Turquía = el mar Egeo | x: [] {}
+= eurozona | grupo de países que usan el euro
+= fiordo | valle de un antiguo glaciar cubierto por el mar
+= estepa | llanura seca cubierta de hierba
+= tratado | acuerdo firmado entre países
+= bandera europea | la azul con doce estrellas amarillas
+= taiga | bosque de coníferas de las zonas frías
+= tundra | paisaje helado con musgos y líquenes
+= continente | gran extensión de tierra separada por océanos u otros límites
+> Ordena de oeste a este | Lisboa | Madrid | Roma | Atenas | Moscú | x: Lisboa está junto al Atlántico
+& ¿Usa el euro? | Sí: España, Francia, Alemania, Portugal | No: Suecia, Polonia, Dinamarca | x: no todos los países de la Unión usan el euro
+## geografia 1
+* ¿Cuál es la capital de {}? | Japón = Tokio | China = Pekín | Brasil = Brasilia | Argentina = Buenos Aires | Marruecos = Rabat | Canadá = Ottawa | Estados Unidos = Washington D. C. | Australia = Canberra | Egipto = El Cairo | India = Nueva Delhi | México = Ciudad de México | x: la capital de {} es []
+* ¿En qué continente está {}? | el río Amazonas = en América | el río Nilo = en África | el Everest = en Asia | el Mont Blanc = en Europa | la Gran Barrera de Coral = en Oceanía | el monte Vinson = en la Antártida | x: {} está []
+* ¿Qué es {} en el mundo? | el Pacífico = el océano más grande | el Everest = la montaña más alta | el Sáhara = el desierto cálido más grande | Rusia = el país más extenso | Groenlandia = la isla más grande | la Ciudad del Vaticano = el país más pequeño | el Caspio = el lago más grande | x: {} es []
+* ¿Qué paisaje hay {}? | cerca del ecuador, con lluvia todo el año = la selva | en zonas cálidas con estación seca, hierba y pocos árboles = la sabana | junto a los polos = el hielo | en zonas con lluvias muy escasas = el desierto | en el norte de Rusia y Canadá = la taiga | en la costa de España e Italia = el bosque mediterráneo | x: {} hay []
+= globalización | relación cada vez mayor entre todos los países
+= deforestación | pérdida de bosques por talas o incendios
+= cambio climático | aumento de la temperatura de la Tierra y sus efectos
+= desarrollo sostenible | progreso que no estropea el planeta para el futuro
+= ONU | organización de casi todos los países para mantener la paz
+= ONG | organización que ayuda sin buscar beneficio
+= huso horario | franja de la Tierra con la misma hora
+= monzón | viento que trae lluvias muy fuertes a Asia
+> Ordena los continentes de mayor a menor | Asia | África | Europa | Oceanía | x: Asia es el más grande y también el más poblado
+& ¿Hemisferio norte o sur? | Norte: España, Japón, Canadá | Sur: Australia, Argentina, Sudáfrica | x: cuando aquí es verano, en el sur es invierno
+## geografia 2
+* ¿Qué es {}? | la oferta = la cantidad de un producto que se quiere vender | la demanda = la cantidad de un producto que se quiere comprar | el salario = el dinero que se cobra por trabajar | el interés = lo que se paga por un dinero prestado | el beneficio = lo que queda al restar los gastos de los ingresos | una factura = el papel con lo que hay que pagar | x: {} es []
+* ¿Qué derecho o deber es {}? | poder ir al colegio = el derecho a la educación | ir al médico si lo necesitas = el derecho a la salud | decir lo que piensas con respeto = la libertad de expresión | pagar impuestos = un deber de los adultos | respetar las normas de tráfico = un deber de todos | x: {} es []
+* ¿Qué hace en España {}? | el Congreso de los Diputados = aprueba las leyes junto al Senado | el Gobierno = dirige el país | el Tribunal Constitucional = comprueba que las leyes respetan la Constitución | la Guardia Civil = vigila carreteras y costas, entre otras tareas | el Defensor del Pueblo = defiende los derechos de los ciudadanos | x: {} hace esto: []
+* ¿Qué producto es típico o importante en {}? | Jaén = el aceite de oliva | La Rioja = el vino | Valencia = la naranja | Canarias = el plátano | Galicia = el marisco | Extremadura = el corcho y el jamón | Murcia = las hortalizas | x: en {} destaca o destacan []
+= empresa | organización que produce bienes o servicios
+= consumidor responsable | el que piensa qué necesita antes de comprar
+= sector primario | el que obtiene productos de la naturaleza
+= sector secundario | el que transforma las materias primas
+= emprendedor | persona que crea su propia empresa
+= comercio justo | el que paga un precio digno a los productores
+= seguridad vial | normas para evitar accidentes de tráfico
+= Senado | cámara que representa a los territorios de España
+> Ordena los pasos para montar una empresa | tener una idea | hacer un plan | conseguir dinero | abrir el negocio | x: un buen plan evita muchos errores
+& ¿Gasto necesario o capricho? | Necesario: comida, medicinas, luz | Capricho: décimo par de zapatillas, videojuego nuevo | x: un presupuesto separa lo necesario de lo que no lo es
+## historia 0
+* ¿Quién fue {}? | el navegante que llegó a América en 1492 = Cristóbal Colón | el marino que completó la primera vuelta al mundo = Juan Sebastián Elcano | el conquistador de México = Hernán Cortés | el conquistador del Imperio inca = Francisco Pizarro | el rey en cuyo imperio no se ponía el sol = Felipe II | el inventor de la imprenta en Europa = Gutenberg | x: {} fue []
+* ¿Qué ocurrió en {}? | 1469 = se casaron los Reyes Católicos | 1492 = Colón llegó a América | 1522 = terminó la primera vuelta al mundo | 1561 = Madrid pasó a ser la capital | 1605 = se publicó la primera parte del Quijote | 1700 = murió el último rey Austria | x: en {} []
+* ¿Qué artista hizo {}? | La Gioconda = Leonardo da Vinci | la cúpula de la basílica de San Pedro y el David = Miguel Ángel | Las meninas = Velázquez | El caballero de la mano en el pecho = El Greco | El sueño de Jacob = José de Ribera | los cuadros de niños comiendo uvas = Murillo | x: [] es el autor de esta obra: {}
+* ¿Qué producto llegó {}? | de América y se usa en la tortilla = la patata | de América y se usa en el gazpacho = el tomate | de América y es dulce = el cacao | de Europa a América y sirve para montar = el caballo | de América y hace las palomitas = el maíz | x: {}: es []
+= carabela | barco rápido de velas usado por los exploradores
+= Imperio | conjunto de territorios gobernados por un mismo rey
+= Siglo de Oro | época de gran esplendor de la literatura y el arte españoles
+= Inquisición | tribunal que perseguía a quienes no seguían la fe católica
+= galeón | gran barco que traía oro y plata de América
+> Ordena a los reyes | Reyes Católicos | Carlos I | Felipe II | Felipe V | x: Felipe V fue el primer Borbón
+& ¿Imperio americano o ciudad española? | Imperio americano: azteca, inca | Ciudad importante del comercio: Sevilla, Cádiz | x: desde Sevilla y Cádiz salían los barcos hacia América
+## historia 1
+* ¿Qué ocurrió en {}? | 1789 = comenzó la Revolución francesa | 1808 = empezó la guerra de la Independencia en España | 1812 = se aprobó la Constitución de Cádiz | 1873 = se proclamó la Primera República | 1898 = España perdió Cuba y Filipinas | 1931 = se proclamó la Segunda República | 1936 = comenzó la Guerra Civil | 1978 = se aprobó la Constitución actual | x: en {} []
+* ¿Quién {}? | invadió España en 1808 = Napoleón | reinó tras la guerra contra los franceses = Fernando VII | reinó en España durante gran parte del siglo XIX = Isabel II | gobernó España como dictador de 1939 a 1975 = Francisco Franco | fue rey durante la Transición = Juan Carlos I | defendió el voto de las mujeres en 1931 = Clara Campoamor | x: [] {}
+* ¿Qué invento {}? | movió los primeros trenes y fábricas = la máquina de vapor | permitió hablar a distancia = el teléfono | iluminó las casas = la bombilla eléctrica | permitió ver películas = el cinematógrafo | permitió comunicarse con señales eléctricas por un cable = el telégrafo | x: [] {}
+* ¿Qué personaje destacó en {}? | el estudio de las neuronas = Santiago Ramón y Cajal | la pintura del Guernica = Pablo Picasso | la arquitectura de la Sagrada Familia = Antoni Gaudí | la ayuda a los presos y los pobres en el siglo XIX = Concepción Arenal | la novela «Episodios nacionales» = Benito Pérez Galdós | x: en {} destacó []
+= fábrica | lugar donde se hacen productos con máquinas
+= república | forma de gobierno sin rey, con un presidente
+= dictadura | gobierno de una persona o grupo sin elecciones libres
+= huelga | acción de dejar de trabajar para pedir mejoras
+= exilio | tener que vivir fuera del propio país por motivos políticos
+> Ordena los hechos de España | guerra de la Independencia | Segunda República | Guerra Civil | dictadura | democracia | x: de 1808 a hoy
+& ¿Siglo XIX o siglo XX? | Siglo XIX: Isabel II, primer ferrocarril español | Siglo XX: Guerra Civil, Constitución de 1978 | x: el siglo XIX va de 1801 a 1900
+## historia 2
+* ¿Qué ocurrió en {}? | 1914 = empezó la Primera Guerra Mundial | 1939 = empezó la Segunda Guerra Mundial | 1945 = se creó la ONU | 1969 = una persona pisó la Luna | 1989 = cayó el Muro de Berlín | 1986 = España entró en la Comunidad Europea | 1992 = se celebraron los Juegos Olímpicos de Barcelona | 2002 = empezaron a usarse las monedas de euro | x: en {} []
+* ¿Por qué se recuerda a {}? | Nelson Mandela = por luchar contra el racismo en Sudáfrica | Mahatma Gandhi = por lograr la independencia de la India sin violencia | Martin Luther King = por defender los derechos de los negros en Estados Unidos | Malala Yousafzai = por defender la educación de las niñas | Ana Frank = por el diario que escribió escondida de los nazis | Valentina Tereshkova = por ser la primera mujer en el espacio | x: a {} se le recuerda []
+* ¿Quién o qué {}? | fue el primer presidente elegido tras la dictadura = Adolfo Suárez | reina en España desde 2014 = Felipe VI | es la ley más importante desde 1978 = la Constitución | es el edificio donde se reúnen los diputados = el Congreso | fue el intento de golpe de Estado de 1981 = el 23-F | x: [] {}
+* ¿Qué avance cambió {}? | la forma de buscar información desde los años noventa = internet | la medicina al curar infecciones = los antibióticos | los viajes largos = el avión a reacción | la forma de hacer cuentas y guardar datos = el ordenador | el modo de comunicarse en cualquier sitio = el teléfono móvil | x: cambió {} este avance: []
+= nazismo | ideología racista que gobernó Alemania con Hitler
+= Holocausto | asesinato de millones de judíos por los nazis
+= Guerra Fría | enfrentamiento sin batalla directa entre Estados Unidos y la URSS
+= apartheid | sistema que separaba a las personas por su raza en Sudáfrica
+= derechos humanos | los que tiene toda persona por el hecho de serlo
+= refugiado | persona que huye de su país por una guerra o una persecución
+= referéndum | votación en la que se pregunta algo a los ciudadanos
+> Ordena los hechos | Primera Guerra Mundial | Segunda Guerra Mundial | llegada a la Luna | caída del Muro de Berlín | llegada del euro en monedas | x: 1914, 1939, 1969, 1989 y 2002
+& ¿Democracia o dictadura? | Democracia: elecciones libres, varios partidos, libertad de prensa | Dictadura: censura, un solo partido | x: en democracia los ciudadanos pueden cambiar de gobierno

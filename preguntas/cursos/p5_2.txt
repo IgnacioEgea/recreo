@@ -1,0 +1,284 @@
+# 5º de Primaria: más preguntas
+## mates 0
+@ 4863 × 27
+@ 15624 : 24
+@ 70305 − 28647
+@ 38459 + 47862
+* ¿Cuánto es {}? | 2³ = 8 | 3² = 9 | 5² = 25 | 10³ = 1.000 | 4² = 16 | 10² = 100 | 3³ = 27 | 6² = 36 | 1⁵ = 1 | x: {} es []
+* ¿Cuáles son los divisores de {}? | 6 = 1, 2, 3 y 6 | 8 = 1, 2, 4 y 8 | 10 = 1, 2, 5 y 10 | 9 = 1, 3 y 9 | 7 = 1 y 7 | 15 = 1, 3, 5 y 15 | 4 = 1, 2 y 4 | x: los divisores de {} son []
+* ¿Cómo sabemos que un número es divisible por {}? | 2 = porque acaba en cifra par | 3 = porque sus cifras suman un múltiplo de 3 | 5 = porque acaba en 0 o en 5 | 10 = porque acaba en 0 | 9 = porque sus cifras suman un múltiplo de 9 | x: es divisible por {} []
+* ¿Cómo se escribe con cifras {}? | un millón = 1.000.000 | dos millones y medio = 2.500.000 | trescientos mil = 300.000 | un millón cien = 1.000.100 | un millón cien mil = 1.100.000 | cuarenta mil cuarenta = 40.040 | x: {} se escribe []
+* ¿Cuánto es {}? | 2 + 3 × 4 == 14 | (2 + 3) × 4 == 20 | 20 − 6 : 2 == 17 | (20 − 6) : 2 == 7 | 5 × 2 + 8 == 18 | 5 × (2 + 8) == 50 | 30 : 5 + 1 == 7 | x: {} es []
+= base | número que se multiplica en una potencia
+= exponente | número pequeño que indica cuántas veces se multiplica la base
+= cuadrado de un número | resultado de multiplicarlo por sí mismo
+= raíz cuadrada | número que multiplicado por sí mismo da otro
+= mínimo común múltiplo | el menor de los múltiplos que comparten dos números
+> Ordena los pasos de una operación combinada | paréntesis | multiplicaciones y divisiones | sumas y restas | x: así todos obtenemos el mismo resultado
+& ¿Múltiplo de 3 o no? | Sí: 21, 45, 111 | No: 25, 43, 100 | x: suma las cifras y mira si da un múltiplo de 3
+## mates 1
+@ 9576 : 42
+@ 2078 × 36
+@ 12096 : 36
+@ 50000 − 17385
+* ¿Qué fracción es equivalente a {}? | 1/2 = 5/10 | 1/3 = 3/9 | 2/5 = 4/10 | 3/4 = 6/8 | 1/5 = 2/10 | 2/3 = 8/12 | x: {} equivale a []
+* ¿Cuánto es {}? | 1/5 + 2/5 == 3/5 | 7/8 − 4/8 == 3/8 | 1/4 + 1/4 == 1/2 | 5/6 − 1/6 == 2/3 | 3/7 + 4/7 == 1 | 2/9 + 5/9 == 7/9 | x: {} es []
+* ¿Cuánto es {}? | 2,5 + 1,5 == 4 | 3,2 + 0,8 == 4 | 5 − 0,5 == 4,5 | 0,6 × 10 == 6 | 1,25 × 100 == 125 | 45 : 10 == 4,5 | 7 : 100 == 0,07 | 0,5 × 4 == 2 | x: {} es []
+* ¿Cómo se expresa como decimal {}? | 3/10 = 0,3 | 7/100 = 0,07 | 1/5 = 0,2 | 3/2 = 1,5 | 25/100 = 0,25 | 9/10 = 0,9 | 5/4 = 1,25 | x: {} es []
+* ¿Qué parte es {}? | el 50 % = la mitad | el 25 % = la cuarta parte | el 10 % = la décima parte | el 100 % = el total | el 75 % = tres cuartas partes | el 20 % = la quinta parte | x: {} es []
+* ¿Cuánto es {}? | el 10 % de 70 == 7 | el 50 % de 90 == 45 | el 25 % de 40 == 10 | el 20 % de 50 == 10 | el 100 % de 35 == 35 | el 5 % de 100 == 5 | x: {} es []
+= milésima | cada una de las mil partes iguales de la unidad
+= número mixto | el formado por un número entero y una fracción
+= porcentaje | parte de un total de cien
+= simplificar una fracción | dividir sus dos números entre el mismo para hacerla más sencilla
+> Ordena de menor a mayor | 0,09 | 0,1 | 0,45 | 0,5 | x: compara primero las décimas y luego las centésimas
+> Ordena de menor a mayor | 1/5 | 2/5 | 4/5 | 6/5 | x: con el mismo denominador, mira el numerador
+& ¿Fracción propia o impropia? | Propia: 3/5, 1/8 | Impropia: 9/4, 7/3 | x: la propia vale menos que 1
+De 30 alumnos, dos quintos llevan gafas. ¿Cuántos son? | 12 | 15 | 6 | 10 | 30 : 5 = 6 y 6 × 2 = 12 | 6 es solo un quinto
+## mates 2
+@ 6300 : 35
+@ 7409 × 58
+@ 24750 : 45
+@ 81006 − 39478
+* ¿Cuánto es {}? | 2,4 km en metros == 2.400 m | 350 cm en metros == 3,5 m | 1,5 kg en gramos == 1.500 g | 2.000 l en kilolitros == 2 kl | 3 horas en minutos == 180 min | 90 segundos en minutos == un minuto y medio | 5.000 m² en decámetros cuadrados == 50 dam² | x: {} es []
+* ¿Cuál es el área de {}? | un triángulo de base 6 cm y altura 4 cm == 12 cm² | un triángulo de base 10 cm y altura 5 cm == 25 cm² | un cuadrado de 7 cm de lado == 49 cm² | un rectángulo de 12 cm y 5 cm == 60 cm² | un rectángulo de 9 m y 4 m == 36 m² | un triángulo de base 8 m y altura 3 m == 12 m² | x: el área de {} es []
+* ¿Cuánto mide el ángulo que falta en {}? | un triángulo con ángulos de 60° y 60° = 60° | un triángulo con ángulos de 90° y 45° = 45° | un triángulo con ángulos de 30° y 40° = 110° | un triángulo con ángulos de 90° y 60° = 30° | un triángulo con ángulos de 70° y 30° = 80° | x: en {} falta uno de [], porque suman 180°
+* ¿Cómo es la posición de una recta que {} la circunferencia? | no toca = exterior | toca en un punto = tangente | corta en dos puntos = secante | pasa por el centro y corta dos veces = secante que contiene el diámetro | x: la que {} la circunferencia es []
+* Hay 10 fichas: 6 verdes, 3 rojas y 1 azul. ¿Cuál es la probabilidad de {}? | sacar verde = 6/10 | sacar roja = 3/10 | sacar azul = 1/10 | sacar amarilla = 0 | sacar una ficha de cualquiera de esos colores = 1 | x: la probabilidad de {} es []
+* ¿Cuál es la media de {}? | 4, 6 y 8 = 6 | 5 y 9 = 7 | 10, 10 y 4 = 8 | 2, 3, 4 y 7 = 4 | 1, 2 y 6 = 3 | 10 y 20 = 15 | x: la media de {} es []
+= media | suma de los datos dividida entre el número de datos
+= ángulos complementarios | los que suman 90 grados
+= ángulos suplementarios | los que suman 180 grados
+= polígono regular | el que tiene todos los lados y ángulos iguales
+= apotema | segmento que va del centro al punto medio de un lado
+= semicircunferencia | mitad de una circunferencia
+> Ordena de menor a mayor | 1 cm² | 1 dm² | 1 m² | 1 dam² | x: cada unidad de superficie es cien veces mayor que la anterior
+& ¿Unidad de longitud, masa o capacidad? | Longitud: hectómetro, milímetro | Masa: miligramo, tonelada | Capacidad: decilitro, hectolitro | x: el metro, el gramo y el litro son las unidades principales
+El radio de una rueda es de 30 cm. ¿Cuánto mide su diámetro? | 60 cm | 15 cm | 30 cm | 94 cm | El diámetro es el doble del radio | 94 cm se acerca a la mitad de la circunferencia, no al diámetro
+## naturales 0
+* ¿Qué parte de la célula {}? | contiene la información para dirigirla = el núcleo | la rodea y la protege = la membrana | es el líquido del interior = el citoplasma | solo está en las vegetales y es verde = el cloroplasto | x: [] {}
+* ¿A qué reino pertenece {}? | la levadura = al de los hongos | el musgo = al de las plantas | la esponja marina = al de los animales | el alga unicelular = al de los protoctistas | la bacteria del yogur = al de las moneras | x: {} pertenece []
+* ¿Qué tipo de célula o tejido {}? | lleva oxígeno por la sangre = el glóbulo rojo | defiende de las infecciones = el glóbulo blanco | transmite señales = la neurona | permite mover el cuerpo = el tejido muscular | cubre el cuerpo = el tejido de la piel | sostiene el cuerpo = el tejido óseo | x: [] {}
+* ¿Para qué se usan o qué hacen {}? | las bacterias de la leche = convertirla en yogur | las levaduras = hacer subir la masa del pan | el moho del que se sacó la penicilina = fabricar un antibiótico | los microbios del suelo = descomponer hojas secas | los microbios dañinos = causar infecciones | x: {} sirven para esto o hacen esto: []
+* ¿Qué rasgo tienen {}? | los artrópodos = patas articuladas y cubierta dura | los moluscos = cuerpo blando, a veces con concha | los gusanos anélidos = cuerpo dividido en anillos | las medusas = cuerpo blando con tentáculos | los equinodermos = simetría de cinco partes y vida en el mar | x: {} tienen []
+= unicelular | ser vivo formado por una sola célula
+= pluricelular | ser vivo formado por muchas células
+= virus | agente muy pequeño que necesita una célula para multiplicarse
+= microscopio | instrumento para ver cosas muy pequeñas
+= antibiótico | medicina que mata las bacterias
+= moho | hongo que crece en los alimentos viejos
+= especie | grupo de seres vivos parecidos que pueden tener crías fértiles
+= artrópodo | invertebrado con patas articuladas, como los insectos
+> Ordena de menor a mayor tamaño | virus | bacteria | célula animal | hormiga | x: los virus solo se ven con microscopios muy potentes
+& ¿Célula animal o vegetal? | Solo vegetal: pared, cloroplastos | En las dos: núcleo, membrana, citoplasma | x: la pared da rigidez a la planta
+## naturales 1
+* ¿Qué función tiene en la flor {}? | el pétalo = atraer a los insectos | el estambre = producir el polen | el pistilo = recibir el polen y guardar los óvulos | el sépalo = proteger el capullo | el polen = fecundar el óvulo | x: {} sirve para []
+* ¿Qué función realiza {}? | el aparato digestivo = obtener nutrientes de los alimentos | el aparato respiratorio = tomar oxígeno y expulsar dióxido de carbono | el aparato circulatorio = repartir la sangre | el aparato excretor = eliminar desechos | el sistema nervioso = coordinar el cuerpo y responder a estímulos | el aparato reproductor = tener descendencia | x: {} sirve para []
+* ¿Qué ocurre en {}? | los alvéolos = pasa el oxígeno a la sangre | el intestino delgado = pasan los nutrientes a la sangre | el riñón = se filtra la sangre | el intestino grueso = se absorbe el agua | la vejiga = se guarda la orina | la boca = se trituran y mojan los alimentos | x: en {} []
+* ¿Cómo se reproduce {}? | el pino = con semillas en piñas | el helecho = con esporas | la fresa, sin semillas = con tallos que corren por el suelo | la patata = con tubérculos | el manzano = con semillas dentro del fruto | x: {} se reproduce []
+* ¿Qué planta es {}? | el pino = con semillas y sin frutos | el rosal = con flores | el musgo = sin vasos que lleven la savia | el helecho = con vasos, pero sin semillas | x: {} es una planta []
+= estambre | parte masculina de la flor
+= pistilo | parte femenina de la flor
+= germinación | momento en que la semilla empieza a crecer
+= estomas | agujeritos de las hojas por los que pasan los gases
+= alvéolos | bolsitas de los pulmones donde se intercambian los gases
+= sudor | líquido que elimina sustancias y refresca el cuerpo
+= glóbulo rojo | célula de la sangre que lleva el oxígeno
+= intestino delgado | tubo largo donde se absorben los nutrientes
+> Ordena la circulación de la sangre | corazón | arterias | capilares | venas | x: después la sangre vuelve al corazón
+> Ordena el nacimiento de una planta | semilla en la tierra | sale la raíz | sale el tallo | aparecen las hojas | x: la raíz aparece primero para tomar agua
+& ¿Arteria o vena? | Arteria: sale del corazón, aorta | Vena: vuelve al corazón, vena cava | x: «arteria, aleja» es un truco para recordarlo
+## naturales 2
+* ¿Cómo se separa {}? | el agua de la sal para aprovechar las dos = por destilación | la arena del agua = por filtración | el hierro de la arena = con un imán | el aceite del agua = por decantación | la sal del agua en las salinas = por evaporación | x: {} se separa []
+* ¿Qué fuerza actúa cuando {}? | una manzana cae del árbol = la gravedad | un imán mueve un clip = la fuerza magnética | un coche se para al frenar = el rozamiento | un barco flota = el empuje del agua | un globo frotado atrae papelitos = la fuerza eléctrica | x: cuando {} actúa []
+* ¿Qué ocurre si {}? | un objeto es menos denso que el agua = flota | un objeto es más denso que el agua = se hunde | calentamos un globo = se hincha un poco | enfriamos el agua por debajo de 0 °C = se congela | calentamos el agua hasta 100 °C = hierve | x: si {}, []
+* ¿De qué energía a qué energía cambia {}? | un molino eólico = de la del viento a la eléctrica | una tostadora = de la eléctrica a la térmica | una pila = de la química a la eléctrica | un altavoz = de la eléctrica a la sonora | el cuerpo al correr = de la química al movimiento | x: {} pasa []
+* ¿Qué tiene de malo o de bueno {}? | quemar carbón = contamina el aire | usar energía solar = no se agota | talar bosques enteros = deja a los animales sin hogar | reutilizar envases = reduce la basura | tirar pilas al campo = envenena el suelo | x: {}: []
+= disolvente | sustancia que disuelve a otra, como el agua
+= soluto | sustancia que se disuelve, como la sal
+= rozamiento | fuerza que frena un objeto al tocar otro
+= punto de ebullición | temperatura a la que un líquido hierve
+= dilatación | aumento de tamaño de un cuerpo al calentarse
+= efecto invernadero | retención de calor en la atmósfera por algunos gases
+= energía renovable | la que no se agota al usarla
+= combustión | quema de un material con oxígeno
+> Ordena de menor a mayor densidad | corcho | agua | hierro | oro | x: el corcho flota y el oro se hunde
+& ¿Renovable o no? | Renovable: eólica, hidráulica, biomasa | No renovable: gas natural, petróleo, uranio | x: las no renovables se acaban
+& ¿Cambio reversible o irreversible? | Reversible: congelar agua, fundir chocolate | Irreversible: quemar papel, freír un huevo | x: en los irreversibles aparecen sustancias nuevas
+## lengua 0
+* ¿Qué función hace lo que va entre comillas en {}? | Marta come “una pera” = complemento directo | “Mi vecino” canta = sujeto | El cielo es “azul” = atributo | Vivo “en Lugo” = complemento de lugar | Regalé flores “a mi madre” = complemento indirecto | x: en {} es []
+* ¿Qué tiempo verbal es «{}»? | cantaba = pretérito imperfecto | canté = pretérito perfecto simple | cantaré = futuro | he cantado = pretérito perfecto compuesto | canto = presente | había cantado = pretérito pluscuamperfecto | cantaría = condicional | x: «{}» es []
+* ¿Qué tipo de oración es «{}»? | ¿Has comido ya? = interrogativa | ¡Qué frío hace! = exclamativa | Cierra la ventana = imperativa | Ojalá ganemos = desiderativa | Quizá venga Luis = dubitativa | El tren sale a las diez = enunciativa | x: «{}» es []
+* ¿Qué pronombre sustituye a lo que va entre comillas en {}? | Compré “los libros” = los | Vi “a María” = la | Di un regalo “a Juan” = le | Conozco “a tu hermano” = lo | Traje “las llaves” = las | Escribí una carta “a mis tíos” = les | x: en {} se usa «[]»
+* ¿Qué valor tiene la palabra «{}»? | allí = lugar | ayer = tiempo | despacio = modo | bastante = cantidad | quizá = duda | tampoco = negación | x: «{}» es un adverbio de []
+= predicado nominal | el que lleva un verbo como «ser», «estar» o «parecer» y un atributo
+= predicado verbal | el que tiene como núcleo un verbo de acción
+= complemento del nombre | palabras que completan a un sustantivo, como «de madera» en «mesa de madera»
+= adjetivo superlativo | el que expresa el grado más alto, como «altísimo»
+= concordancia | acuerdo entre palabras en género y número
+= verbo irregular | el que cambia su raíz o sus terminaciones, como «tener»
+> Ordena las piezas para formar la oración | Durante el verano, | mi prima | escribió | varias postales | a sus amigas. | x: cuándo, quién, qué hizo, qué y a quién
+& ¿Positivo, comparativo o superlativo? | Positivo: alto, listo | Comparativo: más alto que, menos listo que | Superlativo: altísimo, el más listo | x: son los grados del adjetivo
+& ¿Forma personal o no personal? | Personal: comimos, lees | No personal: comer, leyendo, leído | x: el infinitivo, el gerundio y el participio no indican persona
+## lengua 1
+* ¿Por qué se escribe así «{}»? | país = es un hiato con vocal cerrada tónica | camión = es aguda acabada en n | fácil = es llana acabada en l | océano = es esdrújula | feliz = es aguda acabada en z, sin tilde | x: «{}»: []
+* Completa: «{}» | No sé ___ vendrá tu primo = si | ___, quiero ir contigo = Sí | Este regalo es para ___ = mí | ___ hermano juega al tenis = Mi | Quiero que me ___ un libro = dé | Me gusta el té con ___ = azúcar | x: en «{}» va «[]»
+* Completa: «{}» | ___ a comer con nosotros = Ven | ___ mucha gente en la calle = Hay | No ___ a tiempo por el tráfico = llegué | Ayer no ___ clase = hubo | Tenemos que ___ si llueve = ver | x: en «{}» va «[]»
+* ¿Qué significa «{}»? | vello = pelo corto y suave | bello = hermoso | ola = onda del mar | hola = saludo | vaca = animal que da leche | baca = portaequipajes del coche | tuvo = del verbo tener | tubo = pieza hueca y alargada | x: «{}» es []
+* ¿Cómo se ha formado la palabra «{}»? | paraguas = para + aguas | aguafiestas = agua + fiestas | rompecabezas = rompe + cabezas | mediodía = medio + día | pelirrojo = pelo + rojo | portafotos = porta + fotos | x: «{}» viene de []
+* ¿Qué palabra es más adecuada en lugar de «hacer» en «{}»? | hacer un cuadro = pintar | hacer una casa = construir | hacer un pastel = cocinar | hacer un poema = componer | hacer un viaje = realizar | hacer un gol = marcar | x: en «{}» es mejor «[]»
+= tilde diacrítica | la que distingue dos palabras iguales, como «tú» y «tu»
+= antónimos | palabras con significados contrarios
+= parónimas | palabras muy parecidas con significados distintos, como «aptitud» y «actitud»
+= locución | grupo de palabras con un solo significado, como «de repente»
+= regionalismo | palabra propia de una región
+> Ordena estas palabras como en el diccionario | rama | rata | red | reina | x: compara letra por letra
+& ¿Lleva tilde? | Sí: jabali, sabado, dificil | No: examen, joven, feliz | x: «examen» y «joven» son llanas acabadas en n
+& ¿Con x o con s? | Con x: excursión, explicar, extraño | Con s: espectáculo, estropear, escuchar | x: «ex» delante de «pl» y «pr» va siempre con x
+& ¿Con cc o con c? | Con cc: acción, dirección, lección | Con c: canción, emoción, relación | x: se escribe cc si en la familia hay «ct», como acto y directo
+? Escribe con su tilde la palabra «sabado» | sábado | es esdrújula
+? Escribe el gerundio del verbo «leer» | leyendo | la i se convierte en y entre vocales
+## lengua 2
+* ¿Qué recurso hay en «{}»? | tus ojos son dos luceros = metáfora | era rápido como el viento = comparación | la luna sonríe a los niños = personificación | te llamé un millón de veces = hipérbole | Por el cielo va la luna, por el cielo va soñando = repetición o anáfora | x: en «{}» hay []
+* ¿Quién escribió «{}»? | La vuelta al mundo en ochenta días = Julio Verne | La isla del tesoro = Robert Louis Stevenson | Rimas y leyendas = Gustavo Adolfo Bécquer | Campos de Castilla = Antonio Machado | El libro de la selva = Rudyard Kipling | Charlie y la fábrica de chocolate = Roald Dahl | Marinero en tierra = Rafael Alberti | x: «{}» es de []
+* ¿Qué tipo de texto es {}? | el que explica cómo usar una lavadora = instructivo | el que cuenta una aventura = narrativo | el que dice cómo es un paisaje = descriptivo | el que intenta convencer de algo = argumentativo | el que informa sobre los volcanes en un libro = expositivo | la conversación de dos amigos = dialogado | x: {} es []
+& ¿Cuántas sílabas tiene cada verso? | Ocho: La luna vino a la fragua, El aire la mira mira | Once: Volverán las oscuras golondrinas | x: cuenta uniendo la vocal final con la inicial de la palabra siguiente
+* ¿Qué significa «{}»? | De tal palo, tal astilla = los hijos se parecen a sus padres | A caballo regalado no le mires el diente = no hay que criticar un regalo | Ojos que no ven, corazón que no siente = lo que no se sabe no duele | Cría cuervos y te sacarán los ojos = algunos pagan el bien con mal | Más vale pájaro en mano que ciento volando = es mejor lo seguro que lo incierto | Dime con quién andas y te diré quién eres = las amistades dicen mucho de uno | x: «{}» quiere decir que []
+= narrador protagonista | el que cuenta su propia historia en primera persona
+= narrador omnisciente | el que lo sabe todo de los personajes
+= romance | poema de versos de ocho sílabas con rima en los pares
+= novela | narración larga en prosa
+= monólogo | texto que dice un solo personaje en voz alta
+= debate | conversación ordenada en la que se defienden opiniones
+= resumen | texto corto con lo más importante de otro
+> Ordena las partes de un texto expositivo | introducción | desarrollo | conclusión | x: primero se presenta el tema y al final se resume
+& ¿Género de cada obra? | Narrativo: La isla del tesoro, fábula | Lírico: romance, soneto | Teatral: comedia, entremés | x: los géneros se distinguen por cómo cuentan o expresan
+& ¿Arte mayor o arte menor? | Arte menor: verso de 6 sílabas, verso de 8 sílabas | Arte mayor: verso de 11 sílabas, verso de 14 sílabas | x: desde nueve sílabas es arte mayor
+## ingles 0
+* Complete: «{}» | Look! She ___ a horse = is riding | She ___ a horse every Sunday = rides | They ___ TV at the moment = are watching | They ___ TV every evening = watch | I ___ my homework now = am doing | I ___ my homework every day = do | x: en «{}» va «[]»
+* What is he or she like? «{}» | always tells the truth = honest | makes people laugh = funny | does not like to work = lazy | says «please» and «thank you» = polite | is not afraid = brave | gives things to other people = generous | does not talk much with new people = shy | x: quien «{}» es «[]»
+* Which pronoun or word fits? «{}» | This is Tom's book. It's ___ = his | This bag belongs to me. It's ___ = mine | That's Anna's dog. It's ___ = hers | That house belongs to us. It's ___ = ours | You left this pen here. Is it ___? = yours | x: en «{}» va «[]»
+* What sport or hobby is it? «{}» | You hit a small ball with a racket = tennis | You throw a ball into a high net = basketball | You swim under the sea with a tank = scuba diving | You go up mountains = climbing | You catch fish = fishing | You take pictures = photography | x: «{}» es []
+= nephew | the son of your brother or sister
+= teenager | a person between thirteen and nineteen years old
+= twins | two children born on the same day to the same mother
+= classmate | a person who is in your class at school
+= best friend | the friend you like most
+> Ordena las palabras para formar la pregunta | What | are | you | doing | now? | x: presente continuo en pregunta: «are» va delante de «you»
+& ¿Hábito o ahora mismo? | Hábito: I usually walk, every day | Ahora: I'm walking, right now | x: el presente continuo se usa para lo que pasa ahora
+## ingles 1
+* What is the past of «{}»? | catch = caught | bring = brought | teach = taught | think = thought | break = broke | find = found | know = knew | leave = left | x: el pasado de «{}» es «[]»
+* Complete: «{}» | How ___ sugar do we need? = much | How ___ eggs do we need? = many | There's ___ milk, but not a lot = a little | There are ___ apples, but not a lot = a few | We haven't got ___ flour = any | x: en «{}» va «[]»
+* What does «{}» mean in Spanish? | to boil = hervir | to cut = cortar | to mix = mezclar | to fry = freír | to add = añadir | to peel = pelar | to bake = hornear | x: «{}» significa «[]»
+* What do you say at the restaurant? «{}» | you want to eat soup = I'd like the soup, please | you want to pay = Can I have the bill, please? | you liked the food = It was delicious | you can't eat nuts = I'm allergic to nuts | you want to sit near the window = Can we have that table? | x: si pasa esto, {}, dices «[]»
+= fork | you use it to put food in your mouth
+= frying pan | you use it to cook eggs with oil
+= dessert | the sweet food you eat at the end of a meal
+= vegetarian | a person who does not eat meat
+= sugar | you add it to make food sweet
+> Ordena la receta | Wash the fruit | Cut it | Put it in a bowl | Eat it | x: lavar, cortar, poner en un bol y comer
+& ¿«much» o «many»? | much: water, bread, time | many: oranges, plates, people | x: «many» va con lo que se puede contar
+## ingles 2
+* Complete: «{}» | You ___ wear a seat belt in the car = must | You ___ touch that, it's dangerous! = mustn't | We ___ go to school on Sunday = don't have to | You look tired. You ___ rest = should | ___ you help me, please? = Could | x: en «{}» va «[]»
+* Complete: «{}» | I ___ travel to the moon one day, I promise = will | We ___ visiting Rome next week = are | If it ___, we'll stay at home = rains | She is going ___ buy a new bike = to | There ___ be robots in every home in 2100 = will | x: en «{}» va «[]»
+* Which animal or place? «{}» | It is the largest desert animal with humps = a camel | It is the coldest continent = Antarctica | It is the longest river in Africa = the Nile | It is the highest mountain in the world = Mount Everest | It is the biggest ocean = the Pacific | x: «{}»: []
+* What can we do to help the planet? We can {}. | save energy = turn off the lights | recycle = put paper in the blue bin | reuse = use a jar again | save water = have short showers | pollute less = go by bike | x: {}: []
+= planet | a large round object that goes around a star
+= rubbish | things that you throw away
+= wave | a line of water that moves on the sea
+= earthquake | a sudden strong movement of the ground
+= cave | a big hole in a mountain or under the ground
+> Ordena las palabras para formar la frase | If | you | heat | ice, | it | melts. | x: si calientas el hielo, se derrite
+& ¿Agua o tierra? | Water: lake, ocean, river | Land: hill, valley, desert | x: «hill» es colina y «valley», valle
+## geografia 0
+* ¿En qué capa de la atmósfera o de la Tierra {}? | ocurren la lluvia y las nubes = en la troposfera | está la capa de ozono = en la estratosfera | vivimos y están las montañas = en la corteza | se forma el magma = en el manto | hay hierro a enorme temperatura = en el núcleo | x: {} []
+* ¿Cómo se llama la línea {}? | que divide la Tierra en norte y sur = ecuador | que va de polo a polo = meridiano | que rodea la Tierra sin pasar por los polos = paralelo | que pasa por Greenwich = meridiano cero | x: la línea {} se llama []
+* ¿Qué planeta {}? | está más cerca del Sol = Mercurio | es el más grande = Júpiter | tiene anillos muy visibles = Saturno | se conoce como el planeta rojo = Marte | es el más caliente = Venus | es el que tiene vida conocida = la Tierra | está más lejos del Sol = Neptuno | x: [] {}
+* ¿Qué forma de relieve {}? | rodea el mar por tres lados y es grande = la península | entra en el mar como una punta = el cabo | es una entrada grande del mar = el golfo | es un grupo de islas = el archipiélago | es una franja estrecha entre dos mares = el istmo | es un paso estrecho de mar entre dos tierras = el estrecho | x: [] {}
+= latitud | distancia de un punto al ecuador
+= longitud | distancia de un punto al meridiano de Greenwich
+= hemisferio | cada mitad de la Tierra
+= magma | roca fundida del interior de la Tierra
+= terremoto | sacudida brusca del suelo
+= roca | material natural formado por uno o varios minerales
+= mineral | sustancia sólida natural de la que se componen las rocas
+= Vía Láctea | galaxia en la que está el sistema solar
+> Ordena de menor a mayor | Luna | Tierra | Sol | Vía Láctea | x: la Vía Láctea tiene miles de millones de estrellas
+& ¿Mapa físico o político? | Físico: ríos, cordilleras, mesetas | Político: países, capitales, fronteras | x: el físico muestra la naturaleza y el político, la organización
+## geografia 1
+* ¿Qué clima es el de {}? | A Coruña = oceánico | Alicante = mediterráneo de costa | Las Palmas = subtropical | Benasque, en el Pirineo = de montaña | Ciudad Real = mediterráneo de interior | x: el de {} es []
+* ¿Qué vegetación es propia del clima {}? | oceánico = hayas, robles y prados | mediterráneo = encinas, pinos y matorral | subtropical canario = dragos y cardones | de montaña en lo más alto = prados y musgos | x: del clima {} son propios []
+* ¿Qué río {}? | es el más largo de la península = el Tajo | es el más caudaloso de España = el Ebro | nace en los Picos de Urbión = el Duero | pasa por Córdoba y Sevilla = el Guadalquivir | riega las huertas de Murcia = el Segura | pasa por Ourense y hace frontera con Portugal = el Miño | x: [] {}
+* ¿Qué causa o factor explica que {}? | en la montaña haga más frío = la altitud | en la costa no haga tanto frío en invierno = la cercanía del mar | en el ecuador haga más calor = la latitud | en un lado de la sierra llueva más = la orientación del relieve | x: se explica por []
+* ¿Qué riesgo natural hay {}? | cuando un río se desborda = una inundación | cuando no llueve en muchos meses = una sequía | en un bosque seco en verano = un incendio | cuando tiembla el suelo = un terremoto | en una ladera con mucha nieve = un alud | x: {} hay []
+= humedad | cantidad de vapor de agua del aire
+= climograma | gráfico que muestra temperaturas y lluvias de un lugar
+= vertiente | conjunto de ríos que van al mismo mar
+= río de régimen irregular | el que lleva mucha agua unas veces y muy poca otras
+= ozono | gas que nos protege de los rayos dañinos del Sol
+= estación meteorológica | lugar con aparatos para medir el tiempo
+= veleta | instrumento que indica de dónde viene el viento
+= barómetro | instrumento que mide la presión del aire
+> Ordena los climas de más a menos lluvia | oceánico | mediterráneo de interior | desértico | x: en el sureste de España llueve muy poco
+& ¿Vertiente atlántica o mediterránea? | Atlántica: Duero, Tajo, Guadiana | Mediterránea: Ebro, Júcar, Segura | x: los atlánticos suelen ser más largos
+## geografia 2
+* ¿Cuál es la capital de {}? | Alemania = Berlín | Italia = Roma | Grecia = Atenas | Polonia = Varsovia | Suecia = Estocolmo | Austria = Viena | Bélgica = Bruselas | Irlanda = Dublín | Países Bajos = Ámsterdam | x: la capital de {} es []
+* ¿Qué es {}? | la población activa = la que trabaja o busca trabajo | la población en paro = la que busca trabajo y no lo encuentra | la población jubilada = la que ya dejó de trabajar por edad | la población rural = la que vive en pueblos | la población urbana = la que vive en ciudades | x: {} es []
+* ¿A qué sector pertenece {}? | una pescadora = al primario | un albañil que construye casas = al secundario | una profesora = al terciario o de servicios | una institución como la ONU = a ninguno: es un organismo internacional | x: {} pertenece []
+* ¿Qué ocurre en una pirámide de población si {}? | la base es estrecha = nacen pocos niños | la cima es ancha = hay muchas personas mayores | la base es muy ancha = nacen muchos niños | hay una muesca en una edad = nació menos gente en esos años | x: si {}, significa que []
+* ¿Qué río, sierra o lago de Europa {}? | pasa por París = el Sena | pasa por Londres = el Támesis | pasa por Viena y Budapest = el Danubio | es el más largo de Europa = el Volga | separa Europa de Asia = los montes Urales | tiene el Mont Blanc = los Alpes | x: [] {}
+= crecimiento natural | diferencia entre nacimientos y defunciones
+= inmigrante | persona que llega a un país para vivir en él
+= esperanza de vida | número de años que se espera vivir de media
+= despoblación | pérdida de habitantes de una zona
+= pirámide de población | gráfico que muestra la población por edad y sexo
+= turismo rural | el que se hace en pueblos y en la naturaleza
+= presupuesto | plan de ingresos y gastos
+= ahorro | dinero que se guarda en vez de gastarlo
+> Ordena de mayor a menor población | Madrid | Zaragoza | Teruel | x: Madrid tiene más de tres millones de habitantes
+& ¿Muy poblado o poco poblado? | Muy poblado: Madrid, costa de Valencia, Barcelona | Poco poblado: Soria, Teruel, Cuenca | x: la costa y Madrid concentran a mucha gente
+## historia 0
+* ¿Quién fue {}? | el jefe lusitano que luchó contra Roma = Viriato | el primer emperador romano = Augusto | el general cartaginés que cruzó los Alpes con elefantes = Aníbal | el emperador nacido en Itálica que amplió el Imperio = Trajano | el filósofo nacido en Córdoba = Séneca | el rey visigodo que se hizo católico = Recaredo | x: {} fue []
+* ¿Qué construcción romana está en {}? | Segovia = el acueducto | Mérida = el teatro con sus columnas | Lugo = la muralla completa | Tarragona = el anfiteatro junto al mar | Alcántara = el puente sobre el Tajo | A Coruña = la torre de Hércules | x: en {} está []
+* ¿Qué palabra latina o costumbre romana explica {}? | que hablemos castellano, catalán o gallego = el latín | que existan leyes sobre herencias y contratos = el derecho romano | que muchas carreteras sigan rutas antiguas = las calzadas | que el séptimo mes antiguo se llame septiembre = el calendario romano | x: lo explica []
+* ¿Quién vivía o trabajaba en Roma como {}? | patricio = familia noble y rica | plebeyo = ciudadano corriente | esclavo = persona sin libertad | liberto = esclavo que había conseguido la libertad | cónsul = magistrado que gobernaba un año durante la República | x: {} quiere decir []
+= provincia romana | territorio conquistado y gobernado por Roma
+= patricio | miembro de una familia noble de Roma
+= plebeyo | ciudadano romano que no era noble
+= denario | moneda romana de plata
+= domus | casa romana de una familia rica
+= Numancia | ciudad celtíbera que resistió muchos años a los romanos
+= bárbaros | nombre que daban los romanos a los pueblos de fuera del Imperio
+= cristianismo | religión que se extendió por el Imperio romano
+> Ordena los hechos | los romanos llegan a la península | caída de Numancia | Augusto termina la conquista | caída del Imperio de Occidente | x: 218 a. C., 133 a. C., 19 a. C. y 476 d. C.
+& ¿Romanos o visigodos? | Romanos: acueducto, legión, circo | Visigodos: corona de Recesvinto, capital en Toledo | x: los visigodos gobernaron tras la caída de Roma
+## historia 1
+* ¿Qué ocurrió en el año {}? | 711 = los musulmanes llegaron a la península | 929 = Abderramán III se proclamó califa | 1085 = Alfonso VI conquistó Toledo | 1212 = se ganó la batalla de las Navas de Tolosa | 1236 = Fernando III conquistó Córdoba | 1238 = Jaime I conquistó Valencia | 1492 = los Reyes Católicos tomaron Granada | x: en {} []
+* ¿Quién fue {}? | el caballero castellano que tomó Valencia = el Cid | el primer emir independiente de Córdoba = Abderramán I | el caudillo que atacó Santiago de Compostela = Almanzor | el rey que reunió a sabios de tres religiones = Alfonso X | el primer rey asturiano = don Pelayo | el último rey de Granada = Boabdil | x: {} fue []
+* ¿Qué era en la Edad Media {}? | un burgo = una ciudad o barrio de comerciantes | una morería = el barrio de los musulmanes | una judería = el barrio de los judíos | un feudo = la tierra que daba un señor | una feria = un gran mercado que duraba varios días | un torneo = una lucha de caballeros como deporte | x: {} era []
+* ¿Qué destacaba en la ciudad andalusí {}? | el lugar de oración = la mezquita | el mercado = el zoco | la fortaleza = la alcazaba o el alcázar | la parte central amurallada = la medina | el baño público = el hamam | x: {} era []
+= emirato | territorio gobernado por un emir
+= mudéjar | musulmán que vivía en territorio cristiano, y también su estilo de arte
+= vasallo | quien juraba fidelidad a un señor
+= siervo | campesino sin libertad para irse de las tierras
+= pergamino | piel de animal preparada para escribir
+= repoblación | llegada de familias cristianas a tierras conquistadas
+= Cortes | reunión del rey con nobles, clero y ciudades
+= peste negra | enfermedad que mató a mucha gente en el siglo XIV
+> Ordena la sociedad medieval de más a menos poder | rey | alta nobleza y alto clero | caballeros | campesinos y siervos | x: los campesinos eran la mayoría
+& ¿Privilegiado o no? | Privilegiado: noble, obispo | No privilegiado: campesino, artesano, comerciante | x: los privilegiados no pagaban impuestos
+## historia 2
+* ¿De qué estilo es {}? | la catedral de León = gótico | San Martín de Frómista = románico | la Giralda en su parte baja = almohade, del arte islámico | el acueducto de Segovia = romano | la torre de Teruel con ladrillo y azulejo = mudéjar | Santa María del Naranco = prerrománico asturiano | x: {} es []
+* ¿Qué hacía en la Edad Media {}? | el herrero = herraduras, rejas y espadas | el alfarero = vasijas de barro | el tejedor = telas | el copista = libros a mano | el curtidor = cueros | el cantero = bloques de piedra para las catedrales | x: {} hacía []
+* ¿Qué parte de la catedral gótica {}? | es una ventana redonda con vidrio de colores = el rosetón | acaba en punta = el arco apuntado | sujeta el muro desde fuera = el arbotante | es una figura que echa el agua de lluvia = la gárgola | deja pasar luz de colores = la vidriera | x: [] {}
+* ¿Qué se aprendía para llegar a ser {}? | maestro del gremio = un oficio, primero como aprendiz y luego como oficial | caballero = montar y luchar, primero como paje y luego como escudero | monje copista = leer y escribir con cuidado | médico en al-Ándalus = los libros griegos traducidos al árabe | x: para ser {} se aprendía []
+= aprendiz | joven que aprendía un oficio en un taller
+= abad | monje que dirige un monasterio
+= claustro | patio con columnas de un monasterio
+= códice | libro antiguo escrito a mano
+= universidad | centro de estudios superiores, como la de Salamanca
+= comercio | compra y venta de productos
+= diezmo | décima parte de la cosecha que se pagaba a la Iglesia
+= cantar de gesta | poema largo sobre las hazañas de un héroe
+> Ordena el aprendizaje de un oficio | aprendiz | oficial | maestro | x: para ser maestro había que hacer una obra maestra
+& ¿Románico o gótico? | Románico: arco de medio punto, interior oscuro | Gótico: arco apuntado, vidrieras, gran altura | x: el gótico llegó después del románico
