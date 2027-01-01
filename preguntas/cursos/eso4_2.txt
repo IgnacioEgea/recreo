@@ -1,0 +1,597 @@
+## biologia 0
+* ¿Qué ocurre en {} de la mitosis? | la profase = se condensan los cromosomas y desaparece la envoltura nuclear | la metafase = los cromosomas se alinean en el centro de la célula | la anafase = se separan las cromátidas hacia los polos | la telofase = se forman dos núcleos nuevos | x: en {} []
+* ¿Qué ocurre en la fase {} del ciclo celular? | G1 = la célula crece y fabrica proteínas | S = se duplica el ADN | G2 = la célula se prepara para dividirse | M = se reparten los cromosomas y se divide la célula | x: en la fase {} []
+* ¿Qué función tiene {}? | el ARN mensajero = llevar la información del ADN al ribosoma | el ARN de transferencia = transportar los aminoácidos | el ARN ribosómico = formar parte de los ribosomas | el ADN = guardar la información genética | la ADN polimerasa = copiar la cadena de ADN | la ARN polimerasa = copiar un gen en forma de ARN | x: la función de {} es []
+* ¿Qué nombre recibe {}? | la copia de una molécula de ADN = replicación | el paso de ADN a ARN = transcripción | la fabricación de una proteína a partir del ARN = traducción | el intercambio de fragmentos entre cromosomas homólogos = sobrecruzamiento | la división que forma gametos = meiosis | x: {} recibe el nombre de []
+* ¿Qué secuencia es complementaria de {} en el ADN? | ATG = TAC | GGC = CCG | TTA = AAT | CAT = GTA | AGC = TCG | TGA = ACT | x: frente a {} se coloca []
+* ¿Cuántos cromosomas tiene {}? | una célula de la piel humana = 46 | un espermatozoide humano = 23 | una persona con síndrome de Down en cada célula = 47 | una célula de perro = 78 | una célula de la mosca del vinagre = 8 | x: el número de cromosomas de {} es []
+= cromátida | cada una de las dos mitades iguales de un cromosoma duplicado
+= centrómero | zona que une las dos mitades de un cromosoma duplicado
+= cariotipo | conjunto ordenado de los cromosomas de una célula
+= código genético | correspondencia entre tripletes de bases y aminoácidos
+= codón | grupo de tres bases que indica un aminoácido
+= cromatina | forma en la que está el ADN cuando la célula no se divide
+= célula diploide | la que tiene dos juegos de cromosomas
+= célula haploide | la que tiene un solo juego de cromosomas
+> Ordena de menor a mayor | nucleótido | gen | cromosoma | núcleo | célula | x: muchos nucleótidos forman un gen, y muchos genes, un cromosoma
+& ¿Mitosis o meiosis? | Mitosis: dos células hijas, células idénticas, crecimiento | Meiosis: cuatro células hijas, gametos, variabilidad | x: la meiosis tiene dos divisiones seguidas
+## biologia 1
+* ¿Qué descendencia se espera del cruce {}? | AA × aa = toda Aa | Aa × Aa = 1/4 AA, 1/2 Aa y 1/4 aa | Aa × aa = la mitad Aa y la mitad aa | AA × AA = toda AA | aa × aa = toda aa | AA × Aa = la mitad AA y la mitad Aa | x: del cruce {} se espera []
+* ¿Qué enfermedad o alteración se debe a {}? | una copia de más del cromosoma 21 = el síndrome de Down | una alteración recesiva ligada al cromosoma X que impide coagular bien = la hemofilia | un solo cromosoma X en una mujer = el síndrome de Turner | un cromosoma X de más en un hombre = el síndrome de Klinefelter | la falta de melanina por un alelo recesivo = el albinismo | una hemoglobina alterada que deforma los glóbulos rojos = la anemia falciforme | x: {} causa []
+* ¿Qué dice {}? | la primera ley de Mendel = que la primera generación de dos razas puras es uniforme | la segunda ley de Mendel = que los caracteres recesivos reaparecen en la segunda generación | la tercera ley de Mendel = que los caracteres distintos se heredan por separado | la teoría cromosómica = que los genes están en los cromosomas | x: {} dice []
+* ¿Qué grupo sanguíneo tiene una persona con genotipo {}? | AA o A0 = grupo A | BB o B0 = grupo B | AB = grupo AB | 00 = grupo 0 | x: con genotipo {} se tiene el []
+* ¿Para qué se usa {}? | la PCR = para hacer muchas copias de un fragmento de ADN | la clonación = para obtener copias genéticamente iguales | la terapia génica = para corregir un gen defectuoso | CRISPR = para cortar y modificar el ADN en un punto elegido | una bacteria con el gen humano de la insulina = para fabricar insulina | la huella genética = para identificar a una persona por su ADN | x: {} se usa []
+* ¿Qué tipo de mutación {}? | cambia una sola base del ADN = la génica o puntual | cambia la estructura de un cromosoma = la cromosómica | cambia el número de cromosomas = la genómica | pasa a los hijos porque está en los gametos = la germinal | x: [] es la que {}
+= codominancia | situación en la que se manifiestan los dos alelos a la vez
+= herencia intermedia | situación en la que el híbrido muestra un rasgo mezclado
+= herencia ligada al sexo | la de los genes situados en los cromosomas X o Y
+= árbol genealógico | esquema que muestra un rasgo en varias generaciones
+= portador | persona que tiene un alelo recesivo y no muestra el rasgo
+= transgénico | organismo con un gen de otra especie
+= locus | lugar que ocupa un gen en el cromosoma
+= cruzamiento prueba | cruce con un recesivo para averiguar el genotipo
+> Ordena los pasos para obtener una bacteria transgénica | aislar el gen | cortarlo con enzimas | unirlo a un plásmido | introducirlo en la bacteria | x: el plásmido sirve de transporte
+& ¿Qué grupos puede donar a quién sin contar el Rh? | Puede donar a una persona del grupo A: grupo A, grupo 0 | No puede donar a una persona del grupo A: grupo B, grupo AB | x: las del grupo A tienen anticuerpos contra B
+## biologia 2
+* ¿Qué idea sobre las especies defendía {}? | Lamarck = que los caracteres adquiridos se heredan | Darwin = que sobreviven más los individuos mejor adaptados | Linneo = que las especies fueron creadas y no cambian | Cuvier = que las catástrofes explican las extinciones | Gould = que la evolución avanza a saltos tras periodos de calma | x: {} defendía []
+* ¿Qué especie de nuestra rama evolutiva {}? | fabricó las primeras herramientas de piedra, según su nombre = Homo habilis | salió de África y dominó el fuego = Homo erectus | vivió en Europa y enterraba a sus muertos antes de extinguirse = Homo neanderthalensis | es la única que existe hoy = Homo sapiens | se describió a partir de restos de Atapuerca = Homo antecessor | corresponde a Lucy = Australopithecus afarensis | x: [] {}
+* ¿Qué relación hay entre {}? | el león y la cebra = depredación | la garrapata y el perro = parasitismo | la abeja y la flor = mutualismo | dos árboles que buscan la luz = competencia | la rémora y el tiburón = comensalismo | x: entre {} hay []
+* ¿Qué nivel trófico ocupa {}? | la hierba = productor | el conejo = consumidor primario | el zorro que come conejos = consumidor secundario | el águila que come zorros jóvenes = consumidor terciario | el hongo que vive sobre hojas muertas = descomponedor | x: {} ocupa el nivel de []
+* ¿Qué tipo de prueba de la evolución es {}? | la serie de fósiles del caballo = paleontológica | el parecido entre el ala del murciélago y el brazo humano = anatómica | la semejanza entre el ADN del chimpancé y el humano = molecular | el parecido entre embriones de vertebrados = embriológica | los pinzones distintos de cada isla de las Galápagos = biogeográfica | x: {} es una prueba []
+= biotopo | parte sin vida de un ecosistema
+= biocenosis | conjunto de seres vivos de un ecosistema
+= nicho ecológico | papel que tiene una especie en su ecosistema
+= sucesión ecológica | cambio ordenado de un ecosistema a lo largo del tiempo
+= deriva genética | cambio al azar de las frecuencias de los genes en una población pequeña
+= aislamiento reproductivo | situación en la que dos poblaciones ya no pueden tener descendencia fértil
+= hominización | proceso evolutivo que llevó hasta el ser humano actual
+= bipedismo | capacidad de caminar sobre dos patas
+> Ordena la red desde la base | fitoplancton | zooplancton | sardina | atún | x: la energía pasa de un nivel al siguiente y se pierde una gran parte
+& Clasifica cada factor | Biótico: depredadores, alimento vivo, parásitos | Abiótico: luz, temperatura, salinidad | x: los abióticos no tienen vida
+¿Por qué hay pocos niveles en una cadena trófica? | Porque en cada paso se pierde casi toda la energía | Porque hay pocas especies | Porque los grandes animales no comen | Porque las plantas se acaban en un día | Solo pasa al siguiente nivel cerca del 10 % | El número de especies no limita los niveles, sino la energía disponible
+## geologia 0
+* ¿Entre qué placas está {}? | el Himalaya = la india y la euroasiática | los Andes = la de Nazca y la sudamericana | la falla de San Andrés = la pacífica y la norteamericana | la dorsal que atraviesa Islandia = la norteamericana y la euroasiática | el mar Rojo = la africana y la arábiga | x: {} está entre estas dos placas: []
+* ¿Qué se forma cuando {}? | una placa oceánica se hunde bajo una continental = una cordillera con volcanes, como los Andes | una placa oceánica se hunde bajo otra oceánica = un arco de islas volcánicas | chocan dos continentes = una cordillera sin apenas volcanes, como el Himalaya | un continente se fractura = un valle de rift | dos placas oceánicas se separan = una dorsal | x: cuando {} se forma []
+* ¿Qué prueba de la deriva continental es {}? | el encaje de las costas de África y Sudamérica = geográfica | el mismo reptil fósil en dos continentes = paleontológica | las mismas rocas a ambos lados del Atlántico = geológica | los restos de glaciares antiguos en zonas hoy cálidas = paleoclimática | x: {} es una prueba []
+* ¿Cómo es {}? | la corteza oceánica = delgada, joven y de basalto | la corteza continental = gruesa, antigua y en gran parte granítica | el manto = de peridotita y capaz de fluir muy despacio | el núcleo externo = líquido y de hierro | el núcleo interno = sólido y de hierro y níquel | x: {} es []
+* ¿Qué discontinuidad separa {}? | la corteza y el manto = la de Mohorovičić | el manto y el núcleo = la de Gutenberg | el núcleo externo y el interno = la de Lehmann | dos conjuntos de estratos con un tiempo de erosión entre ellos = una discontinuidad estratigráfica | x: [] separa {}
+= astenosfera | zona del manto superior que fluye y permite el movimiento de las placas
+= fosa oceánica | depresión muy profunda donde una placa se hunde
+= ondas P | vibraciones sísmicas que llegan primero y atraviesan líquidos
+= ondas S | vibraciones sísmicas que no atraviesan líquidos
+= isostasia | equilibrio de flotación de la litosfera sobre el manto
+= Pangea | supercontinente del que proceden los continentes actuales
+= ciclo de Wilson | etapas de apertura y cierre de un océano
+= rift | valle que se forma al estirarse y romperse un continente
+> Ordena el ciclo de un océano | rift continental | mar estrecho | océano con dorsal | subducción | choque de continentes | x: el mar Rojo está en la segunda etapa
+¿Cómo sabemos que el núcleo externo es líquido? | Porque las ondas S no lo atraviesan | Porque se ha perforado | Porque sale por los volcanes | Porque se ve con telescopios | Las ondas S no se propagan en líquidos | El pozo más profundo solo llegó a unos 12 km, muy lejos del núcleo
+## geologia 1
+* ¿En qué era o época {}? | se extinguieron los dinosaurios no avianos = al final del Mesozoico | aparecieron los trilobites = en el Paleozoico | dominaron los grandes reptiles = en el Mesozoico | se extendieron los mamíferos = en el Cenozoico | aparecieron las primeras bacterias = en el Precámbrico | surgió el ser humano actual = en el Cuaternario | x: {} []
+* ¿De qué era es fósil guía {}? | el trilobite = del Paleozoico | el ammonites = del Mesozoico | el nummulites = del Cenozoico | el estromatolito, aunque todavía existe alguno = del Precámbrico | x: {} es un fósil guía []
+* ¿Qué principio permite saber que {}? | el estrato de abajo es más antiguo = el de superposición | una falla es posterior a las capas que corta = el de relaciones cruzadas | las capas se depositaron en horizontal = el de horizontalidad original | dos capas con los mismos fósiles tienen la misma edad = el de sucesión faunística | los procesos de hoy explican los del pasado = el actualismo | x: [] permite saber que {}
+* ¿Qué método sirve para datar {}? | un hueso de hace 10.000 años = el carbono 14 | un granito de hace 300 millones de años = el uranio-plomo | una capa a partir de sus fósiles = la bioestratigrafía | un árbol contando sus anillos = la dendrocronología | x: para {} sirve []
+* ¿Cuándo ocurrió aproximadamente {}? | la formación de la Tierra = hace 4.600 millones de años | la aparición de la vida = hace más de 3.500 millones de años | la explosión cámbrica = hace unos 540 millones de años | la mayor extinción, al final del Pérmico = hace unos 252 millones de años | la extinción de los dinosaurios = hace unos 66 millones de años | x: {} ocurrió []
+= corte geológico | dibujo del subsuelo como si lo cortáramos en vertical
+= columna estratigráfica | representación ordenada de las capas de una zona
+= extinción masiva | desaparición de gran cantidad de especies en poco tiempo geológico
+= catastrofismo | idea de que los cambios de la Tierra fueron bruscos
+= periodo de semidesintegración | tiempo en que se reduce a la mitad un isótopo radiactivo
+= eón | división más larga del tiempo geológico
+= paleontología | ciencia que estudia los seres vivos del pasado por sus restos
+= glaciación | etapa fría en la que avanzan los hielos
+> Ordena los periodos del Mesozoico | Triásico | Jurásico | Cretácico | x: terminó hace 66 millones de años
+> Ordena de mayor a menor | eón | era | periodo | época | x: cada división contiene varias de la siguiente
+& ¿De qué era es cada ser vivo? | Paleozoico: trilobites, primeros anfibios | Mesozoico: ammonites, tiranosaurio | Cenozoico: mamut, caballo | x: la gran expansión de los mamíferos es del Cenozoico
+## geologia 2
+* ¿Qué planeta {}? | es el más cercano al Sol = Mercurio | es el más caliente por su efecto invernadero = Venus | es el más grande = Júpiter | tiene los anillos más visibles = Saturno | es rojizo por el óxido de hierro = Marte | gira casi tumbado = Urano | es el más lejano al Sol = Neptuno | x: [] {}
+* ¿Qué es {}? | una estrella = una bola de gas que produce energía por fusión nuclear | una nebulosa = una nube de gas y polvo | un agujero negro = un objeto tan denso que ni la luz escapa | un satélite = un cuerpo que gira alrededor de un planeta | una supernova = la explosión final de una estrella muy masiva | un exoplaneta = un planeta que gira alrededor de otra estrella | x: {} es []
+* ¿Qué causa {}? | el día y la noche = la rotación de la Tierra | las estaciones = la inclinación del eje terrestre en su giro alrededor del Sol | las mareas = la atracción de la Luna y del Sol | un eclipse de Sol = la Luna al ponerse entre el Sol y la Tierra | un eclipse de Luna = la Tierra al ponerse entre el Sol y la Luna | las fases de la Luna = la parte iluminada que vemos según su posición | x: la causa de {} es esta: []
+* ¿Qué medida reduce el riesgo de {}? | una inundación = no construir en zonas cercanas al cauce | un terremoto = levantar edificios sismorresistentes | un deslizamiento de ladera = plantar vegetación y drenar el terreno | una erupción volcánica = vigilar los gases y preparar la evacuación | un tsunami = instalar boyas de alerta en el mar | x: contra {} conviene []
+= peligrosidad | probabilidad de que ocurra un suceso dañino en un lugar
+= exposición | personas y bienes que pueden verse afectados
+= vulnerabilidad | grado de daño que puede sufrir una población
+= unidad astronómica | distancia media entre la Tierra y el Sol
+= Vía Láctea | galaxia en la que está el sistema solar
+= radiación de fondo de microondas | resto de luz del origen del universo
+= zona habitable | región alrededor de una estrella donde puede haber agua líquida
+= meteorito | fragmento de roca espacial que llega al suelo
+> Ordena el origen del sistema solar | nube de gas y polvo | disco giratorio | formación del Sol | formación de los planetas | x: ocurrió hace unos 4.600 millones de años
+> Ordena los planetas desde el Sol | Mercurio | Venus | Tierra | Marte | Júpiter | Saturno | x: después vienen Urano y Neptuno
+& ¿Riesgo interno o externo? | Interno: volcán, terremoto | Externo: inundación, alud, deslizamiento | x: los internos proceden del calor del interior de la Tierra
+## fisica 0
+* ¿Qué distancia recorre en 10 s un móvil a {} constantes? | 5 m/s = 50 m | 12 m/s = 120 m | 20 m/s = 200 m | 36 km/h = 100 m | 72 km/h = 200 m | 1,5 m/s = 15 m | x: a {} durante 10 s recorre []
+* ¿Qué velocidad alcanza en 4 s un móvil que parte del reposo con una aceleración de {}? | 2 m/s² = 8 m/s | 3 m/s² = 12 m/s | 5 m/s² = 20 m/s | 10 m/s² = 40 m/s | 0,5 m/s² = 2 m/s | 1,5 m/s² = 6 m/s | x: con {} durante 4 s llega a []
+* ¿Qué aceleración tiene un coche que pasa de {}? | 0 a 20 m/s en 10 s = 2 m/s² | 0 a 30 m/s en 6 s = 5 m/s² | 20 a 0 m/s en 4 s = −5 m/s² | 10 a 16 m/s en 2 s = 3 m/s² | 30 a 10 m/s en 10 s = −2 m/s² | 15 a 15 m/s en 5 s = 0 m/s² | x: si pasa de {}, la aceleración es []
+* ¿Qué tipo de movimiento tiene {}? | un tren que va recto siempre a 100 km/h = rectilíneo uniforme | una piedra que se deja caer sin rozamiento = rectilíneo uniformemente acelerado | la punta del segundero de un reloj = circular uniforme | un balón lanzado a canasta = parabólico | un columpio = oscilatorio | x: {} tiene un movimiento []
+* ¿Qué aspecto tiene la gráfica {}? | velocidad-tiempo de un MRU = una recta horizontal | posición-tiempo de un MRU = una recta inclinada | posición-tiempo de un MRUA = una rama de parábola | velocidad-tiempo de un coche que frena de forma constante = una recta que baja | x: la gráfica {} es []
+= velocidad instantánea | la que tiene un móvil en un momento concreto
+= velocidad media | desplazamiento dividido entre el tiempo empleado
+= aceleración normal | la que indica el cambio de dirección de la velocidad
+= aceleración tangencial | la que indica el cambio del valor de la velocidad
+= distancia de frenado | espacio que recorre un vehículo desde que se pisa el freno hasta que se detiene
+= tiempo de reacción | el que pasa desde que se ve el peligro hasta que se actúa
+= velocidad angular | ángulo que se gira en cada unidad de tiempo
+= hercio | unidad de frecuencia, igual a una vuelta u oscilación por segundo
+> Ordena de menor a mayor velocidad | 1 m/s | 10 km/h | 20 m/s | 100 km/h | x: 10 km/h son 2,8 m/s y 20 m/s son 72 km/h
+Se lanza una pelota hacia arriba. ¿Cuánto vale su velocidad en el punto más alto? | Cero | 9,8 m/s | La misma que al lanzarla | El doble | Se detiene un instante antes de caer | 9,8 m/s² es la aceleración, que sigue actuando también en el punto más alto
+Si un coche dobla su velocidad, ¿qué pasa con la distancia de frenado? | Se hace cuatro veces mayor | Se duplica | No cambia | Se reduce a la mitad | Depende del cuadrado de la velocidad | No es proporcional a la velocidad, por eso correr es tan peligroso
+## fisica 1
+* ¿Qué presión ejerce {}? | una fuerza de 100 N sobre 2 m² = 50 Pa | una fuerza de 600 N sobre 3 m² = 200 Pa | una fuerza de 50 N sobre 0,5 m² = 100 Pa | una fuerza de 20 N sobre 0,01 m² = 2.000 Pa | una fuerza de 10 N sobre 10 m² = 1 Pa | x: {} ejerce una presión de []
+* ¿Qué explica el principio de Arquímedes sobre {}? | un barco de acero que flota = que desaloja un peso de agua igual al suyo | una piedra que se hunde = que su peso es mayor que el empuje | un submarino que se sumerge = que llena sus tanques de agua y aumenta su peso | un globo de helio que sube = que pesa menos que el aire que desaloja | x: en el caso de {}, la explicación es []
+* ¿Qué fuerza actúa como fuerza centrípeta en {}? | un satélite que gira alrededor de la Tierra = la gravedad | una piedra atada que gira = la tensión de la cuerda | un coche que toma una curva plana = el rozamiento de las ruedas | un electrón que gira alrededor del núcleo en el modelo de Bohr = la fuerza eléctrica | x: en {} actúa como centrípeta []
+* ¿Cuál es la fuerza resultante de {}? | 8 N y 6 N en el mismo sentido = 14 N | 8 N y 6 N en sentidos opuestos = 2 N | 8 N y 6 N perpendiculares = 10 N | 5 N y 5 N en sentidos opuestos = 0 N | 3 N y 4 N perpendiculares = 5 N | 12 N y 5 N perpendiculares = 13 N | x: la suma de {} vale []
+* ¿Qué instrumento o aparato {}? | mide la presión del aire de la atmósfera = el barómetro | mide la presión de un gas encerrado = el manómetro | mide fuerzas con un muelle = el dinamómetro | eleva un coche con poca fuerza gracias a un líquido = la prensa hidráulica | compara masas = la balanza | x: [] {}
+= fluido | sustancia que no tiene forma propia, como un líquido o un gas
+= presión atmosférica | la que ejerce el aire sobre todo lo que rodea
+= momento de una fuerza | capacidad de hacer girar un cuerpo alrededor de un eje
+= fuerza centrípeta | la que apunta al centro y permite girar
+= deformación elástica | cambio de forma que desaparece al cesar la fuerza
+= ingravidez aparente | sensación de no pesar de quien cae junto con su nave
+= órbita geoestacionaria | la de un satélite que tarda un día y parece fijo en el cielo
+= densidad | masa que hay en cada unidad de volumen
+> Ordena de menor a mayor densidad | corcho | aceite | agua | hierro | plomo | x: lo que es menos denso que el agua flota en ella
+¿Por qué duele más un pisotón de un tacón fino que de una bota? | Porque la misma fuerza se reparte en menos superficie | Porque el tacón pesa más | Porque la bota no hace fuerza | Porque el tacón es más duro | Con menos superficie, la presión aumenta | El peso de la persona es el mismo con los dos zapatos
+¿Cómo cambia la presión atmosférica al subir una montaña? | Disminuye | Aumenta | No cambia | Se hace cero a 1.000 m | Queda menos aire por encima | Aumenta al bajar, no al subir
+## fisica 2
+* ¿Cuánto vale la energía cinética de un cuerpo de {}? | 2 kg a 3 m/s = 9 J | 4 kg a 5 m/s = 50 J | 1 kg a 10 m/s = 50 J | 10 kg a 2 m/s = 20 J | 1.000 kg a 20 m/s = 200.000 J | 6 kg a 1 m/s = 3 J | x: para {}, ½ · m · v² da []
+* ¿Qué trabajo realiza {}? | una fuerza de 10 N que mueve un cuerpo 5 m en su dirección = 50 J | una fuerza de 20 N que mueve un cuerpo 4 m en su dirección = 80 J | una fuerza perpendicular al movimiento = ninguno | el rozamiento de 5 N a lo largo de 2 m = −10 J | x: {} realiza este trabajo: []
+* ¿Qué potencia tiene una máquina que hace {}? | 1.000 J en 10 s = 100 W | 600 J en 2 s = 300 W | 50 J en 50 s = 1 W | 9.000 J en 3 s = 3.000 W | 3.600 J en 1 min = 60 W | x: {} equivale a []
+* ¿Qué ocurre con la energía de {}? | un cuerpo que cae sin rozamiento = la potencial se transforma en cinética | una pelota que sube = la cinética se transforma en potencial | un coche que frena = la cinética se transforma en calor | un arco tenso que dispara = la potencial elástica se transforma en cinética | una persona que come y corre = la química se transforma en mecánica y térmica | x: en {}, []
+* ¿Cómo se clasifica una onda {}? | que necesita un medio, como el sonido = mecánica | que viaja por el vacío, como la luz = electromagnética | que vibra en la misma dirección en la que avanza = longitudinal | que vibra en dirección perpendicular a la que avanza = transversal | x: una onda {} se llama []
+* ¿Qué fenómeno de la luz o del sonido explica {}? | el eco = la reflexión | que una pajita parezca rota en el agua = la refracción | los colores del arcoíris = la dispersión | oír a alguien que está detrás de una esquina = la difracción | el cambio de tono de una sirena que pasa = el efecto Doppler | x: [] explica {}
+= calor específico | energía necesaria para subir un grado la temperatura de un kilogramo
+= calor latente | energía que se gasta en un cambio de estado sin subir la temperatura
+= rendimiento | porcentaje de la energía que una máquina aprovecha
+= longitud de onda | distancia entre dos crestas seguidas
+= amplitud | altura máxima de una onda desde el equilibrio
+= espectro electromagnético | conjunto de todas las radiaciones, de las ondas de radio a los rayos gamma
+= caloría | cantidad de calor que equivale a 4,18 julios
+= principio de conservación | idea de que la energía total no cambia
+> Ordena de menor a mayor frecuencia | ondas de radio | infrarrojo | luz visible | ultravioleta | rayos X | x: a mayor frecuencia, más energía lleva la radiación
+& ¿Mecánica o electromagnética? | Mecánica: sonido, ola del mar, onda sísmica | Electromagnética: luz, microondas, rayos X | x: las mecánicas no viajan por el vacío
+¿Qué temperatura tiene el agua mientras hierve a nivel del mar? | Se mantiene en 100 °C | Sube sin parar | Baja poco a poco | Llega a 120 °C | El calor se emplea en cambiar de estado | Seguir calentando no la sube: solo hace que se evapore antes
+## quimica 0
+* ¿Cuál es la configuración electrónica de {}? | el helio (Z = 2) == 1s² | el carbono (Z = 6) == 1s² 2s² 2p² | el oxígeno (Z = 8) == 1s² 2s² 2p⁴ | el neón (Z = 10) == 1s² 2s² 2p⁶ | el sodio (Z = 11) == 1s² 2s² 2p⁶ 3s¹ | el cloro (Z = 17) == 1s² 2s² 2p⁶ 3s² 3p⁵ | x: la configuración de {} es []
+* ¿Cuántos electrones de valencia tiene {}? | el sodio = 1 | el calcio = 2 | el aluminio = 3 | el carbono = 4 | el nitrógeno = 5 | el oxígeno = 6 | el flúor = 7 | el neón = 8 | x: el número de electrones de valencia de este elemento, {}, es []
+* ¿Qué ion suele formar {}? | el sodio = Na⁺ | el calcio = Ca²⁺ | el cloro = Cl⁻ | el oxígeno = O²⁻ | el aluminio = Al³⁺ | el potasio = K⁺ | el azufre = S²⁻ | x: {} suele formar el ion []
+* ¿Qué propiedad es típica de las sustancias {}? | iónicas = formar cristales duros y frágiles que conducen fundidos o disueltos | metálicas = conducir la corriente en estado sólido | covalentes moleculares = tener puntos de fusión bajos | covalentes atómicas, como el diamante = ser muy duras y fundir a temperaturas altísimas | x: es típico de las sustancias {} []
+* ¿Cuántos enlaces y de qué tipo hay en la molécula de {}? | H₂ = un enlace simple | O₂ = un enlace doble | N₂ = un enlace triple | H₂O = dos enlaces simples | CH₄ = cuatro enlaces simples | CO₂ = dos enlaces dobles | x: en {} hay []
+* ¿Cómo varía {} en la tabla periódica? | el radio atómico al bajar en un grupo = aumenta porque hay más capas | el radio atómico al avanzar en un periodo = disminuye porque el núcleo atrae más | la electronegatividad al avanzar en un periodo = aumenta hacia los halógenos | el carácter metálico al avanzar en un periodo = disminuye hacia la derecha | x: {} []
+= regla del octeto | tendencia a tener ocho electrones en la última capa
+= diagrama de Lewis | representación de los electrones de valencia con puntos o rayas
+= enlace de hidrógeno | atracción fuerte entre moléculas con H unido a F, O o N
+= fuerzas de Van der Waals | atracciones débiles entre moléculas
+= red cristalina | disposición ordenada y repetida de las partículas de un sólido
+= energía de ionización | la necesaria para arrancar un electrón a un átomo
+= halógeno | elemento del grupo 17, al que le falta un electrón
+= metal alcalino | elemento del grupo 1, muy reactivo con el agua
+> Ordena de menos a más electronegativo | sodio | carbono | oxígeno | flúor | x: el flúor es el más electronegativo de todos
+& ¿Cómo es cada sustancia? | Iónica: KCl, CaF₂ | Covalente: O₂, NH₃, CO₂ | Metálica: Fe, Cu | x: metal con no metal suele dar enlace iónico
+## quimica 1
+* ¿Cuál es la masa molar de {}? (H = 1, C = 12, N = 14, O = 16, Na = 23, Cl = 35,5) | CO₂ == 44 g/mol | NH₃ == 17 g/mol | CH₄ == 16 g/mol | NaCl == 58,5 g/mol | O₂ == 32 g/mol | NaOH == 40 g/mol | HNO₃ == 63 g/mol | x: la masa molar de {} es []
+* ¿Cuántos moles son {}? | 36 g de agua (18 g/mol) = 2 mol | 88 g de CO₂ (44 g/mol) = 2 mol | 8 g de NaOH (40 g/mol) = 0,2 mol | 160 g de CH₄ (16 g/mol) = 10 mol | 16 g de O₂ (32 g/mol) = 0,5 mol | 51 g de NH₃ (17 g/mol) = 3 mol | x: {} son []
+* ¿Qué molaridad tiene una disolución con {}? | 2 mol en 1 L = 2 M | 1 mol en 2 L = 0,5 M | 3 mol en 0,5 L = 6 M | 0,1 mol en 100 mL = 1 M | 0,5 mol en 2 L = 0,25 M | x: con {} la molaridad es []
+* ¿Cómo se nombra {}? | HCl = cloruro de hidrógeno | CO = monóxido de carbono | SO₃ = trióxido de azufre | FeCl₃ = tricloruro de hierro | CaO = óxido de calcio | Al(OH)₃ = trihidróxido de aluminio | HNO₃ = ácido nítrico | H₂S = sulfuro de hidrógeno | NaH = hidruro de sodio | x: {} se nombra []
+* ¿Cuál es la fórmula {}? | del sulfato de sodio = Na₂SO₄ | del carbonato de calcio = CaCO₃ | del nitrato de plata = AgNO₃ | del ácido carbónico = H₂CO₃ | del dióxido de azufre = SO₂ | del hidróxido de calcio = Ca(OH)₂ | del fluoruro de litio = LiF | del cloruro de magnesio = MgCl₂ | x: la fórmula {} es []
+* ¿Qué ley de los gases dice que {}? | a temperatura constante, presión y volumen son inversamente proporcionales = la de Boyle | a presión constante, el volumen aumenta con la temperatura = la de Charles | a volumen constante, la presión aumenta con la temperatura = la de Gay-Lussac | volúmenes iguales contienen el mismo número de moléculas en las mismas condiciones = la de Avogadro | x: [] dice que {}
+= número de Avogadro | cantidad de partículas de un mol, unas 6,022 · 10²³
+= volumen molar | espacio que ocupa un mol de gas, unos 22,7 L a 0 °C y 1 bar
+= número de oxidación | carga que tendría un átomo si sus enlaces fueran iónicos
+= oxoácido | compuesto de hidrógeno, oxígeno y un no metal
+= hidróxido | compuesto de un metal con grupos OH
+= dilución | añadido de disolvente para bajar la concentración
+= cero absoluto | temperatura más baja posible, −273 °C
+> Ordena cómo preparar una disolución 1 M | calcular la masa de soluto | pesarla | disolverla en poca agua | completar hasta el volumen exacto en el matraz aforado | x: el agua se completa al final para que el volumen sea exacto
+& Clasifica cada compuesto | Óxido: CaO, CO₂ | Hidróxido: NaOH, Ca(OH)₂ | Ácido: HCl en agua, H₂SO₄ | x: los hidróxidos llevan el grupo OH
+## quimica 2
+* ¿Cómo se ajusta la reacción {}? | H₂ + O₂ → H₂O == 2 H₂ + O₂ → 2 H₂O | N₂ + H₂ → NH₃ == N₂ + 3 H₂ → 2 NH₃ | Na + Cl₂ → NaCl == 2 Na + Cl₂ → 2 NaCl | Fe + O₂ → Fe₂O₃ == 4 Fe + 3 O₂ → 2 Fe₂O₃ | CaCO₃ → CaO + CO₂ == ya está ajustada | x: {}: la forma correcta es esta: []
+* ¿Cómo se llama el hidrocarburo {}? | CH₄ = metano | C₂H₆ = etano | C₃H₈ = propano | C₄H₁₀ = butano | C₂H₄, con un doble enlace = eteno | C₂H₂, con un triple enlace = etino | C₆H₆, con forma de anillo = benceno | x: {} se llama []
+* ¿A qué familia pertenece un compuesto con el grupo {}? | –OH = alcohol | –COOH = ácido carboxílico | –CHO = aldehído | –CO– entre dos carbonos = cetona | –NH₂ = amina | –COO– entre dos carbonos = éster | –O– entre dos carbonos = éter | x: el grupo {} es propio de esta familia: []
+* ¿Qué pH aproximado tiene {}? | el zumo de limón = entre 2 y 3 | el agua pura = 7 | la sangre = 7,4 | la lejía = más de 11 | el ácido de una batería = menos de 1 | x: {} tiene un pH de []
+* ¿Qué tipo de reacción es {}? | HCl + NaOH → NaCl + H₂O = neutralización | CH₄ + 2 O₂ → CO₂ + 2 H₂O = combustión | CaCO₃ → CaO + CO₂ = descomposición | 2 H₂ + O₂ → 2 H₂O = síntesis | Zn + CuSO₄ → ZnSO₄ + Cu = desplazamiento | x: {} es una reacción de []
+* ¿Qué polímero {}? | forma las bolsas de plástico = el polietileno | recubre las sartenes antiadherentes = el teflón | forma las botellas de agua = el PET | forma la madera y el algodón = la celulosa | se usa en tuberías = el PVC | forma tejidos como las medias = el nailon | x: [] {}
+= reactivo limitante | el que se agota primero y detiene la reacción
+= velocidad de reacción | cantidad de sustancia que se transforma en cada unidad de tiempo
+= energía de activación | la mínima que hace falta para que empiece una reacción
+= indicador | sustancia que cambia de color según el medio sea ácido o básico
+= isómeros | compuestos con la misma fórmula molecular y distinta estructura
+= alcano | hidrocarburo con todos los enlaces simples
+= alqueno | hidrocarburo con algún doble enlace
+= oxidación | pérdida de electrones
+> Ordena de más ácido a más básico | jugo gástrico | vinagre | agua pura | agua con jabón | lejía | x: el pH va subiendo de 1 a más de 11
+& ¿Acelera o frena la reacción? | Acelera: subir la temperatura, triturar el sólido, añadir un catalizador | Frena: enfriar, diluir los reactivos | x: depende de cuántos choques eficaces hay por segundo
+## mates 0
+* ¿Cuánto vale {}? | log 100 = 2 | log 1.000 = 3 | log 1 = 0 | log 0,1 = −1 | log₂ 32 = 5 | log₃ 81 = 4 | log₅ 5 = 1 | log₂ (1/4) = −2 | x: {} vale []
+* ¿Cómo se escribe como potencia {}? | √5 = 5 elevado a 1/2 | ∛7 = 7 elevado a 1/3 | 1/5 = 5 elevado a −1 | √(5³) = 5 elevado a 3/2 | 1/√5 = 5 elevado a −1/2 | 1/25 = 5 elevado a −2 | x: {} es []
+* ¿Cuál es la forma simplificada de {}? | √12 = 2√3 | √50 = 5√2 | √18 = 3√2 | √75 = 5√3 | √8 = 2√2 | √20 = 2√5 | √45 = 3√5 | x: {} se simplifica como []
+* ¿Cuál es la solución de {}? | 2x > 6 = x > 3 | −x < 2 = x > −2 | x + 5 ≤ 1 = x ≤ −4 | −3x ≥ 9 = x ≤ −3 | 4x − 4 < 0 = x < 1 | x/2 ≥ 5 = x ≥ 10 | x: la solución de {} es []
+* ¿Cuál es la factorización de {}? | x² − 9 = (x + 3)(x − 3) | x² + 4x + 4 = (x + 2)² | x² − 5x + 6 = (x − 2)(x − 3) | x³ − x = x(x + 1)(x − 1) | x² + 3x = x(x + 3) | x² − x − 2 = (x − 2)(x + 1) | x: {} se factoriza así: []
+* ¿Cuánto vale x en {}? | 2ˣ = 8 == 3 | 3ˣ = 1 == 0 | 10ˣ = 0,01 == −2 | log x = 2 == 100 | 4ˣ = 2 == 1/2 | √x = 5 == 25 | log₂ x = 3 == 8 | x: en {} la incógnita vale []
+= intervalo abierto | el que no incluye sus extremos
+= intervalo cerrado | el que incluye sus dos extremos
+= valor absoluto | distancia de un número al cero
+= regla de Ruffini | método rápido para dividir un polinomio entre x menos un número
+= conjugado | expresión igual con el signo del medio cambiado
+= ecuación bicuadrada | la de cuarto grado sin términos de grado impar
+= número e | constante irracional que vale aproximadamente 2,718
+= fracción algebraica | cociente de dos polinomios
+> Ordena de menor a mayor | −√5 | −2 | log 10 | √2 | 1,5 | π | x: −√5 es cerca de −2,24; log 10 vale 1 y √2, unos 1,41
+¿Por qué al resolver √x = x − 2 hay que comprobar las soluciones? | Porque al elevar al cuadrado pueden aparecer soluciones falsas | Porque la raíz siempre es cero | Porque hay que redondear | Porque no tiene ninguna solución | Elevar al cuadrado iguala también signos contrarios | De las dos que salen, 4 y 1, solo 4 cumple la ecuación de partida
+## mates 1
+* ¿Cuánto vale {}? | sen 0° = 0 | sen 30° = 1/2 | sen 45° = √2/2 | sen 60° = √3/2 | sen 90° = 1 | cos 60° = 1/2 | cos 45° = √2/2 | cos 180° = −1 | tan 45° = 1 | tan 60° = √3 | x: {} vale []
+* ¿Cuántos radianes son {}? | 180° = π | 90° = π/2 | 60° = π/3 | 45° = π/4 | 30° = π/6 | 360° = 2π | 270° = 3π/2 | 120° = 2π/3 | x: {} son [] radianes
+* ¿Cuáles son las coordenadas del vector que va {}? | de (1, 2) a (4, 6) = (3, 4) | de (0, 0) a (−2, 5) = (−2, 5) | de (3, 1) a (1, 1) = (−2, 0) | de (2, 5) a (2, 2) = (0, −3) | de (−1, 0) a (4, 1) = (5, 1) | x: el vector que va {} es []
+* ¿Cuánto mide el vector {}? | (3, 4) = 5 | (6, 8) = 10 | (5, 12) = 13 | (0, 7) = 7 | (1, 1) = √2 | (2, 1) = √5 | x: el módulo de {} es []
+* ¿Cuál es el punto medio entre {}? | (0, 0) y (4, 6) = (2, 3) | (1, 3) y (5, 7) = (3, 5) | (−2, 4) y (2, 0) = (0, 2) | (6, 1) y (0, 1) = (3, 1) | (−3, −3) y (1, 5) = (−1, 1) | x: el punto medio entre {} es []
+* ¿Qué relación tienen las rectas {}? | y = 2x + 1 e y = 2x − 3 == son paralelas | y = 2x e y = −x/2 == son perpendiculares | y = x + 1 e y = 3x + 1 == se cortan en el punto (0, 1) | y = x + 2 y 2y = 2x + 4 == son la misma recta | x: {} []
+= razón trigonométrica | cociente entre dos lados de un triángulo rectángulo
+= circunferencia goniométrica | la de radio 1 que sirve para definir seno y coseno de cualquier ángulo
+= vector director | el que marca la dirección de una recta
+= semejanza | relación entre figuras con la misma forma y distinto tamaño
+= razón de semejanza | número por el que se multiplican las longitudes al ampliar
+= ángulos complementarios | los que suman 90 grados
+= ángulos suplementarios | los que suman 180 grados
+= módulo | longitud de un vector
+> Ordena de menor a mayor ángulo | π/6 | 45° | π/3 | 90° | π | x: son 30°, 45°, 60°, 90° y 180°
+Si la razón de semejanza es 3, ¿por cuánto se multiplica el área? | 9 | 3 | 6 | 27 | El área se multiplica por el cuadrado de la razón | El volumen se multiplicaría por el cubo, 27
+& ¿Qué signo tiene el seno? | Positivo: 30°, 120°, 90° | Negativo: 210°, 300°, 270° | x: el seno es positivo en los dos primeros cuadrantes
+## mates 2
+* ¿Qué tipo de función es {}? | f(x) = 3x − 2 == lineal o afín | f(x) = x² + 1 == cuadrática | f(x) = 2ˣ == exponencial | f(x) = log x == logarítmica | f(x) = 5/x == de proporcionalidad inversa | f(x) = sen x == trigonométrica | x: {} es una función []
+* ¿Cuál es el dominio de {}? | f(x) = x² == todos los números reales | f(x) = 1/x == todos los reales menos el 0 | f(x) = √x == los números mayores o iguales que 0 | f(x) = log x == los números mayores que 0 | f(x) = 1/(x − 2) == todos los reales menos el 2 | x: el dominio de {} es []
+* ¿Cuánto vale {}? | 3! = 6 | 4! = 24 | 5! = 120 | 0! = 1 | 2! = 2 | 6! = 720 | 5!/3! = 20 | x: {} vale []
+* ¿De cuántas formas se pueden {}? | ordenar 4 libros en una estantería = 24 | elegir 2 delegados iguales entre 5 personas = 10 | repartir oro, plata y bronce entre 5 corredores = 60 | formar números de 2 cifras distintas con 1, 2 y 3 = 6 | combinar 3 camisetas y 4 pantalones = 12 | x: el número de formas de {} es []
+* ¿Qué probabilidad hay de {}? | sacar dos seises con dos dados = 1/36 | sacar al menos una cara con dos monedas = 3/4 | que dos dados sumen 7 = 1/6 | sacar tres cruces con tres monedas = 1/8 | sacar un as de una baraja española de 40 cartas = 1/10 | que dos dados sumen 12 o menos = 1 | x: la probabilidad de {} es []
+* ¿Qué significa un coeficiente de correlación de {}? | 0,95 = una relación directa muy fuerte | −0,9 = una relación inversa muy fuerte | 0,05 = que casi no hay relación lineal | 1 = que todos los puntos están en una recta creciente | −1 = que todos los puntos están en una recta decreciente | x: un coeficiente de {} significa []
+= función a trozos | la que tiene una fórmula distinta según el valor de x
+= punto de corte | lugar en el que la gráfica toca un eje
+= función continua | la que se dibuja sin levantar el lápiz
+= factorial | producto de un número natural por todos los anteriores hasta el 1
+= espacio muestral | conjunto de todos los resultados posibles
+= suceso contrario | el que ocurre cuando no ocurre el primero
+= diagrama de árbol | dibujo con ramas para contar casos en varios pasos
+= desviación típica | medida de cuánto se alejan los datos de la media
+> Ordena de menos a más probable | sacar dos seises con dos dados | sumar 7 con dos dados | sacar cara con una moneda | sacar al menos una cara con dos monedas | x: 1/36, 1/6, 1/2 y 3/4
+& ¿Son independientes los sucesos? | Independientes: lanzar un dado dos veces, lanzar una moneda y un dado | Dependientes: sacar dos cartas sin devolver la primera, sacar dos bolas sin reponer | x: sin devolver la primera, la segunda extracción cambia
+## matesl 0
+* ¿Cuánto es {}? | el 10 % de 250 = 25 | el 25 % de 80 = 20 | el 5 % de 300 = 15 | el 50 % de 64 = 32 | el 21 % de 100 = 21 | el 75 % de 40 = 30 | el 200 % de 6 = 12 | x: {} es []
+* ¿Por qué número se multiplica un precio para {}? | subirlo un 21 % = 1,21 | rebajarlo un 20 % = 0,80 | subirlo un 4 % = 1,04 | rebajarlo un 35 % = 0,65 | rebajarlo un 5 % = 0,95 | subirlo un 100 % = 2 | x: para {} se multiplica por []
+* ¿Cuánto cuesta un artículo de {}? | 50 € con un 10 % de descuento = 45 € | 80 € con un 25 % de descuento = 60 € | 100 € más un 21 % de IVA = 121 € | 200 € con un 30 % de descuento = 140 € | 40 € más un 10 % de IVA = 44 € | 60 € a mitad de precio = 30 € | x: un artículo de {} cuesta []
+* ¿Qué interés simple producen {}? | 1.000 € al 3 % durante 1 año = 30 € | 2.000 € al 2 % durante 2 años = 80 € | 500 € al 4 % durante 3 años = 60 € | 10.000 € al 1 % durante 5 años = 500 € | 300 € al 5 % durante 2 años = 30 € | x: {} producen []
+* ¿Cuál es el número {}? | 3,1416 redondeado a las centésimas = 3,14 | 2,678 redondeado a las décimas = 2,7 | 7,45 truncado a las unidades = 7 | 0,0496 redondeado a las milésimas = 0,050 | 1.487 redondeado a las centenas = 1.500 | x: el número {} es []
+* ¿Cómo se escribe {} en notación científica? | 5.600.000 = 5,6 · 10⁶ | 0,0009 = 9 · 10⁻⁴ | 120.000 = 1,2 · 10⁵ | 0,034 = 3,4 · 10⁻² | 80.000.000 = 8 · 10⁷ | x: {} se escribe []
+= IVA | impuesto que se añade al precio de los productos
+= interés compuesto | el que se calcula también sobre los intereses ya ganados
+= factor de variación | número por el que se multiplica una cantidad que sube o baja
+= número racional | el que puede escribirse como fracción de dos enteros
+= redondeo | aproximación a la cifra más cercana
+= truncamiento | aproximación que corta las cifras sin mirar las siguientes
+= cuota | cantidad que se paga en cada plazo de un préstamo
+= amortizar | devolver poco a poco un préstamo
+> Ordena los pasos para calcular un precio final | precio inicial | aplicar el descuento | sumar el IVA | precio que se paga | x: en una tienda el IVA suele estar ya incluido
+Si 4 obreros tardan 6 días, ¿cuánto tardan 8 al mismo ritmo? | 3 días | 12 días | 6 días | 2 días | Es proporcionalidad inversa: el doble de obreros, la mitad de tiempo | 12 días saldría si fuera directa, pero más obreros tardan menos
+## matesl 1
+* ¿Cómo se traduce a una ecuación «{}»? | el doble de un número más tres es once == 2x + 3 = 11 | la mitad de un número es ocho == x/2 = 8 | un número menos cinco es dos == x − 5 = 2 | el triple de un número es quince == 3x = 15 | la suma de un número y su doble es nueve == x + 2x = 9 | un número al cuadrado es dieciséis == x² = 16 | x: «{}» se escribe []
+* ¿Cuál es la solución del sistema {}? | x + y = 5, x − y = 1 == x = 3, y = 2 | x + y = 10, x − y = 4 == x = 7, y = 3 | x + y = 6, x = 2y == x = 4, y = 2 | 2x + y = 7, y = 1 == x = 3, y = 1 | x + y = 0, x − y = 8 == x = 4, y = −4 | x: el sistema {} se cumple con []
+* ¿Cuánto valen las soluciones de {}? | x² = 36 == 6 y −6 | x² − 4x = 0 == 0 y 4 | x² − 7x + 10 = 0 == 2 y 5 | x² − 4x + 3 = 0 == 1 y 3 | x² + 1 = 0 == no tiene reales | x² − 6x + 9 = 0 == 3, doble | x: la respuesta para {} es esta: []
+* ¿Dónde tiene el vértice la parábola {}? | y = x² == en (0, 0) | y = x² + 3 == en (0, 3) | y = (x − 2)² == en (2, 0) | y = x² − 4x + 3 == en (2, −1) | y = −x² + 1 == en (0, 1) | x: la parábola {} tiene el vértice []
+* ¿Qué función describe {}? | un taxi con 3 € fijos y 2 € por kilómetro == y = 2x + 3 | el precio de x cafés a 1,50 € == y = 1,5x | el área de un cuadrado de lado x == y = x² | el tiempo de un trabajo de 12 horas entre x personas == y = 12/x | una población que se duplica cada día == y = 2ˣ | un depósito de 100 L que pierde 5 L por hora == y = 100 − 5x | x: la función de {} es []
+= ecuación de primer grado | la que tiene la incógnita sin elevar a ninguna potencia
+= método de reducción | sumar o restar ecuaciones para eliminar una incógnita
+= método de igualación | despejar la misma incógnita en las dos ecuaciones
+= crecimiento exponencial | el que multiplica siempre por el mismo número en periodos iguales
+= decreciente | dicho de una función, que disminuye cuando x aumenta
+= máximo | punto en el que una función deja de crecer y empieza a bajar
+= mínimo | punto en el que una función deja de bajar y empieza a crecer
+= hipérbola | gráfica de la proporcionalidad inversa
+> Ordena los pasos para resolver un problema | leer y elegir la incógnita | plantear la ecuación | resolverla | comprobar si tiene sentido | x: una edad negativa, por ejemplo, no valdría
+& ¿Qué modelo sigue? | Lineal: precio por kilo, sueldo por horas | Exponencial: bacterias que se duplican, interés compuesto | x: el lineal suma siempre lo mismo; el exponencial multiplica
+## matesl 2
+* ¿Cuál es la mediana de {}? | 2, 3, 7 = 3 | 1, 4, 6, 9 = 5 | 5, 5, 8, 10, 12 = 8 | 10, 2, 6 = 6 | 1, 2, 3, 100 = 2,5 | 9, 7, 7, 1, 20 = 7 | x: al ordenar {}, el centro es []
+* ¿Cuál es la media de {}? | 3, 5 y 7 = 5 | 10, 20 y 30 = 20 | 4, 4, 4 y 8 = 5 | 0, 6 y 6 = 4 | 1, 2, 3 y 4 = 2,5 | 7 y 12 = 9,5 | x: la media de {} es []
+* ¿Qué probabilidad hay de sacar {}? | un número par con un dado = 1/2 | un 6 con un dado = 1/6 | una figura de una baraja de 40 cartas con 12 figuras = 3/10 | una bola roja de una bolsa con 3 rojas y 7 azules = 3/10 | un oro de una baraja de 40 cartas = 1/4 | dos caras con dos monedas = 1/4 | una vocal entre las 27 letras del abecedario = 5/27 | x: la probabilidad de sacar {} es []
+* ¿Qué medida estadística indica {}? | el valor más repetido = la moda | el valor central de los datos ordenados = la mediana | el reparto igualitario de todos los datos = la media | la distancia entre el mayor y el menor = el rango | la separación habitual respecto a la media = la desviación típica | el valor que deja por debajo el 25 % de los datos = el primer cuartil | x: [] indica {}
+* ¿Qué gráfico sirve para {}? | comparar categorías = el diagrama de barras | ver partes de un total = el diagrama de sectores | representar datos agrupados en intervalos = el histograma | mostrar la evolución de un dato en el tiempo = el gráfico de líneas | relacionar dos variables = la nube de puntos | ver cuartiles y datos atípicos = el diagrama de caja | x: para {} sirve []
+= frecuencia absoluta | número de veces que aparece un dato
+= frecuencia relativa | parte del total que representa un dato
+= dato atípico | valor muy alejado de los demás
+= muestra representativa | la que refleja bien a la población
+= sesgo | error que hace que un estudio no represente la realidad
+= correlación | relación entre dos variables que cambian juntas
+= suceso imposible | el que tiene probabilidad cero
+= tabla de contingencia | cuadro que cruza dos características para calcular probabilidades
+> Ordena de menos a más probable | sacar un 7 con un dado | sacar un 2 con un dado | sacar un número par con un dado | sacar menos de 7 con un dado | x: 0, 1/6, 1/2 y 1
+En verano aumentan a la vez la venta de helados y los ahogamientos. ¿Qué se puede concluir? | Que hay relación, pero no que una cosa cause la otra | Que los helados causan ahogamientos | Que los datos son falsos | Que no existe ninguna relación | El calor influye en las dos cosas | Correlación no significa causa
+## lengua 0
+* ¿Qué tipo de oración compuesta es «{}»? | Estudia y trabaja = coordinada copulativa | ¿Vienes o te quedas? = coordinada disyuntiva | Quería ir, pero llovía = coordinada adversativa | Llegué, vi, vencí = yuxtapuesta | Me gusta que cantes = subordinada sustantiva | El perro que ladra es mío = subordinada de relativo | Te llamaré cuando llegue = subordinada temporal | Si llueve, no salimos = subordinada condicional | No vino porque estaba enfermo = subordinada causal | x: «{}» es una oración []
+* ¿Qué relación expresa el nexo «{}»? | aunque = concesión | para que = finalidad | puesto que = causa | así que = consecuencia | a no ser que = condición | mientras = tiempo | pero = oposición | como si = modo y comparación imaginaria | x: «{}» expresa []
+* ¿Qué función hace la subordinada en «{}»? | Me alegra que vengas = sujeto | Dijo que vendría = complemento directo | Me acuerdo de que llovía = complemento de régimen | Estoy segura de que aprobarás = complemento del adjetivo | Tengo la sensación de que miente = complemento del nombre | Lo importante es que estés bien = atributo | x: en «{}» la subordinada es []
+* ¿Qué significa la perífrasis de «{}»? | Tengo que estudiar = obligación | Voy a salir = futuro cercano | Está lloviendo = acción en desarrollo | Volvió a llamar = repetición | Dejó de fumar = final de una acción | Se echó a reír = comienzo repentino | Deben de ser las ocho = probabilidad | x: en «{}» la perífrasis indica []
+* ¿Qué palabra completa bien «{}»? | No sé ___ no vino ayer = por qué | No vino ___ estaba enferma = porque | No entiendo el ___ de su enfado = porqué | La causa ___ luchaban era justa = por que | x: en «{}» se escribe «[]»
+= oración simple | la que tiene un solo predicado
+= coordinación distributiva | unión de oraciones que alternan, como «ya… ya…»
+= subordinada adverbial | la que expresa tiempo, lugar, causa o condición
+= pronombre relativo | palabra que enlaza y sustituye a un nombre anterior
+= oración reflexiva | la que tiene un sujeto que hace y recibe la acción
+= oración recíproca | la que expresa una acción que dos sujetos se hacen entre sí
+= leísmo | uso de «le» en lugar de «lo» o «la» como complemento directo
+= laísmo | uso de «la» en lugar de «le» como complemento indirecto
+> Ordena la oración compuesta | Aunque | estaba cansada, | terminó | el trabajo | a tiempo | x: la concesiva indica un obstáculo que no impide la acción
+& ¿Explicativa o especificativa? | Explicativa: Los alumnos, que estudiaron, aprobaron; Mi casa, que es vieja, tiene jardín | Especificativa: Los alumnos que estudiaron aprobaron; La casa que es vieja tiene jardín | x: la explicativa va entre comas y se refiere a todos
+## lengua 1
+* ¿Qué tipo de argumento es «{}»? | Según la OMS, caminar previene enfermedades = de autoridad | El 80 % de los encuestados lo aprueba = de datos | Como me pasó a mí el año pasado… = de experiencia personal | Una empresa es como un barco: necesita rumbo = de analogía | Todo el mundo sabe que es así = de la mayoría, poco fiable | x: «{}» es un argumento []
+* ¿Qué significa la expresión «{}»? | dar en el clavo = acertar | estar en las nubes = estar distraído | irse por las ramas = desviarse del tema | tirar la toalla = rendirse | ser pan comido = ser muy fácil | quedarse en blanco = olvidar lo que se sabía | poner la mano en el fuego = confiar plenamente | tomar el pelo = burlarse | x: «{}» significa []
+* ¿Qué fenómeno léxico hay entre {}? | «banco» de sentarse y «banco» de dinero = polisemia | «vaca» y «baca» = homofonía | «subir» y «ascender» = sinonimia | «encender» y «apagar» = antonimia | «flor» y «rosa» = hiperonimia | «rueda» y «coche» = meronimia, la parte y el todo | x: entre {} hay []
+* ¿Qué palabra es el equivalente español de «{}»? | email = correo electrónico | influencer = influente | feedback = respuesta o comentarios | ticket = tique | link = enlace | hobby = afición | parking = aparcamiento | selfie = autofoto | x: en lugar de «{}» se puede decir «[]»
+* ¿Qué subgénero de texto es {}? | el que pide algo a una administración = la solicitud | el que recoge lo tratado en una reunión = el acta | el que resume la formación y experiencia de una persona = el currículum | el que fija derechos y deberes entre dos partes = el contrato | el que expresa una queja formal sobre un servicio = la reclamación | el que presenta a un candidato a un empleo = la carta de presentación | x: {} es []
+= texto expositivo | el que explica un tema con objetividad
+= texto argumentativo | el que defiende una opinión con razones
+= tesis | opinión que defiende quien escribe
+= contraargumento | razón que rebate la opinión contraria
+= infografía | combinación de imágenes y texto breve para explicar algo
+= plagio | uso de ideas o textos ajenos sin citar al autor
+= registro coloquial | uso informal de la lengua entre personas de confianza
+= elipsis | supresión de palabras que se entienden por el contexto
+> Ordena un texto argumentativo | presentación del tema | tesis | argumentos | conclusión | x: la conclusión refuerza la tesis
+& ¿Objetivo o subjetivo? | Objetivo: mide 1,80 m, nació en 1999, hay tres ventanas | Subjetivo: es guapísimo, da miedo, parece triste | x: lo objetivo se puede comprobar
+## lengua 2
+* ¿Quién escribió «{}»? | Don Juan Tenorio = José Zorrilla | El estudiante de Salamanca = José de Espronceda | La Regenta = Leopoldo Alas, «Clarín» | Fortunata y Jacinta = Benito Pérez Galdós | Los pazos de Ulloa = Emilia Pardo Bazán | Luces de bohemia = Ramón María del Valle-Inclán | Niebla = Miguel de Unamuno | El árbol de la ciencia = Pío Baroja | Campos de Castilla = Antonio Machado | La casa de Bernarda Alba = Federico García Lorca | Marinero en tierra = Rafael Alberti | Platero y yo = Juan Ramón Jiménez | La familia de Pascual Duarte = Camilo José Cela | Nada = Carmen Laforet | Cinco horas con Mario = Miguel Delibes | Cien años de soledad = Gabriel García Márquez | Azul… = Rubén Darío | x: «{}» es de []
+* ¿A qué movimiento pertenece {}? | Gustavo Adolfo Bécquer = al Romanticismo | Benito Pérez Galdós = al Realismo | Rubén Darío = al Modernismo | Pío Baroja = a la Generación del 98 | Federico García Lorca = a la Generación del 27 | José Ortega y Gasset = al Novecentismo | x: {} pertenece []
+* ¿Qué vanguardia se caracteriza por {}? | expresar el mundo de los sueños = el surrealismo | descomponer la realidad en formas geométricas = el cubismo | admirar las máquinas y la velocidad = el futurismo | buscar el absurdo y la provocación = el dadaísmo | basar el poema en metáforas encadenadas y eliminar lo sentimental = el ultraísmo | x: {} es propio de esta vanguardia: []
+* ¿Qué personaje aparece en «{}»? | Luces de bohemia = Max Estrella | La casa de Bernarda Alba = Adela | La Regenta = Ana Ozores | Nada = Andrea | Cinco horas con Mario = Carmen Sotillo | Niebla = Augusto Pérez | El árbol de la ciencia = Andrés Hurtado | x: en «{}» aparece []
+* ¿Qué autora o autor ganó el Premio Nobel de Literatura en {}? | 1904 = José Echegaray | 1922 = Jacinto Benavente | 1956 = Juan Ramón Jiménez | 1977 = Vicente Aleixandre | 1989 = Camilo José Cela | 2010 = Mario Vargas Llosa | 1945 = Gabriela Mistral | 1982 = Gabriel García Márquez | x: en {} lo ganó []
+= realismo mágico | corriente que mezcla lo cotidiano y lo fantástico con naturalidad
+= novela social | relato de los años cincuenta que denuncia las injusticias
+= tremendismo | corriente de posguerra que muestra lo más violento y crudo
+= poesía pura | la que busca lo esencial y elimina lo anecdótico
+= Las Sinsombrero | mujeres artistas e intelectuales de la Generación del 27
+= greguería | frase breve de Gómez de la Serna que une humor y metáfora
+= literatura del exilio | la que escribieron quienes salieron de España tras la Guerra Civil
+= costumbrismo | descripción de tipos y hábitos populares del siglo XIX
+> Ordena las obras en el tiempo | Don Juan Tenorio | La Regenta | Luces de bohemia | Nada | x: 1844, 1884-1885, 1920 y 1945
+& ¿Qué género es? | Poesía: Campos de Castilla, Romancero gitano | Teatro: Bodas de sangre, Luces de bohemia | Novela: Nada, Niebla | x: Romancero gitano y Bodas de sangre son de García Lorca
+## ingles 0
+* Choose the correct ending for «{}» | If you heat ice, = it melts. | If it rains tomorrow, = we will stay at home. | If I were rich, = I would buy a boat. | If you had told me, = I would have helped you. | x: «{} []»
+* What does «{}» mean? | turn up = arrive | put up with = tolerate | get over = recover from | bring up = raise children | work out = find a solution | let down = disappoint | show off = try to impress people | drop out = leave school or college early | x: «{}» means «[]»
+* Which word completes «{}»? | I'm used to ___ early. = getting up | I used to ___ early when I was ten. = get up | I'd rather ___ at home. = stay | It's no use ___ about it. = worrying | I look forward to ___ you. = seeing | She made me ___ the room. = tidy | x: en «{}» encaja «[]»
+* What is the person's job? «{}» | She designs buildings. = an architect | He repairs pipes and taps. = a plumber | She defends people in court. = a lawyer | He looks after people's teeth. = a dentist | She puts out fires. = a firefighter | He writes news stories. = a journalist | She checks companies' accounts. = an accountant | x: «{}» describe a []
+* How do you say «{}» in English? | tener éxito = to succeed | darse cuenta = to realise | apoyar = to support | asistir a clase = to attend a class | actualmente = at the moment | en realidad = actually | sensato = sensible | sensible = sensitive | x: «{}» se dice «[]»
+= apprentice | a young person who learns a job by working
+= interview | a meeting to decide if someone gets a job
+= retire | to stop working because of your age
+= self-confident | sure about your own abilities
+= ambitious | having a strong wish to be successful
+= tuition fees | money you pay for your classes
+= skills | abilities that you learn with practice
+= shift | a period of work in a factory or hospital
+> Ordena la frase | I | had | already | left | when | she | called | x: la acción anterior va en pasado perfecto
+She has been ___ English for five years. | learning | learned | learn | to learn | El presente perfecto continuo lleva «been» y la forma en -ing | «Learned» iría sin «been»
+I wish I ___ that yesterday. | hadn't said | didn't say | don't say | haven't said | Para lamentar algo pasado se usa «wish» con pasado perfecto | «Didn't say» serviría para el presente, no para «yesterday»
+## ingles 1
+* Put into the passive: «{}» | Shakespeare wrote Hamlet. = Hamlet was written by Shakespeare. | Someone has stolen my bike. = My bike has been stolen. | They will open the shop. = The shop will be opened. | People speak French here. = French is spoken here. | They were painting the wall. = The wall was being painted. | They can solve it. = It can be solved. | x: la pasiva de «{}» es «[]»
+* What does the modal express in «{}»? | You must be tired. = a logical deduction | You must wear a helmet. = an obligation | You mustn't smoke here. = a prohibition | You needn't come. = no necessity | He might come later. = a possibility | You should have called. = a criticism about the past | Could you help me? = a polite request | x: en «{}» el modal expresa esto: []
+* What is the opposite of «{}»? | honest = dishonest | legal = illegal | responsible = irresponsible | possible = impossible | visible = invisible | fair = unfair | agree = disagree | understand = misunderstand | x: el contrario de «{}» es «[]»
+* Who or what is {}? | a person who steals = a thief | a person who sees a crime = a witness | a person who decides in court = a judge | the group of people who decide if someone is guilty = a jury | a person who breaks into houses = a burglar | money you pay as a punishment = a fine | x: {} is []
+* Which connector means «{}»? | por lo tanto = therefore | a pesar de = despite | además = moreover | mientras que = whereas | debido a = due to | para que = so that | en cambio = instead | x: «{}» se dice «[]»
+= moody | having feelings that change quickly and often
+= easy-going | relaxed and not easily worried
+= self-centred | interested only in yourself
+= outgoing | friendly and happy to meet people
+= crime | an act that is against the law
+= evidence | facts or objects that show something is true
+= prison | the building where criminals are kept
+= ban | to say officially that something is not allowed
+> Ordena la frase | My | car | is | being | repaired | at | the | moment | x: pasiva del presente continuo: «is being» y participio
+He can't ___ seen us; he was abroad. | have | has | had | be | Detrás de un modal se usa «have» sin cambiar | «Has» no se usa nunca después de un modal
+The man was accused ___ stealing. | of | for | with | to | Se dice «accuse someone of something» | «For» va con «arrested for»
+## ingles 2
+* Report the sentence: {} | «Open the door», she told me. = She told me to open the door. | «Don't run», she told me. = She told me not to run. | «Where do you live?», she asked. = She asked me where I lived. | «Are you ready?», she asked. = She asked me if I was ready. | «I saw Tom yesterday», she said. = She said she had seen Tom the day before. | «I'll call you tomorrow», she said. = She said she would call me the next day. | x: en estilo indirecto: {} []
+* Which reporting verb fits «{}»? | I'm sorry I'm late. = apologise | Let's go to the cinema. = suggest | I'll carry your bag. = offer | I didn't do it! = deny | You should rest. = advise | I promise I'll write. = promise | Don't touch it, it's hot! = warn | x: para contar «{}» se usa «[]»
+* What does «{}» mean? | to go viral = to spread quickly online | to keep an eye on = to watch carefully | to be on the same page = to agree | to hit the nail on the head = to be exactly right | to get cold feet = to become too nervous to do something | to call it a day = to stop working | to see eye to eye = to have the same opinion | x: «{}» means «[]»
+* Which noun comes from the verb «{}»? | inform = information | decide = decision | choose = choice | grow = growth | govern = government | behave = behaviour | fail = failure | arrive = arrival | x: de «{}» se forma «[]»
+* Which prefix or word completes «{}»? | to ___estimate (to think it is less) = under | to ___sleep (to sleep too long) = over | to ___write (to write again) = re | ___aware (not conscious) = un | ___national (between countries) = inter | x: en «{}» encaja «[]»
+= broadcast | to send out a programme on radio or television
+= bias | unfair support for one side
+= source | person or document that gives information
+= privacy | the right to keep your life and data to yourself
+= poverty | the situation of being very poor
+= charity | an organisation that helps people in need
+= homeless | without a place to live
+= equality | the same rights for everybody
+> Ordena la frase | She | wanted | to | know | where | I | had | been | x: en la pregunta indirecta el sujeto va antes del verbo
+& ¿Nombre o verbo? | Noun: advice, effect, loss | Verb: advise, affect, lose | x: «advice» es el consejo y «advise», aconsejar
+The house ___ we lived in was tiny. | which | where | who | whose | El verbo lleva ya «in», así que se usa «which» | «Where» valdría sin la preposición: «the house where we lived»
+## historia 0
+* ¿Qué ocurrió en {}? | 1789 = fue tomada la Bastilla | 1793 = fue ejecutado Luis XVI | 1804 = Napoleón se coronó emperador | 1808 = comenzó la guerra de la Independencia española | 1812 = se aprobó la Constitución de Cádiz | 1815 = Napoleón fue derrotado en Waterloo | 1848 = estallaron revoluciones por media Europa | 1871 = se proclamó el Imperio alemán | x: en {} []
+* ¿Qué aportó o inventó {}? | James Watt = la máquina de vapor mejorada | George Stephenson = una locomotora práctica | Thomas Edison = una bombilla duradera | Alexander Graham Bell = la patente del teléfono | Louis Pasteur = la vacuna contra la rabia | Charles Darwin = la teoría de la selección natural | Karl Benz = el automóvil de gasolina | x: a {} se le atribuye []
+* ¿Qué defendía {}? | el liberalismo = las libertades individuales y una constitución | el marxismo = la revolución obrera y el fin de la propiedad privada de las fábricas | el anarquismo = una sociedad sin Estado | el nacionalismo = que cada nación tenga su propio Estado | el absolutismo = que el rey tenga todo el poder | el sufragismo = el derecho de voto de las mujeres | x: {} defendía []
+* ¿Quién {}? | dirigió la unificación alemana = Otto von Bismarck | fue el primer rey de Italia unificada = Víctor Manuel II | desembarcó en Sicilia con los camisas rojas = Giuseppe Garibaldi | escribió «El capital» = Karl Marx | dirigió el Terror jacobino = Maximilien Robespierre | liberó varios países de Sudamérica = Simón Bolívar | escribió la Declaración de los Derechos de la Mujer y de la Ciudadana = Olympe de Gouges | x: [] {}
+* ¿Qué artista u obra es de {}? | Romanticismo = La Libertad guiando al pueblo, de Delacroix | Realismo = Las espigadoras, de Millet | Impresionismo = Impresión, sol naciente, de Monet | Neoclasicismo = El juramento de los Horacios, de David | x: una obra propia del {} es []
+= Estados Generales | asamblea francesa con los tres estamentos
+= Restauración | vuelta de los reyes absolutos tras la derrota napoleónica
+= sufragio universal | derecho de voto de todas las personas adultas
+= ludismo | movimiento obrero que destruía máquinas
+= cartismo | movimiento inglés que pidió el voto para los trabajadores
+= capitalismo | sistema basado en la propiedad privada, el mercado y el beneficio
+= desamortización | expropiación y venta de tierras de la Iglesia y los municipios
+= Internacional | asociación de trabajadores de varios países
+> Ordena las etapas de la Revolución francesa | Asamblea Nacional | Convención | Directorio | Consulado de Napoleón | x: la Convención proclamó la República en 1792
+& ¿Causa o consecuencia de la Revolución Industrial? | Causa: aumento de población, mejoras agrícolas, capital del comercio | Consecuencia: crecimiento de las ciudades, clase obrera, contaminación | x: las causas son anteriores a las fábricas
+## historia 1
+* ¿Qué ocurrió en {}? | 1914 = fue asesinado el archiduque Francisco Fernando | 1917 = triunfó la Revolución rusa | 1919 = se firmó el Tratado de Versalles | 1929 = se hundió la Bolsa de Nueva York | 1933 = Hitler llegó al poder | 1936 = comenzó la Guerra Civil española | 1939 = Alemania invadió Polonia | 1945 = terminó la Segunda Guerra Mundial | x: en {} []
+* ¿Quién fue {}? | el dictador de la Italia fascista = Benito Mussolini | el líder de la Revolución de Octubre = Lenin | el dirigente de la URSS durante la Segunda Guerra Mundial = Iósif Stalin | el primer ministro británico en la guerra contra Hitler = Winston Churchill | el presidente de Estados Unidos del New Deal = Franklin D. Roosevelt | el último zar de Rusia = Nicolás II | el dictador español entre 1923 y 1930 = Miguel Primo de Rivera | x: {} fue []
+* ¿Qué potencia colonial dominaba {}? | la India = el Reino Unido | Argelia = Francia | el Congo = Bélgica | Indonesia = los Países Bajos | Angola = Portugal | Libia desde 1911 = Italia | Filipinas hasta 1898 = España | x: [] dominaba {}
+* ¿Qué fue {}? | el desembarco de Normandía = la llegada de los Aliados a la Francia ocupada | la batalla de Stalingrado = la derrota que frenó el avance alemán en la URSS | el ataque a Pearl Harbor = la agresión japonesa que metió a Estados Unidos en la guerra | la Noche de los Cristales Rotos = el ataque nazi contra comercios y sinagogas judías | la batalla de Inglaterra = el intento alemán de dominar el cielo británico | la conferencia de Yalta = la reunión de los Aliados para organizar la posguerra | x: {} fue []
+* ¿Qué hizo {}? | la Segunda República española = aprobar el voto femenino | la Sociedad de Naciones = intentar mantener la paz entre guerras | la Triple Alianza = unir a Alemania, Austria-Hungría e Italia | la Triple Entente = unir a Francia, Rusia y el Reino Unido | la Gestapo = perseguir a los opositores al nazismo | x: una tarea de {} fue []
+= paz armada | periodo de tensión y rearme anterior a 1914
+= totalitarismo | sistema en el que el Estado controla toda la vida social
+= antisemitismo | odio hacia los judíos
+= crac | hundimiento brusco de la Bolsa
+= hiperinflación | subida descontrolada de los precios, como en Alemania en 1923
+= guerra relámpago | ataque rápido con tanques y aviones
+= genocidio | exterminio planificado de un grupo humano
+= metrópoli | país que domina una colonia
+= frente popular | alianza electoral de partidos de izquierda
+> Ordena los hechos | asesinato de Sarajevo | Revolución rusa | Tratado de Versalles | crac de 1929 | invasión de Polonia | x: 1914, 1917, 1919, 1929 y 1939
+& ¿De qué guerra es? | Primera Guerra Mundial: Verdún, trincheras, gas mostaza | Segunda Guerra Mundial: Stalingrado, Normandía, Hiroshima | x: la primera terminó en 1918 y la segunda en 1945
+## historia 2
+* ¿Qué ocurrió en {}? | 1948 = se aprobó la Declaración Universal de Derechos Humanos | 1957 = se firmó el Tratado de Roma | 1961 = se levantó el Muro de Berlín | 1969 = el ser humano pisó la Luna | 1975 = murió Franco | 1978 = se aprobó la Constitución española | 1986 = España entró en la Comunidad Económica Europea | 1989 = cayó el Muro de Berlín | 1991 = desapareció la URSS | 2001 = fueron atacadas las Torres Gemelas | x: en {} []
+* ¿Quién {}? | dirigió la independencia de la India con la no violencia = Mahatma Gandhi | fue el primer presidente negro de Sudáfrica = Nelson Mandela | impulsó la perestroika en la URSS = Mijaíl Gorbachov | fue el primer presidente elegido tras la dictadura en España = Adolfo Suárez | dirigió la lucha por los derechos civiles en Estados Unidos = Martin Luther King | dirigió la Revolución cubana = Fidel Castro | proclamó la República Popular China = Mao Zedong | x: [] {}
+* ¿Qué fue {}? | el Plan Marshall = la ayuda económica de Estados Unidos a Europa occidental | el Pacto de Varsovia = la alianza militar del bloque comunista | la crisis de los misiles = el momento de mayor tensión nuclear, en Cuba en 1962 | la crisis del petróleo = la fuerte subida del precio del crudo en 1973 | los Pactos de la Moncloa = los acuerdos económicos de la Transición | el Plan de Estabilización = la apertura de la economía franquista en 1959 | x: {} fue []
+* ¿Qué institución de la Unión Europea {}? | es elegida directamente por los ciudadanos = el Parlamento Europeo | propone las leyes y vela por su cumplimiento = la Comisión Europea | reúne a los jefes de Estado o de Gobierno = el Consejo Europeo | resuelve los conflictos sobre las leyes europeas = el Tribunal de Justicia | decide la política monetaria del euro = el Banco Central Europeo | x: [] {}
+* ¿Qué función tiene en España {}? | las Cortes Generales = aprobar las leyes | el Gobierno = dirigir la política | el Tribunal Constitucional = comprobar que las leyes respetan la Constitución | el Defensor del Pueblo = atender las quejas de los ciudadanos ante la Administración | el rey = representar al Estado | x: la función de {} es []
+= telón de acero | frontera simbólica entre la Europa occidental y la comunista
+= Tercer Mundo | nombre que se dio a los países que no eran de ningún bloque ni estaban desarrollados
+= política de bloques | división del mundo entre dos superpotencias
+= estado del bienestar | modelo que garantiza sanidad, educación y pensiones
+= consenso | acuerdo entre fuerzas políticas distintas
+= tecnócrata | ministro elegido por sus conocimientos económicos o técnicos
+= espacio Schengen | zona europea sin controles en las fronteras interiores
+= terrorismo | uso de la violencia para causar miedo con fines políticos
+> Ordena a los presidentes del Gobierno | Adolfo Suárez | Leopoldo Calvo-Sotelo | Felipe González | José María Aznar | José Luis Rodríguez Zapatero | x: después gobernó Mariano Rajoy
+& ¿De qué etapa es cada hecho? | Franquismo: cartillas de racionamiento, Plan de Estabilización | Transición: Pactos de la Moncloa, Ley para la Reforma Política | Democracia: entrada en la CEE, llegada del euro | x: Franco murió en 1975
+## latin 0
+* ¿Qué significa en castellano la palabra latina «{}»? | puella = niña | dominus = señor | aqua = agua | bellum = guerra | rex = rey | mater = madre | miles = soldado | urbs = ciudad | puer = niño | terra = tierra | x: «{}» significa []
+* ¿Qué función hace normalmente {}? | el nominativo = sujeto o atributo | el acusativo = complemento directo | el genitivo = complemento del nombre | el dativo = complemento indirecto | el ablativo = complemento circunstancial | el vocativo = llamada o apelación | x: {} hace de []
+* ¿Qué forma del singular es «{}»? | rosam = acusativo de rosa | rosae, en «folium rosae» = genitivo de rosa | dominum = acusativo de dominus | domino, en «cum domino» = ablativo de dominus | domine = vocativo de dominus | x: «{}» es []
+* ¿Qué significa el verbo latino «{}»? | amo = amar | video = ver | lego = leer | audio = oír | scribo = escribir | venio = venir | sum = ser o estar | habeo = tener | x: «{}» significa []
+* ¿Cómo se traduce «{}»? | amamus = amamos | amant = aman | amas = amas | amat = ama | amatis = amáis | amabam = amaba yo | x: «{}» se traduce por «[]»
+* ¿Cuánto vale el número romano {}? | IV = 4 | IX = 9 | XL = 40 | XC = 90 | CD = 400 | XIV = 14 | MMXXVI = 2026 | LVIII = 58 | x: {} vale []
+= desinencia | terminación que indica el caso de un nombre o la persona de un verbo
+= género neutro | el que no es masculino ni femenino
+= enunciado | forma de citar una palabra latina en el diccionario
+= indoeuropeo | lengua antigua de la que proceden el latín y el griego
+= abecedario latino | sistema de letras que heredamos de Roma
+= conjugación | grupo de verbos con la misma vocal final en el tema
+> Ordena los casos como se suelen estudiar | nominativo | vocativo | acusativo | genitivo | dativo | ablativo | x: es el orden habitual en los libros españoles
+¿Cuál es el verbo de «Poeta fabulam narrat»? | Narrat | Poeta | Fabulam | No tiene | Significa «El poeta cuenta una fábula» | «Poeta» es el sujeto y «fabulam» el complemento directo
+¿Cuántas declinaciones tiene el latín? | Cinco | Seis | Tres | Cuatro | Cada nombre pertenece a una | Seis son los casos
+## latin 1
+* ¿Qué significa el latinismo «{}»? | carpe diem = aprovecha el momento | ex aequo = empatados | in situ = en el mismo lugar | motu proprio = por iniciativa propia | in extremis = en el último momento | curriculum vitae = historial de una persona | quid pro quo = una cosa por otra | sine die = sin fecha fijada | per capita = por persona | vox populi = algo que todos saben | x: «{}» significa []
+* ¿Qué palabra latina dio «{}»? | hijo = filium | ojo = oculum | noche = noctem | llave = clavem | agua = aquam | leche = lactem | fuego = focum | puerta = portam | x: «{}» viene de «[]»
+* ¿Qué significa la raíz latina de «{}»? | acuático = agua | bélico = guerra | filial = hijo | nocturno = noche | pluvial = lluvia | fraterno = hermano | capilar = cabello | equino = caballo | x: la raíz de «{}» significa []
+* ¿Qué significa el prefijo latino de «{}»? | submarino = debajo | bilateral = dos | circunferencia = alrededor | posponer = después | intramuros = dentro | contradecir = en contra | multicolor = muchos | ultramar = más allá | x: el prefijo de «{}» significa []
+* ¿Qué cambio se ve en el paso de «{}»? | portam a puerta = la o breve tónica da ue | terram a tierra = la e breve tónica da ie | filium a hijo = la f inicial pasa a h | noctem a noche = el grupo ct da ch | clavem a llave = el grupo cl inicial da ll | lupum a lobo = la p entre vocales se hace b | annum a año = la doble n da ñ | x: en el paso de {}, []
+* ¿Qué palabra culta forma doblete con «{}»? | ojo = óculo | delgado = delicado | entero = íntegro | caldo = cálido | frío = frígido | raudo = rápido | x: «{}» y «[]» vienen de la misma palabra latina
+= lengua romance | la que procede del latín
+= semicultismo | palabra que solo cambió en parte desde su origen
+= sustrato | lengua anterior que deja huella en la que la sustituye
+= diptongación | paso de una vocal a dos en la misma sílaba
+= sonorización | paso de p, t, c entre vocales a b, d, g
+= latín clásico | lengua escrita y cuidada de Cicerón o Virgilio
+> Ordena de más antiguo a más moderno | indoeuropeo | latín | romance castellano | español actual | x: el latín vulgar se fue transformando poco a poco
+& ¿Patrimonial o cultismo? | Patrimonial: hierro, oreja, lleno | Cultismo: férreo, aurícula, pleno | x: la patrimonial cambió más por el uso diario
+## latin 2
+* ¿De qué se ocupaba el dios o la diosa {}? | Júpiter = del cielo y el trueno | Neptuno = del mar | Marte = de la guerra | Venus = del amor | Minerva = de la sabiduría | Mercurio = del comercio y los mensajes | Baco = del vino | Diana = de la caza | Vulcano = del fuego y la forja | x: {} se ocupaba []
+* ¿Qué ciudad actual corresponde a {}? | Emerita Augusta = Mérida | Caesaraugusta = Zaragoza | Tarraco = Tarragona | Hispalis = Sevilla | Barcino = Barcelona | Corduba = Córdoba | Legio = León | Lucus Augusti = Lugo | x: {} es la actual []
+* ¿Para qué servía {}? | el anfiteatro = para las luchas de gladiadores | el circo = para las carreras de carros | el teatro = para representar comedias y tragedias | las termas = para bañarse y relacionarse | la basílica = para la justicia y los negocios | el acueducto = para llevar agua a la ciudad | el arco de triunfo = para recordar una victoria | x: {} servía []
+* ¿Quién fue {}? | el general que conquistó la Galia = Julio César | el primer emperador = Augusto | el cartaginés que cruzó los Alpes con elefantes = Aníbal | el emperador que levantó un muro en Britania = Adriano | el emperador que permitió el cristianismo en el año 313 = Constantino | el esclavo que dirigió una gran rebelión = Espartaco | el orador que denunció a Catilina = Cicerón | x: {} fue []
+* ¿Qué monumento romano está en {}? | Segovia = el acueducto | Mérida = el teatro romano mejor conservado de España | Lugo = la muralla romana completa | Roma = el Coliseo | Nimes = el Pont du Gard, muy cerca de la ciudad | Alcántara = el puente sobre el Tajo | x: en {} está []
+* ¿Qué hacía {} en Roma? | el cónsul = gobernar durante un año junto a otro igual | el pretor = administrar justicia | el censor = contar a los ciudadanos y vigilar las costumbres | el tribuno de la plebe = defender a los plebeyos | el edil = cuidar las calles, los mercados y los juegos | x: {} se encargaba de []
+= liberto | antiguo esclavo que ha conseguido la libertad
+= toga | prenda propia del ciudadano romano
+= legión | gran unidad del ejército romano
+= pater familias | varón con autoridad sobre toda la casa
+= lares | dioses protectores del hogar
+= calzada | camino empedrado que unía las ciudades
+= mosaico | dibujo hecho con piedrecitas de colores
+= mare nostrum | nombre que daban los romanos al Mediterráneo
+> Ordena los hechos | fundación de Roma | comienzo de la República | muerte de Julio César | caída del Imperio de Occidente | x: 753 a. C., 509 a. C., 44 a. C. y 476
+& ¿Diversión o religión? | Espectáculo: carreras de carros, gladiadores, teatro | Religión: templo, vestales, augures | x: los augures interpretaban el vuelo de las aves
+## economia 0
+* ¿Qué pasa en un mercado cuando {}? | sube el precio y lo demás no cambia = se demanda menos cantidad | baja mucho el precio de un producto = los vendedores ofrecen menos | hay más oferta que demanda = el precio tiende a bajar | hay más demanda que oferta = el precio tiende a subir | la oferta y la demanda coinciden = se alcanza el equilibrio | x: cuando {}, []
+* ¿Qué factor de producción es {}? | un bosque que se explota = tierra | la jornada de una enfermera = trabajo | la maquinaria de una fábrica = capital | la iniciativa de quien organiza un negocio = capacidad empresarial | x: {} es un ejemplo de este factor: []
+* ¿Cómo se llama el mercado con {}? | un solo comprador = monopsonio | un solo vendedor y ningún sustitutivo = monopolio | unos pocos vendedores grandes = oligopolio | muchísimos vendedores de un producto idéntico = competencia perfecta | muchos vendedores de productos parecidos con marcas distintas = competencia monopolística | x: el mercado con {} se llama []
+* ¿Cómo se clasifica {}? | el pan, que se consume y se acaba = como bien de consumo no duradero | un frigorífico para casa = como bien de consumo duradero | un horno de panadería = como bien de capital | el aire que respiramos = como bien libre | la harina para hacer pan = como bien intermedio | x: {} se clasifica []
+& ¿Qué relación hay entre los dos bienes? | Sustitutivos: café y té, mantequilla y margarina | Complementarios: coche y gasolina, impresora y cartuchos | Independientes: pan y calcetines, paraguas y manzana | x: si sube el precio de un bien, se compra más su sustitutivo y menos su complementario
+* ¿Quién decide qué se produce en una economía {}? | de mercado = las empresas y los consumidores | planificada = el Estado | mixta = el mercado con intervención del Estado | tradicional = la costumbre | x: en una economía {} decide []
+= necesidad | sensación de carencia unida al deseo de satisfacerla
+= microeconomía | parte de la economía que estudia a familias y empresas
+= macroeconomía | parte de la economía que estudia un país en conjunto
+= especialización | reparto de tareas para producir más
+= productividad | producción obtenida por cada trabajador u hora de trabajo
+= precio de equilibrio | el que iguala lo que se ofrece y lo que se demanda
+= externalidad | efecto de una actividad sobre otros que no está en el precio
+= coste irrecuperable | gasto ya hecho que no debe influir en la decisión
+> Ordena una decisión económica | detectar la necesidad | ver las alternativas | comparar costes y beneficios | elegir | x: lo que se deja de lado es el coste de oportunidad
+Tienes una tarde libre y vas al cine en vez de trabajar por 30 €. ¿Cuál es el coste de oportunidad? | Los 30 € que dejas de ganar | El precio de las palomitas | Nada, porque era tiempo libre | El sueldo de un mes | Es el valor de la mejor opción que rechazas | El tiempo libre también tiene un coste si había otra alternativa
+## economia 1
+* ¿Qué es {}? | el salario bruto = el sueldo antes de descuentos | el salario neto = el dinero que se recibe tras los descuentos | el IRPF = el impuesto sobre la renta de las personas | la cotización = la aportación a la Seguridad Social | el salario mínimo interprofesional = la cantidad mínima legal por una jornada completa | la paga extra = la mensualidad adicional que se cobra en verano o Navidad | x: {} es []
+* ¿Qué producto financiero conviene a quien {}? | quiere pagar y recibir dinero cada día = una cuenta corriente | quiere comprar una casa a largo plazo = una hipoteca | quiere proteger su casa de un incendio = un seguro de hogar | quiere comprar hoy y pagar a final de mes = una tarjeta de crédito | quiere ahorrar para cuando deje de trabajar = un plan de pensiones | x: a quien {} le sirve []
+* ¿Qué característica tiene {}? | una acción = ser una parte de una empresa, con ganancia incierta | un bono del Estado = ser un préstamo al Estado a cambio de intereses | un depósito a plazo = tener el dinero guardado un tiempo fijo con interés pactado | un fondo de inversión = reunir el dinero de muchas personas para invertirlo | x: lo propio de {} es []
+* ¿Qué le ocurre a {} cuando hay inflación? | quien guarda billetes en casa = pierde poder de compra | quien debe dinero a interés fijo = devuelve un dinero que vale menos | un jubilado con pensión que no sube = puede comprar menos cosas | una lista de la compra = cuesta más euros | x: con inflación, {} []
+* ¿Qué medio de pago {}? | descuenta el dinero en el momento = la tarjeta de débito | aplaza el pago hasta otra fecha = la tarjeta de crédito | envía dinero de una cuenta a otra = la transferencia | cobra recibos de forma automática = la domiciliación | usa monedas y billetes = el efectivo | x: [] {}
+= comisión | dinero que cobra un banco por un servicio
+= euríbor | índice que se usa para calcular el interés de muchas hipotecas
+= aval | garantía de que otra persona pagará si tú no lo haces
+= fraude por suplantación | engaño en el que alguien finge ser tu banco
+= riesgo | posibilidad de perder dinero en una inversión
+= rentabilidad | ganancia que se obtiene en relación con lo invertido
+= liquidez | facilidad para convertir un bien en dinero
+= diversificar | repartir el dinero en varios sitios para reducir el riesgo
+> Ordena un presupuesto personal | anotar ingresos | restar gastos fijos | apartar el ahorro | repartir el resto en gastos variables | x: apartar el ahorro al principio ayuda a cumplirlo
+& ¿Necesidad o deseo? | Necesidad: comida, alquiler, medicinas | Deseo: videojuego nuevo, ropa de marca | x: distinguirlos ayuda a controlar el gasto
+Recibes un mensaje de «tu banco» que pide tu clave. ¿Qué haces? | No responder y llamar al banco | Enviar la clave | Pulsar el enlace | Reenviarlo a tus amigos | Ningún banco pide claves por mensaje | El enlace suele llevar a una página falsa
+## economia 2
+* ¿Qué forma tiene una empresa {}? | de una sola persona que trabaja por su cuenta = empresario individual o autónomo | con capital dividido en acciones = sociedad anónima | con capital dividido en participaciones = sociedad limitada | propiedad de sus socios, que deciden con un voto cada uno = cooperativa | x: una empresa {} es []
+* ¿Qué hace el departamento de {}? | recursos humanos = contratar y formar a los trabajadores | producción = fabricar el producto | marketing = estudiar a los clientes y dar a conocer el producto | finanzas = conseguir y controlar el dinero | compras = elegir proveedores y materiales | x: el departamento de {} se encarga de []
+* ¿Qué parte de un DAFO es {}? | un equipo muy preparado = fortaleza | la falta de dinero de la empresa = debilidad | una ayuda pública nueva para el sector = oportunidad | un competidor grande que llega a la zona = amenaza | x: {} es una []
+* ¿Qué tipo de coste o gasto de una panadería es {}? | el alquiler del local = fijo | la harina = variable | el horno, que dura años = inversión | la electricidad que gasta según lo que hornea = variable | una multa inesperada = extraordinario | x: {} es un ejemplo de coste o gasto de este tipo: []
+* ¿Cuál es el beneficio de una empresa que {}? | ingresa 1.000 € y gasta 700 € = 300 € | ingresa 500 € y gasta 600 € = −100 € | vende 100 unidades a 5 € y gasta 200 € = 300 € | vende 50 unidades a 10 € y gasta 500 € = 0 € | ingresa 2.000 € y gasta 1.200 € = 800 € | x: si {}, el resultado es []
+= plan de empresa | documento que describe un negocio y estudia si es viable
+= lienzo de modelo de negocio | esquema de nueve bloques para explicar una idea de empresa
+= cliente objetivo | grupo de personas al que se dirige un producto
+= propuesta de valor | razón por la que alguien elige tu producto
+= responsabilidad social | compromiso de la empresa con las personas y el medio ambiente
+= microfinanciación colectiva | dinero que aportan muchas personas para un proyecto
+= marca | nombre o signo que distingue un producto
+= punto muerto | nivel de ventas en el que no se gana ni se pierde
+> Ordena el pensamiento de diseño | empatizar | definir el problema | idear | prototipar | probar | x: se empieza por entender a las personas
+& ¿Ingreso o gasto? | Ingreso: venta de productos, subvención | Gasto: sueldos, publicidad, alquiler | x: el beneficio es la diferencia
+## filosofia 0
+* ¿Qué falacia hay en «{}»? | No le creas, es muy joven = ataque a la persona | Todos lo hacen, así que está bien = apelación a la mayoría | O estás conmigo o estás contra mí = falso dilema | Un médico lo dijo en un anuncio de coches = autoridad mal usada | Si te dejo salir hoy, acabarás en la cárcel = pendiente resbaladiza | Conocí a un francés antipático, así que todos lo son = generalización precipitada | x: «{}» es un ejemplo de []
+* ¿De qué se ocupa {}? | la ética = de cómo debemos actuar | la lógica = de la validez de los razonamientos | la epistemología = del conocimiento y sus límites | la estética = de la belleza y el arte | la metafísica = de la realidad en su conjunto | la filosofía política = de la justicia y el poder | la antropología filosófica = de qué es el ser humano | x: {} se ocupa []
+* ¿Qué elemento creía {} que era el origen de todo? | Tales de Mileto = el agua | Anaxímenes = el aire | Heráclito = el fuego | Demócrito = los átomos | Pitágoras = el número | x: para {} el origen era []
+* ¿Quién dijo «{}»? | Solo sé que no sé nada = Sócrates, según Platón | Pienso, luego existo = René Descartes | El hombre es un lobo para el hombre = Thomas Hobbes | Yo soy yo y mi circunstancia = José Ortega y Gasset | Atrévete a saber = Immanuel Kant | No se nace mujer: se llega a serlo = Simone de Beauvoir | x: «{}» es una frase de []
+* ¿Qué tipo de razonamiento va {}? | de lo general a un caso particular = deductivo | de varios casos a una ley general = inductivo | de una semejanza a una conclusión probable = por analogía | de unos hechos a la mejor explicación posible = abductivo | x: el que va {} se llama []
+= mayéutica | método de Sócrates que ayuda a descubrir la verdad con preguntas
+= conclusión | afirmación que se saca de las premisas
+= tautología | afirmación siempre verdadera por su forma
+= paradoja | enunciado que parece contradecirse
+= prejuicio | juicio formado antes de conocer algo bien
+= racionalismo | corriente que da a la razón el papel principal en el conocimiento
+= empirismo | corriente que basa el conocimiento en la experiencia
+= sofista | maestro griego que enseñaba a convencer a cambio de dinero
+> Ordena el paso del mito a la razón | mitos de Homero | Tales de Mileto | Sócrates | Platón | Aristóteles | x: Sócrates fue maestro de Platón, y Platón, de Aristóteles
+& ¿Válido o falaz? | Válido: todos los A son B y esto es A, luego es B | Falaz: lo dice mucha gente, luego es verdad; es feo, luego miente | x: que algo sea popular no lo hace verdadero
+## filosofia 1
+* ¿Qué pensaba {} sobre el ser humano? | Aristóteles = que es un animal social y racional | Rousseau = que es bueno por naturaleza y la sociedad lo corrompe | Hobbes = que es egoísta y necesita un poder fuerte | Sartre = que primero existe y después se construye con sus decisiones | Freud = que actúa en parte por impulsos inconscientes | Platón = que su alma tiene tres partes | x: {} pensaba []
+* ¿Qué necesidad de la pirámide de Maslow es {}? | comer y dormir = fisiológica | tener un hogar estable = de seguridad | tener amigos = de afecto y pertenencia | sentirse valorado = de reconocimiento | desarrollar los propios talentos = de autorrealización | x: {} es una necesidad []
+* ¿Qué tipo de motivación o conducta es {}? | estudiar por curiosidad = motivación intrínseca | estudiar por un premio = motivación extrínseca | retirar la mano del fuego = reflejo | saludar al llegar = hábito aprendido | construir una tela una araña = instinto | x: {} es un ejemplo de []
+* ¿Qué emoción responde sobre todo a {}? | un peligro = el miedo | una pérdida = la tristeza | una injusticia = la ira | un alimento en mal estado = el asco | un logro = la alegría | algo inesperado = la sorpresa | x: {} suele provocar []
+* ¿Qué defiende {}? | el monismo materialista = que todo en la persona es materia | el dualismo = que cuerpo y mente son realidades distintas | el hedonismo = que el placer es el mayor bien | el existencialismo = que somos libres y responsables de lo que hacemos | el conductismo = que la conducta se explica por estímulos y respuestas | x: {} defiende []
+= autoestima | valoración que una persona hace de sí misma
+= empatía | capacidad de ponerse en el lugar de otra persona
+= alteridad | reconocimiento del otro como distinto de uno mismo
+= inteligencia emocional | capacidad de entender y manejar los sentimientos
+= estereotipo | imagen simplificada de un grupo de personas
+= asertividad | capacidad de expresar lo que uno piensa con respeto
+= rol social | conducta que se espera de alguien según su posición
+= autonomía | capacidad de darse normas a uno mismo
+> Ordena la pirámide de Maslow desde la base | fisiológicas | seguridad | pertenencia | reconocimiento | autorrealización | x: según Maslow, primero se cubren las de abajo
+¿Qué significa «condenados a ser libres», según Sartre? | Que no podemos dejar de elegir | Que la cárcel nos hace libres | Que nadie es libre | Que obedecer es mejor | Incluso no decidir es una decisión | Sartre no niega la libertad, sino que dice que no se puede huir de ella
+## filosofia 2
+* ¿Qué idea ética defiende {}? | Aristóteles = que la virtud es el término medio | Kant = que hay que actuar por deber y como quisiéramos que todos actuaran | Mill = que es bueno lo que da más felicidad a más personas | Epicuro = que la felicidad está en los placeres sencillos y la calma | los estoicos = que hay que aceptar con serenidad lo que no depende de nosotros | Nietzsche = que hay que crear valores propios | x: {} defiende []
+* ¿Qué forma de gobierno tiene {}? | el poder en todo el pueblo = democracia | el poder en unos pocos ricos = oligarquía | el poder absoluto en una sola persona sin control = dictadura | el poder en los sacerdotes o la religión = teocracia | la jefatura del Estado en un rey = monarquía | x: la que pone {} se llama []
+* ¿Qué pensaba {} sobre el poder político? | Hobbes = que hay que entregar el poder a un soberano fuerte | Locke = que el Gobierno debe proteger la vida, la libertad y la propiedad | Rousseau = que la ley debe expresar la voluntad general | Platón = que deben gobernar los más sabios | Maquiavelo = que el gobernante debe buscar ante todo mantener el poder | Hannah Arendt = que la falta de pensamiento permite grandes males | x: {} pensaba []
+* ¿De qué generación de derechos humanos es {}? | el derecho al voto = de la primera, civiles y políticos | el derecho a la educación = de la segunda, económicos, sociales y culturales | el derecho a un medio ambiente sano = de la tercera, de solidaridad | la libertad de expresión = de la primera, civiles y políticos | el derecho a la privacidad de los datos digitales = de la cuarta, según algunos autores | x: {} es []
+* ¿Qué problema ético plantea {}? | una máquina que decide a quién contratar = la discriminación por algoritmos | una prueba médica sin permiso del paciente = la falta de consentimiento informado | experimentar con animales = el sufrimiento animal | comprar ropa hecha por niños = la explotación infantil | guardar los datos de usuarios sin avisar = la pérdida de intimidad | x: {} plantea este problema: []
+= imperativo categórico | norma moral de Kant que vale siempre y para todos
+= heteronomía | dependencia de normas impuestas por otros
+= legitimidad | reconocimiento de que un poder es aceptable y justo
+= ciudadanía | condición de quien tiene derechos y deberes en una comunidad
+= bioética | reflexión moral sobre la vida, la medicina y la biología
+= feminismo | movimiento que defiende la igualdad de derechos entre mujeres y hombres
+= pacifismo | rechazo de la violencia como forma de resolver conflictos
+= tolerancia | respeto hacia ideas distintas de las propias
+> Ordena los hechos | Declaración de los Derechos del Hombre y del Ciudadano | abolición de la esclavitud en Estados Unidos | Declaración Universal de Derechos Humanos | Constitución española | x: 1789, 1865, 1948 y 1978
+& ¿Norma moral, legal o de cortesía? | Moral: no mentir, ayudar a quien lo necesita | Legal: pagar impuestos, respetar los semáforos | Cortesía: dar los buenos días, ceder el asiento | x: las legales las impone el Estado

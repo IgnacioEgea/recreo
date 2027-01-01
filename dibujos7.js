@@ -46,6 +46,9 @@ FIGURAS.pos = k => ['Dibujo de una pelota y una caja o una mesa', SALA + {
   sobre: sombra(160, 182, 96) + pelota(160, 58, 30) + mesa, debajo: sombra(160, 182, 96) + pelota(160, 150, 30) + mesa,
   lado: sombra(118, 182, 90) + sombra(280, 182, 32) + `<g transform="translate(-54 0)">${mesa}</g>` + pelota(268, 152, 30)
 }[k]];
-FIGURAS.cinta = n => { const w = n * 27, x = 26; return ['Una cinta', f('#ffe1ea') + sombra(x + w / 2, 134, w / 2, 6) + `<path d="M${x} 72h${w}l-16 26 16 26H${x}l16-26z" fill="#b254c9"/><path d="M${x + 14} 84h${Math.max(w - 40, 10)}M${x + 14} 112h${Math.max(w - 40, 10)}" stroke="#fff" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>`]; };
+FIGURAS.cinta = n => { const w = n * 27, x = 160 - w / 2; return ['Una cinta', f('#ffe1ea') + sombra(x + w / 2, 134, w / 2, 6) + `<path d="M${x} 72h${w}l-16 26 16 26H${x}l16-26z" fill="#b254c9"/><path d="M${x + 14} 84h${Math.max(w - 40, 10)}M${x + 14} 112h${Math.max(w - 40, 10)}" stroke="#fff" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>`]; };
+// Dibujos que quedaban cortados o pegados a un borde: se recolocan dentro del marco sin tocar el fondo.
+const encajar = (k, dx, dy, e) => { const [t, c] = DIBUJOS[k], m = c.match(/^(?:<(?:path|rect) [^>]*\/>)+/)?.[0] || ''; DIBUJOS[k] = [t, `${m}<g transform="translate(${160 + dx} ${100 + dy}) scale(${e}) translate(-160 -100)">${c.slice(m.length)}</g>`]; };
+encajar('guitarra', -14, 10, .84); encajar('cepillo', 0, 12, .9); encajar('casco', -6, 4, .92); encajar('lapiz', 0, 0, 1.15);
 FIGURAS.torre = n => ['Torre de bloques', f('#ffe1c2') + '<path d="M0 180h320v20H0z" fill="#d9a066"/>' + sombra(160, 182, 58, 5) + Array.from({ length: +n }, (_, i) => { const y = 180 - (i + 1) * 34, c = ['#d6263b', '#1f56c9', '#ffd034', '#38b35a', '#b254c9'][i]; return `<rect x="116" y="${y}" width="88" height="33" rx="6" fill="${c}"/><path d="M126 ${y + 8}h40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>`; }).join('')];
 }

@@ -2,7 +2,8 @@
 {
   const esc = c => `<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${c}</svg>`;
   const t = (l, x, y, c, n = 70, r = 0) => `<text x="${x}" y="${y}" transform="rotate(${r} ${x} ${y})" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="${n}" fill="${c}" text-anchor="middle">${l}</text>`;
-  const fondo = (a, b, c) => `<rect width="600" height="400" fill="${a}"/><circle cx="300" cy="220" r="220" fill="${b}"/><circle cx="300" cy="220" r="150" fill="${c}"/>`;
+  // Fondo con profundidad: luz detrás del objeto, motivos suaves, una mesa y su sombra.
+  const fondo = (a, b, c) => `<rect width="600" height="400" fill="${a}"/><g fill="${b}" opacity=".55">${[[60, 60, 9], [150, 34, 5], [540, 46, 8], [456, 26, 5], [32, 190, 6], [570, 210, 7], [90, 250, 5], [520, 262, 5], [230, 40, 4], [380, 52, 4]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g><circle cx="300" cy="196" r="186" fill="${b}" opacity=".75"/><circle cx="300" cy="196" r="142" fill="${c}" opacity=".7"/><path d="M0 336q300-44 600 0v64H0z" fill="${b}"/><ellipse cx="300" cy="350" rx="170" ry="16" fill="#0b1230" opacity=".2"/>`;
   const g = (x, y, s, d, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${d}</g>`;
   const columna = '<path d="M-62-120H62v24H-62zM-50-96h100v18h-100zM-62 120H62V96H-62z" fill="#fff"/><path d="M-42-78h84V96h-84z" fill="#f4ecd8"/><path d="M-26-70V90M0-70V90M26-70V90" stroke="#d8c9a4" stroke-width="8"/>';
   const libro = (c, d) => `<path d="M0-52Q-50-84-120-66V60q70-18 120 14Q50 42 120 60V-66Q50-84 0-52z" fill="${c}"/><path d="M0-44Q-46-72-108-56V46q62-14 108 12Q46 32 108 46V-56Q46-72 0-44z" fill="#fff"/><path d="M0-44V58" stroke="${d}" stroke-width="5"/><path d="M-90-32q40-8 72 8M-90-8q40-8 72 8M-90 16q40-8 72 8M90-32q-40-8-72 8M90-8q-40-8-72 8M90 16q-40-8-72 8" stroke="${d}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".55"/>`;
@@ -31,4 +32,6 @@
     tecnologia: esc(fondo('#3a3f55', '#50577a', '#7f89b5') + g(300, 200, 1.3, '<rect x="-130" y="-90" width="260" height="164" rx="14" fill="#10214a"/><rect x="-116" y="-76" width="232" height="136" rx="6" fill="#8fe8d6"/><path d="M-170 84h340l-20 24h-300z" fill="#d7dbe6"/><path d="M-60-34l-30 28 30 28M60-34l30 28-30 28M18-46l-34 84" stroke="#10214a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')),
     salud: esc(fondo('#d6455a', '#ea6b7d', '#f8a9b4') + g(300, 210, 1.25, '<path d="M0 110Q-150 10-120-60-84-130 0-60 84-130 120-60 150 10 0 110z" fill="#fff"/><path d="M-120 6h66l20-44 34 84 24-54 12 14h84" stroke="#d6455a" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'))
   });
+  // Volumen para todas: los colores lisos pasan a degradados suaves.
+  for (const k in ESCENAS) ESCENAS[k] = VOLUMEN(ESCENAS[k]);
 }

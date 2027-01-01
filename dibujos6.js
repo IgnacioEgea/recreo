@@ -11,6 +11,8 @@ if (hay) {
 }
 const tinta = c => { const id = 'v' + hex(c).slice(1).toLowerCase(); if (!tintas.has(id)) { tintas.add(id); c = hex(c); const claro = /^#f[c-f]f[c-f]f[c-f]$/i.test(c); grad(id, mezcla(c, '#ffffff', claro ? 0 : .2), c, mezcla(c, '#10214a', claro ? .09 : .13)); } return `url(#${id})`; };
 
+globalThis.VOLUMEN = s => hay ? s.replace(/(<(?!text)[a-z]+\b[^>]*? fill=")(#[0-9a-fA-F]{3,6})(?=")/g, (_, x, c) => x + tinta(c)) : s;
+
 // ---------- Fondos ----------
 const nubeF = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})" fill="#fff" opacity=".85"><circle cx="-24" r="16"/><circle cy="-9" r="23"/><circle cx="25" r="17"/><path d="M-32 0h66q8 0 8 8t-8 8h-66q-8 0-8-8t8-8z"/></g>`;
 const mata = (x, y) => `<path d="M${x} ${y}q-2-9-7-12M${x} ${y}q0-9 1-15M${x} ${y}q3-8 8-10" stroke="#4a9438" stroke-width="2.500" fill="none" stroke-linecap="round"/>`;

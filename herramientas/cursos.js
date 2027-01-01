@@ -7,13 +7,14 @@
 //   > instrucción | pieza | pieza | pieza… | x: explicación     → ordenar
 //   & instrucción | Grupo: a, b, c | Grupo: d, e | x: explicación   → clasificar
 //   ~ instrucción | a = b | c = d | … | x: explicación           → unir parejas
+//   * ¿Quién escribió «{}»? | La colmena = Cela | Nada = Laforet | … | x: «{}» es de [].   → una tabla: sale una pregunta por pareja, con las otras parejas como opciones ({} es la izquierda y [] la derecha)
 //   @ 936 : 4                                                  → cuenta a mano, con + − × o :
 //   $ texto                  → las preguntas siguientes van con esta lectura (inglés)
 //   ! texto                  → las preguntas siguientes van con esta grabación: la voz lo lee y el texto no se ve hasta responder
 //   ? pregunta | respuesta / otra válida | explicación           → escribir
 // Como el progreso guarda la posición, lo nuevo va siempre al final de su nivel y no se borra ni se cambia de orden nada.
 const fs = require('fs'), path = require('path'), dir = path.join(__dirname, '../preguntas/cursos/');
-const mayus = s => s[0].toUpperCase() + s.slice(1), punto = s => { s = /^[a-záéíóúñ]{2}|^[aeoyí] |^(a|y|e|o) /.test(s) ? s[0].toUpperCase() + s.slice(1) : s; return /[.!?…]$/.test(s) ? s : s + '.'; }, min = s => /^[A-ZÁÉÍÓÚÑ][a-záéíóúñ ]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
+const mate = s => /^[b-df-nq-xzωφλ](?![a-záéíóúüñ’'-])|^[aeoy]([⁰-₉²³¹/(]| [=+·:])/.test(s), mayus = s => mate(s) ? s : s[0].toUpperCase() + s.slice(1), punto = s => { s = /^[a-záéíóúñ]{2}|^[aeoyí] |^(a|y|e|o) /.test(s) ? s[0].toUpperCase() + s.slice(1) : s; return /[.!?…]$/.test(s) ? s : s + '.'; }, min = s => /^[A-ZÁÉÍÓÚÑ][a-záéíóúñ ]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s;
 module.exports = () => {
   const B = {}, mal = [];
   for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.txt')).sort() : []) {
@@ -23,7 +24,7 @@ module.exports = () => {
       if (l.startsWith('## ')) { const [, a, k, nom] = l.match(/^## (\S+) (\d)(?: (.+))?$/) || []; if (!a) return err('cabecera'); mat = a; pas = null; n = ((B[b] ||= {})[a] ||= [])[k] ||= { nombre: nom || 'Nivel ' + (+k + 1), q: [], g: [] }; return; }
       if (!l.trim() || l.startsWith('#')) return; if (!n) return err('sin cabecera');
       if (/^[$!] /.test(l)) { pas = [l[0] === '$' ? 'lee' : 'oye', l.slice(2).trim()]; return; }
-      const ing = en || mat === 'ingles', tipo = /^[-=%>&~?@] /.test(l) ? l[0] : '', c = (tipo ? l.slice(2) : l).split(' | ').map(s => s.trim());
+      const ing = en || mat === 'ingles', tipo = /^[-=%>&~?@*] /.test(l) ? l[0] : '', c = (tipo ? l.slice(2) : l).split(' | ').map(s => s.trim());
       if (c.some(s => !s)) return err('columna vacía');
       const ex = () => { const u = c.at(-1); if (!/^x: /.test(u)) { err('falta x:'); return ''; } c.pop(); return punto(u.slice(3)); };
       if (!tipo) {
@@ -36,6 +37,11 @@ module.exports = () => {
       else if (tipo === '%') { if (c.length !== 3) return err('fórmula'); (n.f ||= []).push(c); n.q.push({ form: c }, [`Monta la fórmula: ${min(c[0])}`, 0, punto(c[2]), { t: 'orden', junto: 1, pz: c[1].split(' ') }]); }
       else if (tipo === '>') { const x = ex(), flecha = !ing && !/frase|oración|verso/i.test(c[0]); if (c.length < 4) return err('pocas piezas'); n.q.push([c[0], 0, x, { t: 'orden', pz: c.slice(1), ...(flecha && { flecha: 1 }) }]); }
       else if (tipo === '&') { const x = ex(), cl = c.slice(1).map(g => { const [, k, v] = g.match(/^([^:]+): (.+)$/) || []; return k ? [k, v.split(/, /)] : (err('grupo'), ['', []]); }); if (cl.length < 2) return err('grupos'); n.q.push([c[0], 0, x, { t: 'clases', cl }]); }
+      else if (tipo === '*') {
+        const u = c.at(-1); if (!/^x: /.test(u) || !/\{\}/.test(c[0])) return err('tabla'); c.pop(); const fr = u.slice(3), sp = c[1].includes(' == ') ? ' == ' : ' = ', pr = c.slice(1).map(g => g.split(sp)), junta = t => ing ? t : t.replace(/ de el (?=[a-záéíóúñ])/g, ' del ').replace(/ a el (?=[a-záéíóúñ])/g, ' al '), di = p => mayus(junta(punto(fr.replaceAll('{}', p[0]).replaceAll('[]', p[1]))));
+        if (pr.some(p => p.length !== 2) || new Set(pr.map(p => p[1])).size < 4) return err('filas'); if (new Set(pr.map(p => p[0])).size < pr.length) return err('fila repetida');
+        pr.forEach((p, k) => { const o = []; for (let d = 1; o.length < 3; d++) { const z = pr[(k + d) % pr.length]; if (z[1] !== p[1] && !o.some(y => y[1] === z[1])) o.push(z); } n.q.push([junta(c[0].replaceAll('{}', p[0])), [p, ...o].map(z => mayus(z[1])), di(p), { m: di(o[0]) }]); });
+      }
       else if (tipo === '@') {
         const [, A, op, D] = c[0].match(/^(\d+) ([+−×:]) (\d+)$/) || []; if (!op) return err('cuenta'); const x = +A, y = +D, r = { '+': x + y, '−': x - y, '×': x * y, ':': Math.floor(x / y) }[op], s = x % y;
         n.q.push([`Haz la cuenta a mano: ${c[0]}`, 0, op === ':' ? `${x} : ${y} = ${r}${s ? ` y sobran ${s}` : ', exacta'}.` : `${c[0]} = ${r}.`, { t: 'cuenta', op, a: x, b: y, m: op === ':' ? `Para comprobar una división: divisor × cociente + resto = dividendo. ${y} × ${r} + ${s} = ${x}.` : op === '−' ? `Para comprobar una resta, suma: ${y} + ${r} = ${x}.` : op === '+' ? 'Coloca las unidades debajo de las unidades y las decenas debajo de las decenas.' : 'Cada fila nueva empieza un lugar más a la izquierda que la anterior.' }]);

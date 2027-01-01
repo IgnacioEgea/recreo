@@ -46,6 +46,6 @@ Object.assign(FIGURAS, {
     lado: '<path d="M32 86h176v16H32z" fill="#a56b45"/><path d="M44 102h14v78H44zM182 102h14v78h-14z" fill="#7a4b32"/>' + pelota(262, 146, 32)
   }[k]],
   serie: (...c) => ['Fila de círculos de colores con un hueco al final', f('#f1f5fe') + c.map((x, i) => `<circle cx="${36 + i * 62}" cy="100" r="27" fill="${x}"/>`).join('') + `<circle cx="${36 + c.length * 62}" cy="100" r="25" fill="#fff" stroke="${T}" stroke-width="4" stroke-dasharray="9 7"/><text x="${36 + c.length * 62}" y="114" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="38" fill="${T}" text-anchor="middle">?</text>`],
-  mezcla: (a, b) => ['Dos manchas de pintura que se juntan', f('#f1f5fe') + `<circle cx="84" cy="100" r="54" fill="${a}"/><circle cx="236" cy="100" r="54" fill="${b}"/>${linea('M160 78v44M138 100h44', T, 9)}`]
+  mezcla: (a, b) => ['Dos manchas de pintura que se juntan', f('#f1f5fe') + `<circle cx="76" cy="100" r="56" fill="${a}"/><circle cx="244" cy="100" r="56" fill="${b}"/>${linea('M160 82v36M142 100h36', T, 9)}`]
 });
 }
