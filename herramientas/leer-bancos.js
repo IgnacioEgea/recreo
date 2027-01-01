@@ -4,7 +4,7 @@ const ejecutar = f => vm.runInContext(fs.readFileSync(raiz + f + '.js', 'utf8'),
 ['mapas', 'dibujos', 'dibujos2', 'dibujos3', 'dibujos4', 'dibujos5', 'dibujos6', 'dibujos7', 'materias', 'reparto', 'bancos'].forEach(ejecutar);
 vm.runInContext('const ampliar = (etapa, mas) => { for (const a in mas) mas[a].forEach((q, i) => BANCO[etapa][a][i].q.push(...q)); };', c);
 // El orden importa: primero el archivo que crea la etapa y luego los que la amplían.
-['primaria', 'eso', 'infantil', 'primaria2', 'eso2', 'primaria3', 'mas-infantil', '5anos', 'mas-primaria', 'mas-eso', '2eso'].forEach(f => ejecutar('bancos/banco-' + f));
+['primaria', 'eso', 'infantil', 'primaria2', 'eso2', 'primaria3', 'mas-infantil', '5anos', 'mas-primaria', 'mas-eso', '2eso', 'mas-infantil2'].forEach(f => ejecutar('bancos/banco-' + f));
 ejecutar('nombres');
 const { PLAN, CURSOS, SEPARADAS, bancoDe, BANCO, REPARTO, verDibujo, cursoDe, nombrar } = vm.runInContext('({ PLAN, CURSOS, SEPARADAS, bancoDe, BANCO, REPARTO, verDibujo, cursoDe, nombrar })', c);
 // La segunda explicación (q[3].m): por qué fallan las otras respuestas o cómo recordarlo. Está en explica/<etapa>-<materia>-<nivel>.txt, una línea «número|texto» por pregunta.
