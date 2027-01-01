@@ -1,0 +1,581 @@
+# Mapas mentales del modo de estudio. «@ curso/materia Título» y debajo una rama por línea: «Rama: idea; idea; idea».
+# Las ideas no se repiten dentro de un mapa, porque también se juega a colocarlas en su rama.
+@ p1/naturales Mi cuerpo
+Cabeza: ojos; nariz; boca
+Tronco: pecho; tripa; espalda
+Extremidades: brazos; piernas; manos
+@ p1/lengua Las letras
+Vocales: a; e; i; o; u
+Consonantes: m; p; s; l; t
+@ p1/mates Las figuras
+Círculo: redondo; sin lados
+Triángulo: tres lados; tres picos
+Cuadrado: cuatro lados iguales; cuatro picos
+@ p1/geografia Mi casa y mi calle
+Mi casa: cocina; dormitorio; baño
+Mi calle: acera; semáforo; paso de cebra
+Mi colegio: clase; patio; biblioteca
+@ p1/historia El tiempo
+Partes del día: mañana; tarde; noche
+Estaciones: primavera; verano; otoño; invierno
+@ p1/ingles My first words
+Colours: red; blue; green
+Animals: dog; cat; bird
+Family: mum; dad; sister
+@ p2/naturales Los animales
+Vuelan: paloma; mariposa; abeja
+Nadan: sardina; delfín; tiburón
+Andan: perro; león; vaca
+Se arrastran: serpiente; lombriz
+@ p2/lengua Las palabras
+Nombres: casa; perro; Lucía
+Acciones: correr; leer; comer
+Cómo son: grande; suave; alegre
+@ p2/mates Las medidas
+Longitud: metro; centímetro; regla
+Masa: kilogramo; gramo; balanza
+Tiempo: hora; minuto; reloj
+@ p2/geografia Paisajes
+Montaña: cima; ladera; bosque
+Costa: playa; acantilado; puerto
+Ciudad: edificios; avenida; metro
+@ p2/historia Antes y ahora
+Transportes antiguos: carro de caballos; tren de vapor; barco de vela
+Transportes de hoy: coche; avión; tren de alta velocidad
+Para comunicarse: carta; teléfono; videollamada
+@ p2/ingles At school
+Things: pencil; book; rubber
+Places: classroom; playground; library
+Actions: read; write; draw
+@ p3/naturales Los animales
+Mamíferos: tienen pelo; maman de pequeños; perro y ballena
+Aves: tienen plumas; ponen huevos con cáscara dura; águila y gallina
+Reptiles: tienen escamas secas; serpiente y tortuga
+Anfibios: cambian por metamorfosis; rana y salamandra
+Peces: respiran por branquias; sardina y tiburón
+@ p3/lengua Clases de palabras
+Sustantivo: nombra; propio o común; mesa, Ana
+Adjetivo: dice cómo es; alto, azul
+Verbo: dice la acción; saltar, pensar
+Artículo: va delante del nombre; el, la, unos
+@ p3/mates Las operaciones
+Suma: juntar; sumandos; el orden no importa
+Resta: quitar; minuendo y sustraendo
+Multiplicación: sumar lo mismo varias veces; factores; producto
+División: repartir en partes iguales; cociente y resto
+@ p3/geografia El relieve
+Interior: montaña; valle; meseta; llanura
+Costa: playa; cabo; golfo; isla
+Agua dulce: río; lago; embalse
+@ p3/historia La Prehistoria
+Cómo vivían: eran nómadas; cazaban y pescaban; vivían en cuevas
+Qué inventaron: el fuego; herramientas de piedra; la agricultura
+Qué nos dejaron: pinturas rupestres; restos de poblados
+@ p3/ingles Daily routine
+Morning: wake up; have breakfast; go to school
+Afternoon: have lunch; do homework; play
+Night: have dinner; brush my teeth; go to bed
+@ p4/naturales El cuerpo por dentro
+Aparato digestivo: boca; estómago; intestinos
+Aparato respiratorio: nariz; tráquea; pulmones
+Aparato circulatorio: corazón; sangre; arterias y venas
+Aparato excretor: riñones; vejiga
+@ p4/lengua Las reglas de la tilde
+Agudas: última sílaba; tilde si acaban en n, s o vocal; camión, sofá
+Llanas: penúltima sílaba; tilde si no acaban en n, s ni vocal; árbol, lápiz
+Esdrújulas: antepenúltima sílaba; siempre llevan tilde; pájaro
+@ p4/mates Ángulos y polígonos
+Ángulos: recto, 90 grados; agudo, menos de 90; obtuso, más de 90
+Triángulos: equilátero; isósceles; escaleno
+Cuadriláteros: cuadrado; rectángulo; rombo; trapecio
+@ p4/geografia El agua y el clima
+Aguas dulces: ríos; lagos; aguas subterráneas
+Aguas saladas: mares; océanos
+Climas de España: oceánico; mediterráneo; de montaña; subtropical
+@ p4/historia De la Prehistoria a Roma
+Prehistoria: Paleolítico; Neolítico; Edad de los Metales
+Pueblos de la península: íberos; celtas; fenicios; griegos
+Romanos: calzadas; acueductos; latín
+@ p4/ingles The weather and clothes
+Hot: sunny; T-shirt; shorts; sandals
+Cold: snowy; coat; scarf; gloves
+Wet: rainy; umbrella; boots
+@ p5/naturales Las funciones vitales
+Nutrición: digestión; respiración; circulación; excreción
+Relación: sentidos; sistema nervioso; músculos y huesos
+Reproducción: óvulo; espermatozoide; fecundación
+@ p5/naturales La materia
+Propiedades: masa; volumen; densidad
+Estados: sólido; líquido; gaseoso
+Separar mezclas: filtración; decantación; evaporación
+@ p5/lengua La oración
+Sujeto: quién hace la acción; núcleo, un nombre o pronombre
+Predicado: qué se dice del sujeto; núcleo, el verbo; complementos
+Según la intención: enunciativa; interrogativa; exclamativa; imperativa
+@ p5/mates Fracciones y decimales
+Partes: numerador; denominador
+Tipos: propia, menor que 1; impropia, mayor que 1; equivalentes
+Decimales: décimas; centésimas; milésimas
+@ p5/geografia La Tierra
+Capas: atmósfera; hidrosfera; geosfera
+Por dentro: corteza; manto; núcleo
+Movimientos: rotación, un día; traslación, un año
+@ p5/historia La Edad Media en la península
+Al-Ándalus: emirato y califato; Córdoba; taifas
+Reinos cristianos: Castilla; Aragón; Navarra
+Sociedad: nobles; clero; campesinos
+Arte: románico; gótico; islámico
+@ p5/ingles The simple past
+Regular verbs: add -ed; played, watched
+Irregular verbs: learn by heart; went, saw, ate
+Negative: didn't + verb; I didn't go
+Questions: Did + subject + verb; Did you see it?
+@ p6/naturales El cuerpo humano
+Sistema nervioso: cerebro; médula; nervios
+Aparato locomotor: huesos; músculos; articulaciones
+Aparato reproductor: ovarios; testículos; útero
+Hábitos sanos: dormir bien; hacer deporte; comer variado
+@ p6/naturales La energía
+Renovables: solar; eólica; hidráulica
+No renovables: carbón; petróleo; gas natural; uranio
+Formas: luminosa; térmica; eléctrica; química
+@ p6/lengua Los complementos del verbo
+Directo: se cambia por lo, la, los, las; «Leo un cuento»
+Indirecto: se cambia por le, les; «Doy agua al gato»
+Circunstancial: lugar, tiempo o modo; «Juego en el parque»
+Atributo: con ser, estar o parecer; «Luis es alto»
+@ p6/mates Figuras y cuerpos
+Áreas: rectángulo, b × h; triángulo, b × h : 2; círculo, π × r²
+Poliedros: cubo; prisma; pirámide
+Cuerpos redondos: cilindro; cono; esfera
+@ p6/geografia España y Europa
+Instituciones de España: Gobierno; Congreso; Senado; Tribunal Supremo
+Unión Europea: 27 países; euro; Parlamento Europeo
+Sectores de trabajo: primario; secundario; terciario
+@ p6/historia De la Edad Moderna a hoy
+Edad Moderna: Reyes Católicos; viaje de Colón; Siglo de Oro
+Siglo XIX: Guerra de la Independencia; Constitución de 1812; industrialización
+Siglo XX: Segunda República; Guerra Civil; dictadura; Constitución de 1978
+@ p6/ingles Talking about time
+Present: I play; I'm playing
+Past: I played; I was playing
+Future: I'm going to play; I'll play
+@ eso/biologia Los cinco reinos
+Moneras: bacterias; procariotas
+Protoctistas: algas; protozoos
+Hongos: levaduras; mohos; setas
+Plantas: musgos; helechos; pinos y flores
+Animales: vertebrados; invertebrados
+@ eso/biologia La célula
+Procariota: sin núcleo; bacterias
+Eucariota animal: con núcleo; sin pared; centriolos
+Eucariota vegetal: pared de celulosa; cloroplastos; gran vacuola
+@ eso/geologia Rocas y minerales
+Rocas sedimentarias: caliza; arenisca; carbón
+Rocas magmáticas: granito; basalto
+Rocas metamórficas: mármol; pizarra
+Propiedades de los minerales: dureza; brillo; color de la raya
+@ eso/geologia El sistema solar
+Planetas rocosos: Mercurio; Venus; Tierra; Marte
+Planetas gigantes: Júpiter; Saturno; Urano; Neptuno
+Otros astros: satélites; cometas; asteroides
+@ eso/lengua Las categorías gramaticales
+Variables: sustantivo; adjetivo; determinante; pronombre; verbo
+Invariables: adverbio; preposición; conjunción; interjección
+@ eso/lengua Los géneros literarios
+Narrativo: novela; cuento; fábula
+Lírico: oda; soneto; canción
+Dramático: tragedia; comedia; drama
+@ eso/mates Los números
+Naturales: 0, 1, 2, 3; para contar
+Enteros: añaden los negativos; −3, 0, 5
+Fracciones: partes de la unidad; 3/4
+Divisibilidad: múltiplos; divisores; números primos; m.c.d. y m.c.m.
+@ eso/mates Geometría plana
+Triángulo rectángulo: hipotenusa; catetos; teorema de Pitágoras
+Cuadriláteros: paralelogramos; trapecios; trapezoides
+Circunferencia: radio; diámetro; L = 2πr
+@ eso/geografia El relieve y sus fuerzas
+Fuerzas internas: volcanes; terremotos; pliegues y fallas
+Fuerzas externas: viento; agua; hielo; seres vivos
+Formas de la tierra: montaña; meseta; llanura; depresión
+Formas de la costa: cabo; golfo; península; delta
+@ eso/geografia Climas de la Tierra
+Cálidos: ecuatorial; tropical; desértico
+Templados: oceánico; mediterráneo; continental
+Fríos: polar; de alta montaña
+@ eso/historia La Prehistoria
+Paleolítico: nómadas; cazadores y recolectores; piedra tallada
+Neolítico: agricultura y ganadería; piedra pulimentada; cerámica; poblados
+Edad de los Metales: cobre, bronce y hierro; comercio; megalitos
+@ eso/historia Grecia y Roma
+Grecia: polis; democracia de Atenas; Esparta; Alejandro Magno
+Roma, etapas: monarquía; república; imperio
+Roma en Hispania: Mérida; acueducto de Segovia; latín y derecho
+@ eso/ingles Present tenses
+Present simple: habits and facts; he plays; do or does in questions
+Present continuous: actions happening now; he is playing; be + -ing
+Time expressions, simple: every day; usually; on Mondays
+Time expressions, continuous: now; at the moment
+@ eso2/quimica La materia
+Sustancias puras: elementos; compuestos
+Mezclas: homogéneas o disoluciones; heterogéneas
+Partículas del átomo: protones; neutrones; electrones
+Cambios de estado: fusión; vaporización; condensación; solidificación; sublimación
+@ eso2/fisica Fuerzas y movimiento
+Movimiento: posición; velocidad, v = e : t; aceleración
+Fuerzas: peso, P = m × g; rozamiento; elástica, F = k × x
+Efectos de las fuerzas: deforman; cambian el movimiento
+@ eso2/fisica La energía
+Tipos: cinética; potencial; térmica; eléctrica
+Transmisión del calor: conducción; convección; radiación
+Principio básico: no se crea ni se destruye; se transforma
+@ eso2/lengua La oración simple
+Según el predicado: copulativa, con atributo; predicativa
+Según la voz: activa; pasiva
+Según el complemento directo: transitiva; intransitiva
+Sin sujeto: impersonal; «Hay pan», «Llueve»
+@ eso2/lengua La literatura medieval
+Lírica popular: jarchas; cantigas de amigo; villancicos
+Narrativa en verso: Cantar de mio Cid; Milagros de Nuestra Señora; Libro de buen amor
+Prosa: El conde Lucanor; Alfonso X el Sabio
+Final de la Edad Media: Coplas de Jorge Manrique; La Celestina
+@ eso2/mates El álgebra
+Monomios: coeficiente; parte literal; grado
+Identidades notables: cuadrado de la suma; cuadrado de la diferencia; suma por diferencia
+Ecuaciones: primer grado; segundo grado
+Sistemas: sustitución; igualación; reducción
+@ eso2/geografia La población
+Crecimiento: natalidad; mortalidad; saldo migratorio
+Estructura: por edad; por sexo; por actividad
+Migraciones: emigración; inmigración; éxodo rural
+@ eso2/historia La Edad Media
+Islam: Mahoma; cinco pilares; al-Ándalus
+Feudalismo: vasallaje; castillos; campesinos y siervos
+Ciudades: burgueses; gremios; catedrales góticas
+Crisis del siglo XIV: peste negra; hambrunas; guerras
+@ eso2/historia La Edad Moderna
+Ideas: Renacimiento; humanismo; Reforma protestante
+Descubrimientos: Colón; Magallanes y Elcano; imperio americano
+Austrias: Carlos I; Felipe II; Felipe IV
+Barroco: Velázquez; Cervantes; Bernini
+@ eso2/ingles Verb tenses map
+Past simple: finished action; yesterday, ago; I saw
+Past continuous: action in progress; while; I was watching
+Present perfect: experience or result; ever, never, yet; I have seen
+First conditional: real future condition; if + present, will
+@ eso3/biologia Nutrición y salud
+Aparatos de la nutrición: digestivo; respiratorio; circulatorio; excretor
+Nutrientes: hidratos de carbono; lípidos; proteínas; vitaminas y minerales
+Defensas: piel y mucosas; fagocitos; anticuerpos
+Prevención: vacunas; higiene; vida activa
+@ eso3/biologia Coordinación del cuerpo
+Sistema nervioso central: encéfalo; médula espinal
+Sistema nervioso periférico: nervios sensitivos; nervios motores
+Sistema endocrino: hipófisis; tiroides; páncreas
+Receptores: vista; oído; tacto
+@ eso3/geologia El relieve terrestre
+Procesos: meteorización; erosión; transporte; sedimentación
+Agentes: ríos; viento; glaciares; mar
+Formas: cañón; duna; valle en U; playa
+@ eso3/fisica Fuerzas y electricidad
+Leyes de Newton: inercia; F = m × a; acción y reacción
+Electricidad: intensidad, amperio; tensión, voltio; resistencia, ohmio
+Ley de Ohm: V = I × R; R en serie se suma
+@ eso3/quimica El átomo y las reacciones
+Modelos atómicos: Dalton; Thomson; Rutherford; Bohr
+Números: Z, protones; A, protones y neutrones
+Enlaces: iónico; covalente; metálico
+Reacciones: reactivos; productos; se conserva la masa
+@ eso3/lengua Del Renacimiento al Barroco
+Renacimiento: Garcilaso; fray Luis de León; san Juan de la Cruz
+Novela: Lazarillo de Tormes; Don Quijote de la Mancha
+Poesía barroca: Góngora; Quevedo
+Teatro barroco: Lope de Vega; Calderón; Tirso de Molina
+@ eso3/mates Funciones y sucesiones
+Progresión aritmética: se suma la diferencia; aₙ = a₁ + (n − 1)d
+Progresión geométrica: se multiplica por la razón; aₙ = a₁ · rⁿ⁻¹
+Función lineal: y = mx; pasa por el origen
+Función afín: y = mx + n; corta en n
+Función cuadrática: parábola; vértice
+@ eso3/geografia La economía
+Sector primario: agricultura; ganadería; pesca; minería
+Sector secundario: industria; construcción; energía
+Sector terciario: comercio; transporte; turismo; sanidad
+Agentes: familias; empresas; Estado
+@ eso3/historia La Edad Moderna
+Monarquía autoritaria: Reyes Católicos; Carlos I
+Monarquía absoluta: Luis XIV; todo el poder en el rey
+Sociedad estamental: nobleza; clero; tercer estado
+Ilustración: razón; separación de poderes; Enciclopedia
+@ eso3/ingles Conditionals and passive
+First conditional: real future; if + present, will
+Second conditional: imaginary present; if + past, would
+Passive: be + participle; it was built in 1900
+Reported speech: one tense back; she said she was tired
+@ eso4/biologia Genética y evolución
+Genética: gen; alelo; genotipo; fenotipo
+Leyes de Mendel: uniformidad; segregación; combinación independiente
+División celular: mitosis, dos células iguales; meiosis, cuatro gametos
+Evolución: Darwin; selección natural; mutaciones
+@ eso4/geologia La Tierra dinámica
+Capas: corteza; manto; núcleo
+Bordes divergentes: dorsales; se crea corteza
+Bordes convergentes: subducción; cordilleras y volcanes
+Bordes transformantes: fallas; terremotos
+@ eso4/fisica Movimiento y energía
+MRU: velocidad constante; x = x₀ + v·t
+MRUA: aceleración constante; v = v₀ + a·t
+Trabajo y energía: W = F·d; Ec = ½·m·v²; Ep = m·g·h
+Fluidos: presión; principio de Arquímedes; principio de Pascal
+@ eso4/quimica Enlaces y formulación
+Enlace iónico: metal y no metal; cede y gana electrones; NaCl
+Enlace covalente: no metales; comparte electrones; H₂O
+Enlace metálico: nube de electrones; conduce la electricidad
+Química orgánica: alcanos; alcoholes; ácidos carboxílicos
+@ eso4/mates Álgebra y trigonometría
+Trigonometría: seno, opuesto entre hipotenusa; coseno, contiguo entre hipotenusa; tangente, opuesto entre contiguo
+Polinomios: Ruffini; factorización; teorema del resto
+Logaritmos: producto, se suman; cociente, se restan
+@ eso4/matesl Estadística y porcentajes
+Centralización: media; mediana; moda
+Dispersión: rango; varianza; desviación típica
+Probabilidad: casos favorables entre posibles; suceso seguro, 1; suceso imposible, 0
+@ eso4/lengua Del Romanticismo a la posguerra
+Romanticismo: Espronceda; Bécquer; Larra
+Realismo: Galdós; Clarín; Pardo Bazán
+Generación del 98: Unamuno; Machado; Baroja
+Generación del 27: Lorca; Alberti; Cernuda
+@ eso4/lengua La oración compuesta
+Coordinadas: copulativas; adversativas; disyuntivas
+Subordinadas sustantivas: se cambian por «eso»
+Subordinadas de relativo: funcionan como adjetivos; con antecedente
+Subordinadas adverbiales: tiempo; causa; finalidad; condición
+@ eso4/historia Los siglos XIX y XX
+Revoluciones: Revolución Industrial; Revolución Francesa; Revolución Rusa
+Primera Guerra Mundial: 1914-1918; trincheras; Tratado de Versalles
+Segunda Guerra Mundial: 1939-1945; Holocausto; ONU
+Guerra Fría: EE. UU. contra la URSS; muro de Berlín
+@ eso4/filosofia Grandes preguntas
+Conocimiento: razón; experiencia; verdad
+Ética: deber; felicidad; valores
+Política: justicia; poder; contrato social
+@ eso4/economia Economía básica
+Factores de producción: tierra; trabajo; capital
+Mercado: oferta; demanda; precio de equilibrio
+Dinero personal: presupuesto; ahorro; préstamo
+Estado: impuestos; gasto público
+@ eso4/latin El latín
+Casos: nominativo, sujeto; acusativo, complemento directo; genitivo, complemento del nombre; dativo, complemento indirecto
+Declinaciones: primera, rosa; segunda, dominus; tercera, rex
+Vida romana: foro; termas; circo
+@ eso4/ingles Perfect tenses and modals
+Present perfect simple: result; I've read it
+Present perfect continuous: duration; I've been reading
+Past perfect: before another past action; I had left
+Modals of deduction: must, almost sure; might, possible; can't, impossible
+@ bach1/biologia Moléculas y células
+Glúcidos: energía rápida; glucosa; almidón
+Lípidos: reserva; membranas; colesterol
+Proteínas: aminoácidos; enzimas; estructura
+Ácidos nucleicos: ADN; ARN; nucleótidos
+@ bach1/biologia Las plantas
+Nutrición: raíz; savia bruta, xilema; savia elaborada, floema; fotosíntesis
+Relación: fototropismo; hormonas vegetales; nastias
+Reproducción: flor; polinización; fruto y semilla
+@ bach1/geologia Tectónica y tiempo geológico
+Estructura de la Tierra: litosfera; astenosfera; mesosfera; endosfera
+Pruebas de la deriva: fósiles; encaje de las costas; paleoclimas
+Eras: Paleozoico; Mesozoico; Cenozoico
+Datación: absoluta, isótopos; relativa, superposición
+@ bach1/fisica Mecánica
+Cinemática: MRU; MRUA; tiro parabólico; movimiento circular
+Dinámica: leyes de Newton; rozamiento; momento lineal
+Energía: trabajo; potencia; conservación
+@ bach1/quimica Química general
+Leyes: Lavoisier; Proust; Dalton
+Gases: P·V = n·R·T; Boyle; Gay-Lussac
+Disoluciones: molaridad; porcentaje en masa; propiedades coligativas
+Energía de las reacciones: exotérmica; endotérmica; entalpía
+@ bach1/mates Análisis y geometría
+Límites y continuidad: asíntotas; indeterminaciones
+Derivada: pendiente de la tangente; crecimiento; máximos y mínimos
+Trigonometría: sen² + cos² = 1; teorema del seno; teorema del coseno
+Geometría: vectores; producto escalar; recta en el plano
+@ bach1/matesl Matemáticas sociales
+Matemática financiera: interés simple; interés compuesto; TAE
+Funciones: exponencial; logarítmica; a trozos
+Estadística bidimensional: nube de puntos; correlación; recta de regresión
+Distribuciones: binomial; normal
+@ bach1/lengua Comunicación y lengua
+Funciones del lenguaje: referencial; expresiva; apelativa; poética; fática; metalingüística
+Propiedades del texto: coherencia; cohesión; adecuación
+Variedades: diatópicas, geográficas; diastráticas, sociales; diafásicas, de situación
+@ bach1/filosofia Ramas de la filosofía
+Metafísica: qué es la realidad; ser y apariencia
+Epistemología: qué podemos conocer; racionalismo y empirismo
+Ética y política: qué debemos hacer; justicia; Estado
+Estética: qué es la belleza; arte
+Lógica: argumentos válidos; falacias
+@ bach1/historia El mundo contemporáneo
+Siglo XIX: liberalismo; nacionalismo; imperialismo; movimiento obrero
+Entreguerras: crac de 1929; fascismo; estalinismo
+Desde 1945: bloques; descolonización; Unión Europea; globalización
+@ bach1/latin Gramática latina
+Casos: nominativo; vocativo; acusativo; genitivo; dativo; ablativo
+Temas verbales: presente; perfecto; supino
+Palabras invariables: preposiciones; conjunciones; adverbios
+@ bach1/griego El griego
+Alfabeto: alfa; beta; gamma; omega
+Declinaciones: temas en -α y -η; temas en -ο; temas en consonante
+Géneros nacidos en Grecia: épica; tragedia; filosofía; historia
+@ bach1/economia Economía
+Sistemas: de mercado; planificado; mixto
+Mercados: competencia perfecta; monopolio; oligopolio
+Indicadores: PIB; inflación; tasa de paro
+Políticas: fiscal; monetaria
+@ bach1/literatura Literatura universal
+Antigüedad: Homero; Sófocles; Virgilio
+Renacimiento y Barroco: Dante, precursor; Petrarca; Shakespeare; Molière
+Siglo XIX: Goethe; Flaubert; Dostoievski; Baudelaire
+Siglo XX: Kafka; Joyce; Virginia Woolf
+@ bach1/ingles Grammar overview
+Conditionals: second, unreal present; third, unreal past; mixed
+Verb patterns: enjoy + -ing; want + to; let + infinitive
+Linkers: although, contrast; therefore, result; in order to, purpose
+@ bach2/biologia Biología celular y molecular
+Metabolismo: catabolismo, obtiene energía; anabolismo, fabrica moléculas; ATP
+Expresión génica: replicación; transcripción; traducción
+Inmunidad: linfocitos B, anticuerpos; linfocitos T; vacunas
+Microorganismos: bacterias; virus; hongos microscópicos
+@ bach2/geologia Geología
+Materiales: silicatos; rocas ígneas; rocas metamórficas; rocas sedimentarias
+Riesgos: sísmico; volcánico; inundaciones
+Recursos: minerales; energéticos; agua subterránea
+España: Macizo Ibérico; cordilleras alpinas; cuencas del Ebro y del Duero
+@ bach2/fisica Campos, ondas y física moderna
+Campo gravitatorio: F = G·M·m : r²; leyes de Kepler
+Campo electromagnético: ley de Coulomb; fuerza de Lorentz; inducción de Faraday
+Ondas y luz: refracción, ley de Snell; interferencia; difracción
+Física moderna: relatividad; efecto fotoeléctrico; radiactividad
+@ bach2/quimica Equilibrio y reacciones
+Estructura atómica: números cuánticos; configuración electrónica
+Cinética: velocidad de reacción; energía de activación; catalizadores
+Equilibrio: constante Kc; principio de Le Châtelier
+Ácido-base: pH; teoría de Brønsted-Lowry; valoración
+Redox: oxidante, se reduce; reductor, se oxida; pilas
+@ bach2/mates Matemáticas II
+Álgebra: matrices; determinantes; teorema de Rouché-Frobenius
+Análisis: teorema de Bolzano; regla de L'Hôpital; integral definida
+Geometría del espacio: rectas y planos; producto vectorial; distancias
+Probabilidad: teorema de Bayes; binomial; normal
+@ bach2/matesl Matemáticas aplicadas II
+Álgebra: matrices; sistemas; programación lineal
+Análisis: derivadas; optimización; áreas con integrales
+Probabilidad: condicionada; probabilidad total; teorema de Bayes
+Inferencia: intervalo de confianza; error; tamaño de la muestra
+@ bach2/lengua Literatura desde 1900
+Modernismo y 98: Rubén Darío; Antonio Machado; Valle-Inclán
+Generación del 27: Lorca; Salinas; Cernuda
+Novela de posguerra: Cela; Carmen Laforet; Delibes
+Teatro: Buero Vallejo; Mihura
+Hispanoamérica: García Márquez; Borges; Vargas Llosa
+@ bach2/historia Historia de España
+Antiguo Régimen: Reyes Católicos; Austrias; Borbones
+Siglo XIX: Cortes de Cádiz; guerras carlistas; Sexenio Democrático; Restauración
+1900-1939: dictadura de Primo de Rivera; Segunda República; Guerra Civil
+Desde 1939: franquismo; Transición; Constitución de 1978; Europa, 1986
+@ bach2/filosofia Historia de la filosofía
+Antigua: Platón, ideas; Aristóteles, sustancia
+Medieval: Agustín de Hipona; Tomás de Aquino
+Moderna: Descartes, cogito; Hume, empirismo; Kant, imperativo categórico
+Contemporánea: Marx, lucha de clases; Nietzsche, voluntad de poder; Ortega, razón vital
+@ bach2/geografia Geografía de España
+Relieve: Meseta; cordilleras; depresiones del Ebro y del Guadalquivir
+Climas: oceánico; mediterráneo; de montaña; canario
+Población: envejecimiento; baja natalidad; concentración en la costa y Madrid
+Economía: turismo; industria; agricultura; terciarización
+@ bach2/arte Estilos artísticos
+Clásico: Partenón; Coliseo
+Medieval: románico, arco de medio punto; gótico, arco apuntado
+Moderno: Renacimiento, Miguel Ángel; Barroco, Bernini; Velázquez
+Siglo XIX: Goya; impresionismo, Monet; Gaudí
+Siglo XX: cubismo, Picasso; surrealismo, Dalí; Bauhaus
+@ bach2/latin Literatura latina
+Épica: Virgilio, Eneida
+Historiografía: César; Tito Livio; Tácito
+Teatro: Plauto; Terencio; Séneca
+Lírica: Catulo; Horacio; Ovidio
+Oratoria: Cicerón
+@ bach2/griego Literatura griega
+Épica: Ilíada; Odisea
+Lírica: Safo; Píndaro
+Tragedia: Esquilo; Sófocles; Eurípides
+Comedia: Aristófanes; Menandro
+Historia: Heródoto; Tucídides
+@ bach2/economia La empresa
+Formas jurídicas: autónomo; sociedad limitada; sociedad anónima; cooperativa
+Áreas: producción; marketing; recursos humanos; finanzas
+Marketing: producto; precio; distribución; comunicación
+Cuentas: activo; pasivo; patrimonio neto; umbral de rentabilidad
+@ bach2/ingles Advanced structures
+Inversion: Never have I seen; Hardly had I arrived
+Wishes: I wish I knew, present; I wish I had known, past
+Relative clauses: defining, no commas; non-defining, with commas
+Causative: have something done; get it repaired
+@ enb1/gramatica Tenses at B1
+Past: past simple, finished; past continuous, in progress; used to, old habits
+Perfect: ever and never; just, already, yet; for and since
+Future: will, decisions now; going to, plans; present continuous, arrangements
+@ enb1/vocabulario Everyday topics
+Home: rent; neighbour; furniture
+Travel: luggage; platform; delay
+Work: boss; salary; part-time
+Health: cough; prescription; headache
+@ enb2/gramatica Grammar at B2
+Conditionals: second, unreal now; third, unreal past
+Passive: it is said that; being built; has been sold
+Modals in the past: must have done; should have done; can't have done
+Reported speech: suggested going; told me to wait; asked if I knew
+@ enb2/vocabulario Linking ideas
+Contrast: however; although; whereas
+Cause: due to; because of; since
+Result: therefore; as a result; consequently
+Addition: moreover; in addition; furthermore
+@ enc1/gramatica Grammar at C1
+Inversion: Not only did he; Rarely do we; Under no circumstances
+Cleft sentences: What I need is; It was Ana who
+Hedging: it would seem that; tends to; is likely to
+Participle clauses: Having finished; Seen from above; Not knowing what to do
+@ enc2/gramatica Style at C2
+Emphasis: Little did they know; Such was the noise that; Do come in
+Ellipsis: if so; if not; I'd love to
+Subjunctive: I suggest he leave; be that as it may; lest it fail
+Register: commence, formal; kick off, informal
+@ enpro/empresa Business English
+Meetings: agenda; minutes; chair a meeting
+Finance: revenue; overheads; break even
+Negotiation: counter-offer; compromise; close a deal
+Marketing: target audience; brand awareness; launch
+@ enpro/correos Writing emails
+Opening: Dear Ms Green; I am writing to; Further to our call
+Requesting: Could you please; I would appreciate it if
+Attaching: Please find attached; I enclose
+Closing: I look forward to hearing from you; Kind regards; Yours sincerely
+@ enpro/entrevista Job interviews
+About you: strengths; weaknesses; achievements
+Experience: responsible for; in charge of; worked alongside
+Your questions: What does success look like?; What are the next steps?
+@ enpro/viajes Travel and tourism
+Hotel: check in; single room; overbooked
+Airport: boarding pass; gate; connecting flight
+Restaurant: reservation; starter; bill
+@ enpro/tecnologia Technology
+Hardware: screen; hard drive; charger
+Software: update; bug; release
+Security: password; firewall; backup
+Teamwork: deadline; stand-up; ticket
+@ enpro/salud Healthcare
+Staff: nurse; surgeon; GP
+Symptoms: swelling; rash; shortness of breath
+Treatment: dose; injection; stitches

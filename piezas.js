@@ -69,5 +69,7 @@ const PIEZAS = (() => {
     } else raiz.addEventListener('submit', e => { e.preventDefault(); const v = raiz.querySelector('input').value; if (!v.trim()) return; cerrar(q.r.some(r => llano(r, q.tildes) === llano(v, q.tildes))); });
   };
   const solucion = q => q.t === 'cuenta' ? CUENTAS.solucion(q) : q.t === 'orden' ? q.pz.join(q.junto ? ' ' : q.flecha ? ' → ' : ' ') : q.t === 'clases' ? q.cl.map(([n, l]) => `${n}: ${l.join(', ')}`).join('. ') : q.t === 'pares' ? q.pr.map(p => p.join(': ')).join('. ') : q.r[0];
-  return { pintar, montar, solucion, llano, mezclar, arrastrar };
+  // Cierra la pregunta sin contestar, para ver la solución (modo de estudio).
+  const rendirse = raiz => { raiz.querySelectorAll('button,input').forEach(b => b.disabled = true); raiz.classList.add('hecho', 'mal'); };
+  return { pintar, montar, solucion, llano, mezclar, arrastrar, rendirse };
 })();

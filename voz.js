@@ -23,7 +23,8 @@ const HABLA = (() => {
   // ---------- Voces grabadas (voces/) ----------
   // lista.json dice qué frases hay de cada voz. Si falta una frase o no se puede descargar, la lee la voz del dispositivo.
   let grabadas = {}, turno = 0, cola = [], ocupada = false, fuente = null;
-  const lista = fetch('voces/lista.json').then(r => r.ok ? r.json() : {}).then(j => { for (const q in j) grabadas[q] = { carpeta: j[q].carpeta, hay: new Set(j[q].frases.match(/.{7}/g)) }; }).catch(() => {});
+  // Se pide cuando la página ya ha cargado, para no retrasar el menú.
+  const lista = new Promise(r => document.readyState === 'complete' ? r() : addEventListener('load', () => setTimeout(r, 400))).then(() => fetch('voces/lista.json')).then(r => r.ok ? r.json() : {}).then(j => { for (const q in j) grabadas[q] = { carpeta: j[q].carpeta, hay: new Set(j[q].frases.match(/.{7}/g)) }; }).catch(() => {});
   const sonidos = new Map(); // las últimas frases descargadas
   const ruta = (t, l, quien) => { const g = grabadas[quien], h = LECTURA.clave(t, l); return g?.hay.has(h) ? `voces/${g.carpeta}/${h}.mp3` : ''; };
   const bajar = r => {

@@ -15,8 +15,15 @@ for (const c in cursos) {
 }
 for (const b of nuevos) textos[b.slice(1)] = (textos[b.slice(1)] || '') + `llenar('${b}', ${JSON.stringify(BANCO[b])});\n`;
 for (const c in textos) fs.writeFileSync(`${raiz}datos/${c}.js`, '// Generado con herramientas/empaquetar.js\n' + textos[c]);
-const BASE = ['index.html', 'privacidad.html', 'style.css', ...fs.readFileSync(raiz + 'index.html', 'utf8').match(/[\w-]+\.js(?=")/g), 'fuentes/baloo-2.woff2', 'fuentes/nunito.woff2', 'icono.svg', 'icono-192.png', 'recreo.webmanifest', 'voces/lista.json'];
-const DATOS = [...Object.keys(textos).map(c => `datos/${c}.js`), 'mapas.js'];
+// El código va en dos archivos: recreo.js (lo que hace falta para ver el menú) y laminas.js (los dibujos de las preguntas, que se descargan justo después).
+const unir = (f, l) => fs.writeFileSync(raiz + f, '// Generado con herramientas/empaquetar.js. No lo edites: cambia los archivos originales.\n' + l.map(x => fs.readFileSync(`${raiz}${x}.js`, 'utf8').replace(/^\s*\/\/.*\n/gm, '')).join('\n'));
+unir('recreo.js', ['dibujos', 'patio', 'nombres', 'materias', 'reparto', 'bancos', 'lectura', 'efectos', 'voz', 'carrera', 'cuadro', 'cuentas', 'piezas', 'juegos', 'juego']);
+unir('laminas.js', ['dibujos2', 'dibujos3', 'dibujos4', 'dibujos5', 'dibujos6', 'dibujos7', 'escenas']);
+const BASE = ['index.html', 'privacidad.html', 'style.css', ...fs.readFileSync(raiz + 'index.html', 'utf8').match(/[\w-]+\.js(?=")/g), 'laminas.js', 'fuentes/baloo-2.woff2', 'fuentes/nunito.woff2', 'icono.svg', 'icono-192.png', 'recreo.webmanifest', 'voces/lista.json'];
+// Mapas mentales: [curso, materia, título, [[rama, [ideas]]…]]
+const M = []; fs.readFileSync(raiz + 'preguntas/mentales.txt', 'utf8').split('\n').forEach(l => { if (!l.trim() || l[0] === '#') return; if (l[0] === '@') { const [, c, a, t] = l.match(/^@ (\w+)\/(\w+) (.+)$/); M.push([c, a, t, []]); } else { const i = l.indexOf(': '); M.at(-1)[3].push([l.slice(0, i), l.slice(i + 2).split('; ')]); } });
+fs.writeFileSync(raiz + 'datos/mentales.js', '// Generado con herramientas/empaquetar.js\nconst MENTALES = ' + JSON.stringify(M) + ';\n');
+const DATOS = [...Object.keys(textos).map(c => `datos/${c}.js`), 'datos/mentales.js', 'estudio.js', 'mapas.js', ...fs.readdirSync(raiz + 'atlas').sort().map(f => 'atlas/' + f)];
 const h = require('crypto').createHash('sha256'); for (const f of [...BASE, ...DATOS]) h.update(f).update(fs.readFileSync(raiz + f));
 fs.writeFileSync(raiz + 'sw.js', fs.readFileSync(raiz + 'herramientas/sw-modelo.js', 'utf8').replace('VERSION', h.digest('hex').slice(0, 12)).replace('/*BASE*/', JSON.stringify(BASE.map(f => f === 'index.html' ? './' : f))));
 const cuenta = {}; for (const e in BANCO) for (const a in BANCO[e]) BANCO[e][a].forEach((n, i) => n.q.forEach((_, j) => { const c = e[0] === 'x' ? e.slice(1) : e === 'primaria' ? cursoDe(['p-' + a, i, j]) : e; cuenta[c] = (cuenta[c] || 0) + 1; }));

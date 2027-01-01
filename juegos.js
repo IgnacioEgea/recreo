@@ -5,13 +5,14 @@ const JUEGOS = ({ pintar, esc, yo, sonar, guardar, decir, ayuda }) => {
   const limpia = s => s.toUpperCase().replace(/Ñ/g, '~').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/~/g, 'Ñ');
   const mini = () => yo.etapa.startsWith('inf'), chico = () => mini() || /^p[12]$/.test(yo.etapa), ingles = () => yo.etapa.startsWith('en');
   const nota = bien => sonar(bien ? [[523, 0, .12], [784, .09, .2]] : [[233, 0, .18]]);
-  const DIBUJOS_PALABRA = 'vaca gato perro sol pez pato libro tren coche pan zapato leon caballo helado avion elefante huevo tractor castillo casa luna flor llave mesa silla cama oveja guitarra rana tortuga zanahoria gallina abeja serpiente corona campana paraguas tambor cerdo raton globo barco platano mano nariz mochila leche vela mariposa camiseta'.split(' ').filter(k => nombrar(k) && hayDibujo(k));
+  let conDibujo; // se prepara al usarse: los dibujos llegan después que este archivo
+  const dibujosPalabra = () => conDibujo ||= 'vaca gato perro sol pez pato libro tren coche pan zapato leon caballo helado avion elefante huevo tractor castillo casa luna flor llave mesa silla cama oveja guitarra rana tortuga zanahoria gallina abeja serpiente corona campana paraguas tambor cerdo raton globo barco platano mano nariz mochila leche vela mariposa camiseta'.split(' ').filter(k => nombrar(k) && hayDibujo(k));
   function hayDibujo(k) { try { return /<(path|circle|rect|ellipse|g)/.test(verDibujo(k)); } catch { return false; } }
   const sinArticulo = k => nombrar(k).replace(/^(el|la|los|las|un|una) /, '');
   // [palabra, definición, dibujo]
   const palabras = (min, max, junta) => {
     const B = ayuda.niveles(yo.etapa), l = chico() ? [] : B.flatMap(n => n.g || []).filter(([t]) => junta ? /^[\p{L}]+$/u.test(t) : /^[\p{L} ]+$/u.test(t));
-    const s = l.length > 11 ? l : [...l, ...DIBUJOS_PALABRA.map(k => [sinArticulo(k), '', k])];
+    const s = l.length > 11 ? l : [...l, ...dibujosPalabra().map(k => [sinArticulo(k), '', k])];
     return s.filter(([t]) => t.length >= min && t.length <= max && (!junta || !t.includes(' ')));
   };
   // Evita repetir las últimas palabras que han salido.
@@ -91,7 +92,7 @@ const JUEGOS = ({ pintar, esc, yo, sonar, guardar, decir, ayuda }) => {
   const parejas = () => {
     const n = mini() ? 4 : chico() ? 6 : 6, corta = s => s.length < 27; let l = [];
     if (!chico()) { const q = mezclar(ayuda.niveles(yo.etapa).flatMap(n => n.q).filter(q => q[3]?.t === 'pares' && q[3].pr.every(p => p.every(corta)))); for (const x of q) for (const p of x[3].pr) if (l.length < n && !l.some(y => y.some(z => p.includes(z)))) l.push(p.map(t => `<span>${esc(t)}</span>`)); }
-    if (l.length < n) l = elegir(DIBUJOS_PALABRA.map(k => [k]), n).map(([k]) => [verDibujo(k), mini() ? verDibujo(k) : `<span>${esc(sinArticulo(k))}</span>`]);
+    if (l.length < n) l = elegir(dibujosPalabra().map(k => [k]), n).map(([k]) => [verDibujo(k), mini() ? verDibujo(k) : `<span>${esc(sinArticulo(k))}</span>`]);
     const cartas = mezclar(l.flatMap((p, i) => p.map(x => [x, i]))); let una = null, quieto = false, quedan = n, intentos = 0;
     marco('parejas', `<div class="tapete" style="--c:4;--f:${cartas.length / 4}">${cartas.map(([x, i], k) => `<button type="button" class="naipe" data-k="${k}" aria-label="Carta ${k + 1}"><span class="giro-n"><span class="cara-a">?</span><span class="cara-b">${x}</span></span></button>`).join('')}</div>`);
     guia('Da la vuelta a dos cartas que vayan juntas.'); if (mini()) decir('Busca los dibujos iguales.', 'es-ES');
