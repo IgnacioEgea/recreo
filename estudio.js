@@ -184,12 +184,18 @@ const ESTUDIO = ({ SI, NO, joven, guardar, pintar, esc, yo, decir, sonar, volver
   const ampliar = (f, cx, cy) => { const z = Math.max(1, Math.min(14, M.zoom * f)), [a, b] = aMapa(cx, cy), r = M.S.getBoundingClientRect(); M.tocadoM = true; M.zoom = z; M.x = a - (cx - r.left) / r.width * M.w1 / z; M.y = b - (cy - r.top) / r.height * M.h1 / z; enfocar(); };
   // Los nombres que chocarían con otro se dejan para cuando se acerque el mapa.
   const rotular = () => {
-    const u = escala(), t = (innerWidth < 600 ? 12 : esCuerpo() ? 14 : 15) * u, puestos = [], R = M.S.querySelector('.rotulos'), W = M.w1 / M.zoom, H = M.h1 / M.zoom, ver = M.A.z.map((z, k) => [z, k]).filter(([z, k]) => (M.nombres || M.hechas.has(k) || k === M.vista) && z[3] > M.x && z[3] < M.x + W && z[4] > M.y && z[4] < M.y + H).sort((a, b) => (b[1] === M.vista) - (a[1] === M.vista));
+    M.A.tam ||= M.A.z.map((z, k) => { const e = z[1] === 'a' && !z[5] && M.S.querySelector(`[data-z="${k}"]`), b = e && e.getBBox(); return b ? b.width * b.height : 0; }); // primero, los nombres de los territorios grandes
+    const u = escala(), T = (innerWidth < 600 ? 12 : esCuerpo() ? 14 : 15) * u, puestos = [], R = M.S.querySelector('.rotulos'), W = M.w1 / M.zoom, H = M.h1 / M.zoom, ver = M.A.z.map((z, k) => [z, k]).filter(([z, k]) => (M.nombres || M.hechas.has(k) || k === M.vista) && z[3] > M.x && z[3] < M.x + W && z[4] > M.y && z[4] < M.y + H).sort((a, b) => (b[1] === M.vista) - (a[1] === M.vista) || M.A.tam[b[1]] - M.A.tam[a[1]]);
     R.innerHTML = ver.map(([z, k]) => {
-      const w = z[0].length * t * .56, dy = z[1] === 'p' || z[5] ? -t * .75 : t * .35; let x = Math.max(M.x + w / 2 + 2 * u, Math.min(M.x + W - w / 2 - 2 * u, z[3])), y = z[4] + dy; if (y - t < M.y) y = z[4] + t * 1.5;
-      if (Math.abs(x - z[3]) > w / 2 + 20 * u) return ''; const c = [x - w / 2, y - t, x + w / 2, y + t * .3];
-      if (k !== M.vista && puestos.some(p => c[0] < p[2] && c[2] > p[0] && c[1] < p[3] && c[3] > p[1])) return ''; puestos.push(c);
-      return `<text x="${x}" y="${y}" font-size="${t}" stroke-width="${3.6 * u}">${esc(z[0])}</text>`;
+      // Se prueba el nombre entero, en dos líneas (territorios) y un poco más arriba o abajo; el primero que no choque se queda.
+      const s = z[0], m = s.length / 2, corte = z[1] === 'a' && !z[5] && s.length > 12 ? [...s.matchAll(/ /g)].map(e => e.index).sort((a, b) => Math.abs(a - m) - Math.abs(b - m))[0] : 0;
+      for (const t of k === M.vista ? [T] : [T, T * .85]) for (const l of corte ? [[s], [s.slice(0, corte), s.slice(corte + 1)]] : [[s]]) for (const baja of k === M.vista || z[1] !== 'a' || z[5] ? [0] : [0, .6, -.6, 1.2, -1.2]) {
+        const w = Math.max(...l.map(x => x.length)) * t * .56, alto = (l.length - 1) * t * 1.05, dy = (z[1] === 'p' || z[5] ? -t * .75 : t * .35) - alto / 2 + baja * t; let x = Math.max(M.x + w / 2 + 2 * u, Math.min(M.x + W - w / 2 - 2 * u, z[3])), y = z[4] + dy; if (y - t < M.y) y = z[4] + t * 1.5;
+        if (Math.abs(x - z[3]) > w / 2 + 20 * u) continue; const c = [x - w / 2, y - t, x + w / 2, y + alto + t * .3];
+        if (k !== M.vista && puestos.some(p => c[0] < p[2] && c[2] > p[0] && c[1] < p[3] && c[3] > p[1])) continue; puestos.push(c);
+        return l.map((n, i) => `<text x="${x}" y="${y + i * t * 1.05}" font-size="${t}" stroke-width="${3.6 * u}">${esc(n)}</text>`).join('');
+      }
+      return '';
     }).join('');
   };
   const aMapa = (x, y) => { const p = new DOMPoint(x, y).matrixTransform(M.S.getScreenCTM().inverse()); return [p.x, p.y]; };
