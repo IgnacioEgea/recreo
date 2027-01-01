@@ -662,3 +662,6 @@ button.idea{transition:background-color .15s}button.idea.mirada{background:var(-
 @media(orientation:landscape) and (max-height:500px){.saludo-b .lengua{padding:5px 9px;min-height:34px;font-size:14px}.saludo-b .lengua:first-child span{display:none}.saludo-b{align-items:center}.menu h1,.menu-d h1{font-size:22px;overflow-wrap:normal}}
 .idea.tapada{font-weight:inherit}.piezas-i.vacia{visibility:hidden}
 .idea,.idea.tapada{min-height:44px;padding:5px 13px;line-height:1.25}
+/* Infantil en el móvil: dibujo de arriba y tres respuestas, todo a la vista */
+@media(orientation:portrait) and (max-width:560px){.mini .rayuela{max-height:84px;margin-bottom:10px}.mini .con-lamina .lamina{margin-top:10px}.mini .con-lamina .lamina svg{max-height:calc(20vh/var(--z));width:100%}.mini .con-lamina .ops{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mini .con-lamina .ops .op,.mini .con-lamina .ops .op:last-child{grid-column:auto;padding:6px}.mini .con-lamina .titulo h2{font-size:21px}}
+@media(orientation:portrait) and (max-width:560px) and (max-height:700px){.mini .rayuela{display:none}.mini .con-lamina .lamina svg{max-height:calc(17vh/var(--z))}}

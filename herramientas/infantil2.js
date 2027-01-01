@@ -199,12 +199,12 @@ El semáforo nos deja pasar. ¿Qué globo es de ese color? | El semàfor ens dei
 ¿Qué dibujo es de primavera? | Quin dibuix és de la primavera? | Zein marrazki da udaberrikoa? | Que debuxo é da primavera? | flor nieve otono`);
 
 // ---------- Inglés: «inglés | castellano | català | euskara | galego | dibujos» ----------
-const ingles = (e, t) => t.trim().split('\n').forEach(l => { const [en, es, ca, eu, gl, k] = l.split(' | '); poner(e, 'ingles', `Toca «${en}»`, k.split(' '), [`«${en}» es ${es}.`, `«${en}» és ${ca}.`, `«${en}»: ${eu}.`, `«${en}» é ${gl}.`], null, { en }); });
+const ingles = (e, t) => t.trim().split('\n').forEach(l => { const [en, es, ca, eu, gl, k] = l.split(' | '); poner(e, 'ingles', `Toca «${en}»`, k.split(' '), [`«${en}» significa ${es}.`, `«${en}» vol dir ${ca}.`, `«${en}»: ${eu}.`, `«${en}» significa ${gl}.`], null, { en }); });
 const EN = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'], ENP = { manzana: ['apple', 'apples'], pez: ['fish', 'fish'], flor: ['flower', 'flowers'], estrella: ['star', 'stars'] };
-const contados = (e, l) => l.forEach(([n, c]) => { const k = (e === E4 ? 'varios' : 'grupo') + `:${n}:${c}`, en = `${EN[n]} ${ENP[c][+(n > 1)]}`, d = N(k); poner(e, 'ingles', `Toca «${en}»`, [n, ...lejos(n, e === E4 ? 6 : 10)].map(i => k.replace(n, i)), [`«${en}» es ${d[0]}.`, `«${en}» és ${d[1]}.`, `«${en}»: ${d[2]}.`, `«${en}» é ${d[3]}.`], null, { en }); });
+const contados = (e, l) => l.forEach(([n, c]) => { const k = (e === E4 ? 'varios' : 'grupo') + `:${n}:${c}`, en = `${EN[n]} ${ENP[c][+(n > 1)]}`, d = N(k); poner(e, 'ingles', `Toca «${en}»`, [n, ...lejos(n, e === E4 ? 6 : 10)].map(i => k.replace(n, i)), [`«${en}» significa ${d[0]}.`, `«${en}» vol dir ${d[1]}.`, `«${en}»: ${d[2]}.`, `«${en}» significa ${d[3]}.`], null, { en }); });
 contados(E4, [[1, 'pez'], [2, 'estrella'], [3, 'manzana'], [4, 'flor'], [5, 'pez'], [1, 'flor'], [2, 'pez'], [3, 'estrella'], [4, 'manzana'], [5, 'flor'], [6, 'pez'], [2, 'manzana'], [3, 'flor'], [4, 'estrella']]);
 contados(E5, [[8, 'estrella'], [9, 'manzana'], [6, 'pez'], [8, 'flor'], [9, 'pez'], [10, 'estrella'], [7, 'pez'], [8, 'manzana'], [9, 'flor'], [10, 'manzana'], [7, 'flor'], [6, 'flor']]);
-['Red', 'Blue', 'Yellow', 'Green', 'Orange', 'Purple', 'Pink', 'Brown', 'Black', 'White'].forEach((c, i) => { const d = N(G(i)), en = `The ${c.toLowerCase()} balloon`; poner(E4, 'ingles', `Toca «${en}»`, [i, (i + 3) % 10, (i + 6) % 10].map(G), [`«${en}» es ${d[0]}.`, `«${en}» és ${d[1]}.`, `«${en}»: ${d[2]}.`, `«${en}» é ${d[3]}.`], null, { en }); });
+['Red', 'Blue', 'Yellow', 'Green', 'Orange', 'Purple', 'Pink', 'Brown', 'Black', 'White'].forEach((c, i) => { const d = N(G(i)), en = `The ${c.toLowerCase()} balloon`; poner(E4, 'ingles', `Toca «${en}»`, [i, (i + 3) % 10, (i + 6) % 10].map(G), [`«${en}» significa ${d[0]}.`, `«${en}» vol dir ${d[1]}.`, `«${en}»: ${d[2]}.`, `«${en}» significa ${d[3]}.`], null, { en }); });
 ingles(E4, `
 Mushroom | la seta | el bolet | perretxikoa | o cogomelo | seta flor arbol
 Mountain | la montaña | la muntanya | mendia | a montaña | montana playa casa

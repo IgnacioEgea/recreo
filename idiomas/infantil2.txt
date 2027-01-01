@@ -297,85 +297,85 @@ El semáforo nos deja pasar. ¿Qué globo es de ese color? | El semàfor ens dei
 ¿A qué contenedor va la piel del plátano? | A quin contenidor va la pell del plàtan? | Zein edukiontzitara doa platano azala? | A que colector vai a pel do plátano?
 ¡Aquí está el contenedor marrón! | Aquí tens el contenidor marró! | Hemen duzu edukiontzi marroia! | Aquí está o colector marrón!
 ¿Qué dibujo es de primavera? | Quin dibuix és de la primavera? | Zein marrazki da udaberrikoa? | Que debuxo é da primavera?
-«One fish» es un pez. | «One fish» és un peix. | «One fish»: arrain bat. | «One fish» é un peixe.
-«Two stars» es dos estrellas. | «Two stars» és dues estrelles. | «Two stars»: bi izar. | «Two stars» é dúas estrelas.
-«Three apples» es tres manzanas. | «Three apples» és tres pomes. | «Three apples»: hiru sagar. | «Three apples» é tres mazás.
-«Four flowers» es cuatro flores. | «Four flowers» és quatre flors. | «Four flowers»: lau lore. | «Four flowers» é catro flores.
-«Five fish» es cinco peces. | «Five fish» és cinc peixos. | «Five fish»: bost arrain. | «Five fish» é cinco peixes.
-«One flower» es una flor. | «One flower» és una flor. | «One flower»: lore bat. | «One flower» é unha flor.
-«Two fish» es dos peces. | «Two fish» és dos peixos. | «Two fish»: bi arrain. | «Two fish» é dous peixes.
-«Three stars» es tres estrellas. | «Three stars» és tres estrelles. | «Three stars»: hiru izar. | «Three stars» é tres estrelas.
-«Four apples» es cuatro manzanas. | «Four apples» és quatre pomes. | «Four apples»: lau sagar. | «Four apples» é catro mazás.
-«Five flowers» es cinco flores. | «Five flowers» és cinc flors. | «Five flowers»: bost lore. | «Five flowers» é cinco flores.
-«Six fish» es seis peces. | «Six fish» és sis peixos. | «Six fish»: sei arrain. | «Six fish» é seis peixes.
-«Two apples» es dos manzanas. | «Two apples» és dues pomes. | «Two apples»: bi sagar. | «Two apples» é dúas mazás.
-«Three flowers» es tres flores. | «Three flowers» és tres flors. | «Three flowers»: hiru lore. | «Three flowers» é tres flores.
-«Four stars» es cuatro estrellas. | «Four stars» és quatre estrelles. | «Four stars»: lau izar. | «Four stars» é catro estrelas.
-«Eight stars» es ocho estrellas. | «Eight stars» és vuit estrelles. | «Eight stars»: zortzi izar. | «Eight stars» é oito estrelas.
-«Nine apples» es nueve manzanas. | «Nine apples» és nou pomes. | «Nine apples»: bederatzi sagar. | «Nine apples» é nove mazás.
-«Eight flowers» es ocho flores. | «Eight flowers» és vuit flors. | «Eight flowers»: zortzi lore. | «Eight flowers» é oito flores.
-«Nine fish» es nueve peces. | «Nine fish» és nou peixos. | «Nine fish»: bederatzi arrain. | «Nine fish» é nove peixes.
-«Ten stars» es diez estrellas. | «Ten stars» és deu estrelles. | «Ten stars»: hamar izar. | «Ten stars» é dez estrelas.
-«Seven fish» es siete peces. | «Seven fish» és set peixos. | «Seven fish»: zazpi arrain. | «Seven fish» é sete peixes.
-«Eight apples» es ocho manzanas. | «Eight apples» és vuit pomes. | «Eight apples»: zortzi sagar. | «Eight apples» é oito mazás.
-«Nine flowers» es nueve flores. | «Nine flowers» és nou flors. | «Nine flowers»: bederatzi lore. | «Nine flowers» é nove flores.
-«Ten apples» es diez manzanas. | «Ten apples» és deu pomes. | «Ten apples»: hamar sagar. | «Ten apples» é dez mazás.
-«Seven flowers» es siete flores. | «Seven flowers» és set flors. | «Seven flowers»: zazpi lore. | «Seven flowers» é sete flores.
-«Six flowers» es seis flores. | «Six flowers» és sis flors. | «Six flowers»: sei lore. | «Six flowers» é seis flores.
-«The red balloon» es el globo rojo. | «The red balloon» és el globus vermell. | «The red balloon»: globo gorria. | «The red balloon» é o globo vermello.
-«The blue balloon» es el globo azul. | «The blue balloon» és el globus blau. | «The blue balloon»: globo urdina. | «The blue balloon» é o globo azul.
-«The yellow balloon» es el globo amarillo. | «The yellow balloon» és el globus groc. | «The yellow balloon»: globo horia. | «The yellow balloon» é o globo amarelo.
-«The green balloon» es el globo verde. | «The green balloon» és el globus verd. | «The green balloon»: globo berdea. | «The green balloon» é o globo verde.
-«The orange balloon» es el globo naranja. | «The orange balloon» és el globus taronja. | «The orange balloon»: globo laranja. | «The orange balloon» é o globo laranxa.
-«The purple balloon» es el globo morado. | «The purple balloon» és el globus lila. | «The purple balloon»: globo morea. | «The purple balloon» é o globo morado.
-«The pink balloon» es el globo rosa. | «The pink balloon» és el globus rosa. | «The pink balloon»: globo arrosa. | «The pink balloon» é o globo rosa.
-«The brown balloon» es el globo marrón. | «The brown balloon» és el globus marró. | «The brown balloon»: globo marroia. | «The brown balloon» é o globo marrón.
-«The black balloon» es el globo negro. | «The black balloon» és el globus negre. | «The black balloon»: globo beltza. | «The black balloon» é o globo negro.
-«The white balloon» es el globo blanco. | «The white balloon» és el globus blanc. | «The white balloon»: globo zuria. | «The white balloon» é o globo branco.
-«Mushroom» es la seta. | «Mushroom» és el bolet. | «Mushroom»: perretxikoa. | «Mushroom» é o cogomelo.
-«Mountain» es la montaña. | «Mountain» és la muntanya. | «Mountain»: mendia. | «Mountain» é a montaña.
-«Letter» es la carta. | «Letter» és la carta. | «Letter»: gutuna. | «Letter» é a carta.
-«Crown» es la corona. | «Crown» és la corona. | «Crown»: koroa. | «Crown» é a coroa.
-«Candle» es la vela. | «Candle» és l'espelma. | «Candle»: kandela. | «Candle» é a vela.
-«Fire» es el fuego. | «Fire» és el foc. | «Fire»: sua. | «Fire» é o lume.
-«Soap» es el jabón. | «Soap» és el sabó. | «Soap»: xaboia. | «Soap» é o xabón.
-«Heart» es el corazón. | «Heart» és el cor. | «Heart»: bihotza. | «Heart» é o corazón.
-«Phone» es el teléfono. | «Phone» és el telèfon. | «Phone»: telefonoa. | «Phone» é o teléfono.
-«Hospital» es el hospital. | «Hospital» és l'hospital. | «Hospital»: ospitalea. | «Hospital» é o hospital.
-«Clock» es el reloj. | «Clock» és el rellotge. | «Clock»: erlojua. | «Clock» é o reloxo.
-«Wheel» es la rueda. | «Wheel» és la roda. | «Wheel»: gurpila. | «Wheel» é a roda.
-«Star» es la estrella. | «Star» és l'estrella. | «Star»: izarra. | «Star» é a estrela.
-«Traffic light» es el semáforo. | «Traffic light» és el semàfor. | «Traffic light»: semaforoa. | «Traffic light» é o semáforo.
-«Toothbrush» es el cepillo de dientes. | «Toothbrush» és el raspall de dents. | «Toothbrush»: hortzetako eskuila. | «Toothbrush» é o cepillo de dentes.
-«Turtle» es la tortuga. | «Turtle» és la tortuga. | «Turtle»: dortoka. | «Turtle» é a tartaruga.
-«Good morning» es buenos días. | «Good morning» és bon dia. | «Good morning»: egun on. | «Good morning» é bos días.
-«Good night» es buenas noches. | «Good night» és bona nit. | «Good night»: gabon. | «Good night» é boas noites.
-«I have a long trunk» es tengo una trompa larga. | «I have a long trunk» és tinc una trompa llarga. | «I have a long trunk»: tronpa luzea dut. | «I have a long trunk» é teño unha trompa longa.
-«I have eight legs» es tengo ocho patas. | «I have eight legs» és tinc vuit potes. | «I have eight legs»: zortzi hanka ditut. | «I have eight legs» é teño oito patas.
-«I have wings» es tengo alas. | «I have wings» és tinc ales. | «I have wings»: hegoak ditut. | «I have wings» é teño ás.
-«I live in the sea» es vivo en el mar. | «I live in the sea» és visc al mar. | «I live in the sea»: itsasoan bizi naiz. | «I live in the sea» é vivo no mar.
-«I live on a farm» es vivo en una granja. | «I live on a farm» és visc en una granja. | «I live on a farm»: baserri batean bizi naiz. | «I live on a farm» é vivo nunha granxa.
-«I make honey» es hago miel. | «I make honey» és faig mel. | «I make honey»: eztia egiten dut. | «I make honey» é fago mel.
-«I roar» es rujo. | «I roar» és rugeixo. | «I roar»: orroa egiten dut. | «I roar» é ruxo.
-«I am slow» es soy lento. | «I am slow» és soc lent. | «I am slow»: motela naiz. | «I am slow» é son lento.
-«I am very big» es soy muy grande. | «I am very big» és soc molt gran. | «I am very big»: oso handia naiz. | «I am very big» é son moi grande.
-«Drink your milk» es bébete la leche. | «Drink your milk» és beu-te la llet. | «Drink your milk»: edan esnea. | «Drink your milk» é bebe o leite.
-«Eat your carrot» es cómete la zanahoria. | «Eat your carrot» és menja't la pastanaga. | «Eat your carrot»: jan azenarioa. | «Eat your carrot» é come a cenoria.
-«Ride your bike» es monta en bici. | «Ride your bike» és vés en bici. | «Ride your bike»: ibili bizikletan. | «Ride your bike» é monta en bici.
-«Turn on the light» es enciende la luz. | «Turn on the light» és encén el llum. | «Turn on the light»: piztu argia. | «Turn on the light» é acende a luz.
-«Blow out the candle» es sopla la vela. | «Blow out the candle» és bufa l'espelma. | «Blow out the candle»: itzali kandela. | «Blow out the candle» é sopra a vela.
-«Cut the paper» es corta el papel. | «Cut the paper» és talla el paper. | «Cut the paper»: moztu papera. | «Cut the paper» é corta o papel.
-«Draw a picture» es haz un dibujo. | «Draw a picture» és fes un dibuix. | «Draw a picture»: egin marrazki bat. | «Draw a picture» é fai un debuxo.
-«Sit on the chair» es siéntate en la silla. | «Sit on the chair» és seu a la cadira. | «Sit on the chair»: eseri aulkian. | «Sit on the chair» é senta na cadeira.
-«Ring the bell» es toca la campana. | «Ring the bell» és toca la campana. | «Ring the bell»: jo kanpaia. | «Ring the bell» é toca a campá.
-«Play the drum» es toca el tambor. | «Play the drum» és toca el tambor. | «Play the drum»: jo danborra. | «Play the drum» é toca o tambor.
-«Touch your eye» es tócate el ojo. | «Touch your eye» és toca't l'ull. | «Touch your eye»: ukitu begia. | «Touch your eye» é toca o ollo.
-«Show me your hand» es enséñame la mano. | «Show me your hand» és ensenya'm la mà. | «Show me your hand»: erakutsi eskua. | «Show me your hand» é ensíname a man.
-«Next to the table» es al lado de la mesa. | «Next to the table» és al costat de la taula. | «Next to the table»: mahaiaren ondoan. | «Next to the table» é ao lado da mesa.
-«Out of the box» es fuera de la caja. | «Out of the box» és fora de la caixa. | «Out of the box»: kutxatik kanpo. | «Out of the box» é fóra da caixa.
-«An empty glass» es un vaso vacío. | «An empty glass» és un got buit. | «An empty glass»: edalontzi huts bat. | «An empty glass» é un vaso baleiro.
-«A full glass» es un vaso lleno. | «A full glass» és un got ple. | «A full glass»: edalontzi bete bat. | «A full glass» é un vaso cheo.
-«It's three o'clock» es son las tres en punto. | «It's three o'clock» és són les tres en punt. | «It's three o'clock»: hirurak dira. | «It's three o'clock» é son as tres en punto.
-«It's six o'clock» es son las seis en punto. | «It's six o'clock» és són les sis en punt. | «It's six o'clock»: seiak dira. | «It's six o'clock» é son as seis en punto.
-«Sphere» es esfera. | «Sphere» és esfera. | «Sphere»: esfera. | «Sphere» é esfera.
-«Cube» es cubo. | «Cube» és cub. | «Cube»: kuboa. | «Cube» é cubo.
+«One fish» significa un pez. | «One fish» vol dir un peix. | «One fish»: arrain bat. | «One fish» significa un peixe.
+«Two stars» significa dos estrellas. | «Two stars» vol dir dues estrelles. | «Two stars»: bi izar. | «Two stars» significa dúas estrelas.
+«Three apples» significa tres manzanas. | «Three apples» vol dir tres pomes. | «Three apples»: hiru sagar. | «Three apples» significa tres mazás.
+«Four flowers» significa cuatro flores. | «Four flowers» vol dir quatre flors. | «Four flowers»: lau lore. | «Four flowers» significa catro flores.
+«Five fish» significa cinco peces. | «Five fish» vol dir cinc peixos. | «Five fish»: bost arrain. | «Five fish» significa cinco peixes.
+«One flower» significa una flor. | «One flower» vol dir una flor. | «One flower»: lore bat. | «One flower» significa unha flor.
+«Two fish» significa dos peces. | «Two fish» vol dir dos peixos. | «Two fish»: bi arrain. | «Two fish» significa dous peixes.
+«Three stars» significa tres estrellas. | «Three stars» vol dir tres estrelles. | «Three stars»: hiru izar. | «Three stars» significa tres estrelas.
+«Four apples» significa cuatro manzanas. | «Four apples» vol dir quatre pomes. | «Four apples»: lau sagar. | «Four apples» significa catro mazás.
+«Five flowers» significa cinco flores. | «Five flowers» vol dir cinc flors. | «Five flowers»: bost lore. | «Five flowers» significa cinco flores.
+«Six fish» significa seis peces. | «Six fish» vol dir sis peixos. | «Six fish»: sei arrain. | «Six fish» significa seis peixes.
+«Two apples» significa dos manzanas. | «Two apples» vol dir dues pomes. | «Two apples»: bi sagar. | «Two apples» significa dúas mazás.
+«Three flowers» significa tres flores. | «Three flowers» vol dir tres flors. | «Three flowers»: hiru lore. | «Three flowers» significa tres flores.
+«Four stars» significa cuatro estrellas. | «Four stars» vol dir quatre estrelles. | «Four stars»: lau izar. | «Four stars» significa catro estrelas.
+«Eight stars» significa ocho estrellas. | «Eight stars» vol dir vuit estrelles. | «Eight stars»: zortzi izar. | «Eight stars» significa oito estrelas.
+«Nine apples» significa nueve manzanas. | «Nine apples» vol dir nou pomes. | «Nine apples»: bederatzi sagar. | «Nine apples» significa nove mazás.
+«Eight flowers» significa ocho flores. | «Eight flowers» vol dir vuit flors. | «Eight flowers»: zortzi lore. | «Eight flowers» significa oito flores.
+«Nine fish» significa nueve peces. | «Nine fish» vol dir nou peixos. | «Nine fish»: bederatzi arrain. | «Nine fish» significa nove peixes.
+«Ten stars» significa diez estrellas. | «Ten stars» vol dir deu estrelles. | «Ten stars»: hamar izar. | «Ten stars» significa dez estrelas.
+«Seven fish» significa siete peces. | «Seven fish» vol dir set peixos. | «Seven fish»: zazpi arrain. | «Seven fish» significa sete peixes.
+«Eight apples» significa ocho manzanas. | «Eight apples» vol dir vuit pomes. | «Eight apples»: zortzi sagar. | «Eight apples» significa oito mazás.
+«Nine flowers» significa nueve flores. | «Nine flowers» vol dir nou flors. | «Nine flowers»: bederatzi lore. | «Nine flowers» significa nove flores.
+«Ten apples» significa diez manzanas. | «Ten apples» vol dir deu pomes. | «Ten apples»: hamar sagar. | «Ten apples» significa dez mazás.
+«Seven flowers» significa siete flores. | «Seven flowers» vol dir set flors. | «Seven flowers»: zazpi lore. | «Seven flowers» significa sete flores.
+«Six flowers» significa seis flores. | «Six flowers» vol dir sis flors. | «Six flowers»: sei lore. | «Six flowers» significa seis flores.
+«The red balloon» significa el globo rojo. | «The red balloon» vol dir el globus vermell. | «The red balloon»: globo gorria. | «The red balloon» significa o globo vermello.
+«The blue balloon» significa el globo azul. | «The blue balloon» vol dir el globus blau. | «The blue balloon»: globo urdina. | «The blue balloon» significa o globo azul.
+«The yellow balloon» significa el globo amarillo. | «The yellow balloon» vol dir el globus groc. | «The yellow balloon»: globo horia. | «The yellow balloon» significa o globo amarelo.
+«The green balloon» significa el globo verde. | «The green balloon» vol dir el globus verd. | «The green balloon»: globo berdea. | «The green balloon» significa o globo verde.
+«The orange balloon» significa el globo naranja. | «The orange balloon» vol dir el globus taronja. | «The orange balloon»: globo laranja. | «The orange balloon» significa o globo laranxa.
+«The purple balloon» significa el globo morado. | «The purple balloon» vol dir el globus lila. | «The purple balloon»: globo morea. | «The purple balloon» significa o globo morado.
+«The pink balloon» significa el globo rosa. | «The pink balloon» vol dir el globus rosa. | «The pink balloon»: globo arrosa. | «The pink balloon» significa o globo rosa.
+«The brown balloon» significa el globo marrón. | «The brown balloon» vol dir el globus marró. | «The brown balloon»: globo marroia. | «The brown balloon» significa o globo marrón.
+«The black balloon» significa el globo negro. | «The black balloon» vol dir el globus negre. | «The black balloon»: globo beltza. | «The black balloon» significa o globo negro.
+«The white balloon» significa el globo blanco. | «The white balloon» vol dir el globus blanc. | «The white balloon»: globo zuria. | «The white balloon» significa o globo branco.
+«Mushroom» significa la seta. | «Mushroom» vol dir el bolet. | «Mushroom»: perretxikoa. | «Mushroom» significa o cogomelo.
+«Mountain» significa la montaña. | «Mountain» vol dir la muntanya. | «Mountain»: mendia. | «Mountain» significa a montaña.
+«Letter» significa la carta. | «Letter» vol dir la carta. | «Letter»: gutuna. | «Letter» significa a carta.
+«Crown» significa la corona. | «Crown» vol dir la corona. | «Crown»: koroa. | «Crown» significa a coroa.
+«Candle» significa la vela. | «Candle» vol dir l'espelma. | «Candle»: kandela. | «Candle» significa a vela.
+«Fire» significa el fuego. | «Fire» vol dir el foc. | «Fire»: sua. | «Fire» significa o lume.
+«Soap» significa el jabón. | «Soap» vol dir el sabó. | «Soap»: xaboia. | «Soap» significa o xabón.
+«Heart» significa el corazón. | «Heart» vol dir el cor. | «Heart»: bihotza. | «Heart» significa o corazón.
+«Phone» significa el teléfono. | «Phone» vol dir el telèfon. | «Phone»: telefonoa. | «Phone» significa o teléfono.
+«Hospital» significa el hospital. | «Hospital» vol dir l'hospital. | «Hospital»: ospitalea. | «Hospital» significa o hospital.
+«Clock» significa el reloj. | «Clock» vol dir el rellotge. | «Clock»: erlojua. | «Clock» significa o reloxo.
+«Wheel» significa la rueda. | «Wheel» vol dir la roda. | «Wheel»: gurpila. | «Wheel» significa a roda.
+«Star» significa la estrella. | «Star» vol dir l'estrella. | «Star»: izarra. | «Star» significa a estrela.
+«Traffic light» significa el semáforo. | «Traffic light» vol dir el semàfor. | «Traffic light»: semaforoa. | «Traffic light» significa o semáforo.
+«Toothbrush» significa el cepillo de dientes. | «Toothbrush» vol dir el raspall de dents. | «Toothbrush»: hortzetako eskuila. | «Toothbrush» significa o cepillo de dentes.
+«Turtle» significa la tortuga. | «Turtle» vol dir la tortuga. | «Turtle»: dortoka. | «Turtle» significa a tartaruga.
+«Good morning» significa buenos días. | «Good morning» vol dir bon dia. | «Good morning»: egun on. | «Good morning» significa bos días.
+«Good night» significa buenas noches. | «Good night» vol dir bona nit. | «Good night»: gabon. | «Good night» significa boas noites.
+«I have a long trunk» significa tengo una trompa larga. | «I have a long trunk» vol dir tinc una trompa llarga. | «I have a long trunk»: tronpa luzea dut. | «I have a long trunk» significa teño unha trompa longa.
+«I have eight legs» significa tengo ocho patas. | «I have eight legs» vol dir tinc vuit potes. | «I have eight legs»: zortzi hanka ditut. | «I have eight legs» significa teño oito patas.
+«I have wings» significa tengo alas. | «I have wings» vol dir tinc ales. | «I have wings»: hegoak ditut. | «I have wings» significa teño ás.
+«I live in the sea» significa vivo en el mar. | «I live in the sea» vol dir visc al mar. | «I live in the sea»: itsasoan bizi naiz. | «I live in the sea» significa vivo no mar.
+«I live on a farm» significa vivo en una granja. | «I live on a farm» vol dir visc en una granja. | «I live on a farm»: baserri batean bizi naiz. | «I live on a farm» significa vivo nunha granxa.
+«I make honey» significa hago miel. | «I make honey» vol dir faig mel. | «I make honey»: eztia egiten dut. | «I make honey» significa fago mel.
+«I roar» significa rujo. | «I roar» vol dir rugeixo. | «I roar»: orroa egiten dut. | «I roar» significa ruxo.
+«I am slow» significa soy lento. | «I am slow» vol dir soc lent. | «I am slow»: motela naiz. | «I am slow» significa son lento.
+«I am very big» significa soy muy grande. | «I am very big» vol dir soc molt gran. | «I am very big»: oso handia naiz. | «I am very big» significa son moi grande.
+«Drink your milk» significa bébete la leche. | «Drink your milk» vol dir beu-te la llet. | «Drink your milk»: edan esnea. | «Drink your milk» significa bebe o leite.
+«Eat your carrot» significa cómete la zanahoria. | «Eat your carrot» vol dir menja't la pastanaga. | «Eat your carrot»: jan azenarioa. | «Eat your carrot» significa come a cenoria.
+«Ride your bike» significa monta en bici. | «Ride your bike» vol dir vés en bici. | «Ride your bike»: ibili bizikletan. | «Ride your bike» significa monta en bici.
+«Turn on the light» significa enciende la luz. | «Turn on the light» vol dir encén el llum. | «Turn on the light»: piztu argia. | «Turn on the light» significa acende a luz.
+«Blow out the candle» significa sopla la vela. | «Blow out the candle» vol dir bufa l'espelma. | «Blow out the candle»: itzali kandela. | «Blow out the candle» significa sopra a vela.
+«Cut the paper» significa corta el papel. | «Cut the paper» vol dir talla el paper. | «Cut the paper»: moztu papera. | «Cut the paper» significa corta o papel.
+«Draw a picture» significa haz un dibujo. | «Draw a picture» vol dir fes un dibuix. | «Draw a picture»: egin marrazki bat. | «Draw a picture» significa fai un debuxo.
+«Sit on the chair» significa siéntate en la silla. | «Sit on the chair» vol dir seu a la cadira. | «Sit on the chair»: eseri aulkian. | «Sit on the chair» significa senta na cadeira.
+«Ring the bell» significa toca la campana. | «Ring the bell» vol dir toca la campana. | «Ring the bell»: jo kanpaia. | «Ring the bell» significa toca a campá.
+«Play the drum» significa toca el tambor. | «Play the drum» vol dir toca el tambor. | «Play the drum»: jo danborra. | «Play the drum» significa toca o tambor.
+«Touch your eye» significa tócate el ojo. | «Touch your eye» vol dir toca't l'ull. | «Touch your eye»: ukitu begia. | «Touch your eye» significa toca o ollo.
+«Show me your hand» significa enséñame la mano. | «Show me your hand» vol dir ensenya'm la mà. | «Show me your hand»: erakutsi eskua. | «Show me your hand» significa ensíname a man.
+«Next to the table» significa al lado de la mesa. | «Next to the table» vol dir al costat de la taula. | «Next to the table»: mahaiaren ondoan. | «Next to the table» significa ao lado da mesa.
+«Out of the box» significa fuera de la caja. | «Out of the box» vol dir fora de la caixa. | «Out of the box»: kutxatik kanpo. | «Out of the box» significa fóra da caixa.
+«An empty glass» significa un vaso vacío. | «An empty glass» vol dir un got buit. | «An empty glass»: edalontzi huts bat. | «An empty glass» significa un vaso baleiro.
+«A full glass» significa un vaso lleno. | «A full glass» vol dir un got ple. | «A full glass»: edalontzi bete bat. | «A full glass» significa un vaso cheo.
+«It's three o'clock» significa son las tres en punto. | «It's three o'clock» vol dir són les tres en punt. | «It's three o'clock»: hirurak dira. | «It's three o'clock» significa son as tres en punto.
+«It's six o'clock» significa son las seis en punto. | «It's six o'clock» vol dir són les sis en punt. | «It's six o'clock»: seiak dira. | «It's six o'clock» significa son as seis en punto.
+«Sphere» significa esfera. | «Sphere» vol dir esfera. | «Sphere»: esfera. | «Sphere» significa esfera.
+«Cube» significa cubo. | «Cube» vol dir cub. | «Cube»: kuboa. | «Cube» significa cubo.
