@@ -503,4 +503,4 @@ main>.lenguas{margin-top:22px;gap:18px}main>.lenguas button{font-size:28px;paddi
 .saludo{flex-wrap:nowrap}.saludo h1{font-size:clamp(28px,4vw,42px);overflow-wrap:anywhere}.saludo .lengua{flex:none}
 @media(orientation:portrait) and (min-width:561px){.menu-ops{grid-template-columns:repeat(2,minmax(0,1fr))}.duo,.menu-ops>.menu-op:last-child:nth-child(even){grid-column:1/-1}}
 @media(orientation:landscape) and (max-height:500px){.menu{align-items:start}}
-@media(max-width:430px){.duo{gap:10px}.duo .menu-op{flex-direction:column;justify-content:center;text-align:center;gap:6px;padding:12px 6px}.duo .menu-op>*{min-width:0;max-width:100%}}
+@media(max-width:430px){.duo{gap:10px}.duo .menu-op{flex-direction:column;justify-content:center;text-align:center;gap:6px;padding:12px 6px}.duo .menu-op>*{min-width:0;max-width:100%}.duo .menu-op strong{font-size:clamp(20px,6.3vw,26px)}.duo .menu-op svg{width:40px;height:40px;padding:8px}}

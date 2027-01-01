@@ -1,6 +1,6 @@
 // Modo sin conexión. Generado con herramientas/empaquetar.js a partir de herramientas/sw-modelo.js.
 // Cada versión guarda su propia copia completa, así que nunca se mezclan archivos de versiones distintas.
-const CAJA = 'recreo-ce3f67a2b278', VOCES = 'recreo-voces-2', BASE = ["./","privacidad.html","style.css","recreo.js","laminas.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest","voces/lista.json"];
+const CAJA = 'recreo-95f61d2ccf61', VOCES = 'recreo-voces-2', BASE = ["./","privacidad.html","style.css","recreo.js","laminas.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest","voces/lista.json"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CAJA).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'no-cache' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('recreo-') && k !== CAJA && k !== VOCES).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
