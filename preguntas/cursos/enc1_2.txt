@@ -1,0 +1,153 @@
+# C1: más preguntas
+## vocabulario 0
+= assertive | confident in saying what you think, without being rude
+= aloof | not friendly and keeping a distance from others
+= resourceful | good at finding ways to solve problems
+= underprivileged | having less money and fewer opportunities than most people
+= upheaval | a big change that causes trouble and worry
+= welfare | help given by the state to people in need
+* Which word describes a person who {}? | never gives up in spite of difficulties = tenacious | spends too much money without thinking = extravagant | hides what they really think = guarded | copes well with bad experiences = resilient | wants to harm others = malicious | thinks carefully before acting = prudent | x: a person who {} is []
+* Which more formal word can replace «{}»? | rich = affluent | poor = impoverished | fair = equitable | old, for a person = elderly | strange = peculiar | busy, for a street = bustling | brave = courageous | x: a more formal or precise word for «{}» is «[]»
+* Complete: «{}» | The law aims to ___ discrimination = tackle | The gap between rich and poor has ___ = widened | They were ___ of their rights = deprived | The campaign ___ awareness of the problem = raised | The protest ___ into violence = descended | x: en «{}» va «[]»
+& Praise or criticism? | Praise: insightful, principled, level-headed | Criticism: conceited, ruthless, petty | x: «petty» es mezquino y «level-headed», sensato
+## vocabulario 1
+= premise | a statement on which an argument is based
+= shortage | a situation in which there is not enough of something
+= recession | a period when the economy gets smaller
+= by-product | something produced while making something else
+= scrutiny | careful and detailed examination
+= threshold | the level at which something starts to happen
+* Which verb fits? «{}» | The results ___ doubt on the theory = cast | The study ___ light on the causes = sheds | The data ___ the hypothesis = bear out | The two factors are closely ___ = linked | The theory ___ widespread acceptance = gained | The experiment ___ unexpected results = yielded | x: en «{}» va «[]»
+* What happens to prices or the economy if they «{}»? | soar = rise very fast | plummet = fall very fast | level off = stop changing and stay the same | fluctuate = go up and down | pick up = start to improve | dwindle = become gradually smaller | x: if they «{}», they []
+* What is the noun of «{}»? | infer = inference | perceive = perception | presume = presumption | abundant = abundance | coherent = coherence | relevant = relevance | scarce = scarcity | x: el sustantivo de «{}» es «[]»
+& Supports or attacks an argument? | Supports: substantiate, corroborate, uphold | Attacks: refute, undermine, rebut | x: «undermine» es debilitar poco a poco
+## vocabulario 2
+= concise | giving a lot of information in few words
+= verbose | using more words than necessary
+= colloquial | used in informal conversation
+= jargon | special words used by a profession that others may not understand
+= euphemism | a softer expression used instead of a direct one
+= blunt | saying things directly without trying to be polite
+= subtle | not obvious, and therefore hard to notice
+= redundant | not needed because it repeats something
+* What does the speaker avoid saying directly with the euphemism «{}»? | he passed away = he died | we are letting you go = you are losing your job | she is between jobs = she is unemployed | pre-owned car = second-hand car | economical with the truth = lying, at least in part | senior citizens = old people | x: «{}» suaviza esto: []
+* Which neutral word means the same as the informal «{}»? | kids = children | a tenner = ten pounds | gutted = very disappointed | skint = without money | knackered = exhausted | dodgy = suspicious | a mate = a friend | x: «{}» es la forma coloquial de «[]»
+* What is the difference? «{}» means… | imply = suggest without saying it directly | infer = reach a conclusion from what you hear | affect = have an influence on | effect, as a verb = make something happen | ensure = make certain | assure = tell someone confidently | x: «{}» means []
+& Formal or informal? | Formal: commence, regarding, purchase | Informal: kick off, about time, grab | x: el registro depende de quién lee y para qué
+## gramatica 0
+* Rewrite with emphasis: «{}» | I have never heard such nonsense. = Never have I heard such nonsense. | He only realised later. = Only later did he realise. | She didn't say a word. = Not a word did she say. | They not only lied but also stole. = Not only did they lie, but they also stole. | You must not open it under any circumstances. = Under no circumstances must you open it. | I had no sooner left than it rained. = No sooner had I left than it rained. | x: con inversión: «[]»
+* Complete the cleft sentence: «{}» | ___ I need is some rest = What | ___ was Peter who told me = It | The thing ___ worries me is the cost = that | ___ she did was call the police = What | There was a time ___ nobody locked the door = when | x: en «{}» va «[]»
+* Which word completes it? «{}» | ___ did I know that she was watching = Little | So loud ___ the music that we left = was | Such was ___ anger that he shook = his | Not ___ the end did he apologise = until | Rarely ___ one see such talent = does | At no time ___ we in danger = were | x: en «{}» va «[]»
+> Order the sentence | Seldom | have | I | read | such | a | moving | story. | x: los adverbios negativos al principio piden inversión
+> Order the sentence | Only | by | working | together | can | we | succeed. | x: «only by» + -ing al principio lleva inversión
+& Inversion needed after it at the start? | Yes: Never, Hardly, Under no circumstances | No: Usually, Yesterday, Fortunately | x: la inversión se usa tras expresiones negativas o restrictivas
+## gramatica 1
+* Complete: «{}» | Had I known, I ___ have come = would | Were it not ___ your help, I'd be lost = for | But for the rain, it ___ been perfect = would have | Should you ___ any questions, call us = have | Suppose you ___ the lottery, what would you do? = won | If only he ___ stop shouting! = would | x: en «{}» va «[]»
+* What does «{}» suggest? | If I were to resign, what would happen? = it is a remote or delicate possibility | If you will keep interrupting, we'll never finish = the speaker is annoyed | If it hadn't been for you, I'd have failed = your help was decisive | If you happen to see him, tell him = it may happen by chance | If you would take a seat = it is a polite request | x: «{}» suggests that []
+* Which form fits? «{}» | I'd rather you ___ here (not smoke) = didn't smoke | It's high time he ___ up (grow) = grew | I demand that she ___ at once (apologise) = apologise | He acts as though he ___ the place (own) = owned | I wish I ___ to her advice (listen) = had listened | It's vital that everyone ___ present (be) = be | x: en «{}» va «[]»
+> Order the sentence | Were | I | in | your | shoes, | I | would | accept. | x: «Were I» equivale a «If I were»
+> Order the sentence | It | is | essential | that | he | be | informed. | x: es subjuntivo: «be» para todas las personas
+& Real or hypothetical? | Real: If water boils, If he calls tonight | Hypothetical: Were he to call, Had he called | x: la inversión sin «if» es formal
+Had she taken the job, she ___ in Berlin now. | would be living | would have lived | will live | had lived | Pasado irreal con efecto en el presente: condicional mixto | «Now» descarta «would have lived»
+## gramatica 2
+* Complete with the right participle clause or form: «{}» | ___ all his money, he walked home (spend) = Having spent | ___ from a distance, it looks like a ship (see) = Seen | Not ___ what to do, I phoned her (know) = knowing | ___ in 1900, the bridge is still in use (build) = Built | He sat there, ___ nothing (say) = saying | x: en «{}» va «[]»
+* Which word fits? «{}» | Try ___ he might, he couldn't open it = as | Much ___ I like him, I can't trust him = as | ___ clever she is, she makes mistakes = However | ___ happens, don't open the door = Whatever | He left early, ___ was a pity = which | The reason ___ he left is unknown = why | x: en «{}» va «[]»
+* Which reporting structure is correct for «{}»? | Experts believe that the painting is false. = The painting is believed to be false. | People thought he had escaped. = He was thought to have escaped. | They report that three people are missing. = Three people are reported to be missing. | They expect prices to rise. = Prices are expected to rise. | They say she was a spy. = She is said to have been a spy. | x: «{}» pasa a «[]»
+* What nuance does the future or modal add in «{}»? | He will have arrived by now = a confident guess | He would say that, wouldn't he? = it is typical of him | You might have told me! = a complaint | We are to meet at six = an official arrangement | He won't listen to anyone = a refusal | x: en «{}» expresa []
+> Order the sentence | The | sooner | we | leave, | the | sooner | we | arrive. | x: «the» + comparativo, «the» + comparativo
+& Defining or non-defining relative? | Defining: the man who called, the book that I lost | Non-defining: my mother, who is 80, Paris, which I love | x: las explicativas van entre comas y no admiten «that»
+## expresiones 0
+* What does «{}» mean? | burn bridges = make it impossible to go back | cut to the chase = get to the important point | go the extra mile = make more effort than expected | be in the same boat = share the same difficult situation | move the goalposts = change the rules unfairly | jump on the bandwagon = do something because it's popular | throw in the towel = admit defeat | put your foot down = insist firmly | x: «{}» means []
+* Complete the idiom: «{}» | It's the best thing since sliced ___ = bread | Let's not open that can of ___ = worms | He's a dark ___ = horse | That's the elephant in the ___ = room | You've hit the nail on the ___ = head | She passed with flying ___ = colours | Take it with a pinch of ___ = salt | x: «{}»: «[]»
+= bend over backwards | to make a great effort to help someone
+= ring hollow | to sound false or insincere
+= touch and go | uncertain, with a risk of failure
+= learn the ropes | to learn how to do a job
+= play devil's advocate | to argue the opposite just to test an idea
+= at a crossroads | at a point where an important decision is needed
+> Order the idiom | You | can't | have | your | cake | and | eat | it. | x: no se puede tener todo a la vez
+## expresiones 1
+* What does «{}» mean? | brush up on = improve knowledge you already have | play down = make something seem less important | iron out = solve small problems | water down = make weaker | dawn on = become clear to someone | x: «{}» means []
+* Complete: «{}» | The plan fell ___ at the last minute = through | He was taken ___ by her charm = in | It all boils ___ to money = down | She stuck ___ for her brother = up | They came up ___ strong opposition = against | I can't put my finger ___ it = on | x: en «{}» va «[]»
+* Which single verb means the same as «{}»? | rule out = exclude | carry on = continue | put forward = propose | leave out = omit | do away with = abolish | bring about = cause | call for = require | x: «{}» equivale a «[]»
+= own up | to admit that you did something wrong
+= opt out | to choose not to take part
+= fob off | to give someone a poor excuse so they stop complaining
+= wind down | to relax after work or stress
+= drag on | to last longer than necessary
+= live up to | to be as good as people expected
+= come in for | to receive criticism or blame
+> Order the sentence | I | could | not | talk | her | out | of | it. | x: «talk someone out of something» es convencer de no hacerlo
+## expresiones 2
+* Which adverb or adjective goes with «{}»? | disappointed = bitterly | recommend = highly | aware = fully | opposed = strongly | unlikely = highly | injured = seriously | forgotten = long | x: con «{}» se usa «[]»
+* Which noun completes «{}»? | take it for ___ = granted | come to ___ with the loss = terms | bear it in ___ = mind | put it into ___ = practice | take ___ of the offer = advantage | lose ___ of the time = track | keep a low ___ = profile | x: la expresión es: {}, con «[]»
+* What does the speaker do with «{}»? | Be that as it may = accepts a point but keeps the opposite view | To put it mildly = says something is worse than described | For what it's worth = offers an opinion modestly | By the same token = applies the same reasoning | Come to think of it = adds something just remembered | Needless to say = introduces something obvious | x: con «{}» the speaker []
+* Which preposition fits? «{}» | in accordance ___ the law = with | on the verge ___ tears = of | at odds ___ the facts = with | immune ___ criticism = to | a shortage ___ water = of | an insight ___ the problem = into | contrary ___ popular belief = to | x: en «{}» va «[]»
+= to some extent | partly
+= on the grounds that | for the stated reason that
+= in hindsight | looking back with what you know now
+= all things considered | after thinking about everything
+= for the time being | for now, but not permanently
+& Concession or consequence? | Concession: albeit, admittedly, notwithstanding | Consequence: hence, thereby, as a result | x: «albeit» es «aunque», en registro formal
+## escucha 0
+! We like to believe that good ideas win because they are good. History is less flattering. The inventor of hand-washing for doctors was mocked for years, not because he lacked evidence, but because he had implied, rather tactlessly, that his colleagues were killing their patients.
+Why was the inventor mocked? | He offended other doctors | He had no evidence | His idea was wrong | He was too young | «Not because he lacked evidence» descarta la falta de pruebas | «Tactlessly» es sin tacto
+What is the speaker's general point? | Being right isn't enough | Doctors are dangerous | Good ideas always win | History is flattering | «History is less flattering» | La forma de decirlo también cuenta
+! Maps lie, and they have to. A perfectly faithful map would be as large as the country itself, and about as easy to fold. Every map is therefore a decision about what to leave out, and that decision is never innocent.
+Why must maps «lie»? | They cannot show everything | Mapmakers are dishonest | Countries change size | Paper is expensive | «A decision about what to leave out» | La palabra «lie» se usa de forma provocadora
+What does «never innocent» suggest? | Choices reflect interests | Maps are illegal | Maps are useless | Children can't use maps | Quien elige qué mostrar influye en el lector | «Innocent» aquí es «neutral»
+! I spent ten years studying happiness and I have one confession: I was miserable for eight of them. Not because of the results, which are rather cheerful, but because I kept measuring my own. A plant doesn't grow faster if you pull it up every morning to check the roots.
+What made the speaker unhappy? | Constantly checking her own happiness | The sad results | The long hours | Her plants | «I kept measuring my own» | Los resultados eran «rather cheerful»
+What does the plant comparison mean? | Too much checking does harm | Plants need water | Happiness is slow for plants | Roots are important | Arrancarla para mirarla la estropea | Es una metáfora de la autoobservación excesiva
+## escucha 1
+! A: Museums should be free. Culture isn't a luxury. B: I'd agree if the queue at the free museum weren't full of people who could easily pay. We're subsidising the comfortable. A: Then charge them, not the door.
+What is B's objection? | Free entry mainly helps people with money | Museums are boring | Culture is a luxury | Queues are too short | «We're subsidising the comfortable» | No se opone a la cultura
+What does A's last sentence propose? | Making only richer people pay | Closing the museum | Charging everyone | Removing the door | «Charge them, not the door» | «The door» representa la entrada para todos
+! A: Children shouldn't have phones before sixteen. B: And who will tell them how to use one at sixteen? You don't teach swimming by keeping people away from water. A: No, but you don't start in the middle of the ocean either.
+What is B's view? | Learning needs early practice | Phones should be banned | Swimming is dangerous | Sixteen is a good age | Compara el móvil con aprender a nadar | La prohibición no enseña
+How does A respond? | By accepting the comparison and turning it round | By changing the subject | By agreeing completely | By getting angry | Usa la misma imagen del agua | Empezar poco a poco, no en medio del océano
+! A: The statue must go. He was a slave trader. B: If we remove every sinner, we'll be left with very empty squares. A: I can live with an empty square. B: I can't live without knowing why it's empty.
+What does B fear? | Losing the memory of the past | Empty squares being ugly | Traffic problems | New statues | «Without knowing why it's empty» | No defiende al personaje
+What do A's words show? | No regret about removing it | Doubt | Fear | Interest in art | «I can live with an empty square» | «Live with» es aceptar
+## escucha 2
+! Well, your essay is certainly long. I can see you own a dictionary. There is a good idea on page six, and I do wish it had been introduced to the others.
+What does the teacher really think? | It is wordy and badly connected | It is excellent | It is too short | The vocabulary is poor | «I do wish it had been introduced to the others» | Los elogios aparentes son irónicos
+What does «I can see you own a dictionary» imply? | The words are unnecessarily difficult | The spelling is perfect | The student needs a dictionary | The essay is about dictionaries | Abusa de palabras rebuscadas | No es un cumplido
+! No, no, you go and enjoy the party. Somebody has to stay with the dog. I've seen plenty of parties. I think there was one in 1998.
+How does the speaker feel? | Resentful | Delighted | Indifferent | Sleepy | Finge generosidad para provocar culpa | La fecha exagera lo poco que sale
+What does the speaker want? | To be invited or noticed | To walk the dog | To be alone | To talk about 1998 | Dice lo contrario de lo que quiere | «Somebody has to…» insinúa un sacrificio
+! The committee has read your proposal with great interest. It is, without doubt, original. We would encourage you to take all the time you need before sending us another.
+What is the committee's answer? | A polite rejection | An acceptance | A request for money | An urgent order | «Before sending us another» supone que esta no vale | No hay ninguna invitación a seguir
+What does «all the time you need» hint at? | They are in no hurry to hear from you | They want it tomorrow | They are generous | The proposal is short | Es una forma amable de alejar | «Original» aquí no es un elogio claro
+! He's a very honest politician. He told us he would do nothing, and he has kept his word.
+What is the speaker doing? | Criticising with irony | Praising sincerely | Giving news | Making a promise | Cumplir la promesa de no hacer nada no es un mérito | «Keep your word» es cumplir lo dicho
+## lectura 0
+$ The trouble with being busy is that it looks so much like being important. We wear our tiredness like a medal, and ask each other «Busy?» in the tone once reserved for «Well?». It would take courage to answer: «No, not really».
+What does the writer criticise? | Treating busyness as a virtue | Hard work itself | Medals | Polite questions | «We wear our tiredness like a medal» | No critica trabajar, sino presumir de ello
+Why would «courage» be needed? | It goes against what people expect | It is a lie | It is rude | It is dangerous work | Admitir que no se está ocupado está mal visto | «Courage» es valor
+$ To translate is to choose what to lose. The rhyme or the meaning, the joke or its speed: something always stays at the border. Good translators are not those who lose nothing, but those who know exactly what they have left behind.
+What makes a good translator? | Awareness of what is lost | Losing nothing | Working fast | Loving borders | «Know exactly what they have left behind» | Perder algo es inevitable
+What does «stays at the border» mean here? | Is not transferred to the other language | Is stopped by police | Is repeated | Is improved | Es una metáfora de las fronteras entre lenguas | «Something always stays» indica que siempre pasa
+$ Nostalgia is a poor historian. It remembers the songs of the summer and forgets the mosquitoes. Yet I would not dismiss it altogether: it tells us little about what the past was like, but a great deal about what the present lacks.
+What can nostalgia teach us? | What we miss today | Exactly how we lived | The names of songs | How to avoid mosquitoes | «What the present lacks» | Del pasado dice poco y selecciona
+What does «dismiss it altogether» mean? | Reject it completely | Study it together | Send it away by post | Remember it fondly | «Altogether» es «del todo» | No confundir con «all together», todos juntos
+## lectura 1
+$ The authors are careful not to overstate their case. The sample was small, the participants were volunteers, and the effect, though consistent, was modest. Newspapers, needless to say, were less careful.
+What did newspapers probably do? | Exaggerated the findings | Ignored the study | Repeated the experiment | Criticised the volunteers | «Were less careful» contrasta con los autores | «Needless to say» tiene un tono irónico
+Which limitation is mentioned? | The small sample | The high cost | The age of the authors | The lack of any effect | «The sample was small» | Sí hubo efecto, aunque modesto
+$ Opponents of the reform argue that it will raise rents. Its supporters reply that rents have risen anyway. Both are right, which suggests that the reform is being asked to solve a problem it did not create and cannot, on its own, cure.
+What is the writer's position? | The reform alone is not enough | The reform causes everything | Rents will fall | Supporters are lying | «Cannot, on its own, cure» | Da parte de razón a los dos lados
+What does «on its own» mean? | By itself | In its house | Of its owner | At once | Sin otras medidas | «Of its own» significaría «propio»
+$ If sleep serves no vital purpose, it is the greatest mistake evolution ever made. An animal asleep cannot eat, mate or flee. That every species studied so far runs this risk daily is, paradoxically, our best evidence that it must be worth it.
+What is the argument? | Sleep must be vital because it is so risky | Sleep is a mistake | Animals shouldn't sleep | Evolution is random | Si no sirviera, habría desaparecido | «Paradoxically» señala que el riesgo es la prueba
+What does «flee» mean? | Run away | Fly | Fight | Sleep lightly | Es escapar | No lo confundas con «fly», volar
+## lectura 2
+$ My aunt did not enter a room; she happened to it. Cups trembled. Conversations stood up. Only the cat, who had seen governments fall, went on washing.
+What do we learn about the aunt? | She has a powerful presence | She is clumsy | She is shy | She dislikes cats | «She happened to it» la trata como un suceso | El resto son exageraciones cómicas
+Why is the cat mentioned? | As a contrast: it isn't impressed | Because it is dirty | Because it is afraid | Because it broke a cup | «Went on washing» | «Had seen governments fall» es una hipérbole
+$ The letter had been opened and closed so many times that it had begun to tear along the folds. He knew it by heart; he read it, as one visits a grave, not for information.
+What does the comparison suggest? | He reads it out of love or grief | He has forgotten it | The letter is from a cemetery | He wants to learn something new | «As one visits a grave, not for information» | Ya se la sabe de memoria
+What does «by heart» mean? | From memory | With love only | Quickly | Aloud | Se la sabe entera | La hoja gastada muestra cuántas veces la leyó
+$ It was the kind of town where the clock had stopped and nobody had complained. Lunch was at one because it felt like one. I had come for a weekend, in 1987.
+What do we understand about the narrator? | They stayed much longer than planned | They left after a weekend | They repaired the clock | They hated the town | La fecha final da la sorpresa | «I had come for a weekend» insinúa que sigue allí
+What is the atmosphere of the town? | Slow and timeless | Busy | Dangerous | Modern | Nadie se queja del reloj parado | El reloj simboliza la falta de prisa

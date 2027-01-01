@@ -1,0 +1,269 @@
+# Inglés profesional: más preguntas
+## empresa 0
+= subsidiary | a company that is owned by a larger one
+= warehouse | a large building where goods are stored
+= retailer | a company that sells goods to the public
+= wholesaler | a company that sells goods in large quantities to shops
+= non-profit | an organisation that doesn't try to make money
+= founder | the person who started a company
+= workforce | all the people who work in a company
+= stock | the goods a shop or company has available
+* Which department should you call if {}? | your computer doesn't start = IT support | you have a question about your contract = Human Resources | you want to pay an invoice = Accounts | you need an advertising campaign = Marketing | a lorry has not arrived = Logistics | a customer wants to complain = Customer Service | x: if {}, call []
+* What does a {} do? | receptionist = welcomes visitors and answers the phone | accountant = prepares the company accounts | sales representative = visits clients and sells products | warehouse operative = stores and moves goods | personal assistant = organises a manager's diary | quality inspector = checks products for faults | x: a {} []
+* What does «{}» stand for or mean? | Ltd = limited company | CEO = Chief Executive Officer | CFO = Chief Financial Officer | HR = Human Resources | R&D = Research and Development | VAT = a tax added to the price | PA = Personal Assistant | x: «{}» es []
+* How do you introduce your company? You want to say {}. | when it started = We were founded in 1998. | how many people work there = We employ about 200 people. | where it is = We are based in Valencia. | what it produces = We manufacture garden furniture. | in how many countries it works = We operate in twelve countries. | x: dices «[]»
+& Goods or services? | Goods: shoes, laptops, olive oil | Services: cleaning, insurance, legal advice | x: «goods» se pueden tocar y «services» no
+> Order the chain | raw materials | factory | wholesaler | retailer | customer | x: el mayorista vende a las tiendas y la tienda, al público
+## empresa 1
+= any other business | the last point of a meeting, for extra subjects
+= deadlock | a situation in which no agreement is possible
+= concession | something you give up to reach an agreement
+= counter-offer | an offer made in reply to another
+= consensus | agreement among everyone in a group
+= call off | to cancel a meeting or event
+= brainstorming | a session in which people suggest many ideas freely
+= action point | a task given to someone at a meeting
+* What do you say in a meeting to {}? | start = Shall we get started? | ask for an opinion = What are your thoughts on this, Ana? | agree = I'm with you on that. | disagree politely = I see your point, but I'm not sure it would work. | ask for clarification = Could you explain what you mean by that? | stop a long discussion = We're running out of time, so let's decide. | finish = I think that covers everything. | x: dices «[]»
+* What are you doing if you say «{}»? | If you order 500, we can offer a 10% discount. = making a conditional offer | That's a bit higher than we expected. = complaining politely about the price | Could you meet us halfway? = asking for a compromise | I'll have to check with my manager. = gaining time | We have a deal. = accepting | I'm afraid that's our final offer. = refusing to go further | x: con «{}» you are []
+* Which verb goes with «{}»? | an agreement = reach | the minutes = take | a deadline = meet | a vote = hold | an issue = raise | the meeting to Friday = postpone | a contract = sign | x: con «{}» se usa «[]»
+& Chairing or taking part? | The chair says: Let's move to item two, Who would like to start? | A participant says: May I add something?, I'd like to suggest an idea | x: «chair» es quien dirige la reunión
+> Order the negotiation | prepare your position | make an opening offer | bargain | reach an agreement | sign the contract | x: «bargain» es regatear o negociar
+What does «Let's agree to disagree» mean? | We accept that we have different opinions | We agree completely | We will vote | We cancel the meeting | Se usa para cerrar una discusión sin acuerdo | No significa que se acepte la propuesta
+## empresa 2
+= revenue | all the money a company receives
+= net profit | the money left after all costs and taxes
+= loss | the money lost when costs are higher than income
+= target | a result you plan to achieve
+= bankruptcy | the legal state of being unable to pay debts
+= takeover | the act of getting control of another company
+= slide | one page of a presentation
+= handout | a paper given to people who attend a talk
+* How do you describe the change «{}»? | from 100 to 102 = a slight increase | from 100 to 400 in a week = a sharp rise | from 100 to 20 in a week = a dramatic fall | 100, 100 and 100 = a stable figure | 100, 130, 90 and 140 = strong fluctuation | 100, 110, 120 and 130 = steady growth | x: «{}» es []
+* What do you say in a presentation to {}? | present the structure = I've divided my talk into three parts. | move to the next part = Turning now to our costs, … | show a chart = This chart shows our sales by region. | highlight something = What I'd like to emphasise is this. | summarise = To recap the main points, … | invite questions = Feel free to ask any questions. | deal with a question you can't answer = I don't have that figure, but I'll get back to you. | x: dices «[]»
+* Complete the report: «{}» | Sales rose ___ 10% = by | Profits reached a ___ in May = peak | Costs ___ stable = remained | The figures are ___ line with our forecast = in | Exports accounted ___ half of our sales = for | Results were better ___ expected = than | x: en «{}» va «[]»
+& Money coming in or going out? | In: income, sales, interest received | Out: expenses, salaries, rent | x: «expenses» son gastos
+> Order from the largest to the smallest | revenue | gross profit | net profit | x: a los ingresos se les restan primero los costes de producción y luego los demás
+If costs are £80 and income is £100, what is the profit? | £20 | £180 | £80 | £100 | Profit = income minus costs | £180 sería sumar las dos cantidades
+## correos 0
+= greeting | the words at the beginning of a message, like «Dear…»
+= closing | the last words before your name
+= spam | unwanted emails sent to many people
+= out-of-office reply | an automatic message that says you are away
+= thread | a group of emails on the same subject
+= bcc | a copy that other people can't see
+= spelling mistake | an error in the way a word is written
+= proofread | to read a text again to correct mistakes
+* How do you start an email to {}? | your colleague Tom = Hi Tom, | a company, with no name = Dear Sir or Madam, | a woman called Ann Lee, formally = Dear Ms Lee, | a whole team you know = Hi everyone, | a doctor called Mark Hill = Dear Dr Hill, | x: empiezas con «[]»
+* Which sentence do you use to {}? | say why you are writing = I am writing to enquire about your courses. | say a file is included = Please find attached the report. | offer more help = Please let me know if you have any questions. | thank someone for answering = Thank you for your quick reply. | expect an answer = I look forward to hearing from you. | mention an earlier call = Further to our phone call this morning, … | x: escribes «[]»
+* Which subject line is best for an email about {}? | a meeting that changes its time = Meeting moved to 3 pm | an unpaid invoice = Invoice 204: payment reminder | a job = Application for the sales position | a holiday request = Annual leave request, 3 to 10 May | a file you are sending = Budget 2027 attached | x: un buen asunto es «[]»
+* What does the abbreviation «{}» mean? | ASAP = as soon as possible | FYI = for your information | EOD = by the end of the day | PS = something added at the end | TBC = to be confirmed | Re: = about, or in reply to | x: «{}» means «[]»
+& Start or finish of an email? | Start: I hope you are well, Thank you for your message | Finish: Best regards, Many thanks in advance | x: «Best regards» es una despedida neutra
+> Order the sentence | Please | find | attached | the | documents | you | requested. | x: es la fórmula habitual para enviar archivos
+## correos 1
+= quote | a document with the price of a service before you buy it
+= invoice | a document asking for payment
+= purchase order | an official request to buy goods
+= availability | the times when a person is free
+= acknowledge | to say that you have received something
+= reminder | a message to help someone remember something
+= RSVP | please say if you are coming
+= shortly | soon, in formal emails
+* Which polite request is best to {}? | get a price = Could you please send me a quote? | change a meeting = Would it be possible to move our meeting to Tuesday? | get a document signed = I would be grateful if you could sign the attached form. | get a quick answer = I would appreciate a reply by Friday. | check that a message arrived = Could you please confirm receipt of this email? | x: escribes «[]»
+* How do you answer if {}? | you can go to the meeting = Tuesday at ten works for me. | you can't go = I'm afraid I'm not available that day. | you need more time = Could I get back to you tomorrow? | you have what they asked for = Here is the information you requested. | the question is for another person = I'm forwarding your message to my colleague. | x: respondes «[]»
+* Make it more formal: «{}» | I want to know the price = I would like to enquire about the price | Sorry for the delay = Please accept our apologies for the delay | Thanks for your help = Thank you for your assistance | We got your letter = We have received your letter | Tell me if you can come = Please let me know whether you are able to attend | We can't do it = Unfortunately, we are unable to do so | x: «{}» pasa a «[]»
+* Which preposition fits? «{}» | I'm writing ___ behalf of the team = on | I look forward ___ meeting you = to | Please reply ___ Friday at the latest = by | Thank you ___ your email = for | I'm interested ___ your products = in | With regard to the order ___ 3 March = of | x: en «{}» va «[]»
+& Request or offer? | Request: Could you send me the file?, Would you mind checking this? | Offer: Shall I call them?, I'd be happy to help | x: «Shall I…?» sirve para ofrecerse
+> Order the sentence | I | look | forward | to | hearing | from | you. | x: «to» es aquí preposición y pide -ing
+## correos 2
+= faulty | not working correctly
+= compensation | something given to make up for a problem
+= delay | extra time that something takes
+= replacement | a new item sent instead of a bad one
+= out of stock | not available at the moment
+= warranty | a promise to repair a product if it breaks
+= settle | to pay a bill or end a disagreement
+= tactful | careful not to upset people
+* Which sentence is best to {}? | complain about a broken product = I am writing to complain about a faulty printer. | apologise to a customer = We are very sorry for the inconvenience this has caused. | promise a solution = We will send you a replacement free of charge. | explain a delay = The delay was due to a problem with our supplier. | remind someone to pay = Our records show that the invoice is still unpaid. | refuse politely = Unfortunately, we are not able to offer a refund. | x: escribes «[]»
+* How do you soften «{}»? | You are wrong. = There seems to be a misunderstanding. | You forgot to pay. = The payment may have been overlooked. | Send it now! = Could you send it at your earliest convenience? | I don't like your idea. = I have some concerns about this proposal. | You didn't explain it well. = I'm not sure I fully understood your message. | x: «{}» se suaviza con «[]»
+* What tone has «{}»? | We regret to inform you that… = formal, and bad news is coming | Cheers, mate! = very informal | I have already told you twice. = impatient and too direct | We are delighted to confirm… = formal and positive | Just a quick reminder… = friendly and light | x: «{}» suena así: []
+& Good idea or bad idea in a complaint? | Good: order number, clear facts, polite request | Bad: insults, capital letters, threats | x: un correo claro y educado consigue más
+> Order a complaint email | reason for writing | description of the problem | solution you want | polite closing | x: di primero por qué escribes
+What should you do before sending an angry email? | Wait and read it again later | Add more capital letters | Send it to everybody | Delete the customer | Con calma se corrige el tono | Las mayúsculas se leen como gritos
+## entrevista 0
+= skills | the things you can do well
+= degree | a university qualification
+= fluent | able to speak a language easily and well
+= part-time | for only part of the working week
+= applicant | a person who asks for a job
+= recruiter | a person who finds new employees
+= hobbies and interests | the part of a CV about your free time
+= driving licence | a document that lets you drive
+* In which part of the CV do you put «{}»? | Waiter, Bar Sol, 2022 to 2024 = Work experience | BSc in Biology, University of Granada = Education | Spanish: native; English: B2 = Languages | Photo editing, Excel, teamwork = Skills | 600 123 456 and your email = Contact details | Mr Hill, former manager = References | x: «{}» va en []
+* Which action verb fits? «{}» | ___ a team of five people = Managed | ___ sales by 20% = Increased | ___ a new website from zero = Created | ___ customers by phone = Assisted | ___ a training course in first aid = Completed | ___ money by changing suppliers = Saved | x: en un CV pones «[]»: {}
+* How do you say «{}» in a CV? | soy responsable = reliable | trabajo bien en equipo = good team player | aprendo rápido = quick learner | tengo carné de conducir = full driving licence | bachillerato = secondary school leaving certificate | prácticas = internship | carrera universitaria = university degree | x: «{}» se dice «[]»
+& Put it in your CV or leave it out? | Put it in: languages, work experience, studies | Leave it out: your bank account, your ID number, complaints about your old boss | x: no incluyas datos que no hacen falta
+> Order how to get a job | read the advert | send your CV | do the interview | get an offer | sign the contract | x: «advert» es el anuncio
+What is a CV called in the United States? | A résumé | A curriculum | A paper | A biography card | Se escribe muchas veces sin tildes: «resume» | «CV» se usa allí sobre todo en la universidad
+## entrevista 1
+= under pressure | in a stressful situation
+= motivation | the reason why you want to do something
+= eager | wanting very much to do something
+= flexible | able to change according to the situation
+= career goal | what you want to achieve in your working life
+= initiative | the ability to decide and act without being told
+= problem-solving | the skill of finding solutions
+= eye contact | looking directly at the person you speak to
+* What is the interviewer really asking with «{}»? | Tell me about yourself. = Give a short professional summary. | What is your greatest weakness? = Show that you know how to improve. | Where do you see yourself in five years? = Show your plans and ambition. | Why should we hire you? = Say what you can offer us. | Why did you leave your last job? = Explain the change without criticising. | Do you have any questions for us? = Show real interest in the company. | x: con «{}» quieren esto: «[]»
+* Which answer fits the question «{}»? | How do you work under pressure? = I make a list and start with the most urgent task. | What do you know about us? = I read that you opened two new offices this year. | Can you give an example of teamwork? = At my last job, three of us organised an event for 200 people. | When could you start? = I'm available from 1 June. | What are your strengths? = I'm organised and I learn quickly. | x: a «{}» respondes «[]»
+* Correct the mistake: «{}» | I have 25 years. = I am 25 years old. | I am agree. = I agree. | I work here since 2020. = I have worked here since 2020. | I am good in maths. = I am good at maths. | I have studied in 2019 economy. = I studied economics in 2019. | I am interesting in this job. = I am interested in this job. | x: no «{}», sino «[]»
+& Good or bad at an interview? | Good: arriving ten minutes early, asking questions, smiling | Bad: checking your phone, interrupting, lying about your skills | x: la preparación da seguridad
+> Order the STAR answer | situation | task | action | result | x: es un método para contar ejemplos con orden
+What should you say if you don't understand a question? | Could you rephrase the question, please? | What? | I don't know. | Next question. | «Rephrase» es decir algo con otras palabras | «What?» suena brusco
+## entrevista 2
+= gross salary | your pay before tax
+= net salary | the money you actually receive
+= raise | an increase in your salary, in American English
+= shift | a period of work, such as the night one
+= remote work | working from home or another place
+= contract | the legal paper you sign when you get a job
+= resignation letter | the document you write to leave a job
+= sick leave | time off work because of illness
+* What do you say to {}? | ask about pay = Could you tell me the salary range for this position? | accept the offer = I'm delighted to accept the position. | refuse the offer = Thank you, but I have decided to accept another offer. | ask for time = Could I have until Friday to decide? | ask for more money = Is there any flexibility on the salary? | ask about the timetable = What are the working hours? | x: dices «[]»
+* What does the contract term «{}» mean? | 25 days' paid leave = you get 25 days of holiday with pay | three-month probation = the company tries you for three months | one month's notice = you must tell them a month before leaving | flexitime = you can choose when you start and finish | fixed-term = the contract has an end date | pension plan = money is saved for your retirement | x: «{}» means []
+* Complete: «{}» | I'd like to ___ for a pay rise = ask | She was ___ after only two weeks = fired | He ___ from his job to study again = resigned | They ___ me a permanent contract = offered | We work in ___: morning, afternoon and night = shifts | I get ___ every month on the 28th = paid | x: en «{}» va «[]»
+& Benefit or duty? | Benefit: company car, health insurance, free meals | Duty: arriving on time, keeping information secret | x: «benefits» son las ventajas además del sueldo
+> Order the steps to leave a job | decide to leave | give notice | train your replacement | say goodbye | x: «give notice» es avisar con antelación
+If your gross salary is £2,000 and deductions are £400, what is your net salary? | £1,600 | £2,400 | £400 | £2,000 | Gross minus deductions = net | £2,400 sería sumar
+## viajes 0
+= departure lounge | the place where passengers wait before boarding
+= aisle seat | a seat next to the space where people walk in a plane
+= window seat | a seat from which you can look outside the plane
+= baggage reclaim | the place where you collect your suitcase
+= double room | a hotel room for two people
+= half board | a hotel stay with breakfast and dinner
+= vacancy sign | a notice that says there are free rooms
+= check-out time | the hour when you must leave the hotel
+* What do you say at the airport or hotel if {}? | you want to sit near the corridor = Could I have an aisle seat, please? | your suitcase has not arrived = My luggage is missing. | you have a booking = I have a reservation under the name of Ruiz. | the shower doesn't work = There is a problem with the shower in my room. | you want to pay and leave = I'd like to check out, please. | you need the internet = What's the Wi-Fi password? | x: dices «[]»
+* Where do you hear «{}»? | Please take off your belt and shoes. = at security | Anything to declare? = at customs | Fasten your seat belts. = on the plane | Here is your key card. = at the hotel reception | Window or aisle? = at the check-in desk | Flight 204 is now boarding at gate 12. = in the departure lounge | x: «{}» se oye []
+* What does the sign «{}» mean? | Mind the step = be careful, there is a change of level | Out of order = it doesn't work | Do not disturb = nobody should enter the room | Staff only = visitors can't go in | No vacancies = the hotel is full | Emergency exit = the way out in danger | x: «{}» significa que []
+& Before or after the flight? | Before: security check, boarding, check-in | After: baggage reclaim, arrivals hall, passport control in the new country | x: «arrivals» son las llegadas
+> Order a hotel stay | book the room | check in | sleep | have breakfast | check out | x: «check in» es registrarse y «check out», dejar el hotel
+## viajes 1
+= one-way ticket | a ticket to go but not to return
+= fare | the price of a journey
+= platform | the place where you get on a train
+= rush hour | the time of day with most traffic
+= main course | the biggest part of a meal
+= still water | water without gas
+= rare | cooked for a very short time, for meat
+= car hire | the service of renting a car
+* How do you ask for directions or help if you want to {}? | find the station = Excuse me, how do I get to the station? | know how far it is = Is it within walking distance? | know which bus to take = Which bus goes to the city centre? | pay the taxi = How much do I owe you? | have a receipt = Could I have a receipt, please? | stop here = You can drop me off here, thanks. | x: dices «[]»
+* What does the waiter mean with «{}»? | Are you ready to order? = do you know what you want? | Still or sparkling? = water without gas or with gas? | How would you like your steak? = how much should we cook it? | Anything else? = do you want more things? | Is everything all right? = are you happy with the food? | It comes with a side salad. = there is a small salad with it | x: «{}» quiere decir: []
+* Complete the directions: «{}» | Go ___ on until the lights = straight | ___ the second street on the left = Take | It's ___ the corner from the bank = round | The museum is ___ the two hotels = between | Go ___ the bridge to the other side = across | You can't ___ it, it's huge = miss | x: en «{}» va «[]»
+& British or American word? | British: underground, petrol, lift | American: subway, gas, elevator | x: se entienden en los dos países, pero cambian según el lugar
+> Order a meal | starter | main course | dessert | coffee | bill | x: «bill» es la cuenta; en Estados Unidos, «check»
+What do you say if you are allergic to nuts? | Does this dish contain nuts? | I hate nuts a lot. | Nuts, please. | Is this nut free of price? | Así preguntas por los ingredientes | «Nut-free» significa sin frutos secos, no gratis
+## viajes 2
+= trade fair | an event where companies show their products
+= keynote speaker | the main speaker at a conference
+= agenda of the trip | the plan of visits and meetings
+= time zone | an area of the world with the same hour
+= delegate | a person who attends a conference
+= networking | meeting people who may help you at work
+= dress code | the rules about what clothes to wear
+= accommodation | a place to stay, such as a hotel
+* What do you say at a business event to {}? | introduce yourself = Hello, I'm Eva Gil from Solar Tech. | introduce another person = May I introduce my colleague, Mr Park? | start small talk = Is this your first time at this conference? | give your contact = Here's my card. | end a conversation politely = It was great talking to you; let's stay in touch. | invite someone to eat = Would you like to join us for dinner? | x: dices «[]»
+* Is it a safe topic for small talk? What would you say about {}? | the journey = Did you have a good flight? | the weather = It's lovely and warm today, isn't it? | the city = Have you had time to see the old town? | the event = What did you think of the first talk? | food = Have you tried the local fish? | x: «[]»
+* Complete: «{}» | I need to claim my travel ___ = expenses | My flight was delayed, so I ___ the connection = missed | Let's ___ up at eight in the lobby = meet | The time ___ with Tokyo is eight hours = difference | I'll ___ you up at the airport = pick | The conference ___ place in Lyon = takes | x: en «{}» va «[]»
+& Formal or casual dress? | Formal: suit, tie, evening dress | Casual: jeans, trainers, T-shirt | x: «trainers» son zapatillas de deporte
+> Order a business trip | book the flight | prepare the meeting | meet the client | write a report | claim your expenses | x: «claim expenses» es pedir que te devuelvan los gastos
+If it is 10:00 in Madrid, what time is it normally in London? | 9:00 | 11:00 | 10:00 | 12:00 | Londres va una hora por detrás | En las islas Canarias es la misma hora que en Londres
+## tecnologia 0
+= folder | a place where you keep files on a computer
+= screenshot | a picture of what is on your screen
+= to log in | to enter your account with a password
+= search engine | a website that finds information
+= printer | a machine that puts documents on paper
+= to crash | to stop working suddenly, for a computer
+= charger | a device that puts power into a battery
+= app | a program for your phone or tablet
+* What do you do if you want to {}? | keep a file = save it | remove a file = delete it | have the same text in another place = copy and paste it | have a document on paper = print it | turn the computer off and on again = restart it | move down a page = scroll down | open a link = click on it | x: to {}, you []
+* What's the problem? Choose the sentence for «{}». | el ordenador se ha quedado colgado = My computer has frozen. | no tengo conexión = I can't connect to the internet. | he olvidado la contraseña = I've forgotten my password. | la batería está a punto de acabarse = My battery is running low. | la pantalla está negra = The screen has gone black. | el archivo no se abre = The file won't open. | x: dices «[]»
+* What do you call the symbol «{}» in English? | @ = at | # = hash | / = slash | _ = underscore | . = dot | - = hyphen | * = asterisk | x: «{}» se lee «[]»
+& Hardware or software? | Hardware: screen, mouse, printer | Software: browser, app, operating system | x: el hardware se puede tocar
+> Order how to send a file | open a new email | write the address | attach the file | press send | x: «attach» es adjuntar
+## tecnologia 1
+= row | a horizontal line of cells in a table
+= column | a vertical line of cells in a table
+= chart | a picture that shows numbers
+= shared folder | a place online where several people keep files
+= update | a new version that improves a program
+= beta version | an early version for testing
+= sprint | a short period of work in a software team
+= user | a person who uses a program or website
+* What does the team mean with «{}»? | Let's fix this bug first. = correct an error in the program | The website is down. = it isn't working at the moment | We need to roll back. = return to the previous version | It's in the backlog. = it is on the list of future tasks | Can you share your screen? = let us see what you see | You're on mute. = we can't hear you | x: «{}» quiere decir: []
+* Which spreadsheet action is it? «{}» | add all the numbers = sum | put names from A to Z = sort | show only the rows you need = filter | calculate the mean = average | join two cells in one = merge | repeat a formula down the column = drag it down | x: «{}» es «[]»
+* Complete: «{}» | The data ___ stored on a server = is | Please ___ a backup every Friday = make | The new feature ___ users to pay by phone = allows | Two people can't ___ the same line at once = edit | We ___ the new version on Monday = release | The system ___ 500 requests a second = handles | x: en «{}» va «[]»
+& Video call: do or don't? | Do: test your microphone, mute when you aren't speaking | Don't: eat loudly, turn your back to the camera | x: «mute» es silenciar
+> Order a software project | analyse the needs | design | write the code | test | launch | x: «launch» es lanzar el producto
+What does «The ball is in the client's court» mean in a project? | The client has to act now | The client plays tennis | The project is finished | The team has lost | Viene del tenis: le toca al otro lado | No indica que se haya terminado
+## tecnologia 2
+= two-factor authentication | a login that needs a password and a second proof
+= malware | software made to cause damage
+= ransomware | a program that blocks your files and asks for money
+= prompt | the instruction you give to an AI system
+= bias | unfair results caused by incomplete or unbalanced data
+= patent | a legal right to an invention
+= prototype | the first model of a new product
+= privacy policy | a text that explains what a company does with your data
+* What should you do if {}? | an email asks for your password = don't answer and report it | you find a USB stick in the car park = don't plug it in | you leave your desk = lock your screen | your password is «1234» = change it for a long one | an app asks for your location without reason = refuse the permission | a file comes from an unknown sender = don't open it | x: if {}, []
+* Which technology is it? «{}» | it makes objects layer by layer = 3D printing | it puts digital images over the real world = augmented reality | it connects everyday objects to the internet = the Internet of Things | it writes or answers using huge amounts of text = a language model | it flies without a pilot on board = a drone | it recognises your face to open the phone = facial recognition | x: «{}»: es []
+* Complete: «{}» | The model was ___ on millions of images = trained | AI can make mistakes, so always ___ the facts = check | The data must be ___ so nobody else can read it = encrypted | Your account has been ___ by a stranger = hacked | We ___ the prototype with real users = tested | The company ___ in new technology every year = invests | x: en «{}» va «[]»
+& Safe or risky? | Safe: unique passwords, regular updates, backup copies | Risky: public Wi-Fi for banking, sharing passwords, unknown links | x: las actualizaciones corrigen fallos de seguridad
+> Order innovation | have an idea | build a prototype | test it | improve it | sell it | x: casi ninguna idea sale bien a la primera
+What is the best way to use an AI answer at work? | Check it before using it | Copy it without reading | Send it as an official document | Hide it from everyone | Puede contener errores | La responsabilidad sigue siendo de la persona
+## salud 0
+= ankle | the part that joins your foot and your leg
+= wrist | the part that joins your hand and your arm
+= lungs | the organs you use to breathe
+= cough | a sudden noisy movement of air from the throat
+= burn | an injury caused by heat
+= numb | without any feeling in a part of the body
+= tired | needing rest or sleep
+= runny nose | a common sign of a cold
+* Which part of the body do you point to if you have {}? | a toothache = your mouth | a headache = your head | an earache = your ear | a stomach ache = your belly | a sore throat = your neck, at the front | chest pain = the area of your heart and lungs | x: con {} señalas []
+* How do you say «{}»? | me duele la espalda = My back hurts. | estoy mareado = I feel dizzy. | tengo tos = I have a cough. | me he roto el brazo = I've broken my arm. | tengo ganas de vomitar = I feel sick. | estoy resfriado = I've got a cold. | me pica = It itches. | x: «{}» se dice «[]»
+* What does a {} look after? | dentist = teeth | cardiologist = the heart | dermatologist = the skin | paediatrician = children | optician = the eyes, and glasses | psychologist = the mind | midwife = women who are having a baby | x: a {} looks after []
+& Inside or outside the body? | Inside: liver, kidney, brain | Outside: eyebrow, nail, skin | x: «liver» es el hígado y «kidney», el riñón
+> Order from top to bottom | forehead | chin | chest | waist | knee | toes | x: «forehead» es la frente y «toes», los dedos de los pies
+What is «a temperature» in «She's got a temperature»? | A fever | The weather | A thermometer | A cold hand | Significa que tiene fiebre | Sin el artículo «a», «temperature» es la temperatura en general
+## salud 1
+= emergency room | the part of a hospital for very urgent cases, in American English
+= waiting room | the place where patients sit before seeing the doctor
+= X-ray | a picture of your bones
+= blood test | an examination of a small amount of your blood
+= painkiller | a medicine that stops pain
+= plaster | a small sticky cover for a cut, or a hard cover for a broken bone
+= wheelchair | a chair with wheels for people who can't walk
+= visiting hours | the times when family can see a patient
+* What is the person's job? «{}» | I prepare and sell medicines. = a pharmacist | I operate on patients. = a surgeon | I drive to emergencies and give first help. = a paramedic | I help people recover movement. = a physiotherapist | I take X-rays. = a radiographer | I give the anaesthetic. = an anaesthetist | x: «{}» lo dice []
+* What is it used for? Choose the use of a {}. | stethoscope = listening to the heart | thermometer = measuring body temperature | bandage = covering a wound | syringe = giving an injection | stretcher = carrying a patient lying down | crutch = helping you walk with an injured leg | x: a {} is used for []
+* Complete: «{}» | You need to ___ an appointment = make | Please ___ out this form = fill | The nurse will ___ your blood pressure = check | He was ___ to hospital by ambulance = taken | ___ this medicine after meals = Take | She is ___ from the operation slowly = recovering | x: en «{}» va «[]»
+& Emergency or not? | Emergency: heart attack, serious bleeding, can't breathe | Not an emergency: a small cut, a mild cold, a check-up | x: «check-up» es una revisión
+> Order a visit to the doctor | make an appointment | sit in the waiting room | describe the symptoms | get a prescription | go to the pharmacy | x: «prescription» es la receta médica
+Which number do you call for emergencies in the European Union? | 112 | 091 only | 999 in all countries | 123 | Funciona en todos los países de la Unión | 999 es el número tradicional del Reino Unido
+## salud 2
+= symptom | a sign of an illness
+= treatment | what is done to cure an illness
+= relief | the feeling when pain stops
+= side effects | unwanted results of a medicine
+= to faint | to lose consciousness for a short time
+= bedside manner | the way a doctor talks to and treats patients
+= next of kin | your closest relative
+= consent form | a paper you sign to accept a treatment
+* What do you ask a patient to find out {}? | where the pain is = Where does it hurt? | when it started = How long have you had this pain? | how strong the pain is = On a scale of one to ten, how bad is it? | if they take medicines = Are you taking any medication? | if they have allergies = Are you allergic to anything? | about illnesses in the family = Is there any history of heart disease in your family? | x: preguntas «[]»
+* What do you say to {}? | calm a patient = Don't worry, we'll take good care of you. | ask them to breathe deeply = Take a deep breath, please. | warn about an injection = You'll feel a small scratch. | ask them to take off a shirt = Could you undress to the waist, please? | give good news = The results are normal. | end the visit = Come back if it doesn't improve. | x: dices «[]»
+* What do these instructions mean? «{}» | Take one tablet twice a day. = two tablets in total each day | On an empty stomach. = before eating | Do not exceed the stated dose. = don't take more than it says | Keep out of reach of children. = put it where children can't get it | Finish the course. = take all of it, even if you feel better | For external use only. = don't swallow it | x: «{}» significa: []
+* Say it in plain English: «{}» | hypertension = high blood pressure | a fracture = a broken bone | a haemorrhage = heavy bleeding | nausea = feeling sick | a myocardial infarction = a heart attack | a contusion = a bruise | x: «{}» dicho de forma sencilla es «[]»
+& Kind or cold? | Kind: I understand this is hard, Take your time | Cold: Hurry up, It's nothing, stop crying | x: el tono también ayuda a curar
+> Order the sentence | How | long | have | you | been | feeling | like | this? | x: pregunta por la duración de los síntomas

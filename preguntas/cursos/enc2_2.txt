@@ -1,0 +1,155 @@
+# C2: más preguntas
+## vocabulario 0
+= childish | immature, in a way that annoys others
+= childlike | innocent and full of wonder, like a child
+= notorious | famous for something bad
+= renowned | famous for something good
+= continual | happening repeatedly, with breaks
+= continuous | going on without any break
+= discreet | careful not to attract attention or reveal secrets
+= discrete | separate and distinct
+= complacent | too satisfied with yourself to see the dangers
+= complaisant | willing to please others
+* What exactly does a person do who «{}»? | glances = looks for a very short time | stares = looks for a long time without moving their eyes | peers = looks with difficulty or effort | gazes = looks for a long time with admiration or thought | squints = looks with half-closed eyes | glares = looks with anger | x: a person who «{}» []
+* How does a person walk who «{}»? | strolls = slowly and for pleasure | strides = with long, confident steps | limps = with difficulty because of a bad leg | tiptoes = on the front of the feet, silently | trudges = slowly and heavily, because they are tired | struts = proudly, trying to impress | staggers = nearly falling | x: a person who «{}» walks []
+* Which word is the more critical version of «{}»? | thrifty = stingy | curious = nosy | confident = cocky | slim = scrawny | determined = pig-headed | inexpensive = cheap and nasty | x: «[]» critica lo mismo que «{}» describe con aprecio
+& Flattering or unflattering? | Flattering: svelte, astute, unassuming | Unflattering: gaunt, cunning, mousy | x: «unassuming» es modesto, sin pretensiones
+## vocabulario 1
+= specious | seeming right but actually false
+= moot | open to debate, or no longer important in practice
+= tenet | a main principle of a belief or theory
+= corollary | something that follows naturally from another fact
+= tautology | saying the same thing twice in different words
+= dogmatic | sure that your beliefs are right and unwilling to consider others
+= conundrum | a confusing and difficult problem
+= acumen | the ability to judge well and decide quickly
+* Which fallacy or device is this? «{}» | You can't trust his theory: he dresses badly. = an attack on the person | If we allow phones, soon nobody will read. = a slippery slope | Everyone believes it, so it must be true. = an appeal to popularity | Either you support us or you hate the country. = a false dilemma | It rained after the dance, so the dance caused it. = a false cause | It is true because the book says so, and the book is true. = a circular argument | x: «{}» es []
+* Which verb fits? «{}» | The evidence does not ___ such a conclusion = warrant | He tried to ___ the two opposing theories = reconcile | I would ___ with your second point = take issue | Her findings ___ with earlier research = tally | The author ___ the question entirely = begs | The essay ___ on a single example = hinges | x: en «{}» va «[]»
+* What does «{}» mean? | ergo = therefore | per se = in itself | de facto = existing in fact, though not officially | ad hoc = made for a particular purpose | quid pro quo = something given in return | caveat = a warning or limitation | x: «{}» means []
+& Certain or doubtful? | Certain: irrefutable, incontrovertible | Doubtful: spurious, questionable, tenuous | x: «tenuous» es una relación muy débil
+## vocabulario 2
+= wane | to become gradually weaker
+= burgeon | to grow or develop rapidly
+= florid | full of decoration, when speaking of style
+= laconic | expressing much with few words
+= ephemeral | lasting for a very short time
+= foster | to encourage something to develop
+* What does the verb «{}» tell us about a change? | erode = it weakens something little by little | surge = it is a sudden and strong increase | stagnate = there is no progress at all | mutate = the form itself changes | ebb = it gradually decreases, like the tide | escalate = it becomes more serious or intense | x: «{}» tells us that []
+* Which word describes prose that is «{}»? | too sentimental = mawkish | dull and ordinary = pedestrian | hard to understand on purpose = obscure | full of unnecessary words = prolix | clear and easy to follow = lucid | pretending to be more important than it is = pretentious | x: that prose is «[]»
+* Who holds power in {}? | a monarchy = a king or queen | an oligarchy = a small group | a plutocracy = the rich | a theocracy = religious leaders | an autocracy = one person with absolute power | a meritocracy = the most able people, in theory | x: in {}, power belongs to []
+& Gaining or losing power? | Gaining: seize, consolidate, assume | Losing: abdicate, cede, forfeit | x: «forfeit» es perder algo como castigo
+## gramatica 0
+* What nuance does the modal add in «{}»? | You might as well go = there is no better option | He would forget, wouldn't he? = it is annoyingly typical | That'll be the postman = a guess about the present | It needn't be expensive = it isn't necessarily so | Try as he might, he failed = effort without success | She may be rich, but she isn't happy = concession | You could have knocked! = reproach | x: en «{}» expresa []
+* Complete: «{}» | Far be it from me ___ criticise = to | Come what ___, I'll be there = may | So ___ it = be | Suffice it to ___ that he resigned = say | As luck would ___ it, we met again = have | God ___ the Queen! = save | x: la fórmula fija es «{}», con «[]»
+* Which is the most tentative version of «{}»? | It is wrong. = It would seem to be wrong. | You are late. = You may be running a little late. | I want to ask you something. = I was wondering if I could ask you something. | Close the window. = I don't suppose you could close the window? | This caused the crisis. = This may well have contributed to the crisis. | x: «[]» es mucho más prudente que «{}»
+> Order the sentence | I | should | have | thought | it | was | obvious. | x: «I should have thought» suaviza una opinión algo irritada
+> Order the sentence | Would | that | it | were | so | simple. | x: «Would that» expresa un deseo irreal, muy literario
+& Deduction or obligation? | Deduction: You must be joking, It must have been hard | Obligation: You must pay, All bags must be checked | x: el contexto decide el valor de «must»
+She needn't have worried. What do we know? | She worried unnecessarily | She didn't worry | She should have worried | She had to worry | «Needn't have» + participio: lo hizo sin necesidad | «Didn't need to worry» no aclara si se preocupó
+## gramatica 1
+* Complete with the right word of reference or ellipsis: «{}» | Is it safe? I think ___ = so | He didn't go, and ___ did she = neither | She hasn't called, nor ___ she written = has | Take the red one; the blue ___ is broken = one | He works harder than I ___ = do | If ___, call the police = necessary | x: en «{}» va «[]»
+* What has been left out in «{}»? | Ready? = Are you | Sounds good. = It or that | She can sing and he can, too. = sing | If possible, come early. = it is | The sooner, the better. = it happens, it will be | While in Rome, I met Ann. = I was | x: en «{}» se omite «[]»
+* Rewrite by moving the emphasis: «{}» | The tower stood on the hill. = On the hill stood the tower. | I can't stand that man. = That man I can't stand. | He may be clever, but he is lazy. = Clever though he may be, he is lazy. | A strange figure came out of the fog. = Out of the fog came a strange figure. | The consequences were so grave that he fled. = So grave were the consequences that he fled. | x: «{}» pasa a «[]»
+> Order the sentence | Gone | are | the | days | when | we | wrote | letters. | x: el participio al principio lleva inversión
+> Order the sentence | Tired | as | she | was, | she | carried | on. | x: «adjetivo + as + sujeto + verbo» expresa concesión
+& Does «it» refer to something or is it empty? | Empty: It is raining, It seems odd | Refers to something: I bought it, It broke when I dropped it | x: el inglés necesita un sujeto aunque no signifique nada
+«The former» refers to… | the first of two things | the last of two | the best | the oldest | «The latter» es el segundo de los dos | Solo se usan cuando se han nombrado dos cosas
+## gramatica 2
+* What is wrong with «{}»? | Walking home, the rain started. = the participle has the wrong subject | The data is, like, huge. = the register is too informal for an essay | She likes reading, to swim and films. = the list is not parallel | Less people came. = «fewer» is needed with countable nouns | Between you and I, he's wrong. = «me» is needed after a preposition | I could care less. = it says the opposite of what is meant | x: en «{}» el problema es este: []
+* Choose the nominal, more formal version of «{}» | because prices rose = owing to the rise in prices | when she arrived = upon her arrival | although he objected = despite his objections | they decided quickly = their decision was swift | if he is absent = in the event of his absence | x: «{}» se hace más formal con «[]»
+* Which punctuation mark is used to {}? | join two related full sentences without a conjunction = a semicolon | introduce a list or explanation = a colon | show possession = an apostrophe | add a dramatic interruption = a dash | add secondary information quietly = brackets | join words such as «well-known» = a hyphen | x: [] se usa para eso
+> Order the sentence | The | proposal, | flawed | though | it | is, | deserves | attention. | x: la concesión va insertada entre comas
+& Correct in careful writing? | Correct: fewer mistakes, different from, whose idea | Avoid: less mistakes, should of, irregardless | x: «should of» es un error por «should have»
+Which sentence is clear? | I saw a man with my telescope, through the window. | I saw a man with a telescope. | Visiting relatives can be boring. | He fed her cat food. | Las otras tres tienen dos lecturas posibles | «Visiting relatives» puede ser visitar o los que visitan
+## expresiones 0
+* What does «{}» mean? | cross the Rubicon = take a step that can't be undone | an Achilles heel = a weak point | the sword of Damocles = a constant danger | a Trojan horse = something harmful hidden in something attractive | wash your hands of something = refuse responsibility for it | open Pandora's box = start a process with many unexpected problems | x: «{}» means []
+* Complete the idiom: «{}» | The ___ thickens = plot | There's method in his ___ = madness | It was a wild goose ___ = chase | Let sleeping dogs ___ = lie | He met his ___ = match | She has a chip on her ___ = shoulder | A storm in a ___ = teacup | x: «{}»: «[]»
+= damn with faint praise | to praise so weakly that it is really criticism
+= gild the lily | to spoil something good by adding more
+= throw down the gauntlet | to challenge someone
+= sour grapes | criticising what you cannot have
+= by hook or by crook | by any method possible
+= the thin end of the wedge | a small change that will lead to bigger, worse ones
+> Order the idiom | Those | who | live | in | glass | houses | shouldn't | throw | stones. | x: no critiques a otros por faltas que también tienes
+## expresiones 1
+* Which adjective goes with «{}»? | opposition = stiff | evidence that leaves no doubt = conclusive | contrast = stark | a silence full of tension = uneasy | a resemblance = uncanny | a mistake with terrible effects = fatal | a defeat = crushing | x: con «{}» va «[]»
+* Which verb goes with «{}»? | havoc = wreak | a grudge = bear | suspicion = arouse | a myth = debunk | a compromise = strike | the consequences = face | a gap in knowledge = bridge | x: se dice «[]», con «{}»
+* Which adverb is the best partner of «{}»? | flawed = deeply | obvious = blindingly | clear = abundantly | wrong, in a moral sense = inherently | documented = well | matched, for two rivals = evenly | x: con «{}» va «[]»
+= pay lip service to | to say you support something but do nothing
+= err on the side of caution | to be too careful rather than not careful enough
+= beg to differ | to disagree politely
+= foregone conclusion | a result that is certain from the start
+= vested interest | a personal reason for wanting something to happen
+= rule of thumb | a practical but approximate guide
+= in the throes of | in the middle of a difficult period
+> Order the sentence | The | findings | lend | weight | to | her | theory. | x: «lend weight to» es dar fuerza a una idea
+## expresiones 2
+* What is the speaker doing with «{}»? | With all due respect, … = preparing to disagree | I'm no expert, but … = lowering expectations before an opinion | Correct me if I'm wrong, but … = inviting correction while asserting something | That's one way of putting it. = showing polite disagreement | Well, that went well. = being ironic about a disaster | Not to mention … = adding something by claiming to skip it | So to speak = marking an expression as figurative | x: con «{}» the speaker is []
+* Which rhetorical device is «{}»? | It was the best of times, it was the worst of times = antithesis and repetition | I came, I saw, I conquered = a group of three | He's not exactly a genius = understatement | I've told you a million times = hyperbole | deafening silence = oxymoron | Who doesn't want peace? = rhetorical question | The crown has decided = metonymy | x: «{}» es un ejemplo de []
+* Complete the hedge: «{}» | The results would ___ to suggest a link = appear | This is, by and ___, accurate = large | It is, to all ___ and purposes, over = intents | The plan is, in a manner of ___, finished = speaking | He is something ___ an expert = of | More often than ___, it fails = not | x: en «{}» va «[]»
+= litotes | saying something by denying the opposite, as in «not bad»
+= bathos | a sudden fall from the serious to the ridiculous
+= pun | a joke that plays with two meanings of a word
+= deadpan | humorous while looking or sounding serious
+= platitude | a remark that has been used so often that it means little
+& Irony or plain statement? | Irony: Lovely weather, in a storm, How clever, after a mistake | Plain: The train left at six, I prefer tea | x: la ironía depende de la situación
+## escucha 0
+! Let me begin with a warning. When an economist says «in the long run», check your watch. The phrase has a way of postponing every awkward question to a date on which, as one of them famously observed, we shall all be dead.
+What does the speaker suggest about «in the long run»? | It can be used to avoid hard questions | It is always accurate | It means very soon | It was invented by doctors | «Postponing every awkward question» | La cita es una alusión a Keynes
+What is the tone? | Wry | Tragic | Enthusiastic | Neutral | «Check your watch» es humor seco | Habla de la muerte sin dramatismo
+! It is often said that Latin is a dead language. I'd say it is less dead than retired: it no longer goes out to work, but it owns half the street and still turns up, uninvited, at weddings, courts and pharmacies.
+What does «owns half the street» suggest? | Many modern words come from Latin | Latin speakers are rich | Latin is spoken in the street | Rome owned many streets | Es una metáfora de su presencia en el vocabulario | «Retired» matiza la idea de «dead»
+Why «weddings, courts and pharmacies»? | Latin phrases survive there | They are old buildings | People speak Latin at home | They are Roman inventions | Son ámbitos con fórmulas latinas | «Uninvited» añade humor
+! A photograph proves that something was there. It doesn't prove what it was doing. That gap, between presence and meaning, is where captions live, and where most of the lying is done.
+Where does deception usually occur, according to the speaker? | In the words that explain the image | In the camera | In the colours | In the museum | «Captions» son los pies de foto | La imagen prueba presencia, no significado
+What can a photograph prove? | That something existed in front of the camera | The intention of people | The truth of its caption | Nothing at all | «Proves that something was there» | El resto es interpretación
+## escucha 1
+! Oh, I adored him. Everyone did. He had that rare gift of making you feel you were the only person in the room, right up to the moment when someone more useful walked in.
+What does the speaker really think? | He was charming but self-interested | He was sincere | He was shy | He was useful to everyone | El final da la vuelta al elogio | «More useful» revela su interés
+What makes the criticism effective? | It comes after apparent praise | It is shouted | It is very long | It uses numbers | El giro llega en la última frase | «Right up to the moment when» marca el cambio
+! I'm not saying it was your fault. I'm saying that the boat was fine, then you got in, and now we are swimming.
+What is the speaker implying? | It was the listener's fault | The boat was old | Nobody is to blame | Swimming is fun | La secuencia de hechos acusa por sí sola | Niega con las palabras lo que afirma con los hechos
+What is the effect of the sentence? | Comic | Threatening | Romantic | Scientific | El contraste entre calma y desastre provoca risa | «Now we are swimming» evita decir «se ha hundido»
+! My father never said he was proud of me. He said the shelf I'd built was level. He said it twice. I still have the shelf.
+What do we understand? | The father showed his pride indirectly | The father disliked the shelf | The speaker is a carpenter | The father was cruel | «He said it twice» es la clave | Conservar la estantería muestra que lo entendió
+What does «level» mean here? | Perfectly horizontal | Very high | A stage in a game | Cheap | Se comprueba con un nivel | El adjetivo técnico sustituye al afecto
+## escucha 2
+! If we could prove that free will is an illusion, nothing would change, and that's the odd part. The judge would still sentence the thief, and, when the thief pleaded that he couldn't help it, she would reply that neither could she.
+What is the point of the judge's answer? | The argument works both ways | The judge is guilty | The thief is free | The law is an illusion | Si nadie elige, la jueza tampoco | «Neither could she» devuelve el argumento
+What does «couldn't help it» mean? | Was unable to avoid it | Did not receive help | Refused to help | Was too late | «Can't help» + -ing es no poder evitar | No trata de ayudar
+! We are told that the algorithm is objective because it has no feelings. Neither does a hammer, and nobody asks a hammer whether the nail was in the right place.
+What is being criticised? | Confusing lack of feeling with good judgement | The use of hammers | Human emotion | Mathematics in general | No sentir no equivale a acertar | El martillo es una analogía
+Who decides where «the nail» goes? | The people who use the tool | The hammer | The algorithm alone | Nobody | La herramienta no elige el objetivo | La responsabilidad sigue siendo humana
+! Suppose every plank of a ship is replaced, one by one. Is it the same ship? Most people hesitate. Now tell them their own cells have been replaced in much the same way, and watch how quickly they become certain.
+What does the speaker observe? | We are surer about ourselves than about the ship | Ships last longer than people | Cells never change | Planks are like cells in colour | «How quickly they become certain» | Es la paradoja del barco de Teseo
+What is the effect of the second example? | It exposes an inconsistency | It solves the paradox | It changes the subject | It proves ships are alive | Aplicamos criterios distintos a casos parecidos | El orador no da la solución
+## lectura 0
+$ The exhibition is exhaustive, and so, by the third floor, is the visitor exhausted. One longs for a single wrong note, a bad sketch, a letter about rent: anything to suggest that the genius in question had occasionally been a man.
+What does the critic miss? | Signs of ordinary humanity | More masterpieces | Better lighting | A fourth floor | «Had occasionally been a man» | El exceso de perfección cansa
+What play on words is used? | Exhaustive and exhausted | Sketch and letter | Floor and note | Genius and man | «Exhaustive» es completo y «exhausted», agotado | Comparten raíz y el texto las enfrenta
+$ His new translation restores every obscenity that the previous one had blushed at. It is a service to scholarship and, I suspect, to sales.
+What does the critic suggest? | There was also a commercial reason | The translation is inaccurate | Scholars are offended | The book sold badly | «And, I suspect, to sales» | El zeugma une lo académico y lo comercial
+What does «had blushed at» mean here? | Had avoided out of embarrassment | Had painted red | Had enjoyed | Had repeated | Se personifica la traducción anterior | «Blush» es ruborizarse
+$ There are two kinds of long novel: those that need the space and those that merely have it. This one has it.
+What is the judgement? | The length is not justified | The novel is perfectly long | The novel is too short | There are only two novels | «Merely have it» es la categoría negativa | La última frase, de tres palabras, sentencia
+What makes the last sentence effective? | Its brevity after the distinction | Its difficult vocabulary | Its question | Its rhyme | El lector completa el juicio | El contraste de longitud es parte de la broma
+## lectura 1
+$ That a theory is useful does not make it true; sailors crossed oceans for centuries guided by a sky that turned around the Earth. But it ought to make us curious about what, exactly, it has got right.
+What does the sailors' example show? | A false model can work in practice | Sailors were ignorant | The sky turns around the Earth | Useful theories are always true | Navegaban bien con un modelo geocéntrico | El autor no desprecia esos modelos
+What attitude does the author recommend? | Curiosity | Rejection | Blind faith | Indifference | «It ought to make us curious» | Hay algo acertado en lo que funciona
+$ We say that we «have» a body, as we have a coat, and then wonder who the owner might be. Perhaps the puzzle lies not in the body but in the verb.
+What does the author suggest? | Language may create the problem | Bodies are like coats | Owners are important | Verbs are difficult | «Not in the body but in the verb» | Recuerda la crítica filosófica al lenguaje
+What does «lies» mean here? | Is found | Tells untruths | Sleeps | Is hidden by someone | «The puzzle lies in» es «reside en» | «Lie» también es mentir o estar tumbado
+$ To call a behaviour «natural» is rarely to describe it. Poison ivy is natural; spectacles are not. The word smuggles in approval, and it is usually the approval, not the nature, that is being argued for.
+What is the function of the two examples? | To show that natural isn't the same as good | To praise spectacles | To warn about plants | To define nature | La hiedra daña y las gafas ayudan | El autor denuncia la falacia naturalista
+What does «smuggles in» mean here? | Introduces secretly | Sells illegally abroad | Removes | Explains openly | Es una metáfora del contrabando | La aprobación entra sin ser declarada
+## lectura 2
+$ I have been asked to write about my happiest day, and I find that it has no plot. We ate peaches. Somebody lost a shoe. If you had been there you would have said, quite rightly, that nothing was happening.
+What does the narrator imply about happiness? | It resists being told as a story | It requires great events | It is an illusion | It depends on food | «It has no plot» | «Nothing was happening» es justamente lo valioso
+What does «quite rightly» add? | The narrator agrees with the observer | The narrator is offended | It means «almost correct» | It shows anger | El narrador acepta que no pasaba nada | «Quite» aquí refuerza, no rebaja
+$ Mrs Alder forgave everybody. She did it at dinner, by name, in alphabetical order.
+What is the effect of the second sentence? | It reveals that her forgiveness is a display | It proves she is kind | It explains the menu | It shows she is shy | El ritual público contradice la generosidad | La precisión absurda crea la comedia
+What do the guests probably feel? | Uncomfortable | Relieved | Hungry only | Flattered | Ser perdonado en voz alta es ser acusado | El texto lo deja a la inferencia
+$ The sea was doing what it always does in novels: reflecting somebody's mood. I asked it to stop. It went on, grey and obliging.
+What is the narrator making fun of? | A literary cliché | The weather forecast | Sailors | The colour grey | «What it always does in novels» | Se ríe de la naturaleza que imita el ánimo del personaje
+What does «obliging» suggest? | The sea seems eager to fit the mood | The sea is dangerous | The sea is obligatory | The sea is calm | «Obliging» es servicial | El mar «obedece» al tópico, no al narrador
