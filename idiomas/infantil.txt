@@ -1,0 +1,1477 @@
+// Textos de Infantil: castellano | català | euskara | galego
+¿Qué animal dice «muuu»? | Quin animal fa «muuu»? | Zein animaliak egiten du «muuu»? | Que animal fai «muuu»?
+¿Qué animal dice «guau»? | Quin animal fa «bup, bup»? | Zein animaliak egiten du «zaunk, zaunk»? | Que animal fai «guau»?
+¿Qué animal dice «miau»? | Quin animal fa «mèu»? | Zein animaliak egiten du «miau»? | Que animal fai «miau»?
+¿Qué animal dice «beee»? | Quin animal fa «beee»? | Zein animaliak egiten du «beee»? | Que animal fai «beee»?
+¿Qué animal dice «cua, cua»? | Quin animal fa «quac, quac»? | Zein animaliak egiten du «kua, kua»? | Que animal fai «cua, cua»?
+¿Qué animal dice «oinc»? | Quin animal fa «oinc»? | Zein animaliak egiten du «oink»? | Que animal fai «oinc»?
+¿Qué animal pone huevos? | Quin animal pon ous? | Zein animaliak jartzen ditu arrautzak? | Que animal pon ovos?
+¿Quién vive en el agua? | Qui viu a l'aigua? | Nor bizi da uretan? | Quen vive na auga?
+¿Quién tiene alas de colores? | Qui té ales de colors? | Nork ditu koloretako hegoak? | Quen ten ás de cores?
+¿Qué animal es el más grande de verdad? | Quin animal és el més gran de debò? | Zein animalia da benetan handiena? | Que animal é o máis grande de verdade?
+¿Qué animal es el más pequeño de verdad? | Quin animal és el més petit de debò? | Zein animalia da benetan txikiena? | Que animal é o máis pequeno de verdade?
+¿Quién tiene caparazón? | Qui té closca? | Nork du oskola? | Quen ten cuncha?
+¿Quién nos da la lana? | Qui ens dona la llana? | Nork ematen digu artilea? | Quen nos dá a la?
+¿Quién nos da la leche? | Qui ens dona la llet? | Nork ematen digu esnea? | Quen nos dá o leite?
+¿Quién tiene una trompa larga? | Qui té una trompa llarga? | Nork du tronpa luzea? | Quen ten unha trompa longa?
+¿Quién dice «croac» y da saltos? | Qui fa «croac» i salta? | Nork egiten du «kroak» eta jauzi? | Quen fai «croac» e dá saltos?
+¿Quién tiene melena y ruge? | Qui té cabellera i rugeix? | Nork du adatsa eta egiten du orro? | Quen ten melena e ruxe?
+¿Cuál es una planta? | Quina és una planta? | Zein da landare bat? | Cal é unha planta?
+¿Qué necesita una planta para crecer? | Què necessita una planta per créixer? | Zer behar du landare batek hazteko? | Que necesita unha planta para medrar?
+¿Cuál es un dinosaurio? | Quin és un dinosaure? | Zein da dinosauro bat? | Cal é un dinosauro?
+¿Dónde está el caballo? | On és el cavall? | Non dago zaldia? | Onde está o cabalo?
+¿Dónde está el pájaro? | On és l'ocell? | Non dago txoria? | Onde está o paxaro?
+¿Dónde está la serpiente? | On és la serp? | Non dago sugea? | Onde está a serpe?
+¿Dónde está la araña? | On és l'aranya? | Non dago armiarma? | Onde está a araña?
+¿Dónde está la tortuga? | On és la tortuga? | Non dago dortoka? | Onde está a tartaruga?
+¿Dónde está el león? | On és el lleó? | Non dago lehoia? | Onde está o león?
+¿Dónde está el cerdo? | On és el porc? | Non dago txerria? | Onde está o porco?
+¿Dónde está la gallina? | On és la gallina? | Non dago oiloa? | Onde está a galiña?
+¿Dónde está la rana? | On és la granota? | Non dago igela? | Onde está a ra?
+¿Dónde está el elefante? | On és l'elefant? | Non dago elefantea? | Onde está o elefante?
+¿Dónde está la abeja? | On és l'abella? | Non dago erlea? | Onde está a abella?
+¿Qué animal dice «pío, pío»? | Quin animal fa «piu, piu»? | Zein animaliak egiten du «txio, txio»? | Que animal fai «pío, pío»?
+¿Qué animal dice «co, co, co»? | Quin animal fa «coc, coc, coc»? | Zein animaliak egiten du «kokoko»? | Que animal fai «co, co, co»?
+¿Qué animal dice «hiii» y trota? | Quin animal fa «hiii» i trota? | Zein animaliak egiten du «hiii» eta trostan ibiltzen da? | Que animal fai «hiii» e trota?
+¿Qué animal dice «bzzz»? | Quin animal fa «bzzz»? | Zein animaliak egiten du «bzzz»? | Que animal fai «bzzz»?
+¿Qué animal dice «sss»? | Quin animal fa «sss»? | Zein animaliak egiten du «sss»? | Que animal fai «sss»?
+¿Qué animal dice «groar»? | Quin animal fa «groar»? | Zein animaliak egiten du «groar»? | Que animal fai «groar»?
+¿Quién vuela? | Qui vola? | Nork egiten du hegan? | Quen voa?
+¿Quién vuela de flor en flor? | Qui vola de flor en flor? | Nor dabil hegan lorez lore? | Quen voa de flor en flor?
+¿Quién nada y tiene aletas? | Qui neda i té aletes? | Nork egiten du igeri eta ditu hegatsak? | Quen nada e ten aletas?
+¿Quién se arrastra por el suelo? | Qui s'arrossega per terra? | Nor dabil lurrean narraska? | Quen se arrastra polo chan?
+¿Quién camina muy despacio? | Qui camina molt a poc a poc? | Nor ibiltzen da oso poliki? | Quen camiña moi amodo?
+¿Quién corre muy rápido? | Qui corre molt de pressa? | Nork egiten du korrika oso azkar? | Quen corre moi rápido?
+¿Quién tiene ocho patas? | Qui té vuit potes? | Nork ditu zortzi hanka? | Quen ten oito patas?
+¿Quién no tiene patas? | Qui no té potes? | Nork ez du hankarik? | Quen non ten patas?
+¿Quién tiene dos patas y plumas? | Qui té dues potes i plomes? | Nork ditu bi hanka eta lumak? | Quen ten dúas patas e plumas?
+¿Quién tiene el cuerpo lleno de lana? | Qui té el cos ple de llana? | Nork du gorputza artilez beteta? | Quen ten o corpo cheo de la?
+¿Quién tiene manchas y cuernos? | Qui té taques i banyes? | Nork ditu orbanak eta adarrak? | Quen ten manchas e cornos?
+¿Quién tiene unas orejas enormes? | Qui té unes orelles enormes? | Nork ditu belarri izugarri handiak? | Quen ten unhas orellas enormes?
+¿A quién le gusta dormir al sol y tiene bigotes? | A qui li agrada dormir al sol i té bigotis? | Nori gustatzen zaio eguzkitan lo egitea eta nork du bibotea? | A quen lle gusta durmir ao sol e ten bigotes?
+¿Quién tiene un pico ancho y nada? | Qui té un bec ample i neda? | Nork du moko zabala eta egiten du igeri? | Quen ten un peteiro ancho e nada?
+¿Quién hace la miel? | Qui fa la mel? | Nork egiten du eztia? | Quen fai o mel?
+¿Quién teje una telaraña? | Qui teixeix una teranyina? | Nork ehuntzen du armiarma-sarea? | Quen tece unha arañeira?
+¿Quién vive en la selva o en la sabana? | Qui viu a la selva o a la sabana? | Nor bizi da oihanean edo sabanan? | Quen vive na selva ou na sabana?
+¿Quién vive en la granja? | Qui viu a la granja? | Nor bizi da baserrian? | Quen vive na granxa?
+¿Quién vive con las personas en casa? | Qui viu a casa amb les persones? | Nor bizi da etxean pertsonekin? | Quen vive na casa coas persoas?
+¿Quién vive en un nido? | Qui viu en un niu? | Nor bizi da habia batean? | Quen vive nun niño?
+¿Quién vive en el agua y también en la tierra? | Qui viu a l'aigua i també a la terra? | Nor bizi da uretan eta lurrean ere bai? | Quen vive na auga e tamén na terra?
+¿Quién come hierba? | Qui menja herba? | Nork jaten du belarra? | Quen come herba?
+¿Quién come zanahorias y se deja montar? | Qui menja pastanagues i es deixa muntar? | Nork jaten ditu azenarioak eta uzten du gainean ibiltzen? | Quen come cenorias e se deixa montar?
+¿Quién se acerca a esta flor para beber su néctar? | Qui s'acosta a aquesta flor per beure'n el nèctar? | Nor hurbiltzen da lore honetara nektarra edatera? | Quen se achega a esta flor para beber o seu néctar?
+¿Quién puede salir de un huevo como este? | Qui pot sortir d'un ou com aquest? | Nor atera daiteke honelako arrautza batetik? | Quen pode saír dun ovo coma este?
+¿Quién le ladra al cartero? | Qui borda al carter? | Nork egiten dio zaunka postariari? | Quen lle ladra ao carteiro?
+¿Quién mueve la cola cuando está contento? | Qui mou la cua quan està content? | Nork mugitzen du isatsa pozik dagoenean? | Quen move o rabo cando está contento?
+¿Cuál de estos animales no vive en la granja? | Quin d'aquests animals no viu a la granja? | Animalia hauetatik zein ez da baserrian bizi? | Cal destes animais non vive na granxa?
+¿Cuál de estos animales no vuela? | Quin d'aquests animals no vola? | Animalia hauetatik zeinek ez du hegan egiten? | Cal destes animais non voa?
+¿Cuál no es un animal? | Quin no és un animal? | Zein ez da animalia bat? | Cal non é un animal?
+¿Cuál de estos no es un animal? | Quin d'aquests no és un animal? | Hauetatik zein ez da animalia bat? | Cal destes non é un animal?
+¿Cuál está vivo? | Quin és viu? | Zein dago bizirik? | Cal está vivo?
+¿Cuál de estas cosas está viva? | Quina d'aquestes coses és viva? | Gauza hauetatik zein dago bizirik? | Cal destas cousas está viva?
+¿Dónde está el árbol? | On és l'arbre? | Non dago zuhaitza? | Onde está a árbore?
+¿Dónde está la flor? | On és la flor? | Non dago lorea? | Onde está a flor?
+¿Dónde está la seta? | On és el bolet? | Non dago perretxikoa? | Onde está o cogomelo?
+¿Qué planta pincha? | Quina planta punxa? | Zein landarek ziztatzen du? | Que planta pica?
+¿Qué da sombra en el parque? | Què fa ombra al parc? | Zerk ematen du itzala parkean? | Que dá sombra no parque?
+¿Qué crece si lo plantas y lo riegas? | Què creix si el plantes i el regues? | Zer hazten da landatu eta ureztatzen baduzu? | Que medra se o plantas e o regas?
+¿Qué huele muy bien en el jardín? | Què fa molt bona olor al jardí? | Zerk du usain oso ona lorategian? | Que cheira moi ben no xardín?
+¿Qué animal vivió hace muchísimo tiempo? | Quin animal va viure fa moltíssim de temps? | Zein animalia bizi izan zen duela oso-oso aspaldi? | Que animal viviu hai moitísimo tempo?
+Adivina: soy rosa, tengo un rabo rizado y me gusta el barro. | Endevina: soc rosa, tinc la cua arrissada i m'agrada el fang. | Asmatu: arrosa naiz, isats kizkurra dut eta lokatza gustatzen zait. | Adiviña: son rosa, teño un rabo rizado e gústame a lama.
+Adivina: soy verde, salto y vivo en la charca. | Endevina: soc verda, salto i visc a la bassa. | Asmatu: berdea naiz, jauzi egiten dut eta putzuan bizi naiz. | Adiviña: son verde, salto e vivo na charca.
+Adivina: llevo la casa encima y voy despacito. | Endevina: porto la casa a sobre i vaig a poc a poc. | Asmatu: etxea gainean daramat eta poliki-poliki noa. | Adiviña: levo a casa enriba e vou amodiño.
+Adivina: tengo cuatro patas, hago miau y me lavo con la lengua. | Endevina: tinc quatre potes, faig mèu i em rento amb la llengua. | Asmatu: lau hanka ditut, miau egiten dut eta mihiaz garbitzen naiz. | Adiviña: teño catro patas, fago miau e lávome coa lingua.
+Adivina: me despierto temprano y pongo huevos. | Endevina: em desperto d'hora i ponc ous. | Asmatu: goiz esnatzen naiz eta arrautzak jartzen ditut. | Adiviña: esperto cedo e poño ovos.
+Adivina: soy gris, muy grande y tengo una trompa. | Endevina: soc gris, molt gran i tinc una trompa. | Asmatu: grisa naiz, oso handia, eta tronpa bat dut. | Adiviña: son gris, moi grande e teño unha trompa.
+Adivina: tengo alas, rayas negras y amarillas y hago miel. | Endevina: tinc ales, ratlles negres i grogues i faig mel. | Asmatu: hegoak ditut, marra beltzak eta horiak, eta eztia egiten dut. | Adiviña: teño ás, raias negras e amarelas e fago mel.
+Adivina: tengo escamas, vivo en el mar y no parpadeo. | Endevina: tinc escates, visc al mar i no parpellejo. | Asmatu: ezkatak ditut, itsasoan bizi naiz eta ez dut begirik kliskatzen. | Adiviña: teño escamas, vivo no mar e non pestanexo.
+La vaca dice muuu. | La vaca fa muuu. | Behiak muuu egiten du. | A vaca fai muuu.
+El perro dice guau. | El gos fa bup, bup. | Txakurrak zaunk, zaunk egiten du. | O can fai guau.
+El gato dice miau. | El gat fa mèu. | Katuak miau egiten du. | O gato fai miau.
+La oveja dice beee. | L'ovella fa beee. | Ardiak beee egiten du. | A ovella fai beee.
+El pato dice cua, cua. | L'ànec fa quac, quac. | Ahateak kua, kua egiten du. | O parrulo fai cua, cua.
+El cerdo dice oinc. | El porc fa oinc. | Txerriak oink egiten du. | O porco fai oinc.
+La gallina pone huevos. | La gallina pon ous. | Oiloak arrautzak jartzen ditu. | A galiña pon ovos.
+El pez vive en el agua. | El peix viu a l'aigua. | Arraina uretan bizi da. | O peixe vive na auga.
+La mariposa tiene alas y vuela. | La papallona té ales i vola. | Tximeletak hegoak ditu eta hegan egiten du. | A bolboreta ten ás e voa.
+El elefante es muy, muy grande. | L'elefant és molt, molt gran. | Elefantea oso-oso handia da. | O elefante é moi, moi grande.
+La abeja es muy pequeña. | L'abella és molt petita. | Erlea oso txikia da. | A abella é moi pequena.
+La tortuga se esconde en su caparazón. | La tortuga s'amaga dins la closca. | Dortoka bere oskolean ezkutatzen da. | A tartaruga escóndese na súa cuncha.
+La lana viene de la oveja. | La llana ve de l'ovella. | Artilea ardiarengandik dator. | A la vén da ovella.
+La vaca nos da leche. | La vaca ens dona llet. | Behiak esnea ematen digu. | A vaca dános leite.
+El elefante coge cosas con la trompa. | L'elefant agafa coses amb la trompa. | Elefanteak tronparekin hartzen ditu gauzak. | O elefante colle cousas coa trompa.
+La rana salta y dice croac. | La granota salta i fa croac. | Igelak jauzi egiten du eta kroak esaten du. | A ra salta e di croac.
+El león ruge muy fuerte. | El lleó rugeix molt fort. | Lehoiak orro handia egiten du. | O león ruxe moi forte.
+La flor es una planta. | La flor és una planta. | Lorea landare bat da. | A flor é unha planta.
+Las plantas necesitan agua. | Les plantes necessiten aigua. | Landareek ura behar dute. | As plantas necesitan auga.
+Es un dinosaurio. Vivieron hace mucho tiempo. | És un dinosaure. Van viure fa molt de temps. | Dinosauro bat da. Duela oso aspaldi bizi izan ziren. | É un dinosauro. Viviron hai moito tempo.
+Este es el caballo. | Aquest és el cavall. | Hau zaldia da. | Este é o cabalo.
+Este es el pájaro. | Aquest és l'ocell. | Hau txoria da. | Este é o paxaro.
+Esta es la serpiente. | Aquesta és la serp. | Hau sugea da. | Esta é a serpe.
+Esta es la araña. | Aquesta és l'aranya. | Hau armiarma da. | Esta é a araña.
+Esta es la tortuga. | Aquesta és la tortuga. | Hau dortoka da. | Esta é a tartaruga.
+Este es el león. | Aquest és el lleó. | Hau lehoia da. | Este é o león.
+Este es el cerdo. | Aquest és el porc. | Hau txerria da. | Este é o porco.
+Esta es la gallina. | Aquesta és la gallina. | Hau oiloa da. | Esta é a galiña.
+Esta es la rana. | Aquesta és la granota. | Hau igela da. | Esta é a ra.
+Este es el elefante. | Aquest és l'elefant. | Hau elefantea da. | Este é o elefante.
+Esta es la abeja. | Aquesta és l'abella. | Hau erlea da. | Esta é a abella.
+Los pájaros hacen pío, pío. | Els ocells fan piu, piu. | Txoriek txio, txio egiten dute. | Os paxaros fan pío, pío.
+La gallina dice co, co, co. | La gallina fa coc, coc, coc. | Oiloak kokoko egiten du. | A galiña fai co, co, co.
+El caballo relincha. | El cavall renilla. | Zaldiak irrintzi egiten du. | O cabalo rincha.
+La abeja hace bzzz. | L'abella fa bzzz. | Erleak bzzz egiten du. | A abella fai bzzz.
+La serpiente hace sss. | La serp fa sss. | Sugeak sss egiten du. | A serpe fai sss.
+El pájaro vuela con sus alas. | L'ocell vola amb les ales. | Txoriak hegoekin egiten du hegan. | O paxaro voa coas súas ás.
+La mariposa busca las flores. | La papallona busca les flors. | Tximeletak loreak bilatzen ditu. | A bolboreta busca as flores.
+El pez nada con sus aletas. | El peix neda amb les aletes. | Arrainak hegatsekin egiten du igeri. | O peixe nada coas súas aletas.
+La serpiente no tiene patas. | La serp no té potes. | Sugeak ez du hankarik. | A serpe non ten patas.
+La tortuga va despacito. | La tortuga va a poc a poc. | Dortoka poliki-poliki doa. | A tartaruga vai amodiño.
+El caballo galopa. | El cavall galopa. | Zaldiak lauhazka egiten du. | O cabalo galopa.
+La araña tiene ocho patas. | L'aranya té vuit potes. | Armiarmak zortzi hanka ditu. | A araña ten oito patas.
+La gallina tiene plumas. | La gallina té plomes. | Oiloak lumak ditu. | A galiña ten plumas.
+La oveja tiene lana. | L'ovella té llana. | Ardiak artilea du. | A ovella ten la.
+La vaca tiene manchas. | La vaca té taques. | Behiak orbanak ditu. | A vaca ten manchas.
+El elefante tiene las orejas enormes. | L'elefant té les orelles enormes. | Elefanteak belarri izugarri handiak ditu. | O elefante ten as orellas enormes.
+El gato tiene bigotes. | El gat té bigotis. | Katuak bibotea du. | O gato ten bigotes.
+El pato nada en el estanque. | L'ànec neda a l'estany. | Ahateak urmaelean egiten du igeri. | O parrulo nada no estanque.
+Las abejas hacen miel. | Les abelles fan mel. | Erleek eztia egiten dute. | As abellas fan mel.
+La araña teje su tela. | L'aranya teixeix la seva tela. | Armiarmak bere sarea ehuntzen du. | A araña tece a súa tea.
+El león vive en la sabana. | El lleó viu a la sabana. | Lehoia sabanan bizi da. | O león vive na sabana.
+La vaca vive en la granja. | La vaca viu a la granja. | Behia baserrian bizi da. | A vaca vive na granxa.
+El gato vive en casa. | El gat viu a casa. | Katua etxean bizi da. | O gato vive na casa.
+Los pájaros hacen nidos. | Els ocells fan nius. | Txoriek habiak egiten dituzte. | Os paxaros fan niños.
+La rana vive en los dos sitios. | La granota viu als dos llocs. | Igela bi lekuetan bizi da. | A ra vive nos dous sitios.
+La oveja come hierba. | L'ovella menja herba. | Ardiak belarra jaten du. | A ovella come herba.
+Al caballo le gustan las zanahorias. | Al cavall li agraden les pastanagues. | Zaldiari azenarioak gustatzen zaizkio. | Ao cabalo gústanlle as cenorias.
+La abeja busca el néctar de las flores. | L'abella busca el nèctar de les flors. | Erleak loreen nektarra bilatzen du. | A abella busca o néctar das flores.
+De un huevo puede nacer un pollito, que será gallina o gallo. | D'un ou pot néixer un pollet, que serà gallina o gall. | Arrautza batetik txita bat jaio daiteke, eta oiloa edo oilarra izango da. | Dun ovo pode nacer un pitiño, que será galiña ou galo.
+El perro ladra: guau, guau. | El gos borda: bup, bup. | Txakurrak zaunka egiten du: zaunk, zaunk. | O can ladra: guau, guau.
+El perro mueve la cola. | El gos mou la cua. | Txakurrak isatsa mugitzen du. | O can move o rabo.
+El león no vive en la granja. | El lleó no viu a la granja. | Lehoia ez da baserrian bizi. | O león non vive na granxa.
+El elefante no vuela. | L'elefant no vola. | Elefanteak ez du hegan egiten. | O elefante non voa.
+El árbol es una planta. | L'arbre és una planta. | Zuhaitza landare bat da. | A árbore é unha planta.
+El coche es una cosa. | El cotxe és una cosa. | Autoa gauza bat da. | O coche é unha cousa.
+El perro está vivo: come, crece y respira. | El gos és viu: menja, creix i respira. | Txakurra bizirik dago: jan, hazi eta arnasa hartzen du. | O can está vivo: come, medra e respira.
+El árbol está vivo y crece. | L'arbre és viu i creix. | Zuhaitza bizirik dago eta hazi egiten da. | A árbore está viva e medra.
+Este es el árbol. | Aquest és l'arbre. | Hau zuhaitza da. | Esta é a árbore.
+Esta es la flor. | Aquesta és la flor. | Hau lorea da. | Esta é a flor.
+Esta es la seta. No se toca, puede hacer daño. | Aquest és el bolet. No es toca, pot fer mal. | Hau perretxikoa da. Ez da ukitu behar, kalte egin dezake. | Este é o cogomelo. Non se toca, pode facer dano.
+El cactus tiene pinchos. | El cactus té punxes. | Kaktusak arantzak ditu. | O cacto ten espiñas.
+El árbol da sombra. | L'arbre fa ombra. | Zuhaitzak itzala ematen du. | A árbore dá sombra.
+Las plantas crecen con agua, tierra y luz. | Les plantes creixen amb aigua, terra i llum. | Landareak urarekin, lurrarekin eta argiarekin hazten dira. | As plantas medran con auga, terra e luz.
+Las flores huelen bien. | Les flors fan bona olor. | Loreek usain ona dute. | As flores cheiran ben.
+El dinosaurio vivió hace muchísimo tiempo. | El dinosaure va viure fa moltíssim de temps. | Dinosauroa duela oso-oso aspaldi bizi izan zen. | O dinosauro viviu hai moitísimo tempo.
+¡Es el cerdo! | És el porc! | Txerria da! | É o porco!
+¡Es la rana! | És la granota! | Igela da! | É a ra!
+¡Es la tortuga! | És la tortuga! | Dortoka da! | É a tartaruga!
+¡Es el gato! | És el gat! | Katua da! | É o gato!
+¡Es la gallina! | És la gallina! | Oiloa da! | É a galiña!
+¡Es el elefante! | És l'elefant! | Elefantea da! | É o elefante!
+¡Es la abeja! | És l'abella! | Erlea da! | É a abella!
+¡Es el pez! | És el peix! | Arraina da! | É o peixe!
+¿Dónde hay una manzana? | On hi ha una poma? | Non dago sagar bat? | Onde hai unha mazá?
+¿Dónde hay dos manzanas? | On hi ha dues pomes? | Non daude bi sagar? | Onde hai dúas mazás?
+¿Dónde hay tres estrellas? | On hi ha tres estrelles? | Non daude hiru izar? | Onde hai tres estrelas?
+¿Dónde hay cuatro peces? | On hi ha quatre peixos? | Non daude lau arrain? | Onde hai catro peixes?
+¿Dónde hay cinco flores? | On hi ha cinc flors? | Non daude bost lore? | Onde hai cinco flores?
+¿Dónde hay seis estrellas? | On hi ha sis estrelles? | Non daude sei izar? | Onde hai seis estrelas?
+¿Dónde hay muchas manzanas? | On hi ha moltes pomes? | Non daude sagar asko? | Onde hai moitas mazás?
+¿Dónde hay menos flores? | On hi ha menys flors? | Non daude lore gutxiago? | Onde hai menos flores?
+¿Dónde hay más peces? | On hi ha més peixos? | Non daude arrain gehiago? | Onde hai máis peixes?
+¿Qué plato no tiene ninguna manzana? | Quin plat no té cap poma? | Zein platerek ez du sagarrik? | Que prato non ten ningunha mazá?
+Toca el número tres. | Toca el número tres. | Ukitu hiru zenbakia. | Toca o número tres.
+Toca el número cinco. | Toca el número cinc. | Ukitu bost zenbakia. | Toca o número cinco.
+Cuenta los peces. ¿Qué número es? | Compta els peixos. Quin número és? | Zenbatu arrainak. Zein zenbaki da? | Conta os peixes. Que número é?
+Cuenta las manzanas. ¿Qué número es? | Compta les pomes. Quin número és? | Zenbatu sagarrak. Zein zenbaki da? | Conta as mazás. Que número é?
+¿Qué vaso está lleno? | Quin got és ple? | Zein edalontzi dago beteta? | Que vaso está cheo?
+¿Qué vaso está vacío? | Quin got és buit? | Zein edalontzi dago hutsik? | Que vaso está baleiro?
+¿Qué pelota es la más grande? | Quina pilota és la més gran? | Zein pilota da handiena? | Que pelota é a máis grande?
+¿Qué pelota es la más pequeña? | Quina pilota és la més petita? | Zein pilota da txikiena? | Que pelota é a máis pequena?
+¿Qué torre es la más alta? | Quina torre és la més alta? | Zein dorre da altuena? | Que torre é a máis alta?
+Tengo una manzana y me dan otra. ¿Cuántas tengo? | Tinc una poma i me'n donen una altra. Quantes en tinc? | Sagar bat dut eta beste bat ematen didate. Zenbat ditut? | Teño unha mazá e danme outra. Cantas teño?
+¿Dónde hay tres manzanas? | On hi ha tres pomes? | Non daude hiru sagar? | Onde hai tres mazás?
+¿Dónde hay cuatro manzanas? | On hi ha quatre pomes? | Non daude lau sagar? | Onde hai catro mazás?
+¿Dónde hay cinco manzanas? | On hi ha cinc pomes? | Non daude bost sagar? | Onde hai cinco mazás?
+¿Dónde hay seis manzanas? | On hi ha sis pomes? | Non daude sei sagar? | Onde hai seis mazás?
+¿Dónde hay una estrella? | On hi ha una estrella? | Non dago izar bat? | Onde hai unha estrela?
+¿Dónde hay dos estrellas? | On hi ha dues estrelles? | Non daude bi izar? | Onde hai dúas estrelas?
+¿Dónde hay cuatro estrellas? | On hi ha quatre estrelles? | Non daude lau izar? | Onde hai catro estrelas?
+¿Dónde hay cinco estrellas? | On hi ha cinc estrelles? | Non daude bost izar? | Onde hai cinco estrelas?
+¿Dónde hay un pez? | On hi ha un peix? | Non dago arrain bat? | Onde hai un peixe?
+¿Dónde hay dos peces? | On hi ha dos peixos? | Non daude bi arrain? | Onde hai dous peixes?
+¿Dónde hay tres peces? | On hi ha tres peixos? | Non daude hiru arrain? | Onde hai tres peixes?
+¿Dónde hay cinco peces? | On hi ha cinc peixos? | Non daude bost arrain? | Onde hai cinco peixes?
+¿Dónde hay seis peces? | On hi ha sis peixos? | Non daude sei arrain? | Onde hai seis peixes?
+¿Dónde hay una flor? | On hi ha una flor? | Non dago lore bat? | Onde hai unha flor?
+¿Dónde hay dos flores? | On hi ha dues flors? | Non daude bi lore? | Onde hai dúas flores?
+¿Dónde hay tres flores? | On hi ha tres flors? | Non daude hiru lore? | Onde hai tres flores?
+¿Dónde hay cuatro flores? | On hi ha quatre flors? | Non daude lau lore? | Onde hai catro flores?
+¿Dónde hay seis flores? | On hi ha sis flors? | Non daude sei lore? | Onde hai seis flores?
+Toca el número uno. | Toca el número un. | Ukitu bat zenbakia. | Toca o número un.
+Toca el número dos. | Toca el número dos. | Ukitu bi zenbakia. | Toca o número dous.
+Toca el número cuatro. | Toca el número quatre. | Ukitu lau zenbakia. | Toca o número catro.
+Toca el número seis. | Toca el número sis. | Ukitu sei zenbakia. | Toca o número seis.
+Cuenta las estrellas. ¿Qué número es? | Compta les estrelles. Quin número és? | Zenbatu izarrak. Zein zenbaki da? | Conta as estrelas. Que número é?
+Cuenta las flores. ¿Qué número es? | Compta les flors. Quin número és? | Zenbatu loreak. Zein zenbaki da? | Conta as flores. Que número é?
+¿Dónde hay más estrellas? | On hi ha més estrelles? | Non daude izar gehiago? | Onde hai máis estrelas?
+¿Dónde hay más flores? | On hi ha més flors? | Non daude lore gehiago? | Onde hai máis flores?
+¿Dónde hay menos manzanas? | On hi ha menys pomes? | Non daude sagar gutxiago? | Onde hai menos mazás?
+¿Dónde hay menos estrellas? | On hi ha menys estrelles? | Non daude izar gutxiago? | Onde hai menos estrelas?
+¿Dónde hay menos peces? | On hi ha menys peixos? | Non daude arrain gutxiago? | Onde hai menos peixes?
+¿Qué torre es la más baja? | Quina torre és la més baixa? | Zein dorre da baxuena? | Que torre é a máis baixa?
+¿Qué torre tiene un solo bloque? | Quina torre té un sol bloc? | Zein dorrek du bloke bakarra? | Que torre ten un só bloque?
+¿Qué torre tiene dos bloques? | Quina torre té dos blocs? | Zein dorrek ditu bi bloke? | Que torre ten dous bloques?
+¿Qué torre tiene tres bloques? | Quina torre té tres blocs? | Zein dorrek ditu hiru bloke? | Que torre ten tres bloques?
+¿Qué torre tiene cuatro bloques? | Quina torre té quatre blocs? | Zein dorrek ditu lau bloke? | Que torre ten catro bloques?
+¿Qué torre tiene cinco bloques? | Quina torre té cinc blocs? | Zein dorrek ditu bost bloke? | Que torre ten cinco bloques?
+¿Qué vaso está por la mitad? | Quin got és per la meitat? | Zein edalontzi dago erdiraino? | Que vaso está pola metade?
+Hay dos peces y viene otro. ¿Cuántos hay ahora? | Hi ha dos peixos i en ve un altre. Quants n'hi ha ara? | Bi arrain daude eta beste bat dator. Zenbat daude orain? | Hai dous peixes e vén outro. Cantos hai agora?
+Hay tres flores y sale otra. ¿Cuántas hay ahora? | Hi ha tres flors i en surt una altra. Quantes n'hi ha ara? | Hiru lore daude eta beste bat ateratzen da. Zenbat daude orain? | Hai tres flores e sae outra. Cantas hai agora?
+Hay cuatro estrellas y sale otra. ¿Cuántas hay ahora? | Hi ha quatre estrelles i en surt una altra. Quantes n'hi ha ara? | Lau izar daude eta beste bat ateratzen da. Zenbat daude orain? | Hai catro estrelas e sae outra. Cantas hai agora?
+Tengo dos manzanas y me dan dos más. ¿Cuántas tengo? | Tinc dues pomes i me'n donen dues més. Quantes en tinc? | Bi sagar ditut eta beste bi ematen dizkidate. Zenbat ditut? | Teño dúas mazás e danme dúas máis. Cantas teño?
+Hay cinco peces y viene otro. ¿Cuántos hay ahora? | Hi ha cinc peixos i en ve un altre. Quants n'hi ha ara? | Bost arrain daude eta beste bat dator. Zenbat daude orain? | Hai cinco peixes e vén outro. Cantos hai agora?
+Tengo tres manzanas y me como una. ¿Cuántas quedan? | Tinc tres pomes i me'n menjo una. Quantes en queden? | Hiru sagar ditut eta bat jaten dut. Zenbat geratzen dira? | Teño tres mazás e como unha. Cantas quedan?
+Hay cuatro peces y se va uno. ¿Cuántos quedan? | Hi ha quatre peixos i se'n va un. Quants en queden? | Lau arrain daude eta bat badoa. Zenbat geratzen dira? | Hai catro peixes e vaise un. Cantos quedan?
+Hay cinco flores y cojo una. ¿Cuántas quedan? | Hi ha cinc flors i n'agafo una. Quantes en queden? | Bost lore daude eta bat hartzen dut. Zenbat geratzen dira? | Hai cinco flores e collo unha. Cantas quedan?
+Tengo una manzana y me la como. ¿Qué plato me queda? | Tinc una poma i me la menjo. Quin plat em queda? | Sagar bat dut eta jan egiten dut. Zein plater geratzen zait? | Teño unha mazá e cómoa. Que prato me queda?
+¿Qué plato tiene una manzana? | Quin plat té una poma? | Zein platerek du sagar bat? | Que prato ten unha mazá?
+¿Qué plato tiene dos manzanas? | Quin plat té dues pomes? | Zein platerek ditu bi sagar? | Que prato ten dúas mazás?
+¿Qué plato tiene tres manzanas? | Quin plat té tres pomes? | Zein platerek ditu hiru sagar? | Que prato ten tres mazás?
+¿Qué plato tiene cuatro manzanas? | Quin plat té quatre pomes? | Zein platerek ditu lau sagar? | Que prato ten catro mazás?
+¿Qué número va después del uno? | Quin número va després de l'u? | Zein zenbaki dator bataren ondoren? | Que número vai despois do un?
+¿Qué número va después del dos? | Quin número va després del dos? | Zein zenbaki dator biren ondoren? | Que número vai despois do dous?
+¿Qué número va después del tres? | Quin número va després del tres? | Zein zenbaki dator hiruren ondoren? | Que número vai despois do tres?
+¿Qué número va después del cuatro? | Quin número va després del quatre? | Zein zenbaki dator lauren ondoren? | Que número vai despois do catro?
+¿Qué número va después del cinco? | Quin número va després del cinc? | Zein zenbaki dator bosten ondoren? | Que número vai despois do cinco?
+Contamos: uno… ¿y ahora? | Comptem: un… i ara? | Zenbatu dezagun: bat… eta orain? | Contamos: un… e agora?
+Contamos: uno, dos… ¿y ahora? | Comptem: un, dos… i ara? | Zenbatu dezagun: bat, bi… eta orain? | Contamos: un, dous… e agora?
+Contamos: uno, dos, tres… ¿y ahora? | Comptem: un, dos, tres… i ara? | Zenbatu dezagun: bat, bi, hiru… eta orain? | Contamos: un, dous, tres… e agora?
+¿Cuántos ojos tienes? Toca el número. | Quants ulls tens? Toca el número. | Zenbat begi dituzu? Ukitu zenbakia. | Cantos ollos tes? Toca o número.
+¿Cuántas narices tienes? Toca el número. | Quants nassos tens? Toca el número. | Zenbat sudur dituzu? Ukitu zenbakia. | Cantos narices tes? Toca o número.
+¿Cuántos dedos tienes en una mano? Toca el número. | Quants dits tens en una mà? Toca el número. | Zenbat hatz dituzu esku batean? Ukitu zenbakia. | Cantos dedos tes nunha man? Toca o número.
+¿Cuántas patas tiene un perro? Toca el número. | Quantes potes té un gos? Toca el número. | Zenbat hanka ditu txakur batek? Ukitu zenbakia. | Cantas patas ten un can? Toca o número.
+¿Cuántas ruedas tiene la bici? Toca el número. | Quantes rodes té la bici? Toca el número. | Zenbat gurpil ditu bizikletak? Ukitu zenbakia. | Cantas rodas ten a bici? Toca o número.
+Una. Solo hay una manzana. | Una. Només hi ha una poma. | Bat. Sagar bakarra dago. | Unha. Só hai unha mazá.
+Una, dos. Hay dos manzanas. | Una, dues. Hi ha dues pomes. | Bat, bi. Bi sagar daude. | Unha, dúas. Hai dúas mazás.
+Una, dos, tres. Hay tres estrellas. | Una, dues, tres. Hi ha tres estrelles. | Bat, bi, hiru. Hiru izar daude. | Unha, dúas, tres. Hai tres estrelas.
+Uno, dos, tres, cuatro. Hay cuatro peces. | Un, dos, tres, quatre. Hi ha quatre peixos. | Bat, bi, hiru, lau. Lau arrain daude. | Un, dous, tres, catro. Hai catro peixes.
+Una, dos, tres, cuatro, cinco. Hay cinco flores. | Una, dues, tres, quatre, cinc. Hi ha cinc flors. | Bat, bi, hiru, lau, bost. Bost lore daude. | Unha, dúas, tres, catro, cinco. Hai cinco flores.
+Una, dos, tres, cuatro, cinco, seis. Hay seis estrellas. | Una, dues, tres, quatre, cinc, sis. Hi ha sis estrelles. | Bat, bi, hiru, lau, bost, sei. Sei izar daude. | Unha, dúas, tres, catro, cinco, seis. Hai seis estrelas.
+Aquí hay muchas manzanas. | Aquí hi ha moltes pomes. | Hemen sagar asko daude. | Aquí hai moitas mazás.
+Aquí solo hay una flor. | Aquí només hi ha una flor. | Hemen lore bakarra dago. | Aquí só hai unha flor.
+Aquí hay cinco peces. Es donde hay más. | Aquí hi ha cinc peixos. És on n'hi ha més. | Hemen bost arrain daude. Hemen daude gehien. | Aquí hai cinco peixes. É onde hai máis.
+Este plato está vacío. No hay ninguna. | Aquest plat és buit. No n'hi ha cap. | Plater hau hutsik dago. Ez dago bat ere. | Este prato está baleiro. Non hai ningunha.
+Este es el tres. | Aquest és el tres. | Hau hirua da. | Este é o tres.
+Este es el cinco. | Aquest és el cinc. | Hau bosta da. | Este é o cinco.
+Uno, dos. Hay dos peces. | Un, dos. Hi ha dos peixos. | Bat, bi. Bi arrain daude. | Un, dous. Hai dous peixes.
+Una, dos, tres, cuatro. Hay cuatro manzanas. | Una, dues, tres, quatre. Hi ha quatre pomes. | Bat, bi, hiru, lau. Lau sagar daude. | Unha, dúas, tres, catro. Hai catro mazás.
+Este vaso está lleno de agua. | Aquest got és ple d'aigua. | Edalontzi hau urez beteta dago. | Este vaso está cheo de auga.
+Este vaso está vacío. No tiene agua. | Aquest got és buit. No té aigua. | Edalontzi hau hutsik dago. Ez du urik. | Este vaso está baleiro. Non ten auga.
+Esta es la pelota grande. | Aquesta és la pilota gran. | Hau pilota handia da. | Esta é a pelota grande.
+Esta es la pelota pequeña. | Aquesta és la pilota petita. | Hau pilota txikia da. | Esta é a pelota pequena.
+Esta torre es la más alta. | Aquesta torre és la més alta. | Dorre hau da altuena. | Esta torre é a máis alta.
+Una y otra son dos. | Una i una altra són dues. | Bat eta beste bat bi dira. | Unha e outra son dúas.
+Aquí hay tres manzanas. | Aquí hi ha tres pomes. | Hemen hiru sagar daude. | Aquí hai tres mazás.
+Aquí hay cuatro manzanas. | Aquí hi ha quatre pomes. | Hemen lau sagar daude. | Aquí hai catro mazás.
+Aquí hay cinco manzanas. | Aquí hi ha cinc pomes. | Hemen bost sagar daude. | Aquí hai cinco mazás.
+Aquí hay seis manzanas. | Aquí hi ha sis pomes. | Hemen sei sagar daude. | Aquí hai seis mazás.
+Aquí hay una estrella. | Aquí hi ha una estrella. | Hemen izar bat dago. | Aquí hai unha estrela.
+Aquí hay dos estrellas. | Aquí hi ha dues estrelles. | Hemen bi izar daude. | Aquí hai dúas estrelas.
+Aquí hay cuatro estrellas. | Aquí hi ha quatre estrelles. | Hemen lau izar daude. | Aquí hai catro estrelas.
+Aquí hay cinco estrellas. | Aquí hi ha cinc estrelles. | Hemen bost izar daude. | Aquí hai cinco estrelas.
+Aquí hay un pez. | Aquí hi ha un peix. | Hemen arrain bat dago. | Aquí hai un peixe.
+Aquí hay dos peces. | Aquí hi ha dos peixos. | Hemen bi arrain daude. | Aquí hai dous peixes.
+Aquí hay tres peces. | Aquí hi ha tres peixos. | Hemen hiru arrain daude. | Aquí hai tres peixes.
+Aquí hay cinco peces. | Aquí hi ha cinc peixos. | Hemen bost arrain daude. | Aquí hai cinco peixes.
+Aquí hay seis peces. | Aquí hi ha sis peixos. | Hemen sei arrain daude. | Aquí hai seis peixes.
+Aquí hay una flor. | Aquí hi ha una flor. | Hemen lore bat dago. | Aquí hai unha flor.
+Aquí hay dos flores. | Aquí hi ha dues flors. | Hemen bi lore daude. | Aquí hai dúas flores.
+Aquí hay tres flores. | Aquí hi ha tres flors. | Hemen hiru lore daude. | Aquí hai tres flores.
+Aquí hay cuatro flores. | Aquí hi ha quatre flors. | Hemen lau lore daude. | Aquí hai catro flores.
+Aquí hay seis flores. | Aquí hi ha sis flors. | Hemen sei lore daude. | Aquí hai seis flores.
+Este es el uno. | Aquest és l'u. | Hau bata da. | Este é o un.
+Este es el dos. | Aquest és el dos. | Hau bia da. | Este é o dous.
+Este es el cuatro. | Aquest és el quatre. | Hau laua da. | Este é o catro.
+Este es el seis. | Aquest és el sis. | Hau seia da. | Este é o seis.
+Hay una estrella. | Hi ha una estrella. | Izar bat dago. | Hai unha estrela.
+Hay tres estrellas. | Hi ha tres estrelles. | Hiru izar daude. | Hai tres estrelas.
+Hay cinco estrellas. | Hi ha cinc estrelles. | Bost izar daude. | Hai cinco estrelas.
+Hay seis estrellas. | Hi ha sis estrelles. | Sei izar daude. | Hai seis estrelas.
+Hay dos flores. | Hi ha dues flors. | Bi lore daude. | Hai dúas flores.
+Hay cuatro flores. | Hi ha quatre flors. | Lau lore daude. | Hai catro flores.
+Hay seis flores. | Hi ha sis flors. | Sei lore daude. | Hai seis flores.
+Hay tres peces. | Hi ha tres peixos. | Hiru arrain daude. | Hai tres peixes.
+Hay cuatro peces. | Hi ha quatre peixos. | Lau arrain daude. | Hai catro peixes.
+Hay cinco peces. | Hi ha cinc peixos. | Bost arrain daude. | Hai cinco peixes.
+Hay dos manzanas. | Hi ha dues pomes. | Bi sagar daude. | Hai dúas mazás.
+Hay tres manzanas. | Hi ha tres pomes. | Hiru sagar daude. | Hai tres mazás.
+Hay cinco manzanas. | Hi ha cinc pomes. | Bost sagar daude. | Hai cinco mazás.
+Aquí hay más. | Aquí n'hi ha més. | Hemen gehiago daude. | Aquí hai máis.
+Aquí hay menos. | Aquí n'hi ha menys. | Hemen gutxiago daude. | Aquí hai menos.
+Esta torre es la más baja. | Aquesta torre és la més baixa. | Dorre hau da baxuena. | Esta torre é a máis baixa.
+Esta tiene un bloque. | Aquesta té un bloc. | Honek bloke bat du. | Esta ten un bloque.
+Contamos: hay dos bloques. | Comptem: hi ha dos blocs. | Zenbatu dezagun: bi bloke daude. | Contamos: hai dous bloques.
+Contamos: hay tres bloques. | Comptem: hi ha tres blocs. | Zenbatu dezagun: hiru bloke daude. | Contamos: hai tres bloques.
+Contamos: hay cuatro bloques. | Comptem: hi ha quatre blocs. | Zenbatu dezagun: lau bloke daude. | Contamos: hai catro bloques.
+Contamos: hay cinco bloques. | Comptem: hi ha cinc blocs. | Zenbatu dezagun: bost bloke daude. | Contamos: hai cinco bloques.
+Este vaso está medio lleno. | Aquest got és mig ple. | Edalontzi hau erdi beteta dago. | Este vaso está medio cheo.
+Dos y uno más son tres. | Dos i un més són tres. | Bi eta bat hiru dira. | Dous e un máis son tres.
+Tres y una más son cuatro. | Tres i una més són quatre. | Hiru eta bat lau dira. | Tres e unha máis son catro.
+Cuatro y una más son cinco. | Quatre i una més són cinc. | Lau eta bat bost dira. | Catro e unha máis son cinco.
+Dos y dos son cuatro. | Dos i dos són quatre. | Bi eta bi lau dira. | Dous e dous son catro.
+Cinco y uno más son seis. | Cinc i un més són sis. | Bost eta bat sei dira. | Cinco e un máis son seis.
+Quedan dos manzanas. | Queden dues pomes. | Bi sagar geratzen dira. | Quedan dúas mazás.
+Quedan tres peces. | Queden tres peixos. | Hiru arrain geratzen dira. | Quedan tres peixes.
+Quedan cuatro flores. | Queden quatre flors. | Lau lore geratzen dira. | Quedan catro flores.
+No queda ninguna. El plato está vacío. | No en queda cap. El plat és buit. | Ez da bat ere geratzen. Platera hutsik dago. | Non queda ningunha. O prato está baleiro.
+Este plato tiene una manzana. | Aquest plat té una poma. | Plater honek sagar bat du. | Este prato ten unha mazá.
+Este plato tiene dos manzanas. | Aquest plat té dues pomes. | Plater honek bi sagar ditu. | Este prato ten dúas mazás.
+Este plato tiene tres manzanas. | Aquest plat té tres pomes. | Plater honek hiru sagar ditu. | Este prato ten tres mazás.
+Este plato tiene cuatro manzanas. | Aquest plat té quatre pomes. | Plater honek lau sagar ditu. | Este prato ten catro mazás.
+Después del uno va el dos. | Després de l'u va el dos. | Bataren ondoren bia dator. | Despois do un vai o dous.
+Después del dos va el tres. | Després del dos va el tres. | Biren ondoren hirua dator. | Despois do dous vai o tres.
+Después del tres va el cuatro. | Després del tres va el quatre. | Hiruren ondoren laua dator. | Despois do tres vai o catro.
+Después del cuatro va el cinco. | Després del quatre va el cinc. | Lauren ondoren bosta dator. | Despois do catro vai o cinco.
+Después del cinco va el seis. | Després del cinc va el sis. | Bosten ondoren seia dator. | Despois do cinco vai o seis.
+Ahora va el dos. | Ara va el dos. | Orain bia dator. | Agora vai o dous.
+Ahora va el tres. | Ara va el tres. | Orain hirua dator. | Agora vai o tres.
+Ahora va el cuatro. | Ara va el quatre. | Orain laua dator. | Agora vai o catro.
+Tienes dos ojos. | Tens dos ulls. | Bi begi dituzu. | Tes dous ollos.
+Tienes una nariz. | Tens un nas. | Sudur bat duzu. | Tes un nariz.
+Tienes cinco dedos. | Tens cinc dits. | Bost hatz dituzu. | Tes cinco dedos.
+El perro tiene cuatro patas. | El gos té quatre potes. | Txakurrak lau hanka ditu. | O can ten catro patas.
+La bici tiene dos ruedas. | La bici té dues rodes. | Bizikletak bi gurpil ditu. | A bici ten dúas rodas.
+Toca el globo rojo. | Toca el globus vermell. | Ukitu globo gorria. | Toca o globo vermello.
+Toca el globo azul. | Toca el globus blau. | Ukitu globo urdina. | Toca o globo azul.
+Toca el globo amarillo. | Toca el globus groc. | Ukitu globo horia. | Toca o globo amarelo.
+Toca el globo verde. | Toca el globus verd. | Ukitu globo berdea. | Toca o globo verde.
+Toca el círculo. | Toca el cercle. | Ukitu zirkulua. | Toca o círculo.
+Toca el triángulo. | Toca el triangle. | Ukitu triangelua. | Toca o triángulo.
+Toca el cuadrado. | Toca el quadrat. | Ukitu karratua. | Toca o cadrado.
+Toca el rectángulo. | Toca el rectangle. | Ukitu laukizuzena. | Toca o rectángulo.
+¿Qué es redondo? | Què és rodó? | Zer da biribila? | Que é redondo?
+¿Qué es de color amarillo? | Què és de color groc? | Zer da horia? | Que é de cor amarela?
+¿Qué es de color rojo? | Què és de color vermell? | Zer da gorria? | Que é de cor vermella?
+¿Qué animal es verde? | Quin animal és verd? | Zein animalia da berdea? | Que animal é verde?
+¿En qué dibujo está la pelota dentro de la caja? | En quin dibuix és la pilota dins de la caixa? | Zein marrazkitan dago pilota kaxaren barruan? | En que debuxo está a pelota dentro da caixa?
+¿En qué dibujo está la pelota fuera de la caja, en el suelo? | En quin dibuix és la pilota fora de la caixa, a terra? | Zein marrazkitan dago pilota kaxatik kanpo, lurrean? | En que debuxo está a pelota fóra da caixa, no chan?
+¿En qué dibujo está la pelota encima de la mesa? | En quin dibuix és la pilota sobre la taula? | Zein marrazkitan dago pilota mahai gainean? | En que debuxo está a pelota enriba da mesa?
+¿En qué dibujo está la pelota debajo de la mesa? | En quin dibuix és la pilota sota la taula? | Zein marrazkitan dago pilota mahai azpian? | En que debuxo está a pelota debaixo da mesa?
+Rojo, azul, rojo, azul. ¿Qué color va ahora? | Vermell, blau, vermell, blau. Quin color va ara? | Gorria, urdina, gorria, urdina. Zein kolore dator orain? | Vermello, azul, vermello, azul. Que cor vai agora?
+Verde, amarillo, verde, amarillo. ¿Qué color va ahora? | Verd, groc, verd, groc. Quin color va ara? | Berdea, horia, berdea, horia. Zein kolore dator orain? | Verde, amarelo, verde, amarelo. Que cor vai agora?
+Si mezclas azul y amarillo, ¿qué color sale? | Si barreges blau i groc, quin color surt? | Urdina eta horia nahasten badituzu, zein kolore ateratzen da? | Se mesturas azul e amarelo, que cor sae?
+Mira la figura de arriba. ¿Cuál es igual? | Mira la figura de dalt. Quina és igual? | Begiratu goiko irudia. Zein da berdina? | Mira a figura de arriba. Cal é igual?
+Toca el globo naranja. | Toca el globus taronja. | Ukitu globo laranja. | Toca o globo laranxa.
+Toca el globo morado. | Toca el globus lila. | Ukitu globo morea. | Toca o globo morado.
+Toca el globo rosa. | Toca el globus rosa. | Ukitu globo arrosa. | Toca o globo rosa.
+Toca el globo marrón. | Toca el globus marró. | Ukitu globo marroia. | Toca o globo marrón.
+Toca el globo negro. | Toca el globus negre. | Ukitu globo beltza. | Toca o globo negro.
+Toca el globo blanco. | Toca el globus blanc. | Ukitu globo zuria. | Toca o globo branco.
+¿Qué globo es del color del cielo? | Quin globus és del color del cel? | Zein globo da zeruaren kolorekoa? | Que globo é da cor do ceo?
+¿Qué globo es del color de la hierba? | Quin globus és del color de l'herba? | Zein globo da belarraren kolorekoa? | Que globo é da cor da herba?
+¿Qué globo es del color del sol? | Quin globus és del color del sol? | Zein globo da eguzkiaren kolorekoa? | Que globo é da cor do sol?
+¿Qué globo es del color de un tomate? | Quin globus és del color d'un tomàquet? | Zein globo da tomate baten kolorekoa? | Que globo é da cor dun tomate?
+¿Qué globo es del color de la nieve? | Quin globus és del color de la neu? | Zein globo da elurraren kolorekoa? | Que globo é da cor da neve?
+¿Qué globo es del color del chocolate? | Quin globus és del color de la xocolata? | Zein globo da txokolatearen kolorekoa? | Que globo é da cor do chocolate?
+¿Qué es de color naranja? | Què és de color taronja? | Zer da laranja kolorekoa? | Que é de cor laranxa?
+¿Qué es de color verde? | Què és de color verd? | Zer da berdea? | Que é de cor verde?
+¿Qué es de color blanco? | Què és de color blanc? | Zer da zuria? | Que é de cor branca?
+¿Qué animal es rosa? | Quin animal és rosa? | Zein animalia da arrosa? | Que animal é rosa?
+¿Qué animal es gris? | Quin animal és gris? | Zein animalia da grisa? | Que animal é gris?
+Mira el sol. ¿Qué es del mismo color? | Mira el sol. Què és del mateix color? | Begiratu eguzkia. Zer da kolore berekoa? | Mira o sol. Que é da mesma cor?
+Si mezclas rojo y amarillo, ¿qué color sale? | Si barreges vermell i groc, quin color surt? | Gorria eta horia nahasten badituzu, zein kolore ateratzen da? | Se mesturas vermello e amarelo, que cor sae?
+Si mezclas rojo y azul, ¿qué color sale? | Si barreges vermell i blau, quin color surt? | Gorria eta urdina nahasten badituzu, zein kolore ateratzen da? | Se mesturas vermello e azul, que cor sae?
+Si mezclas rojo y blanco, ¿qué color sale? | Si barreges vermell i blanc, quin color surt? | Gorria eta zuria nahasten badituzu, zein kolore ateratzen da? | Se mesturas vermello e branco, que cor sae?
+Amarillo, rojo, amarillo, rojo. ¿Qué color va ahora? | Groc, vermell, groc, vermell. Quin color va ara? | Horia, gorria, horia, gorria. Zein kolore dator orain? | Amarelo, vermello, amarelo, vermello. Que cor vai agora?
+Azul, verde, azul, verde. ¿Qué color va ahora? | Blau, verd, blau, verd. Quin color va ara? | Urdina, berdea, urdina, berdea. Zein kolore dator orain? | Azul, verde, azul, verde. Que cor vai agora?
+Rosa, morado, rosa, morado. ¿Qué color va ahora? | Rosa, lila, rosa, lila. Quin color va ara? | Arrosa, morea, arrosa, morea. Zein kolore dator orain? | Rosa, morado, rosa, morado. Que cor vai agora?
+Naranja, azul, naranja, azul. ¿Qué color va ahora? | Taronja, blau, taronja, blau. Quin color va ara? | Laranja, urdina, laranja, urdina. Zein kolore dator orain? | Laranxa, azul, laranxa, azul. Que cor vai agora?
+Rojo, rojo, azul, rojo. ¿Qué color va ahora? | Vermell, vermell, blau, vermell. Quin color va ara? | Gorria, gorria, urdina, gorria. Zein kolore dator orain? | Vermello, vermello, azul, vermello. Que cor vai agora?
+Verde, rojo, amarillo, verde. ¿Qué color va ahora? | Verd, vermell, groc, verd. Quin color va ara? | Berdea, gorria, horia, berdea. Zein kolore dator orain? | Verde, vermello, amarelo, verde. Que cor vai agora?
+Verde, verde, verde, verde. ¿Qué color va ahora? | Verd, verd, verd, verd. Quin color va ara? | Berdea, berdea, berdea, berdea. Zein kolore dator orain? | Verde, verde, verde, verde. Que cor vai agora?
+Mira el triángulo de arriba. ¿Cuál es igual? | Mira el triangle de dalt. Quin és igual? | Begiratu goiko triangelua. Zein da berdina? | Mira o triángulo de arriba. Cal é igual?
+Mira el círculo de arriba. ¿Cuál es igual? | Mira el cercle de dalt. Quin és igual? | Begiratu goiko zirkulua. Zein da berdina? | Mira o círculo de arriba. Cal é igual?
+Mira el cuadrado de arriba. ¿Cuál es igual? | Mira el quadrat de dalt. Quin és igual? | Begiratu goiko karratua. Zein da berdina? | Mira o cadrado de arriba. Cal é igual?
+Mira el rectángulo de arriba. ¿Cuál es igual? | Mira el rectangle de dalt. Quin és igual? | Begiratu goiko laukizuzena. Zein da berdina? | Mira o rectángulo de arriba. Cal é igual?
+¿Qué figura no tiene puntas? | Quina figura no té puntes? | Zein irudik ez du puntarik? | Que figura non ten puntas?
+¿Qué figura tiene tres puntas? | Quina figura té tres puntes? | Zein irudik ditu hiru punta? | Que figura ten tres puntas?
+¿Qué figura tiene cuatro puntas? | Quina figura té quatre puntes? | Zein irudik ditu lau punta? | Que figura ten catro puntas?
+¿Qué figura puede rodar? | Quina figura pot rodolar? | Zein irudik egin dezake bira? | Que figura pode rodar?
+La pelota es redonda. ¿Qué figura se le parece? | La pilota és rodona. Quina figura s'hi assembla? | Pilota biribila da. Zein irudik du antza? | A pelota é redonda. Que figura se lle parece?
+La puerta es alargada. ¿Qué figura se le parece? | La porta és allargada. Quina figura s'hi assembla? | Atea luzanga da. Zein irudik du antza? | A porta é alongada. Que figura se lle parece?
+La montaña termina en punta. ¿Qué figura se le parece? | La muntanya acaba en punta. Quina figura s'hi assembla? | Mendia puntan amaitzen da. Zein irudik du antza? | A montaña remata en punta. Que figura se lle parece?
+¿Qué rueda por el suelo? | Què roda per terra? | Zer dabil lurrean biraka? | Que roda polo chan?
+¿Qué se ve redondo en el cielo por la noche? | Què es veu rodó al cel a la nit? | Zer ikusten da biribil zeruan gauez? | Que se ve redondo no ceo pola noite?
+¿Qué se ve redondo en el cielo durante el día? | Què es veu rodó al cel durant el dia? | Zer ikusten da biribil zeruan egunez? | Que se ve redondo no ceo durante o día?
+¿Qué tiene forma de rectángulo? | Què té forma de rectangle? | Zerk du laukizuzen forma? | Que ten forma de rectángulo?
+¿Qué es largo y fino? | Què és llarg i prim? | Zer da luzea eta mehea? | Que é longo e fino?
+¿Qué está duro? | Què és dur? | Zer da gogorra? | Que está duro?
+¿Qué es blandito? | Què és tou? | Zer da biguna? | Que é brandiño?
+¿En qué dibujo está la pelota al lado de la mesa? | En quin dibuix és la pilota al costat de la taula? | Zein marrazkitan dago pilota mahaiaren ondoan? | En que debuxo está a pelota ao lado da mesa?
+¿En qué dibujo está la pelota encima de la caja? | En quin dibuix és la pilota sobre la caixa? | Zein marrazkitan dago pilota kaxaren gainean? | En que debuxo está a pelota enriba da caixa?
+La pelota se ha metido en la caja. ¿Dónde está? | La pilota s'ha ficat a la caixa. On és? | Pilota kaxan sartu da. Non dago? | A pelota meteuse na caixa. Onde está?
+La pelota se ha escondido bajo la mesa. ¿Dónde está? | La pilota s'ha amagat sota la taula. On és? | Pilota mahai azpian ezkutatu da. Non dago? | A pelota escondeuse debaixo da mesa. Onde está?
+¿Qué pelota no es grande ni pequeña? | Quina pilota no és gran ni petita? | Zein pilota ez da ez handia ez txikia? | Que pelota non é grande nin pequena?
+¿Cuál no es redondo? | Quina cosa no és rodona? | Zein ez da biribila? | Cal non é redondo?
+¿Cuál no es una figura con puntas? | Quina no és una figura amb puntes? | Zein ez da puntak dituen irudia? | Cal non é unha figura con puntas?
+¿Qué va por el cielo, arriba? | Què va pel cel, a dalt? | Zer dabil zeruan, goian? | Que vai polo ceo, arriba?
+¿Qué va por el suelo, abajo? | Què va per terra, a baix? | Zer dabil lurrean, behean? | Que vai polo chan, abaixo?
+¿Qué dibujo es de día? | Quin dibuix és de dia? | Zein marrazkitan da eguna? | Que debuxo é de día?
+¿Qué está arriba, en el techo, y da luz? | Què és a dalt, al sostre, i fa llum? | Zer dago goian, sabaian, eta ematen du argia? | Que está arriba, no teito, e dá luz?
+¿Qué te pones en los pies? | Què et poses als peus? | Zer janzten duzu oinetan? | Que pos nos pés?
+¿Qué nos ponemos en la cabeza? | Què ens posem al cap? | Zer janzten dugu buruan? | Que poñemos na cabeza?
+¿Qué es más alto que tú? | Què és més alt que tu? | Zer da zu baino altuagoa? | Que é máis alto ca ti?
+¿Qué cabe en tu mano? | Què et cap a la mà? | Zer sartzen da zure eskuan? | Que cabe na túa man?
+¿Qué no cabe en tu mochila? | Què no et cap a la motxilla? | Zer ez da sartzen zure motxilan? | Que non cabe na túa mochila?
+¿Qué color nos dice que paremos? | Quin color ens diu que ens aturem? | Zein kolorek esaten digu gelditzeko? | Que cor nos di que paremos?
+¿Qué color nos dice que podemos pasar? | Quin color ens diu que podem passar? | Zein kolorek esaten digu pasa gaitezkeela? | Que cor nos di que podemos pasar?
+¿Cuál tiene muchos colores? | Quina cosa té molts colors? | Zeinek ditu kolore asko? | Cal ten moitas cores?
+Este globo es rojo. | Aquest globus és vermell. | Globo hau gorria da. | Este globo é vermello.
+Este globo es azul. | Aquest globus és blau. | Globo hau urdina da. | Este globo é azul.
+Este globo es amarillo. | Aquest globus és groc. | Globo hau horia da. | Este globo é amarelo.
+Este globo es verde. | Aquest globus és verd. | Globo hau berdea da. | Este globo é verde.
+El círculo es redondo. | El cercle és rodó. | Zirkulua biribila da. | O círculo é redondo.
+El triángulo tiene tres puntas. | El triangle té tres puntes. | Triangeluak hiru punta ditu. | O triángulo ten tres puntas.
+El cuadrado tiene cuatro lados iguales. | El quadrat té quatre costats iguals. | Karratuak lau alde berdin ditu. | O cadrado ten catro lados iguais.
+El rectángulo tiene dos lados largos y dos cortos. | El rectangle té dos costats llargs i dos de curts. | Laukizuzenak bi alde luze eta bi labur ditu. | O rectángulo ten dous lados longos e dous curtos.
+La rueda es redonda. | La roda és rodona. | Gurpila biribila da. | A roda é redonda.
+El plátano es amarillo. | El plàtan és groc. | Platanoa horia da. | O plátano é amarelo.
+La manzana es roja. | La poma és vermella. | Sagarra gorria da. | A mazá é vermella.
+La rana es verde. | La granota és verda. | Igela berdea da. | A ra é verde.
+La pelota está dentro. | La pilota és a dins. | Pilota barruan dago. | A pelota está dentro.
+La pelota está fuera. | La pilota és a fora. | Pilota kanpoan dago. | A pelota está fóra.
+La pelota está encima. | La pilota és a sobre. | Pilota gainean dago. | A pelota está enriba.
+La pelota está debajo. | La pilota és a sota. | Pilota azpian dago. | A pelota está debaixo.
+Ahora va el rojo. | Ara va el vermell. | Orain gorria dator. | Agora vai o vermello.
+Ahora va el verde. | Ara va el verd. | Orain berdea dator. | Agora vai o verde.
+Al mezclar azul y amarillo sale verde. | En barrejar blau i groc surt verd. | Urdina eta horia nahastean berdea ateratzen da. | Ao mesturar azul e amarelo sae verde.
+Son iguales. | Són iguals. | Berdinak dira. | Son iguais.
+Este es naranja. | Aquest és taronja. | Hau laranja da. | Este é laranxa.
+Este es morado. | Aquest és lila. | Hau morea da. | Este é morado.
+Este es rosa. | Aquest és rosa. | Hau arrosa da. | Este é rosa.
+Este es marrón. | Aquest és marró. | Hau marroia da. | Este é marrón.
+Este es negro. | Aquest és negre. | Hau beltza da. | Este é negro.
+Este es blanco. | Aquest és blanc. | Hau zuria da. | Este é branco.
+El cielo es azul. | El cel és blau. | Zerua urdina da. | O ceo é azul.
+La hierba es verde. | L'herba és verda. | Belarra berdea da. | A herba é verde.
+El sol lo pintamos de amarillo. | El sol el pintem de groc. | Eguzkia horiz margotzen dugu. | O sol pintámolo de amarelo.
+El tomate es rojo. | El tomàquet és vermell. | Tomatea gorria da. | O tomate é vermello.
+La nieve es blanca. | La neu és blanca. | Elurra zuria da. | A neve é branca.
+El chocolate es marrón. | La xocolata és marró. | Txokolatea marroia da. | O chocolate é marrón.
+La zanahoria es naranja. | La pastanaga és taronja. | Azenarioa laranja da. | A cenoria é laranxa.
+El cactus es verde. | El cactus és verd. | Kaktusa berdea da. | O cacto é verde.
+La leche es blanca. | La llet és blanca. | Esnea zuria da. | O leite é branco.
+El cerdo es rosa. | El porc és rosa. | Txerria arrosa da. | O porco é rosa.
+El elefante es gris. | L'elefant és gris. | Elefantea grisa da. | O elefante é gris.
+El plátano también es amarillo. | El plàtan també és groc. | Platanoa ere horia da. | O plátano tamén é amarelo.
+Al mezclar rojo y amarillo sale naranja. | En barrejar vermell i groc surt taronja. | Gorria eta horia nahastean laranja ateratzen da. | Ao mesturar vermello e amarelo sae laranxa.
+Al mezclar rojo y azul sale morado. | En barrejar vermell i blau surt lila. | Gorria eta urdina nahastean morea ateratzen da. | Ao mesturar vermello e azul sae morado.
+Al mezclar rojo y blanco sale rosa. | En barrejar vermell i blanc surt rosa. | Gorria eta zuria nahastean arrosa ateratzen da. | Ao mesturar vermello e branco sae rosa.
+Ahora va el amarillo. | Ara va el groc. | Orain horia dator. | Agora vai o amarelo.
+Ahora va el azul. | Ara va el blau. | Orain urdina dator. | Agora vai o azul.
+Ahora va el rosa. | Ara va el rosa. | Orain arrosa dator. | Agora vai o rosa.
+Ahora va el naranja. | Ara va el taronja. | Orain laranja dator. | Agora vai o laranxa.
+Ahora va otro rojo: rojo, rojo, azul. | Ara va un altre vermell: vermell, vermell, blau. | Orain beste gorri bat dator: gorria, gorria, urdina. | Agora vai outro vermello: vermello, vermello, azul.
+Todos son verdes. | Tots són verds. | Guztiak berdeak dira. | Todos son verdes.
+Son dos triángulos. | Són dos triangles. | Bi triangelu dira. | Son dous triángulos.
+Son dos círculos. | Són dos cercles. | Bi zirkulu dira. | Son dous círculos.
+Son dos cuadrados. | Són dos quadrats. | Bi karratu dira. | Son dous cadrados.
+Son dos rectángulos. | Són dos rectangles. | Bi laukizuzen dira. | Son dous rectángulos.
+El círculo no tiene puntas. | El cercle no té puntes. | Zirkuluak ez du puntarik. | O círculo non ten puntas.
+El cuadrado tiene cuatro puntas. | El quadrat té quatre puntes. | Karratuak lau punta ditu. | O cadrado ten catro puntas.
+El círculo puede rodar, como una rueda. | El cercle pot rodolar, com una roda. | Zirkuluak bira egin dezake, gurpil batek bezala. | O círculo pode rodar, coma unha roda.
+Se parece al círculo. | S'assembla al cercle. | Zirkuluaren antzekoa da. | Parécese ao círculo.
+Se parece al rectángulo. | S'assembla al rectangle. | Laukizuzenaren antzekoa da. | Parécese ao rectángulo.
+Se parece al triángulo. | S'assembla al triangle. | Triangeluaren antzekoa da. | Parécese ao triángulo.
+La pelota rueda porque es redonda. | La pilota roda perquè és rodona. | Pilotak bira egiten du biribila delako. | A pelota roda porque é redonda.
+Es la luna llena. | És la lluna plena. | Ilargi betea da. | É a lúa chea.
+Es el sol. | És el sol. | Eguzkia da. | É o sol.
+El libro tiene forma de rectángulo. | El llibre té forma de rectangle. | Liburuak laukizuzen forma du. | O libro ten forma de rectángulo.
+El lápiz es largo y fino. | El llapis és llarg i prim. | Arkatza luzea eta mehea da. | O lapis é longo e fino.
+La llave es dura porque es de metal. | La clau és dura perquè és de metall. | Giltza gogorra da metalezkoa delako. | A chave é dura porque é de metal.
+El gorro es blandito. | El gorro és tou. | Txanoa biguna da. | O gorro é brandiño.
+La pelota está al lado. | La pilota és al costat. | Pilota ondoan dago. | A pelota está ao lado.
+La pelota está encima de la caja. | La pilota és sobre la caixa. | Pilota kaxaren gainean dago. | A pelota está enriba da caixa.
+Está dentro de la caja. | És dins de la caixa. | Kaxaren barruan dago. | Está dentro da caixa.
+Está debajo de la mesa. | És sota la taula. | Mahai azpian dago. | Está debaixo da mesa.
+Esta es la mediana. | Aquesta és la mitjana. | Hau ertaina da. | Esta é a mediana.
+El triángulo tiene puntas. Los otros son redondos. | El triangle té puntes. Els altres són rodons. | Triangeluak puntak ditu. Besteak biribilak dira. | O triángulo ten puntas. Os outros son redondos.
+El avión va por arriba. | L'avió va per dalt. | Hegazkina goitik doa. | O avión vai por arriba.
+El coche va por abajo. | El cotxe va per baix. | Autoa behetik doa. | O coche vai por abaixo.
+De día vemos el sol. | De dia veiem el sol. | Egunez eguzkia ikusten dugu. | De día vemos o sol.
+La bombilla da luz desde arriba. | La bombeta fa llum des de dalt. | Bonbillak goitik ematen du argia. | A lámpada dá luz desde arriba.
+Nos ponemos los zapatos en los pies. | Ens posem les sabates als peus. | Zapatak oinetan janzten ditugu. | Poñemos os zapatos nos pés.
+El gorro va en la cabeza. | El gorro va al cap. | Txanoa buruan doa. | O gorro vai na cabeza.
+Un árbol es más alto que tú. | Un arbre és més alt que tu. | Zuhaitz bat zu baino altuagoa da. | Unha árbore é máis alta ca ti.
+La llave cabe en tu mano. | La clau et cap a la mà. | Giltza zure eskuan sartzen da. | A chave cabe na túa man.
+El autobús es enorme. | L'autobús és enorme. | Autobusa izugarri handia da. | O autobús é enorme.
+El rojo del semáforo dice que paremos. | El vermell del semàfor diu que ens aturem. | Semaforoaren gorriak gelditzeko esaten du. | O vermello do semáforo di que paremos.
+El verde del semáforo dice que podemos pasar. | El verd del semàfor diu que podem passar. | Semaforoaren berdeak pasa gaitezkeela esaten du. | O verde do semáforo di que podemos pasar.
+La mariposa tiene muchos colores. | La papallona té molts colors. | Tximeletak kolore asko ditu. | A bolboreta ten moitas cores.
+¿Quién está contento? | Qui està content? | Nor dago pozik? | Quen está contento?
+¿Quién está triste? | Qui està trist? | Nor dago triste? | Quen está triste?
+¿Quién está enfadado? | Qui està enfadat? | Nor dago haserre? | Quen está enfadado?
+¿Quién tiene miedo? | Qui té por? | Nork du beldurra? | Quen ten medo?
+¿Con qué ves? | Amb què hi veus? | Zerekin ikusten duzu? | Con que ves?
+¿Con qué oyes la música? | Amb què sents la música? | Zerekin entzuten duzu musika? | Con que oes a música?
+¿Con qué hueles las flores? | Amb què olores les flors? | Zerekin usaintzen dituzu loreak? | Con que ules as flores?
+¿Con qué coges las cosas? | Amb què agafes les coses? | Zerekin hartzen dituzu gauzak? | Con que colles as cousas?
+¿Con qué te lavas los dientes? | Amb què et rentes les dents? | Zerekin garbitzen dituzu hortzak? | Con que lavas os dentes?
+¿Con qué te lavas las manos? | Amb què et rentes les mans? | Zerekin garbitzen dituzu eskuak? | Con que lavas as mans?
+¿Cuándo dormimos, de día o de noche? Toca la noche. | Quan dormim, de dia o de nit? Toca la nit. | Noiz egiten dugu lo, egunez ala gauez? Ukitu gaua. | Cando durmimos, de día ou de noite? Toca a noite.
+¿Dónde duermes? | On dorms? | Non egiten duzu lo? | Onde dormes?
+¿Qué te pones en la cabeza si hace frío? | Què et poses al cap si fa fred? | Zer janzten duzu buruan hotz egiten badu? | Que pos na cabeza se vai frío?
+¿Cuál es una fruta? | Quina és una fruita? | Zein da fruta bat? | Cal é unha froita?
+¿Quién es el bebé? | Qui és el bebè? | Nor da haurtxoa? | Quen é o bebé?
+¿Quién es la abuela? | Qui és l'àvia? | Nor da amona? | Quen é a avoa?
+¿Dónde tiramos la basura? | On llencem la brossa? | Non botatzen dugu zaborra? | Onde tiramos o lixo?
+Está lloviendo. ¿Qué necesitas? | Està plovent. Què necessites? | Euria ari du. Zer behar duzu? | Está chovendo. Que necesitas?
+¿Qué nos dice cuándo podemos cruzar? | Què ens diu quan podem creuar? | Zerk esaten digu noiz gurutza dezakegun? | Que nos di cando podemos cruzar?
+¿Dónde está el ojo? | On és l'ull? | Non dago begia? | Onde está o ollo?
+¿Dónde está la nariz? | On és el nas? | Non dago sudurra? | Onde está o nariz?
+¿Dónde está la mano? | On és la mà? | Non dago eskua? | Onde está a man?
+¿Dónde está la oreja? | On és l'orella? | Non dago belarria? | Onde está a orella?
+¿Con qué saludas a tus amigos? | Amb què saludes els teus amics? | Zerekin agurtzen dituzu lagunak? | Con que saúdas os teus amigos?
+¿Con qué notas si algo es suave? | Amb què notes si una cosa és suau? | Zerekin nabaritzen duzu zerbait leuna den? | Con que notas se algo é suave?
+¿Con qué miras un cuento? | Amb què mires un conte? | Zerekin begiratzen duzu ipuin bat? | Con que miras un conto?
+¿Con qué oyes a los pájaros? | Amb què sents els ocells? | Zerekin entzuten dituzu txoriak? | Con que oes os paxaros?
+¿Con qué notas que huele a pan? | Amb què notes que fa olor de pa? | Zerekin nabaritzen duzu ogi usaina? | Con que notas que cheira a pan?
+¿Qué late en tu pecho y hace pum, pum? | Què et batega al pit i fa pum, pum? | Zerk egiten du taupa zure bularrean, pun, pun? | Que latexa no teu peito e fai pum, pum?
+Me han regalado un cuento. ¿Qué cara pongo? | M'han regalat un conte. Quina cara poso? | Ipuin bat oparitu didate. Zer aurpegi jartzen dut? | Regaláronme un conto. Que cara poño?
+Se me ha roto un juguete. ¿Qué cara pongo? | Se m'ha trencat una joguina. Quina cara poso? | Jostailu bat hautsi zait. Zer aurpegi jartzen dut? | Rompeume un xoguete. Que cara poño?
+Me han quitado el turno. ¿Qué cara pongo? | M'han pres el torn. Quina cara poso? | Txanda kendu didate. Zer aurpegi jartzen dut? | Quitáronme a quenda. Que cara poño?
+He oído un ruido fuerte y raro. ¿Qué cara pongo? | He sentit un soroll fort i estrany. Quina cara poso? | Zarata handi eta arraro bat entzun dut. Zer aurpegi jartzen dut? | Oín un ruído forte e raro. Que cara poño?
+Hoy viene la abuela a jugar. ¿Qué cara pongo? | Avui ve l'àvia a jugar. Quina cara poso? | Gaur amona dator jolastera. Zer aurpegi jartzen dut? | Hoxe vén a avoa xogar. Que cara poño?
+Mi amigo se va a otra ciudad. ¿Qué cara pongo? | El meu amic se'n va a una altra ciutat. Quina cara poso? | Nire laguna beste hiri batera doa. Zer aurpegi jartzen dut? | O meu amigo vaise a outra cidade. Que cara poño?
+¿Quién necesita un abrazo porque está llorando? | Qui necessita una abraçada perquè està plorant? | Nork behar du besarkada bat negarrez dagoelako? | Quen necesita un abrazo porque está chorando?
+¿Quién se está riendo? | Qui està rient? | Nor ari da barrez? | Quen está rindo?
+¿Quién ha visto algo que le asusta? | Qui ha vist alguna cosa que l'espanta? | Nork ikusi du beldurtzen duen zerbait? | Quen viu algo que o asusta?
+Mira la cara de arriba. ¿Cuál es igual? | Mira la cara de dalt. Quina és igual? | Begiratu goiko aurpegia. Zein da berdina? | Mira a cara de arriba. Cal é igual?
+Mira esta cara. ¿Cuál es igual? | Mira aquesta cara. Quina és igual? | Begiratu aurpegi hau. Zein da berdina? | Mira esta cara. Cal é igual?
+¿Qué bebes cuando tienes sed? | Què beus quan tens set? | Zer edaten duzu egarri zarenean? | Que bebes cando tes sede?
+¿Qué comes para crecer sano? | Què menges per créixer sa? | Zer jaten duzu osasuntsu hazteko? | Que comes para medrar san?
+¿Qué puedes comer? | Què pots menjar? | Zer jan dezakezu? | Que podes comer?
+¿Qué no se come? | Què no es menja? | Zer ez da jaten? | Que non se come?
+¿Qué tomas para desayunar? | Què prens per esmorzar? | Zer hartzen duzu gosaltzeko? | Que tomas para almorzar?
+¿Qué comida es dulce y fría? | Quin menjar és dolç i fred? | Zein janari da gozoa eta hotza? | Que comida é doce e fría?
+¿Qué fruta se pela? | Quina fruita es pela? | Zein fruta zuritzen da? | Que froita se pela?
+¿Qué verdura cruje al morderla? | Quina verdura cruix quan la mossegues? | Zein barazkik egiten du kirrisk hozka egitean? | Que verdura renxe ao mordela?
+¿Qué está crudo y hay que cocinar? | Què és cru i s'ha de cuinar? | Zer dago gordinik eta kozinatu behar da? | Que está cru e hai que cociñar?
+¿Qué haces antes de comer? Toca lo que usas. | Què fas abans de menjar? Toca el que fas servir. | Zer egiten duzu jan aurretik? Ukitu erabiltzen duzuna. | Que fas antes de comer? Toca o que usas.
+¿Qué haces después de comer? Toca lo que usas. | Què fas després de menjar? Toca el que fas servir. | Zer egiten duzu jan ondoren? Ukitu erabiltzen duzuna. | Que fas despois de comer? Toca o que usas.
+¿Qué usas para que no se te mojen el pelo y la ropa? | Què fas servir perquè no se't mullin els cabells i la roba? | Zer erabiltzen duzu ilea eta arropa ez bustitzeko? | Que usas para que non che mollen o pelo e a roupa?
+¿Qué te pones para ir de paseo? | Què et poses per anar a passejar? | Zer janzten duzu paseatzera joateko? | Que pos para ir de paseo?
+¿Qué te pones en el cuerpo, con mangas? | Què et poses al cos, amb mànigues? | Zer janzten duzu gorputzean, mahukekin? | Que pos no corpo, con mangas?
+Hace mucho calor en la playa. ¿Qué te pones? | Fa molta calor a la platja. Què et poses? | Bero handia egiten du hondartzan. Zer janzten duzu? | Vai moita calor na praia. Que pos?
+Hay nieve. ¿Qué te pones? | Hi ha neu. Què et poses? | Elurra dago. Zer janzten duzu? | Hai neve. Que pos?
+¿Qué llevas a la espalda para ir al cole? | Què portes a l'esquena per anar a l'escola? | Zer eramaten duzu bizkarrean eskolara joateko? | Que levas ás costas para ir ao cole?
+Tienes sueño. ¿Adónde vas? | Tens son. On vas? | Logura duzu. Nora zoaz? | Tes sono. Onde vas?
+¿Qué se ve por la ventana cuando duermes? | Què es veu per la finestra quan dorms? | Zer ikusten da leihotik lo zaudenean? | Que se ve pola ventá cando dormes?
+¿Qué se ve en el cielo cuando te levantas? | Què es veu al cel quan et lleves? | Zer ikusten da zeruan jaikitzen zarenean? | Que se ve no ceo cando te ergues?
+¿Quién es la niña? | Qui és la nena? | Nor da neska? | Quen é a nena?
+¿Quién es la persona de más edad? | Qui és la persona més gran? | Nor da adin handieneko pertsona? | Quen é a persoa de máis idade?
+¿Quién es la persona más pequeña? | Qui és la persona més petita? | Nor da pertsonarik txikiena? | Quen é a persoa máis pequena?
+¿Quién no sabe andar todavía? | Qui no sap caminar encara? | Nork ez daki oraindik oinez? | Quen non sabe andar aínda?
+¿Quién es la mamá de tu mamá? | Qui és la mare de la teva mare? | Nor da zure amaren ama? | Quen é a nai da túa nai?
+¿Qué quema y no se toca? | Què crema i no es toca? | Zerk erretzen du eta ez da ukitu behar? | Que queima e non se toca?
+¿Qué corta y se usa con cuidado? | Què talla i s'usa amb compte? | Zerk mozten du eta kontuz erabiltzen da? | Que corta e se usa con coidado?
+¿Qué apagamos al salir de la habitación? | Què apaguem quan sortim de l'habitació? | Zer itzaltzen dugu gelatik irtetean? | Que apagamos ao saír do cuarto?
+¿Qué no se debe tocar en el bosque? | Què no s'ha de tocar al bosc? | Zer ez da ukitu behar basoan? | Que non se debe tocar no bosque?
+¿Dónde te sientas y te abrochas el cinturón? | On t'asseus i et cordes el cinturó? | Non esertzen zara eta lotzen duzu uhala? | Onde sentas e abrochas o cinto?
+¿Qué te pones en la cabeza para no hacerte daño? | Què et poses al cap per no fer-te mal? | Zer janzten duzu buruan minik ez hartzeko? | Que pos na cabeza para non facerte dano?
+¿Dónde tiras un papel? | On llences un paper? | Non botatzen duzu paper bat? | Onde tiras un papel?
+¿Dónde tiras una botella de plástico? | On llences una ampolla de plàstic? | Non botatzen duzu plastikozko botila bat? | Onde tiras unha botella de plástico?
+¿Adónde vas si te duele mucho la barriga? | On vas si et fa molt mal la panxa? | Nora zoaz tripako min handia baduzu? | Onde vas se che doe moito a barriga?
+Has terminado de jugar. ¿Dónde guardas el cuento? Toca el cuento. | Has acabat de jugar. On deses el conte? Toca el conte. | Jolasten amaitu duzu. Non gordetzen duzu ipuina? Ukitu ipuina. | Remataches de xogar. Onde gardas o conto? Toca o conto.
+Un amigo no tiene pelota. ¿Qué le prestas? | Un amic no té pilota. Què li deixes? | Lagun batek ez du pilotarik. Zer uzten diozu? | Un amigo non ten pelota. Que lle emprestas?
+¿Qué cuidamos y regamos? | Què cuidem i reguem? | Zer zaintzen eta ureztatzen dugu? | Que coidamos e regamos?
+¿Qué hacemos con el perro? Toca al perro. | Què fem amb el gos? Toca el gos. | Zer egiten dugu txakurrarekin? Ukitu txakurra. | Que facemos co can? Toca o can.
+¿Dónde te subes para dar un paseo con pedales? | On puges per fer un passeig amb pedals? | Nora igotzen zara pedalekin paseo bat emateko? | Onde soubes para dar un paseo con pedais?
+¿Qué cocina la abuela con harina? | Què cuina l'àvia amb farina? | Zer egiten du amonak irinarekin? | Que cociña a avoa con fariña?
+¿Quién lleva pañal? | Qui porta bolquer? | Nork darama pixoihala? | Quen leva cueiro?
+¿Qué oyes con las orejas? | Què sents amb les orelles? | Zer entzuten duzu belarriekin? | Que oes coas orellas?
+¿Qué ves con los ojos y brilla en el cielo? | Què veus amb els ulls i brilla al cel? | Zer ikusten duzu begiekin eta egiten du distira zeruan? | Que ves cos ollos e brilla no ceo?
+¿Qué hueles con la nariz? | Què olores amb el nas? | Zer usaintzen duzu sudurrarekin? | Que ules co nariz?
+¿Qué está muy frío al tocarlo? | Què és molt fred quan ho toques? | Zer dago oso hotz ukitzean? | Que está moi frío ao tocalo?
+Está contento. Se ríe. | Està content. Riu. | Pozik dago. Barre egiten du. | Está contento. Ri.
+Está triste. Podemos darle un abrazo. | Està trist. Podem fer-li una abraçada. | Triste dago. Besarkada bat eman diezaiokegu. | Está triste. Podemos darlle un abrazo.
+Está enfadado. Respirar despacio ayuda. | Està enfadat. Respirar a poc a poc ajuda. | Haserre dago. Poliki arnasa hartzeak laguntzen du. | Está enfadado. Respirar amodo axuda.
+Tiene miedo. Puede contárselo a un mayor. | Té por. Ho pot explicar a un adult. | Beldurra du. Heldu bati konta diezaioke. | Ten medo. Pode contarllo a un maior.
+Vemos con los ojos. | Hi veiem amb els ulls. | Begiekin ikusten dugu. | Vemos cos ollos.
+Oímos con las orejas. | Hi sentim amb les orelles. | Belarriekin entzuten dugu. | Oímos coas orellas.
+Olemos con la nariz. | Olorem amb el nas. | Sudurrarekin usaintzen dugu. | Ulimos co nariz.
+Cogemos las cosas con las manos. | Agafem les coses amb les mans. | Gauzak eskuekin hartzen ditugu. | Collemos as cousas coas mans.
+Con el cepillo de dientes. | Amb el raspall de dents. | Hortzetako eskuilarekin. | Co cepillo de dentes.
+Con agua y jabón. | Amb aigua i sabó. | Urarekin eta xaboiarekin. | Con auga e xabón.
+Por la noche sale la Luna y dormimos. | A la nit surt la lluna i dormim. | Gauez ilargia ateratzen da eta lo egiten dugu. | Pola noite sae a lúa e durmimos.
+Dormimos en la cama. | Dormim al llit. | Ohean egiten dugu lo. | Durmimos na cama.
+En los pies van los zapatos. | Als peus hi van les sabates. | Oinetan zapatak doaz. | Nos pés van os zapatos.
+El gorro abriga la cabeza. | El gorro abriga el cap. | Txanoak burua berotzen du. | O gorro abriga a cabeza.
+El plátano es una fruta y es muy sano. | El plàtan és una fruita i és molt sa. | Platanoa fruta bat da eta oso osasuntsua da. | O plátano é unha froita e é moi san.
+Este es el bebé. | Aquest és el bebè. | Hau haurtxoa da. | Este é o bebé.
+Esta es la abuela. | Aquesta és l'àvia. | Hau amona da. | Esta é a avoa.
+La basura va al contenedor. | La brossa va al contenidor. | Zaborra edukiontzira doa. | O lixo vai ao colector.
+El paraguas nos tapa de la lluvia. | El paraigua ens tapa de la pluja. | Aterkiak euritik babesten gaitu. | O paraugas tápanos da chuvia.
+El semáforo. Y siempre cruzamos de la mano de un mayor. | El semàfor. I sempre creuem de la mà d'un adult. | Semaforoa. Eta beti heldu baten eskutik gurutzatzen dugu. | O semáforo. E sempre cruzamos da man dun maior.
+Este es el ojo. | Aquest és l'ull. | Hau begia da. | Este é o ollo.
+Esta es la nariz. | Aquest és el nas. | Hau sudurra da. | Este é o nariz.
+Esta es la mano. | Aquesta és la mà. | Hau eskua da. | Esta é a man.
+Esta es la oreja. | Aquesta és l'orella. | Hau belarria da. | Esta é a orella.
+Saludamos con la mano. | Saludem amb la mà. | Eskuarekin agurtzen dugu. | Saudamos coa man.
+Tocamos con la mano. | Toquem amb la mà. | Eskuarekin ukitzen dugu. | Tocamos coa man.
+Miramos con los ojos. | Mirem amb els ulls. | Begiekin begiratzen dugu. | Miramos cos ollos.
+Es el corazón. | És el cor. | Bihotza da. | É o corazón.
+Estoy contento. | Estic content. | Pozik nago. | Estou contento.
+Estoy triste. Se puede llorar. | Estic trist. Es pot plorar. | Triste nago. Negar egin daiteke. | Estou triste. Pódese chorar.
+Estoy enfadado. Respiro hondo y lo digo. | Estic enfadat. Respiro fondo i ho dic. | Haserre nago. Arnasa sakon hartzen dut eta esan egiten dut. | Estou enfadado. Respiro fondo e dígoo.
+Tengo miedo. Puedo pedir un abrazo. | Tinc por. Puc demanar una abraçada. | Beldurra dut. Besarkada bat eska dezaket. | Teño medo. Podo pedir un abrazo.
+Estoy triste. Puedo mandarle un dibujo. | Estic trist. Li puc enviar un dibuix. | Triste nago. Marrazki bat bidal diezaioket. | Estou triste. Podo mandarlle un debuxo.
+Está triste y un abrazo ayuda. | Està trist i una abraçada ajuda. | Triste dago eta besarkada batek laguntzen du. | Está triste e un abrazo axuda.
+Se está riendo, está contento. | Està rient, està content. | Barrez ari da, pozik dago. | Está rindo, está contento.
+Tiene miedo. | Té por. | Beldurra du. | Ten medo.
+Las dos están contentas. | Totes dues estan contentes. | Biak daude pozik. | As dúas están contentas.
+Las dos están enfadadas. | Totes dues estan enfadades. | Biak daude haserre. | As dúas están enfadadas.
+Bebemos agua. | Bevem aigua. | Ura edaten dugu. | Bebemos auga.
+Las verduras son muy buenas. | Les verdures són molt bones. | Barazkiak oso onak dira. | As verduras son moi boas.
+El pan se come. | El pa es menja. | Ogia jaten da. | O pan cómese.
+El jabón no se come. | El sabó no es menja. | Xaboia ez da jaten. | O xabón non se come.
+Un vaso de leche. | Un got de llet. | Edalontzi bat esne. | Un vaso de leite.
+El helado. Solo de vez en cuando. | El gelat. Només de tant en tant. | Izozkia. Noizean behin bakarrik. | O xeado. Só de cando en vez.
+El plátano se pela. | El plàtan es pela. | Platanoa zuritu egiten da. | O plátano pélase.
+La zanahoria cruje. | La pastanaga cruix. | Azenarioak kirrisk egiten du. | A cenoria renxe.
+El huevo se cocina. | L'ou es cuina. | Arrautza kozinatu egiten da. | O ovo cocíñase.
+Lavarnos las manos. | Rentar-nos les mans. | Eskuak garbitu. | Lavar as mans.
+Cepillarnos los dientes. | Raspallar-nos les dents. | Hortzak garbitu. | Cepillar os dentes.
+El paraguas. | El paraigua. | Aterkia. | O paraugas.
+Nos ponemos los zapatos. | Ens posem les sabates. | Zapatak janzten ditugu. | Poñemos os zapatos.
+La camiseta. | La samarreta. | Kamiseta. | A camiseta.
+Una camiseta fresquita. | Una samarreta fresqueta. | Kamiseta fresko bat. | Unha camiseta fresquiña.
+Un gorro que abriga. | Un gorro que abriga. | Berotzen duen txano bat. | Un gorro que abriga.
+La mochila. | La motxilla. | Motxila. | A mochila.
+A la cama a descansar. | Al llit a descansar. | Ohera, atseden hartzera. | Á cama a descansar.
+La luna, porque es de noche. | La lluna, perquè és de nit. | Ilargia, gaua delako. | A lúa, porque é de noite.
+El sol, porque es de día. | El sol, perquè és de dia. | Eguzkia, eguna delako. | O sol, porque é de día.
+Esta es la niña. | Aquesta és la nena. | Hau neska da. | Esta é a nena.
+La abuela es la que tiene más años. | L'àvia és la que té més anys. | Amona da urte gehien dituena. | A avoa é a que ten máis anos.
+El bebé es el más pequeño. | El bebè és el més petit. | Haurtxoa da txikiena. | O bebé é o máis pequeno.
+El bebé todavía no sabe andar. | El bebè encara no sap caminar. | Haurtxoak oraindik ez daki oinez. | O bebé aínda non sabe andar.
+Es tu abuela. | És la teva àvia. | Zure amona da. | É a túa avoa.
+El fuego quema. No se toca. | El foc crema. No es toca. | Suak erre egiten du. Ez da ukitzen. | O lume queima. Non se toca.
+Las tijeras se usan con cuidado y con la ayuda de un mayor. | Les tisores s'usen amb compte i amb l'ajuda d'un adult. | Guraizeak kontuz eta heldu baten laguntzarekin erabiltzen dira. | As tesoiras úsanse con coidado e coa axuda dun maior.
+Apagamos la luz para no malgastar. | Apaguem el llum per no malgastar. | Argia itzaltzen dugu ez xahutzeko. | Apagamos a luz para non malgastar.
+Las setas no se tocan. Algunas son venenosas. | Els bolets no es toquen. Alguns són verinosos. | Perretxikoak ez dira ukitzen. Batzuk pozoitsuak dira. | Os cogomelos non se tocan. Algúns son velenosos.
+En el coche, siempre con cinturón. | Al cotxe, sempre amb cinturó. | Autoan, beti uhalarekin. | No coche, sempre con cinto.
+El casco protege la cabeza. | El casc protegeix el cap. | Kaskoak burua babesten du. | O casco protexe a cabeza.
+El papel va al contenedor azul. | El paper va al contenidor blau. | Papera edukiontzi urdinera doa. | O papel vai ao colector azul.
+Al contenedor amarillo. | Al contenidor groc. | Edukiontzi horira. | Ao colector amarelo.
+A la doctora, que te cura. | A la doctora, que et cura. | Medikuarengana, sendatzera. | Á doutora, que te cura.
+El cuento se guarda en su sitio. | El conte es desa al seu lloc. | Ipuina bere lekuan gordetzen da. | O conto gárdase no seu sitio.
+Compartir la pelota es divertido. | Compartir la pilota és divertit. | Pilota partekatzea dibertigarria da. | Compartir a pelota é divertido.
+Regamos la planta. | Reguem la planta. | Landarea ureztatzen dugu. | Regamos a planta.
+Lo cuidamos y lo tratamos con cariño. | El cuidem i el tractem amb afecte. | Zaindu eta maitasunez tratatzen dugu. | Coidámolo e tratámolo con cariño.
+En la bici, con casco. | A la bici, amb casc. | Bizikletan, kaskoarekin. | Na bici, con casco.
+La abuela hace pan. | L'àvia fa pa. | Amonak ogia egiten du. | A avoa fai pan.
+El bebé lleva pañal. | El bebè porta bolquer. | Haurtxoak pixoihala darama. | O bebé leva cueiro.
+La campana suena. | La campana sona. | Kanpaiak jotzen du. | A campá soa.
+El sol. No lo mires fijo. | El sol. No el miris fixament. | Eguzkia. Ez begiratu zuzenean. | O sol. Non o mires fixamente.
+La flor huele bien. | La flor fa bona olor. | Loreak usain ona du. | A flor cheira ben.
+El hielo está muy frío. | El gel és molt fred. | Izotza oso hotza da. | O xeo está moi frío.
+¿Qué animal tiene plumas? | Quin animal té plomes? | Zein animaliak ditu lumak? | Que animal ten plumas?
+¿Qué animal tiene escamas y aletas? | Quin animal té escates i aletes? | Zein animaliak ditu ezkatak eta hegatsak? | Que animal ten escamas e aletas?
+¿Qué animal tiene el cuerpo cubierto de pelo? | Quin animal té el cos cobert de pèl? | Zein animaliak du gorputza ilez estalita? | Que animal ten o corpo cuberto de pelo?
+¿Cuál de estos es un insecto? | Quin d'aquests és un insecte? | Hauetatik zein da intsektu bat? | Cal destes é un insecto?
+¿Cuál de estos es un ave? | Quin d'aquests és un ocell? | Hauetatik zein da hegazti bat? | Cal destes é unha ave?
+¿Qué animal nace de un huevo? | Quin animal neix d'un ou? | Zein animalia jaiotzen da arrautza batetik? | Que animal nace dun ovo?
+¿Qué animal nace de la barriga de su madre? | Quin animal neix de la panxa de la seva mare? | Zein animalia jaiotzen da amaren sabeletik? | Que animal nace da barriga da súa nai?
+¿Qué animal toma leche de su madre al nacer? | Quin animal pren llet de la seva mare quan neix? | Zein animaliak hartzen du amaren esnea jaiotzean? | Que animal toma leite da súa nai ao nacer?
+¿Qué animal nace de un huevo y lleva caparazón? | Quin animal neix d'un ou i porta closca? | Zein animalia jaiotzen da arrautza batetik eta du oskola? | Que animal nace dun ovo e leva cuncha?
+¿Qué animal fue primero un renacuajo? | Quin animal va ser primer un capgròs? | Zein animalia izan zen lehenago zapaburu? | Que animal foi primeiro un cágado?
+¿Qué animal fue primero una oruga? | Quin animal va ser primer una eruga? | Zein animalia izan zen lehenago beldar? | Que animal foi primeiro unha eiruga?
+¿De quién es cría el ternero? | De qui és cria el vedell? | Noren kumea da txahala? | De quen é cría o becerro?
+¿De quién es cría el potro? | De qui és cria el poltre? | Noren kumea da moxala? | De quen é cría o poldro?
+¿De quién es cría el cordero? | De qui és cria el xai? | Noren kumea da bildotsa? | De quen é cría o año?
+¿De quién es cría el pollito? | De qui és cria el pollet? | Noren kumea da txita? | De quen é cría o pitiño?
+¿De quién es cría el patito? | De qui és cria l'aneguet? | Noren kumea da ahatetxoa? | De quen é cría o parruliño?
+¿De quién es cría el lechón? | De qui és cria el garrí? | Noren kumea da txerrikumea? | De quen é cría o leitón?
+¿De quién es cría el gatito? | De qui és cria el gatet? | Noren kumea da katakumea? | De quen é cría o gatiño?
+¿Quién vive en la colmena? | Qui viu al rusc? | Nor bizi da erlauntzan? | Quen vive na colmea?
+¿Quién vive en el establo? | Qui viu a l'estable? | Nor bizi da ukuiluan? | Quen vive na corte?
+¿Quién vive en el gallinero? | Qui viu al galliner? | Nor bizi da oilategian? | Quen vive no galiñeiro?
+¿Quién vive en la pecera? | Qui viu a la peixera? | Nor bizi da arrainontzian? | Quen vive na peixeira?
+¿Quién vive en la charca? | Qui viu a la bassa? | Nor bizi da putzuan? | Quen vive na charca?
+¿Qué animal es salvaje? | Quin animal és salvatge? | Zein animalia da basatia? | Que animal é salvaxe?
+¿Qué animal es doméstico y vive con las personas? | Quin animal és domèstic i viu amb les persones? | Zein animalia da etxekoa eta bizi da pertsonekin? | Que animal é doméstico e vive coas persoas?
+¿Qué animal come carne? | Quin animal menja carn? | Zein animaliak jaten du haragia? | Que animal come carne?
+¿Qué animal solo come plantas? | Quin animal només menja plantes? | Zein animaliak jaten ditu landareak bakarrik? | Que animal só come plantas?
+¿Qué animal caza moscas con la lengua? | Quin animal caça mosques amb la llengua? | Zein animaliak ehizatzen ditu euliak mihiarekin? | Que animal caza moscas coa lingua?
+¿Qué animal chupa el néctar con una trompita enrollada? | Quin animal xucla el nèctar amb una trompeta enrotllada? | Zein animaliak xurgatzen du nektarra tronpatxo kiribil batekin? | Que animal chucha o néctar cunha trompiña enrolada?
+¿Qué animal bebe con su trompa? | Quin animal beu amb la trompa? | Zein animaliak edaten du tronparekin? | Que animal bebe coa súa trompa?
+¿Qué animal repta? | Quin animal repta? | Zein animalia dabil narraska? | Que animal repta?
+¿Qué animal galopa? | Quin animal galopa? | Zein animaliak egiten du lauhazka? | Que animal galopa?
+¿Qué animal salta con sus patas de atrás? | Quin animal salta amb les potes del darrere? | Zein animaliak egiten du jauzi atzeko hankekin? | Que animal salta coas patas de atrás?
+¿Qué animal vuela y no es un ave? | Quin animal vola i no és un ocell? | Zein animaliak egiten du hegan eta ez da hegaztia? | Que animal voa e non é unha ave?
+¿Qué ave casi no vuela y vive en la granja? | Quina au gairebé no vola i viu a la granja? | Zein hegaztik ia ez du hegan egiten eta baserrian bizi da? | Que ave case non voa e vive na granxa?
+¿Quién tiene más patas? | Qui té més potes? | Nork ditu hanka gehien? | Quen ten máis patas?
+¿Quién tiene menos patas? | Qui té menys potes? | Nork ditu hanka gutxien? | Quen ten menos patas?
+¿Quién no tiene huesos? | Qui no té ossos? | Nork ez du hezurrik? | Quen non ten ósos?
+¿Qué animal es más pesado? | Quin animal pesa més? | Zein animalia da astunena? | Que animal é máis pesado?
+¿Qué animal es más ligero? | Quin animal pesa menys? | Zein animalia da arinena? | Que animal é máis lixeiro?
+¿Qué animal es más lento? | Quin animal és més lent? | Zein animalia da motelena? | Que animal é máis lento?
+¿Qué animal relincha? | Quin animal renilla? | Zein animaliak egiten du irrintzi? | Que animal rincha?
+¿Qué animal muge? | Quin animal mugeix? | Zein animaliak egiten du marru? | Que animal muxe?
+¿Qué animal maúlla? | Quin animal miola? | Zein animaliak egiten du miau? | Que animal miaña?
+¿Qué animal ladra? | Quin animal borda? | Zein animaliak egiten du zaunka? | Que animal ladra?
+¿Qué animal bala? | Quin animal bela? | Zein animaliak egiten du beeka? | Que animal bea?
+¿Qué animal ruge? | Quin animal rugeix? | Zein animaliak egiten du orro? | Que animal ruxe?
+¿Qué animal gruñe y se revuelca en el barro? | Quin animal gruny i es rebolca pel fang? | Zein animaliak egiten du kurrinka eta iraulka lokatzetan? | Que animal gruñe e se envorca na lama?
+¿Qué animal cacarea? | Quin animal escataina? | Zein animaliak egiten du kakaraka? | Que animal cacarexa?
+¿Qué animal croa? | Quin animal rauca? | Zein animaliak egiten du kroaka? | Que animal croa?
+¿Qué animal zumba? | Quin animal brunzeix? | Zein animaliak egiten du burrunba? | Que animal zoa?
+¿De qué animal sale la lana de tu gorro? | De quin animal surt la llana del teu gorro? | Zein animaliatik dator zure txanoaren artilea? | De que animal sae a la do teu gorro?
+¿Qué animal nos da la leche para hacer queso? | Quin animal ens dona la llet per fer formatge? | Zein animaliak ematen digu gazta egiteko esnea? | Que animal nos dá o leite para facer queixo?
+¿Qué animal puso este huevo que comemos? | Quin animal va pondre aquest ou que mengem? | Zein animaliak jarri zuen jaten dugun arrautza hau? | Que animal puxo este ovo que comemos?
+¿Quién fabrica la miel que tomamos? | Qui fabrica la mel que prenem? | Nork egiten du hartzen dugun eztia? | Quen fabrica o mel que tomamos?
+¿Qué es un ser vivo? | Què és un ésser viu? | Zer da izaki bizidun bat? | Que é un ser vivo?
+¿Qué no es un ser vivo? | Què no és un ésser viu? | Zer ez da izaki bizidun bat? | Que non é un ser vivo?
+¿Qué necesita agua para vivir? | Què necessita aigua per viure? | Zerk behar du ura bizitzeko? | Que necesita auga para vivir?
+¿Qué necesita comer para vivir? | Què necessita menjar per viure? | Zerk behar du jan bizitzeko? | Que necesita comer para vivir?
+¿Quién crece y se hace mayor? | Qui creix i es fa gran? | Nor hazten da eta egiten da heldu? | Quen medra e se fai maior?
+¿Qué necesitan las plantas además de agua y tierra? | Què necessiten les plantes a més d'aigua i terra? | Zer behar dute landareek uraz eta lurraz gain? | Que necesitan as plantas ademais de auga e terra?
+Plantas una semilla y la riegas. ¿Qué sale? | Plantes una llavor i la regues. Què en surt? | Hazi bat landatu eta ureztatzen duzu. Zer ateratzen da? | Plantas unha semente e régala. Que sae?
+¿Qué crece después en un manzano, cuando se va la flor? | Què creix després en una pomera, quan la flor se'n va? | Zer hazten da gero sagarrondo batean, lorea joaten denean? | Que medra despois nunha maceira, cando marcha a flor?
+¿Qué planta vive donde casi no llueve? | Quina planta viu on gairebé no plou? | Zein landare bizi da ia euririk egiten ez duen lekuan? | Que planta vive onde case non chove?
+¿Cuál es la planta más alta? | Quina és la planta més alta? | Zein da landarerik altuena? | Cal é a planta máis alta?
+¿Qué sale en el bosque cuando llueve y tiene sombrero? | Què surt al bosc quan plou i té barret? | Zer ateratzen da basoan euria egitean eta du txapela? | Que sae no bosque cando chove e ten sombreiro?
+¿Qué verdura crece bajo la tierra? | Quina verdura creix sota terra? | Zein barazki hazten da lurpean? | Que verdura medra baixo a terra?
+¿En qué dibujo se caen las hojas del árbol? | En quin dibuix cauen les fulles de l'arbre? | Zein marrazkitan erortzen dira zuhaitzaren hostoak? | En que debuxo caen as follas da árbore?
+En primavera, ¿qué sale en los jardines? | A la primavera, què surt als jardins? | Udaberrian, zer ateratzen da lorategietan? | Na primavera, que sae nos xardíns?
+¿Quién ayuda a las flores llevando el polen? | Qui ajuda les flors portant el pol·len? | Nork laguntzen die loreei polena eramanez? | Quen axuda as flores levando o pole?
+¿Qué animal ya no existe? | Quin animal ja no existeix? | Zein animalia ez da jada existitzen? | Que animal xa non existe?
+¿Cómo cuidamos al perro? Toca lo que necesita beber. | Com cuidem el gos? Toca el que necessita beure. | Nola zaintzen dugu txakurra? Ukitu edan behar duena. | Como coidamos o can? Toca o que necesita beber.
+¿Qué cuidamos en el campo y no arrancamos? | Què cuidem al camp i no arrenquem? | Zer zaintzen dugu landan eta ez dugu erauzten? | Que coidamos no campo e non arrincamos?
+Adivina: tejo una red sin ser pescador. | Endevina: teixeixo una xarxa sense ser pescador. | Asmatu: sare bat ehuntzen dut arrantzalea izan gabe. | Adiviña: tezo unha rede sen ser pescador.
+Adivina: de pequeña fui oruga y ahora tengo alas de colores. | Endevina: de petita vaig ser eruga i ara tinc ales de colors. | Asmatu: txikitan beldarra izan nintzen eta orain koloretako hegoak ditut. | Adiviña: de pequena fun eiruga e agora teño ás de cores.
+Adivina: soy el rey de la selva y tengo melena. | Endevina: soc el rei de la selva i tinc cabellera. | Asmatu: oihaneko erregea naiz eta adatsa dut. | Adiviña: son o rei da selva e teño melena.
+Adivina: no tengo patas, no tengo alas y saco la lengua. | Endevina: no tinc potes, no tinc ales i trec la llengua. | Asmatu: ez dut hankarik, ez dut hegorik eta mihia ateratzen dut. | Adiviña: non teño patas, non teño ás e saco a lingua.
+Adivina: te llevo en mi lomo y como zanahorias. | Endevina: et porto a sobre i menjo pastanagues. | Asmatu: bizkar gainean eramaten zaitut eta azenarioak jaten ditut. | Adiviña: lévote no meu lombo e como cenorias.
+Adivina: soy amigo de los niños, muevo el rabo y guardo la casa. | Endevina: soc amic dels nens, moc la cua i guardo la casa. | Asmatu: haurren laguna naiz, isatsa mugitzen dut eta etxea zaintzen dut. | Adiviña: son amigo dos nenos, movo o rabo e gardo a casa.
+Adivina: tengo pico plano y patas para nadar. | Endevina: tinc el bec pla i potes per nedar. | Asmatu: moko laua dut eta igeri egiteko hankak. | Adiviña: teño peteiro plano e patas para nadar.
+Adivina: me crecen hojas, doy sombra y no me muevo del sitio. | Endevina: em creixen fulles, faig ombra i no em moc del lloc. | Asmatu: hostoak hazten zaizkit, itzala ematen dut eta ez naiz lekutik mugitzen. | Adiviña: médranme follas, dou sombra e non me movo do sitio.
+¿Quién canta por la mañana en los árboles? | Qui canta al matí als arbres? | Nork egiten du kantu goizean zuhaitzetan? | Quen canta pola mañá nas árbores?
+¿Qué animal es más grande que un caballo? | Quin animal és més gran que un cavall? | Zein animalia da zaldi bat baino handiagoa? | Que animal é máis grande ca un cabalo?
+¿Qué animal es más pequeño que un pájaro? | Quin animal és més petit que un ocell? | Zein animalia da txori bat baino txikiagoa? | Que animal é máis pequeno ca un paxaro?
+La gallina es un ave y tiene plumas. | La gallina és una au i té plomes. | Oiloa hegazti bat da eta lumak ditu. | A galiña é unha ave e ten plumas.
+El pez tiene escamas y aletas. | El peix té escates i aletes. | Arrainak ezkatak eta hegatsak ditu. | O peixe ten escamas e aletas.
+El gato tiene pelo. | El gat té pèl. | Katuak ilea du. | O gato ten pelo.
+La mariposa es un insecto: tiene seis patas. | La papallona és un insecte: té sis potes. | Tximeleta intsektu bat da: sei hanka ditu. | A bolboreta é un insecto: ten seis patas.
+El pato es un ave: tiene plumas y pico. | L'ànec és una au: té plomes i bec. | Ahatea hegazti bat da: lumak eta mokoa ditu. | O parrulo é unha ave: ten plumas e peteiro.
+Las gallinas nacen de huevos. | Les gallines neixen d'ous. | Oiloak arrautzetatik jaiotzen dira. | As galiñas nacen de ovos.
+El gato nace de la barriga de su madre. | El gat neix de la panxa de la seva mare. | Katua amaren sabeletik jaiotzen da. | O gato nace da barriga da súa nai.
+La oveja es un mamífero: de pequeña toma leche. | L'ovella és un mamífer: de petita pren llet. | Ardia ugaztun bat da: txikitan esnea hartzen du. | A ovella é un mamífero: de pequena toma leite.
+Las tortugas nacen de huevos. | Les tortugues neixen d'ous. | Dortokak arrautzetatik jaiotzen dira. | As tartarugas nacen de ovos.
+El renacuajo crece y se convierte en rana. | El capgròs creix i es converteix en granota. | Zapaburua hazi eta igel bihurtzen da. | O cágado medra e convértese en ra.
+La oruga se convierte en mariposa. | L'eruga es converteix en papallona. | Beldarra tximeleta bihurtzen da. | A eiruga convértese en bolboreta.
+El ternero es la cría de la vaca. | El vedell és la cria de la vaca. | Txahala behiaren kumea da. | O becerro é a cría da vaca.
+El potro es la cría del caballo. | El poltre és la cria del cavall. | Moxala zaldiaren kumea da. | O poldro é a cría do cabalo.
+El cordero es la cría de la oveja. | El xai és la cria de l'ovella. | Bildotsa ardiaren kumea da. | O año é a cría da ovella.
+El pollito es la cría de la gallina. | El pollet és la cria de la gallina. | Txita oiloaren kumea da. | O pitiño é a cría da galiña.
+El patito es la cría del pato. | L'aneguet és la cria de l'ànec. | Ahatetxoa ahatearen kumea da. | O parruliño é a cría do parrulo.
+El lechón es la cría del cerdo. | El garrí és la cria del porc. | Txerrikumea txerriaren kumea da. | O leitón é a cría do porco.
+El gatito es la cría del gato. | El gatet és la cria del gat. | Katakumea katuaren kumea da. | O gatiño é a cría do gato.
+Las abejas viven en la colmena. | Les abelles viuen al rusc. | Erleak erlauntzan bizi dira. | As abellas viven na colmea.
+El caballo vive en el establo. | El cavall viu a l'estable. | Zaldia ukuiluan bizi da. | O cabalo vive na corte.
+Las gallinas viven en el gallinero. | Les gallines viuen al galliner. | Oiloak oilategian bizi dira. | As galiñas viven no galiñeiro.
+El pez vive en la pecera. | El peix viu a la peixera. | Arraina arrainontzian bizi da. | O peixe vive na peixeira.
+La rana vive en la charca. | La granota viu a la bassa. | Igela putzuan bizi da. | A ra vive na charca.
+El elefante es un animal salvaje. | L'elefant és un animal salvatge. | Elefantea animalia basatia da. | O elefante é un animal salvaxe.
+El perro es un animal doméstico. | El gos és un animal domèstic. | Txakurra etxeko animalia da. | O can é un animal doméstico.
+El león es carnívoro: come carne. | El lleó és carnívor: menja carn. | Lehoia haragijalea da: haragia jaten du. | O león é carnívoro: come carne.
+La vaca es herbívora: come plantas. | La vaca és herbívora: menja plantes. | Behia belarjalea da: landareak jaten ditu. | A vaca é herbívora: come plantas.
+La rana tiene una lengua larga y pegajosa. | La granota té una llengua llarga i enganxosa. | Igelak mihi luze eta itsaskorra du. | A ra ten unha lingua longa e pegañenta.
+La mariposa bebe el néctar de las flores. | La papallona beu el nèctar de les flors. | Tximeletak loreen nektarra edaten du. | A bolboreta bebe o néctar das flores.
+El elefante coge el agua con la trompa. | L'elefant agafa l'aigua amb la trompa. | Elefanteak tronparekin hartzen du ura. | O elefante colle a auga coa trompa.
+Reptar es arrastrarse por el suelo. | Reptar és arrossegar-se per terra. | Narraska ibiltzea lurretik arrastaka ibiltzea da. | Reptar é arrastrarse polo chan.
+La rana da grandes saltos. | La granota fa grans salts. | Igelak jauzi handiak egiten ditu. | A ra dá grandes saltos.
+La abeja vuela, pero es un insecto. | L'abella vola, però és un insecte. | Erleak hegan egiten du, baina intsektu bat da. | A abella voa, pero é un insecto.
+La gallina solo da vuelos muy cortos. | La gallina només fa vols molt curts. | Oiloak hegaldi oso laburrak baino ez ditu egiten. | A galiña só dá voos moi curtos.
+La araña tiene ocho, la abeja seis y el perro cuatro. | L'aranya en té vuit, l'abella sis i el gos quatre. | Armiarmak zortzi ditu, erleak sei eta txakurrak lau. | A araña ten oito, a abella seis e o can catro.
+El pájaro tiene dos patas. | L'ocell té dues potes. | Txoriak bi hanka ditu. | O paxaro ten dúas patas.
+La araña no tiene huesos por dentro. | L'aranya no té ossos a dins. | Armiarmak ez du hezurrik barruan. | A araña non ten ósos por dentro.
+El elefante es el más pesado. | L'elefant és el que pesa més. | Elefantea da astunena. | O elefante é o máis pesado.
+La mariposa casi no pesa. | La papallona gairebé no pesa. | Tximeletak ia ez du pisatzen. | A bolboreta case non pesa.
+La tortuga es muy lenta. | La tortuga és molt lenta. | Dortoka oso motela da. | A tartaruga é moi lenta.
+La vaca muge. | La vaca mugeix. | Behiak marru egiten du. | A vaca muxe.
+El gato maúlla. | El gat miola. | Katuak miau egiten du. | O gato miaña.
+El perro ladra. | El gos borda. | Txakurrak zaunka egiten du. | O can ladra.
+La oveja bala: beee. | L'ovella bela: beee. | Ardiak beeka egiten du: beee. | A ovella bea: beee.
+El león ruge. | El lleó rugeix. | Lehoiak orro egiten du. | O león ruxe.
+El cerdo gruñe. | El porc gruny. | Txerriak kurrinka egiten du. | O porco gruñe.
+La gallina cacarea. | La gallina escataina. | Oiloak kakaraka egiten du. | A galiña cacarexa.
+La rana croa. | La granota rauca. | Igelak kroaka egiten du. | A ra croa.
+La abeja zumba. | L'abella brunzeix. | Erleak burrunba egiten du. | A abella zoa.
+La lana sale de la oveja. | La llana surt de l'ovella. | Artilea ardiarengandik ateratzen da. | A la sae da ovella.
+Con la leche de vaca se hace queso. | Amb la llet de vaca es fa formatge. | Behi-esnearekin gazta egiten da. | Co leite de vaca faise queixo.
+Lo puso una gallina. | El va pondre una gallina. | Oilo batek jarri zuen. | Púxoo unha galiña.
+Las abejas fabrican la miel. | Les abelles fabriquen la mel. | Erleek eztia egiten dute. | As abellas fabrican o mel.
+La flor nace, crece y muere: es un ser vivo. | La flor neix, creix i mor: és un ésser viu. | Lorea jaio, hazi eta hil egiten da: izaki bizidun bat da. | A flor nace, medra e morre: é un ser vivo.
+La pelota no nace ni crece. | La pilota no neix ni creix. | Pilota ez da ez jaiotzen ez hazten. | A pelota nin nace nin medra.
+La planta necesita agua. | La planta necessita aigua. | Landareak ura behar du. | A planta necesita auga.
+El perro come para vivir. | El gos menja per viure. | Txakurrak bizitzeko jaten du. | O can come para vivir.
+El bebé crece. | El bebè creix. | Haurtxoa hazi egiten da. | O bebé medra.
+Las plantas necesitan la luz del sol. | Les plantes necessiten la llum del sol. | Landareek eguzkiaren argia behar dute. | As plantas necesitan a luz do sol.
+De la semilla sale una planta. | De la llavor surt una planta. | Hazitik landare bat ateratzen da. | Da semente sae unha planta.
+De la flor sale la manzana. | De la flor surt la poma. | Loretik sagarra ateratzen da. | Da flor sae a mazá.
+El cactus guarda agua dentro. | El cactus guarda aigua a dins. | Kaktusak ura gordetzen du barruan. | O cacto garda auga dentro.
+El árbol es la planta más alta. | L'arbre és la planta més alta. | Zuhaitza da landarerik altuena. | A árbore é a planta máis alta.
+La seta. No es una planta: es un hongo. | El bolet. No és una planta: és un fong. | Perretxikoa. Ez da landare bat: onddo bat da. | O cogomelo. Non é unha planta: é un fungo.
+La zanahoria es una raíz. | La pastanaga és una arrel. | Azenarioa sustrai bat da. | A cenoria é unha raíz.
+En otoño caen las hojas. | A la tardor cauen les fulles. | Udazkenean hostoak erortzen dira. | No outono caen as follas.
+En primavera salen las flores. | A la primavera surten les flors. | Udaberrian loreak ateratzen dira. | Na primavera saen as flores.
+Las abejas llevan el polen de flor en flor. | Les abelles porten el pol·len de flor en flor. | Erleek polena lorez lore eramaten dute. | As abellas levan o pole de flor en flor.
+Los dinosaurios gigantes se extinguieron. | Els dinosaures gegants es van extingir. | Dinosauro erraldoiak desagertu egin ziren. | Os dinosauros xigantes extinguíronse.
+El perro necesita agua limpia. | El gos necessita aigua neta. | Txakurrak ur garbia behar du. | O can necesita auga limpa.
+Miramos las flores sin arrancarlas. | Mirem les flors sense arrencar-les. | Loreak erauzi gabe begiratzen ditugu. | Miramos as flores sen arrincalas.
+¡Es la araña! | És l'aranya! | Armiarma da! | É a araña!
+¡Es la mariposa! | És la papallona! | Tximeleta da! | É a bolboreta!
+¡Es el león! | És el lleó! | Lehoia da! | É o león!
+¡Es la serpiente! | És la serp! | Sugea da! | É a serpe!
+¡Es el caballo! | És el cavall! | Zaldia da! | É o cabalo!
+¡Es el perro! | És el gos! | Txakurra da! | É o can!
+¡Es el pato! | És l'ànec! | Ahatea da! | É o parrulo!
+¡Es el árbol! | És l'arbre! | Zuhaitza da! | É a árbore!
+Los pájaros cantan. | Els ocells canten. | Txoriek kantatzen dute. | Os paxaros cantan.
+El elefante es más grande. | L'elefant és més gran. | Elefantea handiagoa da. | O elefante é máis grande.
+¿Qué cuerpo es como una pelota? | Quin cos és com una pilota? | Zein gorputz da pilota bat bezalakoa? | Que corpo é coma unha pelota?
+¿Qué cuerpo es como un dado? | Quin cos és com un dau? | Zein gorputz da dado bat bezalakoa? | Que corpo é coma un dado?
+¿Qué cuerpo es como una lata? | Quin cos és com una llauna? | Zein gorputz da lata bat bezalakoa? | Que corpo é coma unha lata?
+¿Qué cuerpo es como un cucurucho? | Quin cos és com un cucurutxo? | Zein gorputz da kukurutxo bat bezalakoa? | Que corpo é coma un cucurucho?
+¿Qué cuerpo es como las pirámides de Egipto? | Quin cos és com les piràmides d'Egipte? | Zein gorputz da Egiptoko piramideak bezalakoa? | Que corpo é coma as pirámides de Exipto?
+Toca la esfera. | Toca l'esfera. | Ukitu esfera. | Toca a esfera.
+Toca el cubo. | Toca el cub. | Ukitu kuboa. | Toca o cubo.
+Toca el cilindro. | Toca el cilindre. | Ukitu zilindroa. | Toca o cilindro.
+Toca el cono. | Toca el con. | Ukitu konoa. | Toca o cono.
+Toca la pirámide. | Toca la piràmide. | Ukitu piramidea. | Toca a pirámide.
+¿Qué cuerpo rueda hacia cualquier lado? | Quin cos roda cap a qualsevol costat? | Zein gorputzek egiten du bira edozein aldetara? | Que corpo roda cara a calquera lado?
+¿Qué cuerpo no rueda? | Quin cos no roda? | Zein gorputzek ez du birarik egiten? | Que corpo non roda?
+¿Con qué cuerpo haces mejor una torre alta? | Amb quin cos fas millor una torre alta? | Zein gorputzekin egiten duzu hobeto dorre altu bat? | Con que corpo fas mellor unha torre alta?
+Mira la pelota. ¿Qué cuerpo se le parece? | Mira la pilota. Quin cos s'hi assembla? | Begiratu pilota. Zein gorputzek du antza? | Mira a pelota. Que corpo se lle parece?
+Mira el tambor. ¿Qué cuerpo se le parece? | Mira el tambor. Quin cos s'hi assembla? | Begiratu danborra. Zein gorputzek du antza? | Mira o tambor. Que corpo se lle parece?
+Mira el helado. ¿A qué cuerpo se parece el cucurucho? | Mira el gelat. A quin cos s'assembla el cucurutxo? | Begiratu izozkia. Zein gorputzen antza du kukurutxoak? | Mira o xeado. A que corpo se parece o cucurucho?
+Toca el pentágono, que tiene cinco lados. | Toca el pentàgon, que té cinc costats. | Ukitu pentagonoa, bost alde dituena. | Toca o pentágono, que ten cinco lados.
+Toca el hexágono, que tiene seis lados. | Toca l'hexàgon, que té sis costats. | Ukitu hexagonoa, sei alde dituena. | Toca o hexágono, que ten seis lados.
+¿Qué figura tiene todos los lados iguales y cuatro puntas? | Quina figura té tots els costats iguals i quatre puntes? | Zein irudik ditu alde guztiak berdinak eta lau punta? | Que figura ten todos os lados iguais e catro puntas?
+¿Qué figura tiene dos lados largos y dos cortos? | Quina figura té dos costats llargs i dos de curts? | Zein irudik ditu bi alde luze eta bi labur? | Que figura ten dous lados longos e dous curtos?
+¿Qué figura tiene más lados? | Quina figura té més costats? | Zein irudik ditu alde gehien? | Que figura ten máis lados?
+¿Qué figura tiene menos lados? | Quina figura té menys costats? | Zein irudik ditu alde gutxien? | Que figura ten menos lados?
+¿Qué figura está hecha con una línea curva? | Quina figura està feta amb una línia corba? | Zein irudi dago lerro kurbatu batez egina? | Que figura está feita cunha liña curva?
+Si juntas dos cuadrados iguales, ¿qué figura sale? | Si ajuntes dos quadrats iguals, quina figura surt? | Bi karratu berdin elkartzen badituzu, zein irudi ateratzen da? | Se xuntas dous cadrados iguais, que figura sae?
+Si doblas un cuadrado juntando dos puntas contrarias, ¿qué sale? | Si doblegues un quadrat ajuntant dues puntes contràries, què surt? | Karratu bat aurkako bi punta elkartuz tolesten baduzu, zer ateratzen da? | Se dobras un cadrado xuntando dúas puntas contrarias, que sae?
+¿Qué figura ves en una rueda? | Quina figura veus en una roda? | Zein irudi ikusten duzu gurpil batean? | Que figura ves nunha roda?
+¿Qué figura ves en el tejado de esta casa? | Quina figura veus a la teulada d'aquesta casa? | Zein irudi ikusten duzu etxe honen teilatuan? | Que figura ves no tellado desta casa?
+¿Qué figura se parece a un libro cerrado? | Quina figura s'assembla a un llibre tancat? | Zein irudik du itxitako liburu baten antza? | Que figura se parece a un libro pechado?
+Las celdas de las abejas tienen seis lados. ¿Qué figura es? | Les cel·les de les abelles tenen sis costats. Quina figura és? | Erleen gelaxkek sei alde dituzte. Zein irudi da? | As celas das abellas teñen seis lados. Que figura é?
+Círculo, triángulo, círculo, triángulo. ¿Qué va ahora? | Cercle, triangle, cercle, triangle. Què va ara? | Zirkulua, triangelua, zirkulua, triangelua. Zer dator orain? | Círculo, triángulo, círculo, triángulo. Que vai agora?
+Cuadrado, círculo, cuadrado, círculo. ¿Qué va ahora? | Quadrat, cercle, quadrat, cercle. Què va ara? | Karratua, zirkulua, karratua, zirkulua. Zer dator orain? | Cadrado, círculo, cadrado, círculo. Que vai agora?
+Triángulo, cuadrado, triángulo, cuadrado. ¿Qué va ahora? | Triangle, quadrat, triangle, quadrat. Què va ara? | Triangelua, karratua, triangelua, karratua. Zer dator orain? | Triángulo, cadrado, triángulo, cadrado. Que vai agora?
+Círculo, triángulo, cuadrado, círculo. ¿Qué va ahora? | Cercle, triangle, quadrat, cercle. Què va ara? | Zirkulua, triangelua, karratua, zirkulua. Zer dator orain? | Círculo, triángulo, cadrado, círculo. Que vai agora?
+Cuadrado, triángulo, círculo, cuadrado. ¿Qué va ahora? | Quadrat, triangle, cercle, quadrat. Què va ara? | Karratua, triangelua, zirkulua, karratua. Zer dator orain? | Cadrado, triángulo, círculo, cadrado. Que vai agora?
+Círculo, círculo, cuadrado, círculo. ¿Qué va ahora? | Cercle, cercle, quadrat, cercle. Què va ara? | Zirkulua, zirkulua, karratua, zirkulua. Zer dator orain? | Círculo, círculo, cadrado, círculo. Que vai agora?
+Triángulo, círculo, círculo, triángulo. ¿Qué va ahora? | Triangle, cercle, cercle, triangle. Què va ara? | Triangelua, zirkulua, zirkulua, triangelua. Zer dator orain? | Triángulo, círculo, círculo, triángulo. Que vai agora?
+Rojo, azul, verde, rojo. ¿Qué color va ahora? | Vermell, blau, verd, vermell. Quin color va ara? | Gorria, urdina, berdea, gorria. Zein kolore dator orain? | Vermello, azul, verde, vermello. Que cor vai agora?
+Amarillo, morado, rosa, amarillo. ¿Qué color va ahora? | Groc, lila, rosa, groc. Quin color va ara? | Horia, morea, arrosa, horia. Zein kolore dator orain? | Amarelo, morado, rosa, amarelo. Que cor vai agora?
+Verde, verde, rojo, verde. ¿Qué color va ahora? | Verd, verd, vermell, verd. Quin color va ara? | Berdea, berdea, gorria, berdea. Zein kolore dator orain? | Verde, verde, vermello, verde. Que cor vai agora?
+Azul, naranja, naranja, azul. ¿Qué color va ahora? | Blau, taronja, taronja, blau. Quin color va ara? | Urdina, laranja, laranja, urdina. Zein kolore dator orain? | Azul, laranxa, laranxa, azul. Que cor vai agora?
+Negro, blanco, negro, blanco. ¿Qué color va ahora? | Negre, blanc, negre, blanc. Quin color va ara? | Beltza, zuria, beltza, zuria. Zein kolore dator orain? | Negro, branco, negro, branco. Que cor vai agora?
+Morado, amarillo, morado, amarillo. ¿Qué color va ahora? | Lila, groc, lila, groc. Quin color va ara? | Morea, horia, morea, horia. Zein kolore dator orain? | Morado, amarelo, morado, amarelo. Que cor vai agora?
+¿Qué flecha señala hacia arriba? | Quina fletxa assenyala cap amunt? | Zein gezik seinalatzen du gora? | Que frecha sinala cara arriba?
+¿Qué flecha señala hacia abajo? | Quina fletxa assenyala cap avall? | Zein gezik seinalatzen du behera? | Que frecha sinala cara abaixo?
+¿Qué flecha señala hacia la derecha? | Quina fletxa assenyala cap a la dreta? | Zein gezik seinalatzen du eskuinera? | Que frecha sinala cara á dereita?
+¿Qué flecha señala hacia la izquierda? | Quina fletxa assenyala cap a l'esquerra? | Zein gezik seinalatzen du ezkerrera? | Que frecha sinala cara á esquerda?
+El avión despega. ¿Hacia dónde va? | L'avió s'enlaira. Cap a on va? | Hegazkina aireratzen ari da. Norantz doa? | O avión engala. Cara a onde vai?
+Llueve. ¿Hacia dónde caen las gotas? | Plou. Cap a on cauen les gotes? | Euria ari du. Norantz erortzen dira tantak? | Chove. Cara a onde caen as gotas?
+Mira la flecha. ¿Cuál señala hacia el otro lado? | Mira la fletxa. Quina assenyala cap a l'altre costat? | Begiratu gezia. Zeinek seinalatzen du beste aldera? | Mira a frecha. Cal sinala cara ao outro lado?
+¿Qué cinta es la más larga? | Quina cinta és la més llarga? | Zein zinta da luzeena? | Que cinta é a máis longa?
+¿Qué cinta es la más corta? | Quina cinta és la més curta? | Zein zinta da laburrena? | Que cinta é a máis curta?
+¿Qué cinta mide igual que la de arriba? | Quina cinta fa el mateix que la de dalt? | Zein zintak neurtzen du goikoak adina? | Que cinta mide igual ca a de arriba?
+¿Qué cinta es más larga que la de arriba? | Quina cinta és més llarga que la de dalt? | Zein zinta da goikoa baino luzeagoa? | Que cinta é máis longa ca a de arriba?
+¿Qué cinta es más corta que la de arriba? | Quina cinta és més curta que la de dalt? | Zein zinta da goikoa baino laburragoa? | Que cinta é máis curta ca a de arriba?
+¿Qué torre es más alta que la de arriba? | Quina torre és més alta que la de dalt? | Zein dorre da goikoa baino altuagoa? | Que torre é máis alta ca a de arriba?
+¿Qué torre es más baja que la de arriba? | Quina torre és més baixa que la de dalt? | Zein dorre da goikoa baino baxuagoa? | Que torre é máis baixa ca a de arriba?
+Ordena de pequeña a grande. ¿Qué pelota va la última? | Ordena de petita a gran. Quina pilota va l'última? | Ordenatu txikitik handira. Zein pilota doa azkena? | Ordena de pequena a grande. Que pelota vai a última?
+Ordena de grande a pequeña. ¿Qué pelota va la última? | Ordena de gran a petita. Quina pilota va l'última? | Ordenatu handitik txikira. Zein pilota doa azkena? | Ordena de grande a pequena. Que pelota vai a última?
+¿Qué pesa más? | Què pesa més? | Zerk pisatzen du gehien? | Que pesa máis?
+¿Qué pesa menos? | Què pesa menys? | Zerk pisatzen du gutxien? | Que pesa menos?
+¿En qué vaso cabe más agua todavía? | En quin got hi cap encara més aigua? | Zein edalontzitan sartzen da oraindik ur gehiago? | En que vaso cabe máis auga aínda?
+¿Qué vaso tiene más agua? | Quin got té més aigua? | Zein edalontzik du ur gehien? | Que vaso ten máis auga?
+Lleno, medio lleno… ¿cuál sigue? | Ple, mig ple… quin segueix? | Beteta, erdi beteta… zein dator hurrena? | Cheo, medio cheo… cal segue?
+¿Qué color sale al mezclar azul y rojo? | Quin color surt en barrejar blau i vermell? | Zein kolore ateratzen da urdina eta gorria nahastean? | Que cor sae ao mesturar azul e vermello?
+¿Qué color sale al mezclar amarillo y rojo? | Quin color surt en barrejar groc i vermell? | Zein kolore ateratzen da horia eta gorria nahastean? | Que cor sae ao mesturar amarelo e vermello?
+¿Qué color sale al mezclar blanco y rojo? | Quin color surt en barrejar blanc i vermell? | Zein kolore ateratzen da zuria eta gorria nahastean? | Que cor sae ao mesturar branco e vermello?
+¿Qué color sale al mezclar amarillo y azul? | Quin color surt en barrejar groc i blau? | Zein kolore ateratzen da horia eta urdina nahastean? | Que cor sae ao mesturar amarelo e azul?
+¿Cuál de estos cuerpos no rueda? | Quin d'aquests cossos no roda? | Gorputz hauetatik zeinek ez du birarik egiten? | Cal destes corpos non roda?
+La pelota ha rodado y ha acabado debajo de la mesa. ¿Qué dibujo es? | La pilota ha rodat i ha acabat sota la taula. Quin dibuix és? | Pilota biraka joan da eta mahai azpian amaitu du. Zein marrazki da? | A pelota rodou e acabou debaixo da mesa. Que debuxo é?
+La pelota no está encima ni debajo de la mesa. ¿Dónde está? | La pilota no és sobre la taula ni a sota. On és? | Pilota ez dago mahai gainean ezta azpian ere. Non dago? | A pelota non está enriba nin debaixo da mesa. Onde está?
+La pelota no está dentro de la caja ni encima. ¿Dónde está? | La pilota no és dins de la caixa ni a sobre. On és? | Pilota ez dago kaxaren barruan ezta gainean ere. Non dago? | A pelota non está dentro da caixa nin enriba. Onde está?
+¿Qué reloj marca las tres en punto? La aguja pequeña señala el tres. | Quin rellotge marca les tres en punt? L'agulla petita assenyala el tres. | Zein erlojuk markatzen ditu hirurak puntuan? Orratz txikiak hirua seinalatzen du. | Que reloxo marca as tres en punto? A agulla pequena sinala o tres.
+¿Qué reloj marca las seis en punto? La aguja pequeña señala el seis. | Quin rellotge marca les sis en punt? L'agulla petita assenyala el sis. | Zein erlojuk markatzen ditu seiak puntuan? Orratz txikiak seia seinalatzen du. | Que reloxo marca as seis en punto? A agulla pequena sinala o seis.
+¿Cuál es la moneda de dos euros? Tiene un dos. | Quina és la moneda de dos euros? Té un dos. | Zein da bi euroko txanpona? Bi bat du. | Cal é a moeda de dous euros? Ten un dous.
+¿Dónde está pintado medio círculo? | On hi ha pintat mig cercle? | Non dago zirkulu erdia margotuta? | Onde está pintado medio círculo?
+¿Qué tiene forma de triángulo? | Què té forma de triangle? | Zerk du triangelu forma? | Que ten forma de triángulo?
+¿Qué dibujo no es azul, ni rojo, ni verde? | Quin dibuix no és blau, ni vermell, ni verd? | Zein marrazki ez da ez urdina, ez gorria, ez berdea? | Que debuxo non é azul, nin vermello, nin verde?
+Es redonda y es roja. ¿Qué es? | És rodona i és vermella. Què és? | Biribila da eta gorria da. Zer da? | É redonda e é vermella. Que é?
+Es amarillo y no se come. ¿Qué es? | És groc i no es menja. Què és? | Horia da eta ez da jaten. Zer da? | É amarelo e non se come. Que é?
+Es verde y salta. ¿Qué es? | És verda i salta. Què és? | Berdea da eta jauzi egiten du. Zer da? | É verde e salta. Que é?
+Es largo, amarillo y se come. ¿Qué es? | És llarg, groc i es menja. Què és? | Luzea da, horia, eta jan egiten da. Zer da? | É longo, amarelo e cómese. Que é?
+Se llama esfera. | Es diu esfera. | Esfera du izena. | Chámase esfera.
+Se llama cubo. | Es diu cub. | Kuboa du izena. | Chámase cubo.
+Se llama cilindro. | Es diu cilindre. | Zilindroa du izena. | Chámase cilindro.
+Se llama cono. | Es diu con. | Konoa du izena. | Chámase cono.
+Se llama pirámide. | Es diu piràmide. | Piramidea du izena. | Chámase pirámide.
+Esta es la esfera. | Aquesta és l'esfera. | Hau esfera da. | Esta é a esfera.
+Este es el cubo. | Aquest és el cub. | Hau kuboa da. | Este é o cubo.
+Este es el cilindro. | Aquest és el cilindre. | Hau zilindroa da. | Este é o cilindro.
+Este es el cono. | Aquest és el con. | Hau konoa da. | Este é o cono.
+Esta es la pirámide. | Aquesta és la piràmide. | Hau piramidea da. | Esta é a pirámide.
+La esfera rueda siempre. | L'esfera roda sempre. | Esferak beti egiten du bira. | A esfera roda sempre.
+El cubo no rueda. | El cub no roda. | Kuboak ez du birarik egiten. | O cubo non roda.
+Los cubos se apilan muy bien. | Els cubs s'apilen molt bé. | Kuboak oso ondo pilatzen dira. | Os cubos apílanse moi ben.
+La pelota es una esfera. | La pilota és una esfera. | Pilota esfera bat da. | A pelota é unha esfera.
+El tambor es un cilindro. | El tambor és un cilindre. | Danborra zilindro bat da. | O tambor é un cilindro.
+El cucurucho es un cono. | El cucurutxo és un con. | Kukurutxoa kono bat da. | O cucurucho é un cono.
+El pentágono tiene cinco lados. | El pentàgon té cinc costats. | Pentagonoak bost alde ditu. | O pentágono ten cinco lados.
+El hexágono tiene seis lados. | L'hexàgon té sis costats. | Hexagonoak sei alde ditu. | O hexágono ten seis lados.
+Es el cuadrado. | És el quadrat. | Karratua da. | É o cadrado.
+Es el rectángulo. | És el rectangle. | Laukizuzena da. | É o rectángulo.
+El triángulo tiene tres lados. | El triangle té tres costats. | Triangeluak hiru alde ditu. | O triángulo ten tres lados.
+El círculo es una línea curva cerrada. | El cercle és una línia corba tancada. | Zirkulua lerro kurbatu itxi bat da. | O círculo é unha liña curva pechada.
+Sale un rectángulo. | Surt un rectangle. | Laukizuzen bat ateratzen da. | Sae un rectángulo.
+Sale un triángulo. | Surt un triangle. | Triangelu bat ateratzen da. | Sae un triángulo.
+La rueda es un círculo. | La roda és un cercle. | Gurpila zirkulu bat da. | A roda é un círculo.
+El tejado es como un triángulo. | La teulada és com un triangle. | Teilatua triangelu bat bezalakoa da. | O tellado é coma un triángulo.
+El libro es un rectángulo. | El llibre és un rectangle. | Liburua laukizuzen bat da. | O libro é un rectángulo.
+Las celdas son hexágonos. | Les cel·les són hexàgons. | Gelaxkak hexagonoak dira. | As celas son hexágonos.
+Ahora va el círculo. | Ara va el cercle. | Orain zirkulua dator. | Agora vai o círculo.
+Ahora va el cuadrado. | Ara va el quadrat. | Orain karratua dator. | Agora vai o cadrado.
+Ahora va el triángulo. | Ara va el triangle. | Orain triangelua dator. | Agora vai o triángulo.
+Ahora va otro círculo. | Ara va un altre cercle. | Orain beste zirkulu bat dator. | Agora vai outro círculo.
+Ahora va el morado. | Ara va el lila. | Orain morea dator. | Agora vai o morado.
+Ahora va otro verde. | Ara va un altre verd. | Orain beste berde bat dator. | Agora vai outro verde.
+Ahora va el negro. | Ara va el negre. | Orain beltza dator. | Agora vai o negro.
+Esta va hacia arriba. | Aquesta va cap amunt. | Hau gora doa. | Esta vai cara arriba.
+Esta va hacia abajo. | Aquesta va cap avall. | Hau behera doa. | Esta vai cara abaixo.
+Esta va hacia la derecha. | Aquesta va cap a la dreta. | Hau eskuinera doa. | Esta vai cara á dereita.
+Esta va hacia la izquierda. | Aquesta va cap a l'esquerra. | Hau ezkerrera doa. | Esta vai cara á esquerda.
+El avión sube. | L'avió puja. | Hegazkina gora doa. | O avión sobe.
+Las gotas caen hacia abajo. | Les gotes cauen cap avall. | Tantak behera erortzen dira. | As gotas caen cara abaixo.
+Derecha e izquierda son lados contrarios. | Dreta i esquerra són costats contraris. | Eskuina eta ezkerra aurkako aldeak dira. | Dereita e esquerda son lados contrarios.
+Esta es la más larga. | Aquesta és la més llarga. | Hau da luzeena. | Esta é a máis longa.
+Esta es la más corta. | Aquesta és la més curta. | Hau da laburrena. | Esta é a máis curta.
+Las dos miden igual. | Totes dues fan el mateix. | Biek berdin neurtzen dute. | As dúas miden igual.
+Esta es más larga. | Aquesta és més llarga. | Hau luzeagoa da. | Esta é máis longa.
+Esta es más corta. | Aquesta és més curta. | Hau laburragoa da. | Esta é máis curta.
+Esta es más alta. | Aquesta és més alta. | Hau altuagoa da. | Esta é máis alta.
+Esta es más baja. | Aquesta és més baixa. | Hau baxuagoa da. | Esta é máis baixa.
+La última es la más grande. | L'última és la més gran. | Azkena handiena da. | A última é a máis grande.
+La última es la más pequeña. | L'última és la més petita. | Azkena txikiena da. | A última é a máis pequena.
+El coche pesa mucho más. | El cotxe pesa molt més. | Autoak askoz gehiago pisatzen du. | O coche pesa moito máis.
+El lápiz pesa muy poco. | El llapis pesa molt poc. | Arkatzak oso gutxi pisatzen du. | O lapis pesa moi pouco.
+En el vacío cabe más. | En el buit n'hi cap més. | Hutsik dagoenean gehiago sartzen da. | No baleiro cabe máis.
+El que está lleno. | El que és ple. | Beteta dagoenak. | O que está cheo.
+El vacío: cada vez hay menos agua. | El buit: cada vegada hi ha menys aigua. | Hutsik dagoena: gero eta ur gutxiago dago. | O baleiro: cada vez hai menos auga.
+Sale morado. | Surt el lila. | Morea ateratzen da. | Sae o morado.
+Sale naranja. | Surt el taronja. | Laranja ateratzen da. | Sae o laranxa.
+Sale rosa. | Surt el rosa. | Arrosa ateratzen da. | Sae o rosa.
+Sale verde. | Surt el verd. | Berdea ateratzen da. | Sae o verde.
+La pirámide no rueda. | La piràmide no roda. | Piramideak ez du birarik egiten. | A pirámide non roda.
+La pelota está debajo de la mesa. | La pilota és sota la taula. | Pilota mahai azpian dago. | A pelota está debaixo da mesa.
+Está al lado. | És al costat. | Ondoan dago. | Está ao lado.
+Está fuera. | És a fora. | Kanpoan dago. | Está fóra.
+Son las tres en punto. | Són les tres en punt. | Hirurak dira puntuan. | Son as tres en punto.
+Son las seis en punto. | Són les sis en punt. | Seiak dira puntuan. | Son as seis en punto.
+Esta es la moneda de dos euros. | Aquesta és la moneda de dos euros. | Hau bi euroko txanpona da. | Esta é a moeda de dous euros.
+Está pintada la mitad. | N'hi ha pintada la meitat. | Erdia margotuta dago. | Está pintada a metade.
+La montaña termina en punta como un triángulo. | La muntanya acaba en punta com un triangle. | Mendia puntan amaitzen da, triangelu bat bezala. | A montaña remata en punta coma un triángulo.
+Es el amarillo. | És el groc. | Horia da. | É o amarelo.
+Es la pelota roja. | És la pilota vermella. | Pilota gorria da. | É a pelota vermella.
+Es la rana. | És la granota. | Igela da. | É a ra.
+Es el plátano. | És el plàtan. | Platanoa da. | É o plátano.
+La lengua nota los sabores. ¿Qué puedes saborear? | La llengua nota els gustos. Què pots assaborir? | Mihiak zaporeak nabaritzen ditu. Zer dasta dezakezu? | A lingua nota os sabores. Que podes saborear?
+El sentido de la vista está en… | El sentit de la vista és a… | Ikusmena hemen dago… | O sentido da vista está en…
+El sentido del oído está en… | El sentit de l'oïda és a… | Entzumena hemen dago… | O sentido do oído está en…
+El sentido del olfato está en… | El sentit de l'olfacte és a… | Usaimena hemen dago… | O sentido do olfacto está en…
+El sentido del tacto lo usamos mucho con… | El sentit del tacte el fem servir molt amb… | Ukimena asko erabiltzen dugu honekin… | O sentido do tacto usámolo moito con…
+¿Qué parte de la cara no está repetida? | Quina part de la cara no està repetida? | Aurpegiko zein atal ez dago errepikatuta? | Que parte da cara non está repetida?
+¿Qué órgano mueve la sangre? | Quin òrgan mou la sang? | Zein organok mugitzen du odola? | Que órgano move o sangue?
+¿Qué late más deprisa cuando corres? | Què batega més de pressa quan corres? | Zerk egiten du taupa azkarrago korrika egitean? | Que latexa máis á présa cando corres?
+¿Qué parte del cuerpo tiene cinco dedos? | Quina part del cos té cinc dits? | Gorputzeko zein atalek ditu bost hatz? | Que parte do corpo ten cinco dedos?
+Cierra los ojos. ¿Qué sentido te dice que suena una campana? | Tanca els ulls. Quin sentit et diu que sona una campana? | Itxi begiak. Zein zentzumenek esaten dizu kanpai batek jotzen duela? | Pecha os ollos. Que sentido che di que soa unha campá?
+¿Con qué sabes de qué color es el globo? | Amb què saps de quin color és el globus? | Zerekin dakizu zein koloretakoa den globoa? | Con que sabes de que cor é o globo?
+¿Con qué sabes que una flor huele bien? | Amb què saps que una flor fa bona olor? | Zerekin dakizu lore batek usain ona duela? | Con que sabes que unha flor cheira ben?
+¿Con qué notas que el hielo está frío? | Amb què notes que el gel és fred? | Zerekin nabaritzen duzu izotza hotza dela? | Con que notas que o xeo está frío?
+Estoy muy enfadado. ¿Qué cara tengo? | Estic molt enfadat. Quina cara tinc? | Oso haserre nago. Zer aurpegi dut? | Estou moi enfadado. Que cara teño?
+Mi equipo ha ganado y me felicitan. ¿Qué cara pongo? | El meu equip ha guanyat i em feliciten. Quina cara poso? | Nire taldeak irabazi du eta zoriondu egin naute. Zer aurpegi jartzen dut? | O meu equipo gañou e felicítanme. Que cara poño?
+He perdido mi peluche. ¿Qué cara pongo? | He perdut el meu peluix. Quina cara poso? | Nire pelutxea galdu dut. Zer aurpegi jartzen dut? | Perdín o meu peluche. Que cara poño?
+Está muy oscuro y no veo nada. ¿Qué cara pongo? | És molt fosc i no veig res. Quina cara poso? | Oso ilun dago eta ez dut ezer ikusten. Zer aurpegi jartzen dut? | Está moi escuro e non vexo nada. Que cara poño?
+Alguien ha roto mi dibujo a propósito. ¿Qué cara pongo? | Algú ha trencat el meu dibuix expressament. Quina cara poso? | Norbaitek nire marrazkia nahita hautsi du. Zer aurpegi jartzen dut? | Alguén rompeu o meu debuxo á mantenta. Que cara poño?
+Un amigo me invita a su cumpleaños. ¿Qué cara pongo? | Un amic em convida al seu aniversari. Quina cara poso? | Lagun batek bere urtebetetzera gonbidatu nau. Zer aurpegi jartzen dut? | Un amigo convídame ao seu aniversario. Que cara poño?
+¿Quién necesita que le pregunten «qué te pasa»? | Qui necessita que li preguntin «què et passa»? | Nori galdetu behar zaio «zer gertatzen zaizu»? | Quen necesita que lle pregunten «que che pasa»?
+¿Quién necesita calmarse y respirar hondo? | Qui necessita calmar-se i respirar fondo? | Nork behar du lasaitu eta arnasa sakon hartu? | Quen necesita calmarse e respirar fondo?
+Le doy las gracias a mi amiga. ¿Qué cara pone? | Dono les gràcies a la meva amiga. Quina cara fa? | Nire lagunari eskerrak ematen dizkiot. Zer aurpegi jartzen du? | Doulle as grazas á miña amiga. Que cara pon?
+Un niño se ha caído y se ha hecho daño. ¿Qué cara tiene? | Un nen ha caigut i s'ha fet mal. Quina cara té? | Haur bat erori da eta min hartu du. Zer aurpegi du? | Un neno caeu e fíxose dano. Que cara ten?
+¿Qué haces primero al levantarte? Toca de dónde sales. | Què fas primer quan et lleves? Toca d'on surts. | Zer egiten duzu lehenengo jaikitzean? Ukitu nondik ateratzen zaren. | Que fas primeiro ao erguerte? Toca de onde saes.
+¿Qué te pones antes que los zapatos? | Què et poses abans que les sabates? | Zer janzten duzu zapatak baino lehen? | Que pos antes ca os zapatos?
+¿Qué te pones al final para salir a la calle? | Què et poses al final per sortir al carrer? | Zer janzten duzu azkena kalera irteteko? | Que pos ao final para saír á rúa?
+Por la mañana desayunas y luego vas al… | Al matí esmorzes i després vas a… | Goizean gosaldu eta gero hona zoaz… | Pola mañá almorzas e logo vas ao…
+Ya es de noche. ¿Qué toca ahora? | Ja és de nit. Què toca ara? | Gaua da. Zer egin behar da orain? | Xa é de noite. Que toca agora?
+¿Qué haces justo antes de irte a dormir? Toca lo que usas. | Què fas just abans d'anar a dormir? Toca el que fas servir. | Zer egiten duzu lotara joan baino lehentxeago? Ukitu erabiltzen duzuna. | Que fas xusto antes de irte durmir? Toca o que usas.
+Vienes del parque con las manos sucias. ¿Qué usas? | Véns del parc amb les mans brutes. Què fas servir? | Parketik eskuak zikinik zatoz. Zer erabiltzen duzu? | Vés do parque coas mans sucias. Que usas?
+¿Qué necesitas cuando te vas a bañar? | Què necessites quan et banyes? | Zer behar duzu bainatzen zarenean? | Que necesitas cando te vas bañar?
+¿Qué comida es mejor para merendar todos los días? | Quin menjar és millor per berenar cada dia? | Zein janari da hobea egunero askaltzeko? | Que comida é mellor para merendar todos os días?
+¿Qué comida tomamos solo de vez en cuando? | Quin menjar prenem només de tant en tant? | Zein janari hartzen dugu noizean behin bakarrik? | Que comida tomamos só de cando en vez?
+¿Qué bebida es la mejor para la sed? | Quina beguda és la millor per a la set? | Zein edari da onena egarrirako? | Que bebida é a mellor para a sede?
+¿Qué alimento ayuda a tener los huesos fuertes? | Quin aliment ajuda a tenir els ossos forts? | Zein elikagaik laguntzen du hezurrak sendo izaten? | Que alimento axuda a ter os ósos fortes?
+¿Qué alimento viene de una planta? | Quin aliment ve d'una planta? | Zein elikagai dator landare batetik? | Que alimento vén dunha planta?
+¿Qué alimento viene de un animal? | Quin aliment ve d'un animal? | Zein elikagai dator animalia batetik? | Que alimento vén dun animal?
+¿Con qué se hace una tortilla? | Amb què es fa una truita? | Zerekin egiten da tortilla bat? | Con que se fai unha tortilla?
+¿Qué te pones para montar en bici? | Què et poses per anar amb bici? | Zer janzten duzu bizikletan ibiltzeko? | Que pos para andar en bici?
+¿Qué tiene tres luces y ordena el tráfico? | Què té tres llums i ordena el trànsit? | Zerk ditu hiru argi eta antolatzen du trafikoa? | Que ten tres luces e ordena o tráfico?
+Vas a cruzar la calle. ¿Qué miras? | Has de creuar el carrer. Què mires? | Kalea gurutzatu behar duzu. Zer begiratzen duzu? | Vas cruzar a rúa. Que miras?
+Hay fuego. ¿Quién viene a apagarlo? | Hi ha foc. Qui ve a apagar-lo? | Sua dago. Nor dator itzaltzera? | Hai lume. Quen vén apagalo?
+¿Adónde te llevan si te rompes un brazo? | On et porten si et trenques un braç? | Nora eramaten zaituzte besoa hausten baduzu? | Onde te levan se rompes un brazo?
+¿Qué no debes encender tú solo? | Què no has d'encendre tu sol? | Zer ez duzu zuk bakarrik piztu behar? | Que non debes acender ti só?
+¿Qué usas con cuidado para recortar? | Què fas servir amb compte per retallar? | Zer erabiltzen duzu kontuz ebakitzeko? | Que usas con coidado para recortar?
+¿Dónde te sientas en el coche? Toca el coche. | On t'asseus al cotxe? Toca el cotxe. | Non esertzen zara autoan? Ukitu autoa. | Onde sentas no coche? Toca o coche.
+Hoy es verano y hace calor. ¿Adónde vamos? | Avui és estiu i fa calor. On anem? | Gaur uda da eta bero egiten du. Nora goaz? | Hoxe é verán e vai calor. Onde imos?
+Hoy es invierno y hace mucho frío. ¿Qué vemos en la montaña? | Avui és hivern i fa molt fred. Què veiem a la muntanya? | Gaur negua da eta hotz handia egiten du. Zer ikusten dugu mendian? | Hoxe é inverno e vai moito frío. Que vemos na montaña?
+¿Qué dibujo es del otoño? | Quin dibuix és de la tardor? | Zein marrazki da udazkenekoa? | Que debuxo é do outono?
+¿Qué dibujo es del verano? | Quin dibuix és de l'estiu? | Zein marrazki da udakoa? | Que debuxo é do verán?
+¿Qué dibujo es del invierno? | Quin dibuix és de l'hivern? | Zein marrazki da negukoa? | Que debuxo é do inverno?
+¿Qué te pones en verano? | Què et poses a l'estiu? | Zer janzten duzu udan? | Que pos no verán?
+¿Qué te pones en la cabeza en invierno? | Què et poses al cap a l'hivern? | Zer janzten duzu buruan neguan? | Que pos na cabeza no inverno?
+Ha salido el sol después de llover. ¿Qué cierras? | Ha sortit el sol després de ploure. Què tanques? | Eguzkia atera da euriaren ondoren. Zer ixten duzu? | Saíu o sol despois de chover. Que pechas?
+¿Qué hay en el cielo cuando es de noche? | Què hi ha al cel quan és de nit? | Zer dago zeruan gaua denean? | Que hai no ceo cando é de noite?
+¿Quién nació hace más años? | Qui va néixer fa més anys? | Nor jaio zen duela urte gehien? | Quen naceu hai máis anos?
+¿Quién nació hace menos tiempo? | Qui va néixer fa menys temps? | Nor jaio zen duela gutxien? | Quen naceu hai menos tempo?
+Primero fui un bebé. ¿Qué soy ahora? | Primer vaig ser un bebè. Què soc ara? | Lehenengo haurtxoa izan nintzen. Zer naiz orain? | Primeiro fun un bebé. Que son agora?
+Seré mayor y tendré nietos. ¿Quién seré? | Seré gran i tindré nets. Qui seré? | Heldua izango naiz eta bilobak izango ditut. Nor izango naiz? | Serei maior e terei netos. Quen serei?
+¿Quién es la madre de tu padre? | Qui és la mare del teu pare? | Nor da zure aitaren ama? | Quen é a nai do teu pai?
+¿Dónde trabaja la médica? | On treballa la metgessa? | Non egiten du lan medikuak? | Onde traballa a médica?
+¿Dónde trabaja el actor? | On treballa l'actor? | Non egiten du lan aktoreak? | Onde traballa o actor?
+¿Qué conduce el granjero? | Què condueix el granger? | Zer gidatzen du baserritarrak? | Que conduce o granxeiro?
+¿Qué pilota la piloto? | Què pilota la pilot? | Zer gidatzen du pilotuak? | Que pilota a piloto?
+¿Qué reparte el cartero? | Què reparteix el carter? | Zer banatzen du postariak? | Que reparte o carteiro?
+¿Qué hace la panadera? | Què fa la fornera? | Zer egiten du okinak? | Que fai a panadeira?
+¿Qué usa el pintor o la pintora para dibujar antes de pintar? | Què fa servir el pintor o la pintora per dibuixar abans de pintar? | Zer erabiltzen du margolariak marrazteko, margotu aurretik? | Que usa o pintor ou a pintora para debuxar antes de pintar?
+¿A qué contenedor va una caja de cartón? | A quin contenidor va una caixa de cartró? | Zein edukiontzitara doa kartoizko kaxa bat? | A que colector vai unha caixa de cartón?
+¿A qué contenedor va una botella de vidrio? | A quin contenidor va una ampolla de vidre? | Zein edukiontzitara doa beirazko botila bat? | A que colector vai unha botella de vidro?
+¿A qué contenedor va un brik de leche? | A quin contenidor va un bric de llet? | Zein edukiontzitara doa esne-brik bat? | A que colector vai un brik de leite?
+¿Qué apagas cuando te vas del cuarto? | Què apagues quan surts de l'habitació? | Zer itzaltzen duzu gelatik zoazenean? | Que apagas cando marchas do cuarto?
+¿Qué no hay que malgastar? Toca lo que sale del grifo. | Què no s'ha de malgastar? Toca el que surt de l'aixeta. | Zer ez da xahutu behar? Ukitu iturritik ateratzen dena. | Que non hai que malgastar? Toca o que sae da billa.
+A un amigo se le ha olvidado el almuerzo. ¿Qué le puedes dar? | Un amic s'ha oblidat l'esmorzar. Què li pots donar? | Lagun bati hamaiketakoa ahaztu zaio. Zer eman diezaiokezu? | A un amigo esqueceulle a merenda. Que lle podes dar?
+Has tirado los juguetes al suelo. ¿Qué recoges? | Has tirat les joguines a terra. Què reculls? | Jostailuak lurrera bota dituzu. Zer jasotzen duzu? | Tiraches os xoguetes ao chan. Que recolles?
+Hay un bebé dormido. ¿Qué no tocamos ahora? | Hi ha un bebè adormit. Què no toquem ara? | Haurtxo bat lo dago. Zer ez dugu orain jotzen? | Hai un bebé durmido. Que non tocamos agora?
+Es la hora del cuento. ¿Qué cogemos? | És l'hora del conte. Què agafem? | Ipuinaren ordua da. Zer hartzen dugu? | É a hora do conto. Que collemos?
+¿Dónde pedimos silencio porque hay enfermos? | On demanem silenci perquè hi ha malalts? | Non eskatzen dugu isiltasuna gaixoak daudelako? | Onde pedimos silencio porque hai enfermos?
+¿Dónde vemos una obra con la abuela? | On veiem una obra amb l'àvia? | Non ikusten dugu antzezlan bat amonarekin? | Onde vemos unha obra coa avoa?
+¿Dónde hay muchos edificios, coches y tiendas? | On hi ha molts edificis, cotxes i botigues? | Non daude eraikin, auto eta denda asko? | Onde hai moitos edificios, coches e tendas?
+¿Qué transporte usamos para ir a un país muy lejano? | Quin transport fem servir per anar a un país molt llunyà? | Zein garraiobide erabiltzen dugu oso urruneko herrialde batera joateko? | Que transporte usamos para ir a un país moi afastado?
+¿Qué guardas en la mochila para el cole? | Què deses a la motxilla per a l'escola? | Zer gordetzen duzu motxilan eskolarako? | Que gardas na mochila para o cole?
+Te has puesto malito y tienes fiebre. ¿Dónde descansas? | T'has posat malalt i tens febre. On descanses? | Gaixotu egin zara eta sukarra duzu. Non hartzen duzu atseden? | Puxécheste maliño e tes febre. Onde descansas?
+El helado se saborea con la lengua. | El gelat s'assaboreix amb la llengua. | Izozkia mihiarekin dastatzen da. | O xeado saboréase coa lingua.
+Oímos con los oídos. | Hi sentim amb les orelles. | Belarriekin entzuten dugu. | Oímos cos oídos.
+Tocamos con las manos. | Toquem amb les mans. | Eskuekin ukitzen dugu. | Tocamos coas mans.
+Tenemos una nariz, dos ojos y dos orejas. | Tenim un nas, dos ulls i dues orelles. | Sudur bat, bi begi eta bi belarri ditugu. | Temos un nariz, dous ollos e dúas orellas.
+El corazón mueve la sangre. | El cor mou la sang. | Bihotzak odola mugitzen du. | O corazón move o sangue.
+El corazón late más deprisa. | El cor batega més de pressa. | Bihotzak azkarrago egiten du taupa. | O corazón latexa máis á présa.
+La mano tiene cinco dedos. | La mà té cinc dits. | Eskuak bost hatz ditu. | A man ten cinco dedos.
+Lo oyes con los oídos. | Ho sents amb les orelles. | Belarriekin entzuten duzu. | Óelo cos oídos.
+El color se ve con los ojos. | El color es veu amb els ulls. | Kolorea begiekin ikusten da. | A cor vese cos ollos.
+Se huele con la nariz. | S'olora amb el nas. | Sudurrarekin usaintzen da. | Úlese co nariz.
+Lo notas al tocarlo. | Ho notes quan ho toques. | Ukitzean nabaritzen duzu. | Nótalo ao tocalo.
+Respiro despacio y cuento hasta diez. | Respiro a poc a poc i compto fins a deu. | Poliki hartzen dut arnasa eta hamarrera arte zenbatzen dut. | Respiro amodo e conto ata dez.
+Estoy orgulloso y contento. | Estic orgullós i content. | Harro eta pozik nago. | Estou orgulloso e contento.
+Estoy triste. Puedo pedir ayuda para buscarlo. | Estic trist. Puc demanar ajuda per buscar-lo. | Triste nago. Bilatzeko laguntza eska dezaket. | Estou triste. Podo pedir axuda para buscalo.
+Tengo miedo. Puedo encender una luz. | Tinc por. Puc encendre un llum. | Beldurra dut. Argi bat piztu dezaket. | Teño medo. Podo acender unha luz.
+Me enfado. Le digo que no me ha gustado. | M'enfado. Li dic que no m'ha agradat. | Haserretu egiten naiz. Ez zaidala gustatu esaten diot. | Enfádome. Dígolle que non me gustou.
+Está triste y hablar le ayuda. | Està trist i parlar l'ajuda. | Triste dago eta hitz egiteak laguntzen dio. | Está triste e falar axúdao.
+Está enfadado. Respirar hondo ayuda. | Està enfadat. Respirar fondo ajuda. | Haserre dago. Arnasa sakon hartzeak laguntzen du. | Está enfadado. Respirar fondo axuda.
+A todos nos gusta que nos den las gracias. | A tothom li agrada que li donin les gràcies. | Guztioi gustatzen zaigu eskerrak ematea. | A todos nos gusta que nos dean as grazas.
+Le duele. Le ayudamos a levantarse. | Li fa mal. L'ajudem a aixecar-se. | Min du. Altxatzen laguntzen diogu. | Dóelle. Axudámolo a erguerse.
+Primero sales de la cama. | Primer surts del llit. | Lehenengo ohetik ateratzen zara. | Primeiro saes da cama.
+Primero nos ponemos la camiseta. | Primer ens posem la samarreta. | Lehenengo kamiseta janzten dugu. | Primeiro poñemos a camiseta.
+Los zapatos van al final. | Les sabates van al final. | Zapatak azkenean doaz. | Os zapatos van ao final.
+Vas al colegio. | Vas a l'escola. | Eskolara zoaz. | Vas ao colexio.
+Toca dormir. | Toca dormir. | Lo egiteko ordua da. | Toca durmir.
+Nos cepillamos los dientes. | Ens raspallem les dents. | Hortzak garbitzen ditugu. | Cepillamos os dentes.
+Agua y jabón. | Aigua i sabó. | Ura eta xaboia. | Auga e xabón.
+El jabón limpia la piel. | El sabó neteja la pell. | Xaboiak azala garbitzen du. | O xabón limpa a pel.
+La fruta es muy sana. | La fruita és molt sana. | Fruta oso osasuntsua da. | A froita é moi sa.
+El helado tiene mucho azúcar. | El gelat té molt sucre. | Izozkiak azukre asko du. | O xeado ten moito azucre.
+El agua es la mejor bebida. | L'aigua és la millor beguda. | Ura da edaririk onena. | A auga é a mellor bebida.
+La leche tiene calcio. | La llet té calci. | Esneak kaltzioa du. | O leite ten calcio.
+La zanahoria crece en la tierra. | La pastanaga creix a la terra. | Azenarioa lurrean hazten da. | A cenoria medra na terra.
+El huevo lo pone la gallina. | L'ou el pon la gallina. | Arrautza oiloak jartzen du. | O ovo pono a galiña.
+Con huevo. | Amb ou. | Arrautzarekin. | Con ovo.
+El casco te protege. | El casc et protegeix. | Kaskoak babesten zaitu. | O casco protéxete.
+El semáforo. Con el rojo esperamos. | El semàfor. Amb el vermell esperem. | Semaforoa. Gorriarekin itxaron egiten dugu. | O semáforo. Co vermello agardamos.
+Miramos el semáforo y damos la mano a un mayor. | Mirem el semàfor i donem la mà a un adult. | Semaforoari begiratzen diogu eta heldu bati eskua ematen diogu. | Miramos o semáforo e damos a man a un maior.
+Vienen los bomberos. | Venen els bombers. | Suhiltzaileak datoz. | Veñen os bombeiros.
+Al hospital. | A l'hospital. | Ospitalera. | Ao hospital.
+El fuego es peligroso. | El foc és perillós. | Sua arriskutsua da. | O lume é perigoso.
+Las tijeras se cogen por el mango. | Les tisores s'agafen pel mànec. | Guraizeak heldulekutik hartzen dira. | As tesoiras cóllense polo mango.
+Detrás, en tu sillita y con cinturón. | Al darrere, a la teva cadireta i amb cinturó. | Atzean, zure aulkitxoan eta uhalarekin. | Detrás, na túa cadeiriña e con cinto.
+A la playa. | A la platja. | Hondartzara. | Á praia.
+Hay nieve. | Hi ha neu. | Elurra dago. | Hai neve.
+Caen las hojas. | Cauen les fulles. | Hostoak erortzen dira. | Caen as follas.
+En verano vamos a la playa. | A l'estiu anem a la platja. | Udan hondartzara goaz. | No verán imos á praia.
+En invierno nieva. | A l'hivern neva. | Neguan elurra egiten du. | No inverno neva.
+Una camiseta de manga corta. | Una samarreta de màniga curta. | Mahuka motzeko kamiseta bat. | Unha camiseta de manga curta.
+Un gorro de lana. | Un gorro de llana. | Artilezko txano bat. | Un gorro de la.
+Cierras el paraguas. | Tanques el paraigua. | Aterkia ixten duzu. | Pechas o paraugas.
+La luna y las estrellas. | La lluna i les estrelles. | Ilargia eta izarrak. | A lúa e as estrelas.
+La abuela nació antes. | L'àvia va néixer abans. | Amona lehenago jaio zen. | A avoa naceu antes.
+El bebé acaba de nacer. | El bebè acaba de néixer. | Haurtxoa jaio berria da. | O bebé acaba de nacer.
+Ahora soy una niña. | Ara soc una nena. | Orain neska bat naiz. | Agora son unha nena.
+Seré abuela. | Seré àvia. | Amona izango naiz. | Serei avoa.
+En el hospital. | A l'hospital. | Ospitalean. | No hospital.
+En el teatro. | Al teatre. | Antzokian. | No teatro.
+Conduce el tractor. | Condueix el tractor. | Traktorea gidatzen du. | Conduce o tractor.
+Pilota el avión. | Pilota l'avió. | Hegazkina gidatzen du. | Pilota o avión.
+Reparte cartas. | Reparteix cartes. | Gutunak banatzen ditu. | Reparte cartas.
+Hace pan. | Fa pa. | Ogia egiten du. | Fai pan.
+Usa el lápiz. | Fa servir el llapis. | Arkatza erabiltzen du. | Usa o lapis.
+El cartón va al azul. | El cartró va al blau. | Kartoia urdinera doa. | O cartón vai ao azul.
+El vidrio va al verde. | El vidre va al verd. | Beira berdera doa. | O vidro vai ao verde.
+Los briks van al amarillo. | Els brics van al groc. | Brikak horira doaz. | Os briks van ao amarelo.
+Apagas la luz para ahorrar. | Apagues el llum per estalviar. | Argia itzaltzen duzu aurrezteko. | Apagas a luz para aforrar.
+El agua es un tesoro. | L'aigua és un tresor. | Ura altxor bat da. | A auga é un tesouro.
+Compartes tu fruta. | Comparteixes la teva fruita. | Zure fruta partekatzen duzu. | Compartes a túa froita.
+Recogemos cuando acabamos de jugar. | Recollim quan acabem de jugar. | Jolasten amaitzean jaso egiten dugu. | Recollemos cando acabamos de xogar.
+El tambor hace mucho ruido. | El tambor fa molt soroll. | Danborrak zarata handia egiten du. | O tambor fai moito ruído.
+Cogemos un libro. | Agafem un llibre. | Liburu bat hartzen dugu. | Collemos un libro.
+En el hospital hablamos bajito. | A l'hospital parlem baixet. | Ospitalean ahopeka hitz egiten dugu. | No hospital falamos baixiño.
+En la ciudad. | A la ciutat. | Hirian. | Na cidade.
+El avión. | L'avió. | Hegazkina. | O avión.
+El libro. | El llibre. | Liburua. | O libro.
+En la cama. | Al llit. | Ohean. | Na cama.
+Toca el número siete. | Toca el número set. | Ukitu zazpi zenbakia. | Toca o número sete.
+Toca el número ocho. | Toca el número vuit. | Ukitu zortzi zenbakia. | Toca o número oito.
+Toca el número nueve. | Toca el número nou. | Ukitu bederatzi zenbakia. | Toca o número nove.
+Toca el número diez. | Toca el número deu. | Ukitu hamar zenbakia. | Toca o número dez.
+¿Dónde hay siete estrellas? | On hi ha set estrelles? | Non daude zazpi izar? | Onde hai sete estrelas?
+¿Dónde hay ocho peces? | On hi ha vuit peixos? | Non daude zortzi arrain? | Onde hai oito peixes?
+¿Dónde hay nueve flores? | On hi ha nou flors? | Non daude bederatzi lore? | Onde hai nove flores?
+¿Dónde hay diez manzanas? | On hi ha deu pomes? | Non daude hamar sagar? | Onde hai dez mazás?
+¿Dónde hay siete manzanas? | On hi ha set pomes? | Non daude zazpi sagar? | Onde hai sete mazás?
+¿Dónde hay ocho flores? | On hi ha vuit flors? | Non daude zortzi lore? | Onde hai oito flores?
+¿Dónde hay diez estrellas? | On hi ha deu estrelles? | Non daude hamar izar? | Onde hai dez estrelas?
+¿Dónde hay nueve peces? | On hi ha nou peixos? | Non daude bederatzi arrain? | Onde hai nove peixes?
+¿Qué número va después del seis? | Quin número va després del sis? | Zein zenbaki dator seiren ondoren? | Que número vai despois do seis?
+¿Qué número va después del siete? | Quin número va després del set? | Zein zenbaki dator zazpiren ondoren? | Que número vai despois do sete?
+¿Qué número va después del ocho? | Quin número va després del vuit? | Zein zenbaki dator zortziren ondoren? | Que número vai despois do oito?
+¿Qué número va después del nueve? | Quin número va després del nou? | Zein zenbaki dator bederatziren ondoren? | Que número vai despois do nove?
+¿Qué número va antes del diez? | Quin número va abans del deu? | Zein zenbaki dator hamarren aurretik? | Que número vai antes do dez?
+¿Qué número va antes del ocho? | Quin número va abans del vuit? | Zein zenbaki dator zortziren aurretik? | Que número vai antes do oito?
+¿Qué número va antes del seis? | Quin número va abans del sis? | Zein zenbaki dator seiren aurretik? | Que número vai antes do seis?
+¿Qué número va antes del cuatro? | Quin número va abans del quatre? | Zein zenbaki dator lauren aurretik? | Que número vai antes do catro?
+¿Qué número va antes del tres? | Quin número va abans del tres? | Zein zenbaki dator hiruren aurretik? | Que número vai antes do tres?
+¿Qué número está entre el cuatro y el seis? | Quin número hi ha entre el quatre i el sis? | Zein zenbaki dago lauren eta seiren artean? | Que número está entre o catro e o seis?
+¿Qué número está entre el siete y el nueve? | Quin número hi ha entre el set i el nou? | Zein zenbaki dago zazpiren eta bederatziren artean? | Que número está entre o sete e o nove?
+¿Qué número está entre el dos y el cuatro? | Quin número hi ha entre el dos i el quatre? | Zein zenbaki dago biren eta lauren artean? | Que número está entre o dous e o catro?
+¿Qué número está entre el ocho y el diez? | Quin número hi ha entre el vuit i el deu? | Zein zenbaki dago zortziren eta hamarren artean? | Que número está entre o oito e o dez?
+¿Cuál de estos números es el mayor? | Quin d'aquests números és el més gran? | Zenbaki hauetatik zein da handiena? | Cal destes números é o maior?
+¿Cuál de estos números es el menor? | Quin d'aquests números és el més petit? | Zenbaki hauetatik zein da txikiena? | Cal destes números é o menor?
+Junta los puntos: dos y tres. ¿Cuántos son? | Ajunta els punts: dos i tres. Quants són? | Elkartu puntuak: bi eta hiru. Zenbat dira? | Xunta os puntos: dous e tres. Cantos son?
+Junta los puntos: cuatro y dos. ¿Cuántos son? | Ajunta els punts: quatre i dos. Quants són? | Elkartu puntuak: lau eta bi. Zenbat dira? | Xunta os puntos: catro e dous. Cantos son?
+Junta los puntos: tres y tres. ¿Cuántos son? | Ajunta els punts: tres i tres. Quants són? | Elkartu puntuak: hiru eta hiru. Zenbat dira? | Xunta os puntos: tres e tres. Cantos son?
+Junta los puntos: cinco y dos. ¿Cuántos son? | Ajunta els punts: cinc i dos. Quants són? | Elkartu puntuak: bost eta bi. Zenbat dira? | Xunta os puntos: cinco e dous. Cantos son?
+Junta los puntos: cuatro y cuatro. ¿Cuántos son? | Ajunta els punts: quatre i quatre. Quants són? | Elkartu puntuak: lau eta lau. Zenbat dira? | Xunta os puntos: catro e catro. Cantos son?
+Junta los puntos: cinco y cinco. ¿Cuántos son? | Ajunta els punts: cinc i cinc. Quants són? | Elkartu puntuak: bost eta bost. Zenbat dira? | Xunta os puntos: cinco e cinco. Cantos son?
+Junta los puntos: seis y uno. ¿Cuántos son? | Ajunta els punts: sis i un. Quants són? | Elkartu puntuak: sei eta bat. Zenbat dira? | Xunta os puntos: seis e un. Cantos son?
+Junta los puntos: cinco y cuatro. ¿Cuántos son? | Ajunta els punts: cinc i quatre. Quants són? | Elkartu puntuak: bost eta lau. Zenbat dira? | Xunta os puntos: cinco e catro. Cantos son?
+Hay seis peces y viene otro. ¿Cuántos hay ahora? Toca el número. | Hi ha sis peixos i en ve un altre. Quants n'hi ha ara? Toca el número. | Sei arrain daude eta beste bat dator. Zenbat daude orain? Ukitu zenbakia. | Hai seis peixes e vén outro. Cantos hai agora? Toca o número.
+Hay cinco flores y salen dos más. ¿Cuántas hay ahora? Toca el número. | Hi ha cinc flors i en surten dues més. Quantes n'hi ha ara? Toca el número. | Bost lore daude eta beste bi ateratzen dira. Zenbat daude orain? Ukitu zenbakia. | Hai cinco flores e saen dúas máis. Cantas hai agora? Toca o número.
+Tengo siete manzanas y me dan otra. ¿Cuántas tengo ahora? Toca el número. | Tinc set pomes i me'n donen una altra. Quantes en tinc ara? Toca el número. | Zazpi sagar ditut eta beste bat ematen didate. Zenbat ditut orain? Ukitu zenbakia. | Teño sete mazás e danme outra. Cantas teño agora? Toca o número.
+Veo tres estrellas y salen tres más. ¿Cuántas hay ahora? Toca el número. | Veig tres estrelles i en surten tres més. Quantes n'hi ha ara? Toca el número. | Hiru izar ikusten ditut eta beste hiru ateratzen dira. Zenbat daude orain? Ukitu zenbakia. | Vexo tres estrelas e saen tres máis. Cantas hai agora? Toca o número.
+Nadan ocho peces y llegan dos más. ¿Cuántos hay ahora? Toca el número. | Neden vuit peixos i n'arriben dos més. Quants n'hi ha ara? Toca el número. | Zortzi arrain igerian dabiltza eta beste bi iristen dira. Zenbat daude orain? Ukitu zenbakia. | Nadan oito peixes e chegan dous máis. Cantos hai agora? Toca o número.
+Tengo seis manzanas y me como una. ¿Cuántas quedan? Toca el número. | Tinc sis pomes i me'n menjo una. Quantes en queden? Toca el número. | Sei sagar ditut eta bat jaten dut. Zenbat geratzen dira? Ukitu zenbakia. | Teño seis mazás e como unha. Cantas quedan? Toca o número.
+Hay siete flores y corto dos. ¿Cuántas quedan? Toca el número. | Hi ha set flors i en tallo dues. Quantes en queden? Toca el número. | Zazpi lore daude eta bi mozten ditut. Zenbat geratzen dira? Ukitu zenbakia. | Hai sete flores e corto dúas. Cantas quedan? Toca o número.
+Hay cinco peces y se van tres. ¿Cuántos quedan? Toca el número. | Hi ha cinc peixos i se'n van tres. Quants en queden? Toca el número. | Bost arrain daude eta hiru badoaz. Zenbat geratzen dira? Ukitu zenbakia. | Hai cinco peixes e vanse tres. Cantos quedan? Toca o número.
+Hay ocho estrellas y se apaga una. ¿Cuántas quedan? Toca el número. | Hi ha vuit estrelles i se n'apaga una. Quantes en queden? Toca el número. | Zortzi izar daude eta bat itzaltzen da. Zenbat geratzen dira? Ukitu zenbakia. | Hai oito estrelas e apágase unha. Cantas quedan? Toca o número.
+Hay diez manzanas en el árbol y se cae una. ¿Cuántas quedan? Toca el número. | Hi ha deu pomes a l'arbre i en cau una. Quantes en queden? Toca el número. | Hamar sagar daude zuhaitzean eta bat erortzen da. Zenbat geratzen dira? Ukitu zenbakia. | Hai dez mazás na árbore e cae unha. Cantas quedan? Toca o número.
+Hay cuatro peces y se van los cuatro. ¿Cuántos quedan? Toca el número. | Hi ha quatre peixos i se'n van tots quatre. Quants en queden? Toca el número. | Lau arrain daude eta laurak badoaz. Zenbat geratzen dira? Ukitu zenbakia. | Hai catro peixes e vanse os catro. Cantos quedan? Toca o número.
+Cuenta los vagones desde la máquina. ¿En qué tren es rojo el primer vagón? | Compta els vagons des de la màquina. En quin tren és vermell el primer vagó? | Zenbatu bagoiak makinatik hasita. Zein trenetan da gorria lehen bagoia? | Conta os vagóns desde a máquina. En que tren é vermello o primeiro vagón?
+Cuenta los vagones desde la máquina. ¿En qué tren es rojo el segundo vagón? | Compta els vagons des de la màquina. En quin tren és vermell el segon vagó? | Zenbatu bagoiak makinatik hasita. Zein trenetan da gorria bigarren bagoia? | Conta os vagóns desde a máquina. En que tren é vermello o segundo vagón?
+Cuenta los vagones desde la máquina. ¿En qué tren es rojo el tercer vagón? | Compta els vagons des de la màquina. En quin tren és vermell el tercer vagó? | Zenbatu bagoiak makinatik hasita. Zein trenetan da gorria hirugarren bagoia? | Conta os vagóns desde a máquina. En que tren é vermello o terceiro vagón?
+Cuenta los vagones desde la máquina. ¿En qué tren es rojo el cuarto vagón? | Compta els vagons des de la màquina. En quin tren és vermell el quart vagó? | Zenbatu bagoiak makinatik hasita. Zein trenetan da gorria laugarren bagoia? | Conta os vagóns desde a máquina. En que tren é vermello o cuarto vagón?
+Cuenta los vagones desde la máquina. ¿En qué tren es rojo el quinto vagón? | Compta els vagons des de la màquina. En quin tren és vermell el cinquè vagó? | Zenbatu bagoiak makinatik hasita. Zein trenetan da gorria bosgarren bagoia? | Conta os vagóns desde a máquina. En que tren é vermello o quinto vagón?
+¿En qué tren es rojo el último vagón? | En quin tren és vermell l'últim vagó? | Zein trenetan da gorria azken bagoia? | En que tren é vermello o último vagón?
+Mira las manzanas. ¿Dónde está el doble? | Mira les pomes. On hi ha el doble? | Begiratu sagarrak. Non dago bikoitza? | Mira as mazás. Onde está o dobre?
+Mira los peces. ¿Dónde está el doble? | Mira els peixos. On hi ha el doble? | Begiratu arrainak. Non dago bikoitza? | Mira os peixes. Onde está o dobre?
+Mira las flores. ¿Dónde está el doble? | Mira les flors. On hi ha el doble? | Begiratu loreak. Non dago bikoitza? | Mira as flores. Onde está o dobre?
+Mira las estrellas. ¿Dónde está el doble? | Mira les estrelles. On hi ha el doble? | Begiratu izarrak. Non dago bikoitza? | Mira as estrelas. Onde está o dobre?
+Reparto cuatro manzanas entre dos niños, lo mismo a cada uno. ¿Cuántas le tocan a cada uno? | Reparteixo quatre pomes entre dos nens, el mateix a cada un. Quantes en toquen a cada un? | Lau sagar bi haurren artean banatuko ditut, bakoitzari berdin. Zenbat dagozkio bakoitzari? | Reparto catro mazás entre dous nenos, o mesmo a cada un. Cantas lle tocan a cada un?
+Reparto seis peces entre dos niños, lo mismo a cada uno. ¿Cuántos le tocan a cada uno? | Reparteixo sis peixos entre dos nens, el mateix a cada un. Quants en toquen a cada un? | Sei arrain bi haurren artean banatuko ditut, bakoitzari berdin. Zenbat dagozkio bakoitzari? | Reparto seis peixes entre dous nenos, o mesmo a cada un. Cantos lle tocan a cada un?
+Reparto ocho flores entre dos niños, lo mismo a cada uno. ¿Cuántas le tocan a cada uno? | Reparteixo vuit flors entre dos nens, el mateix a cada un. Quantes en toquen a cada un? | Zortzi lore bi haurren artean banatuko ditut, bakoitzari berdin. Zenbat dagozkio bakoitzari? | Reparto oito flores entre dous nenos, o mesmo a cada un. Cantas lle tocan a cada un?
+Reparto dos estrellas entre dos niños, lo mismo a cada uno. ¿Cuántas le tocan a cada uno? | Reparteixo dues estrelles entre dos nens, el mateix a cada un. Quantes en toquen a cada un? | Bi izar bi haurren artean banatuko ditut, bakoitzari berdin. Zenbat dagozkio bakoitzari? | Reparto dúas estrelas entre dous nenos, o mesmo a cada un. Cantas lle tocan a cada un?
+¿Dónde está pintada la mitad del círculo? | On hi ha pintada la meitat del cercle? | Non dago zirkuluaren erdia margotuta? | Onde está pintada a metade do círculo?
+¿Dónde hay tantas flores como peces hay arriba? | On hi ha tantes flors com peixos hi ha a dalt? | Non dago goian dauden arrainak adina lore? | Onde hai tantas flores coma peixes hai arriba?
+¿Dónde hay tantas manzanas como estrellas hay arriba? | On hi ha tantes pomes com estrelles hi ha a dalt? | Non dago goian dauden izarrak adina sagar? | Onde hai tantas mazás coma estrelas hai arriba?
+¿Dónde hay uno más que arriba? | On n'hi ha un més que a dalt? | Non dago goian baino bat gehiago? | Onde hai un máis ca arriba?
+¿Dónde hay una menos que arriba? | On n'hi ha una menys que a dalt? | Non dago goian baino bat gutxiago? | Onde hai unha menos ca arriba?
+Contamos hacia atrás: cinco, cuatro, tres, dos… ¿y ahora? | Comptem cap enrere: cinc, quatre, tres, dos… i ara? | Atzeraka zenbatu dezagun: bost, lau, hiru, bi… eta orain? | Contamos cara atrás: cinco, catro, tres, dous… e agora?
+Contamos hacia atrás: diez, nueve, ocho… ¿y ahora? | Comptem cap enrere: deu, nou, vuit… i ara? | Atzeraka zenbatu dezagun: hamar, bederatzi, zortzi… eta orain? | Contamos cara atrás: dez, nove, oito… e agora?
+Contamos de dos en dos: dos, cuatro, seis… ¿y ahora? | Comptem de dos en dos: dos, quatre, sis… i ara? | Binaka zenbatu dezagun: bi, lau, sei… eta orain? | Contamos de dous en dous: dous, catro, seis… e agora?
+¿Cuántos dedos tienes en las dos manos? Toca el número. | Quants dits tens a les dues mans? Toca el número. | Zenbat hatz dituzu bi eskuetan? Ukitu zenbakia. | Cantos dedos tes nas dúas mans? Toca o número.
+¿Cuántas patas tiene la araña? Toca el número. | Quantes potes té l'aranya? Toca el número. | Zenbat hanka ditu armiarmak? Ukitu zenbakia. | Cantas patas ten a araña? Toca o número.
+¿Cuántos días tiene la semana? Toca el número. | Quants dies té la setmana? Toca el número. | Zenbat egun ditu asteak? Ukitu zenbakia. | Cantos días ten a semana? Toca o número.
+Una niña tiene cinco años. ¿Cuántos cumplirá en su próximo cumpleaños? Toca el número. | Una nena té cinc anys. Quants en farà al pròxim aniversari? Toca el número. | Neska batek bost urte ditu. Zenbat beteko ditu hurrengo urtebetetzean? Ukitu zenbakia. | Unha nena ten cinco anos. Cantos fará no seu próximo aniversario? Toca o número.
+¿Cuántas ruedas tienen dos bicis juntas? Toca el número. | Quantes rodes tenen dues bicis juntes? Toca el número. | Zenbat gurpil dituzte bi bizikletak elkarrekin? Ukitu zenbakia. | Cantas rodas teñen dúas bicis xuntas? Toca o número.
+Este es el siete. | Aquest és el set. | Hau zazpia da. | Este é o sete.
+Este es el ocho. | Aquest és el vuit. | Hau zortzia da. | Este é o oito.
+Este es el nueve. | Aquest és el nou. | Hau bederatzia da. | Este é o nove.
+Este es el diez. | Aquest és el deu. | Hau hamarra da. | Este é o dez.
+Aquí hay siete estrellas. | Aquí hi ha set estrelles. | Hemen zazpi izar daude. | Aquí hai sete estrelas.
+Aquí hay ocho peces. | Aquí hi ha vuit peixos. | Hemen zortzi arrain daude. | Aquí hai oito peixes.
+Aquí hay nueve flores. | Aquí hi ha nou flors. | Hemen bederatzi lore daude. | Aquí hai nove flores.
+Aquí hay diez manzanas. | Aquí hi ha deu pomes. | Hemen hamar sagar daude. | Aquí hai dez mazás.
+Aquí hay siete manzanas. | Aquí hi ha set pomes. | Hemen zazpi sagar daude. | Aquí hai sete mazás.
+Aquí hay ocho flores. | Aquí hi ha vuit flors. | Hemen zortzi lore daude. | Aquí hai oito flores.
+Aquí hay diez estrellas. | Aquí hi ha deu estrelles. | Hemen hamar izar daude. | Aquí hai dez estrelas.
+Aquí hay nueve peces. | Aquí hi ha nou peixos. | Hemen bederatzi arrain daude. | Aquí hai nove peixes.
+Aquí hay cinco flores. | Aquí hi ha cinc flors. | Hemen bost lore daude. | Aquí hai cinco flores.
+Hay siete peces. | Hi ha set peixos. | Zazpi arrain daude. | Hai sete peixes.
+Hay ocho estrellas. | Hi ha vuit estrelles. | Zortzi izar daude. | Hai oito estrelas.
+Hay nueve manzanas. | Hi ha nou pomes. | Bederatzi sagar daude. | Hai nove mazás.
+Hay diez flores. | Hi ha deu flors. | Hamar lore daude. | Hai dez flores.
+Hay siete flores. | Hi ha set flors. | Zazpi lore daude. | Hai sete flores.
+Hay ocho manzanas. | Hi ha vuit pomes. | Zortzi sagar daude. | Hai oito mazás.
+Hay nueve estrellas. | Hi ha nou estrelles. | Bederatzi izar daude. | Hai nove estrelas.
+Hay diez peces. | Hi ha deu peixos. | Hamar arrain daude. | Hai dez peixes.
+Después del seis va el siete. | Després del sis va el set. | Seiren ondoren zazpia dator. | Despois do seis vai o sete.
+Después del siete va el ocho. | Després del set va el vuit. | Zazpiren ondoren zortzia dator. | Despois do sete vai o oito.
+Después del ocho va el nueve. | Després del vuit va el nou. | Zortziren ondoren bederatzia dator. | Despois do oito vai o nove.
+Después del nueve va el diez. | Després del nou va el deu. | Bederatziren ondoren hamarra dator. | Despois do nove vai o dez.
+Antes del diez va el nueve. | Abans del deu va el nou. | Hamarren aurretik bederatzia dator. | Antes do dez vai o nove.
+Antes del ocho va el siete. | Abans del vuit va el set. | Zortziren aurretik zazpia dator. | Antes do oito vai o sete.
+Antes del seis va el cinco. | Abans del sis va el cinc. | Seiren aurretik bosta dator. | Antes do seis vai o cinco.
+Antes del cuatro va el tres. | Abans del quatre va el tres. | Lauren aurretik hirua dator. | Antes do catro vai o tres.
+Antes del tres va el dos. | Abans del tres va el dos. | Hiruren aurretik bia dator. | Antes do tres vai o dous.
+Cuatro, cinco, seis. Es el cinco. | Quatre, cinc, sis. És el cinc. | Lau, bost, sei. Bosta da. | Catro, cinco, seis. É o cinco.
+Siete, ocho, nueve. Es el ocho. | Set, vuit, nou. És el vuit. | Zazpi, zortzi, bederatzi. Zortzia da. | Sete, oito, nove. É o oito.
+Dos, tres, cuatro. Es el tres. | Dos, tres, quatre. És el tres. | Bi, hiru, lau. Hirua da. | Dous, tres, catro. É o tres.
+Ocho, nueve, diez. Es el nueve. | Vuit, nou, deu. És el nou. | Zortzi, bederatzi, hamar. Bederatzia da. | Oito, nove, dez. É o nove.
+El mayor es el nueve. | El més gran és el nou. | Handiena bederatzia da. | O maior é o nove.
+El mayor es el ocho. | El més gran és el vuit. | Handiena zortzia da. | O maior é o oito.
+El mayor es el diez. | El més gran és el deu. | Handiena hamarra da. | O maior é o dez.
+El menor es el dos. | El més petit és el dos. | Txikiena bia da. | O menor é o dous.
+El menor es el tres. | El més petit és el tres. | Txikiena hirua da. | O menor é o tres.
+El menor es el uno. | El més petit és l'u. | Txikiena bata da. | O menor é o un.
+Dos y tres son cinco. | Dos i tres són cinc. | Bi eta hiru bost dira. | Dous e tres son cinco.
+Cuatro y dos son seis. | Quatre i dos són sis. | Lau eta bi sei dira. | Catro e dous son seis.
+Tres y tres son seis. | Tres i tres són sis. | Hiru eta hiru sei dira. | Tres e tres son seis.
+Cinco y dos son siete. | Cinc i dos són set. | Bost eta bi zazpi dira. | Cinco e dous son sete.
+Cuatro y cuatro son ocho. | Quatre i quatre són vuit. | Lau eta lau zortzi dira. | Catro e catro son oito.
+Cinco y cinco son diez. | Cinc i cinc són deu. | Bost eta bost hamar dira. | Cinco e cinco son dez.
+Seis y uno son siete. | Sis i un són set. | Sei eta bat zazpi dira. | Seis e un son sete.
+Cinco y cuatro son nueve. | Cinc i quatre són nou. | Bost eta lau bederatzi dira. | Cinco e catro son nove.
+Siete y uno son ocho. | Set i un són vuit. | Zazpi eta bat zortzi dira. | Sete e un son oito.
+Ocho y dos son diez. | Vuit i dos són deu. | Zortzi eta bi hamar dira. | Oito e dous son dez.
+Si a seis le quitamos uno, quedan cinco. | Si a sis li'n traiem un, en queden cinc. | Sei ken bat, bost geratzen dira. | Se a seis lle quitamos un, quedan cinco.
+Si a siete le quitamos dos, quedan cinco. | Si a set li'n traiem dos, en queden cinc. | Zazpi ken bi, bost geratzen dira. | Se a sete lle quitamos dous, quedan cinco.
+Si a cinco le quitamos tres, quedan dos. | Si a cinc li'n traiem tres, en queden dos. | Bost ken hiru, bi geratzen dira. | Se a cinco lle quitamos tres, quedan dous.
+Si a ocho le quitamos uno, quedan siete. | Si a vuit li'n traiem un, en queden set. | Zortzi ken bat, zazpi geratzen dira. | Se a oito lle quitamos un, quedan sete.
+Si a diez le quitamos uno, quedan nueve. | Si a deu li'n traiem un, en queden nou. | Hamar ken bat, bederatzi geratzen dira. | Se a dez lle quitamos un, quedan nove.
+No queda ninguno: es el cero. | No en queda cap: és el zero. | Ez da bat ere geratzen: zeroa da. | Non queda ningún: é o cero.
+Aquí el rojo es el primer vagón. | Aquí el vermell és el primer vagó. | Hemen gorria lehen bagoia da. | Aquí o vermello é o primeiro vagón.
+Aquí el rojo es el segundo vagón. | Aquí el vermell és el segon vagó. | Hemen gorria bigarren bagoia da. | Aquí o vermello é o segundo vagón.
+Aquí el rojo es el tercer vagón. | Aquí el vermell és el tercer vagó. | Hemen gorria hirugarren bagoia da. | Aquí o vermello é o terceiro vagón.
+Aquí el rojo es el cuarto vagón. | Aquí el vermell és el quart vagó. | Hemen gorria laugarren bagoia da. | Aquí o vermello é o cuarto vagón.
+Aquí el rojo es el quinto vagón. | Aquí el vermell és el cinquè vagó. | Hemen gorria bosgarren bagoia da. | Aquí o vermello é o quinto vagón.
+Este es el último de la fila. | Aquest és l'últim de la fila. | Hau ilarako azkena da. | Este é o último da fila.
+El doble de dos es cuatro: dos más dos. | El doble de dos és quatre: dos més dos. | Biren bikoitza lau da: bi gehi bi. | O dobre de dous é catro: dous máis dous.
+El doble de tres es seis: tres más tres. | El doble de tres és sis: tres més tres. | Hiruren bikoitza sei da: hiru gehi hiru. | O dobre de tres é seis: tres máis tres.
+El doble de cuatro es ocho: cuatro más cuatro. | El doble de quatre és vuit: quatre més quatre. | Lauren bikoitza zortzi da: lau gehi lau. | O dobre de catro é oito: catro máis catro.
+El doble de cinco es diez: cinco más cinco. | El doble de cinc és deu: cinc més cinc. | Bosten bikoitza hamar da: bost gehi bost. | O dobre de cinco é dez: cinco máis cinco.
+La mitad de cuatro es dos. | La meitat de quatre és dos. | Lauren erdia bi da. | A metade de catro é dous.
+La mitad de seis es tres. | La meitat de sis és tres. | Seiren erdia hiru da. | A metade de seis é tres.
+La mitad de ocho es cuatro. | La meitat de vuit és quatre. | Zortziren erdia lau da. | A metade de oito é catro.
+La mitad de dos es uno. | La meitat de dos és un. | Biren erdia bat da. | A metade de dous é un.
+La mitad es una de dos partes iguales. | La meitat és una de dues parts iguals. | Erdia bi zati berdinetako bat da. | A metade é unha de dúas partes iguais.
+Hay siete peces y siete flores. | Hi ha set peixos i set flors. | Zazpi arrain eta zazpi lore daude. | Hai sete peixes e sete flores.
+Hay seis de cada. | N'hi ha sis de cada. | Bakoitzetik sei daude. | Hai seis de cada.
+Arriba hay cinco. Uno más son seis. | A dalt n'hi ha cinc. Un més són sis. | Goian bost daude. Bat gehiago, sei dira. | Arriba hai cinco. Un máis son seis.
+Arriba hay ocho. Una menos son siete. | A dalt n'hi ha vuit. Una menys són set. | Goian zortzi daude. Bat gutxiago, zazpi dira. | Arriba hai oito. Unha menos son sete.
+Ahora va el uno. | Ara va l'u. | Orain bata dator. | Agora vai o un.
+Ahora va el siete. | Ara va el set. | Orain zazpia dator. | Agora vai o sete.
+Ahora va el ocho. | Ara va el vuit. | Orain zortzia dator. | Agora vai o oito.
+La semana tiene siete días. | La setmana té set dies. | Asteak zazpi egun ditu. | A semana ten sete días.
+«Tractor» se escribe igual en inglés y en español. | «Tractor» s'escriu igual en anglès i en català. | «Tractor» traktorea da. | «Tractor» escríbese igual en inglés e en galego.
+«Hospital» se escribe igual en los dos idiomas. | «Hospital» s'escriu igual en els dos idiomes. | «Hospital» ospitalea da. | «Hospital» escríbese igual nos dous idiomas.
+«Scissors» son las tijeras. | «Scissors» són les tisores. | «Scissors» guraizeak dira. | «Scissors» son as tesoiras.
+«Two apples» son dos manzanas. | «Two apples» són dues pomes. | «Two apples» bi sagar dira. | «Two apples» son dúas mazás.
+«Three fish» son tres peces. | «Three fish» són tres peixos. | «Three fish» hiru arrain dira. | «Three fish» son tres peixes.
+«Five flowers» son cinco flores. | «Five flowers» són cinc flors. | «Five flowers» bost lore dira. | «Five flowers» son cinco flores.
+«Six stars» son seis estrellas. | «Six stars» són sis estrelles. | «Six stars» sei izar dira. | «Six stars» son seis estrelas.
+«Seven apples» son siete manzanas. | «Seven apples» són set pomes. | «Seven apples» zazpi sagar dira. | «Seven apples» son sete mazás.
+«Ten fish» son diez peces. | «Ten fish» són deu peixos. | «Ten fish» hamar arrain dira. | «Ten fish» son dez peixes.
+La vaca dice «moo» en inglés. | La vaca fa «moo» en anglès. | Behiak «moo» egiten du ingelesez. | A vaca di «moo» en inglés.
+El gato dice «meow». | El gat fa «meow». | Katuak «meow» egiten du. | O gato di «meow».
+En inglés el perro dice «woof». | En anglès el gos fa «woof». | Ingelesez txakurrak «woof» egiten du. | En inglés o can di «woof».
+En inglés el pato dice «quack». | En anglès l'ànec fa «quack». | Ingelesez ahateak «quack» egiten du. | En inglés o parrulo di «quack».
+El cerdo dice «oink». | El porc fa «oink». | Txerriak «oink» egiten du. | O porco di «oink».
+En inglés la oveja dice «baa». | En anglès l'ovella fa «baa». | Ingelesez ardiak «baa» egiten du. | En inglés a ovella di «baa».
+«Dog» es perro. | «Dog» és gos. | «Dog» txakurra da. | «Dog» é can.
+«Cat» es gato. | «Cat» és gat. | «Cat» katua da. | «Cat» é gato.
+«Cow» es vaca. | «Cow» és vaca. | «Cow» behia da. | «Cow» é vaca.
+«Duck» es pato. | «Duck» és ànec. | «Duck» ahatea da. | «Duck» é parrulo.
+«Fish» es pez. | «Fish» és peix. | «Fish» arraina da. | «Fish» é peixe.
+«Pig» es cerdo. | «Pig» és porc. | «Pig» txerria da. | «Pig» é porco.
+«Red» es rojo. | «Red» és vermell. | «Red» gorria da. | «Red» é vermello.
+«Blue» es azul. | «Blue» és blau. | «Blue» urdina da. | «Blue» é azul.
+«Yellow» es amarillo. | «Yellow» és groc. | «Yellow» horia da. | «Yellow» é amarelo.
+«Green» es verde. | «Green» és verd. | «Green» berdea da. | «Green» é verde.
+«One» es uno. | «One» és un. | «One» bat da. | «One» é un.
+«Two» es dos. | «Two» és dos. | «Two» bi da. | «Two» é dous.
+«Three» es tres. | «Three» és tres. | «Three» hiru da. | «Three» é tres.
+«Sun» es sol. | «Sun» és sol. | «Sun» eguzkia da. | «Sun» é sol.
+«House» es casa. | «House» és casa. | «House» etxea da. | «House» é casa.
+«Ball» es pelota. | «Ball» és pilota. | «Ball» pilota da. | «Ball» é pelota.
+«Car» es coche. | «Car» és cotxe. | «Car» autoa da. | «Car» é coche.
+«Apple» es manzana. | «Apple» és poma. | «Apple» sagarra da. | «Apple» é mazá.
+«Happy» es contento. | «Happy» és content. | «Happy» pozik da. | «Happy» é contento.
+«Baby» es bebé. | «Baby» és bebè. | «Baby» haurtxoa da. | «Baby» é bebé.
+«Bee» es abeja. | «Bee» és abella. | «Bee» erlea da. | «Bee» é abella.
+«Bird» es pájaro. | «Bird» és ocell. | «Bird» txoria da. | «Bird» é paxaro.
+«Horse» es caballo. | «Horse» és cavall. | «Horse» zaldia da. | «Horse» é cabalo.
+«Sheep» es oveja. | «Sheep» és ovella. | «Sheep» ardia da. | «Sheep» é ovella.
+«Hen» es gallina. | «Hen» és gallina. | «Hen» oiloa da. | «Hen» é galiña.
+«Frog» es rana. | «Frog» és granota. | «Frog» igela da. | «Frog» é ra.
+«Lion» es león. | «Lion» és lleó. | «Lion» lehoia da. | «Lion» é león.
+«Snake» es serpiente. | «Snake» és serp. | «Snake» sugea da. | «Snake» é serpe.
+«Spider» es araña. | «Spider» és aranya. | «Spider» armiarma da. | «Spider» é araña.
+«Elephant» es elefante. | «Elephant» és elefant. | «Elephant» elefantea da. | «Elephant» é elefante.
+«Butterfly» es mariposa. | «Butterfly» és papallona. | «Butterfly» tximeleta da. | «Butterfly» é bolboreta.
+«Dinosaur» es dinosaurio. | «Dinosaur» és dinosaure. | «Dinosaur» dinosauroa da. | «Dinosaur» é dinosauro.
+«Four» es cuatro. | «Four» és quatre. | «Four» lau da. | «Four» é catro.
+«Five» es cinco. | «Five» és cinc. | «Five» bost da. | «Five» é cinco.
+«Six» es seis. | «Six» és sis. | «Six» sei da. | «Six» é seis.
+«Orange» es naranja. | «Orange» és taronja. | «Orange» laranja da. | «Orange» é laranxa.
+«Purple» es morado. | «Purple» és lila. | «Purple» morea da. | «Purple» é morado.
+«Pink» es rosa. | «Pink» és rosa. | «Pink» arrosa da. | «Pink» é rosa.
+«Black» es negro. | «Black» és negre. | «Black» beltza da. | «Black» é negro.
+«White» es blanco. | «White» és blanc. | «White» zuria da. | «White» é branco.
+«Brown» es marrón. | «Brown» és marró. | «Brown» marroia da. | «Brown» é marrón.
+«Circle» es círculo. | «Circle» és cercle. | «Circle» zirkulua da. | «Circle» é círculo.
+«Triangle» es triángulo. | «Triangle» és triangle. | «Triangle» triangelua da. | «Triangle» é triángulo.
+«Square» es cuadrado. | «Square» és quadrat. | «Square» karratua da. | «Square» é cadrado.
+«Moon» es luna. | «Moon» és lluna. | «Moon» ilargia da. | «Moon» é lúa.
+«Flower» es flor. | «Flower» és flor. | «Flower» lorea da. | «Flower» é flor.
+«Tree» es árbol. | «Tree» és arbre. | «Tree» zuhaitza da. | «Tree» é árbore.
+«Rain» es lluvia. | «Rain» és pluja. | «Rain» euria da. | «Rain» é chuvia.
+«Snow» es nieve. | «Snow» és neu. | «Snow» elurra da. | «Snow» é neve.
+«Beach» es playa. | «Beach» és platja. | «Beach» hondartza da. | «Beach» é praia.
+«Train» es tren. | «Train» és tren. | «Train» trena da. | «Train» é tren.
+«Bus» es autobús. | «Bus» és autobús. | «Bus» autobusa da. | «Bus» é autobús.
+«Bike» es bici. | «Bike» és bici. | «Bike» bizikleta da. | «Bike» é bici.
+«Plane» es avión. | «Plane» és avió. | «Plane» hegazkina da. | «Plane» é avión.
+«Boat» es barco. | «Boat» és vaixell. | «Boat» itsasontzia da. | «Boat» é barco.
+«Eye» es ojo. | «Eye» és ull. | «Eye» begia da. | «Eye» é ollo.
+«Hand» es mano. | «Hand» és mà. | «Hand» eskua da. | «Hand» é man.
+«Nose» es nariz. | «Nose» és nas. | «Nose» sudurra da. | «Nose» é nariz.
+«Ear» es oreja. | «Ear» és orella. | «Ear» belarria da. | «Ear» é orella.
+«Sad» es triste. | «Sad» és trist. | «Sad» triste da. | «Sad» é triste.
+«Angry» es enfadado. | «Angry» és enfadat. | «Angry» haserre da. | «Angry» é enfadado.
+«Milk» es leche. | «Milk» és llet. | «Milk» esnea da. | «Milk» é leite.
+«Bread» es pan. | «Bread» és pa. | «Bread» ogia da. | «Bread» é pan.
+«Banana» es plátano. | «Banana» és plàtan. | «Banana» platanoa da. | «Banana» é plátano.
+«Carrot» es zanahoria. | «Carrot» és pastanaga. | «Carrot» azenarioa da. | «Carrot» é cenoria.
+«Egg» es huevo. | «Egg» és ou. | «Egg» arrautza da. | «Egg» é ovo.
+«Ice cream» es helado. | «Ice cream» és gelat. | «Ice cream» izozkia da. | «Ice cream» é xeado.
+«Water» es agua. | «Water» és aigua. | «Water» ura da. | «Water» é auga.
+«Book» es libro. | «Book» és llibre. | «Book» liburua da. | «Book» é libro.
+«Pencil» es lápiz. | «Pencil» és llapis. | «Pencil» arkatza da. | «Pencil» é lapis.
+«Bag» es bolsa o mochila. | «Bag» és bossa o motxilla. | «Bag» poltsa edo motxila da. | «Bag» é bolsa ou mochila.
+«Chair» es silla. | «Chair» és cadira. | «Chair» aulkia da. | «Chair» é cadeira.
+«Table» es mesa. | «Table» és taula. | «Table» mahaia da. | «Table» é mesa.
+«Bed» es cama. | «Bed» és llit. | «Bed» ohea da. | «Bed» é cama.
+«Key» es llave. | «Key» és clau. | «Key» giltza da. | «Key» é chave.
+«Shoe» es zapato. | «Shoe» és sabata. | «Shoe» zapata da. | «Shoe» é zapato.
+«Hat» es gorro o sombrero. | «Hat» és gorro o barret. | «Hat» txanoa edo kapela da. | «Hat» é gorro ou sombreiro.
+«T-shirt» es camiseta. | «T-shirt» és samarreta. | «T-shirt» kamiseta da. | «T-shirt» é camiseta.
+«School» es colegio. | «School» és escola. | «School» eskola da. | «School» é colexio.
+«Castle» es castillo. | «Castle» és castell. | «Castle» gaztelua da. | «Castle» é castelo.
+«Drum» es tambor. | «Drum» és tambor. | «Drum» danborra da. | «Drum» é tambor.
+«Bell» es campana. | «Bell» és campana. | «Bell» kanpaia da. | «Bell» é campá.
+«Guitar» es guitarra. | «Guitar» és guitarra. | «Guitar» gitarra da. | «Guitar» é guitarra.
+«Umbrella» es paraguas. | «Umbrella» és paraigua. | «Umbrella» aterkia da. | «Umbrella» é paraugas.
+«Grandma» es abuela. | «Grandma» és àvia. | «Grandma» amona da. | «Grandma» é avoa.
+«Girl» es niña. | «Girl» és nena. | «Girl» neska da. | «Girl» é nena.
+«Seven» es siete. | «Seven» és set. | «Seven» zazpi da. | «Seven» é sete.
+«Eight» es ocho. | «Eight» és vuit. | «Eight» zortzi da. | «Eight» é oito.
+«Nine» es nueve. | «Nine» és nou. | «Nine» bederatzi da. | «Nine» é nove.
+«Ten» es diez. | «Ten» és deu. | «Ten» hamar da. | «Ten» é dez.
+«A red ball» es una pelota roja. | «A red ball» és una pilota vermella. | «A red ball»: pilota gorri bat. | «A red ball» é unha pelota vermella.
+«A yellow banana» es un plátano amarillo. | «A yellow banana» és un plàtan groc. | «A yellow banana»: platano hori bat. | «A yellow banana» é un plátano amarelo.
+«A blue balloon» es un globo azul. | «A blue balloon» és un globus blau. | «A blue balloon»: globo urdin bat. | «A blue balloon» é un globo azul.
+«A green balloon» es un globo verde. | «A green balloon» és un globus verd. | «A green balloon»: globo berde bat. | «A green balloon» é un globo verde.
+«A pink pig» es un cerdo rosa. | «A pink pig» és un porc rosa. | «A pink pig»: txerri arrosa bat. | «A pink pig» é un porco rosa.
+«A green frog» es una rana verde. | «A green frog» és una granota verda. | «A green frog»: igel berde bat. | «A green frog» é unha ra verde.
+«A grey elephant» es un elefante gris. | «A grey elephant» és un elefant gris. | «A grey elephant»: elefante gris bat. | «A grey elephant» é un elefante gris.
+«I can fly» es puedo volar. | «I can fly» és puc volar. | «I can fly»: hegan egin dezaket. | «I can fly» é podo voar.
+«I can swim» es puedo nadar. | «I can swim» és puc nedar. | «I can swim»: igeri egin dezaket. | «I can swim» é podo nadar.
+«I can jump» es puedo saltar. | «I can jump» és puc saltar. | «I can jump»: jauzi egin dezaket. | «I can jump» é podo saltar.
+«I'm happy» es estoy contento. | «I'm happy» és estic content. | «I'm happy»: pozik nago. | «I'm happy» é estou contento.
+«I'm sad» es estoy triste. | «I'm sad» és estic trist. | «I'm sad»: triste nago. | «I'm sad» é estou triste.
+«I'm angry» es estoy enfadado. | «I'm angry» és estic enfadat. | «I'm angry»: haserre nago. | «I'm angry» é estou enfadado.
+«I'm scared» es tengo miedo. | «I'm scared» és tinc por. | «I'm scared»: beldurra dut. | «I'm scared» é teño medo.
+«I'm hungry» es tengo hambre. | «I'm hungry» és tinc gana. | «I'm hungry»: gose naiz. | «I'm hungry» é teño fame.
+«I'm thirsty» es tengo sed. | «I'm thirsty» és tinc set. | «I'm thirsty»: egarri naiz. | «I'm thirsty» é teño sede.
+«I'm sleepy» es tengo sueño. | «I'm sleepy» és tinc son. | «I'm sleepy»: logura dut. | «I'm sleepy» é teño sono.
+«I'm cold» es tengo frío. | «I'm cold» és tinc fred. | «I'm cold»: hotz naiz. | «I'm cold» é teño frío.
+«It's sunny» es hace sol. | «It's sunny» és fa sol. | «It's sunny»: eguzkia dago. | «It's sunny» é vai sol.
+«It's raining» es está lloviendo. | «It's raining» és està plovent. | «It's raining»: euria ari du. | «It's raining» é está chovendo.
+«It's snowing» es está nevando. | «It's snowing» és està nevant. | «It's snowing»: elurra ari du. | «It's snowing» é está nevando.
+«Good morning» es buenos días. | «Good morning» és bon dia. | «Good morning»: egun on. | «Good morning» é bos días.
+«Good night» es buenas noches. | «Good night» és bona nit. | «Good night»: gabon. | «Good night» é boas noites.
+«Open the door» es abre la puerta. | «Open the door» és obre la porta. | «Open the door»: ireki atea. | «Open the door» é abre a porta.
+«Wash your hands» es lávate las manos. | «Wash your hands» és renta't les mans. | «Wash your hands»: garbitu eskuak. | «Wash your hands» é lava as mans.
+«Brush your teeth» es cepíllate los dientes. | «Brush your teeth» és raspalla't les dents. | «Brush your teeth»: garbitu hortzak. | «Brush your teeth» é cepilla os dentes.
+«Read a book» es lee un libro. | «Read a book» és llegeix un llibre. | «Read a book»: irakurri liburu bat. | «Read a book» é le un libro.
+«Play with the ball» es juega con la pelota. | «Play with the ball» és juga amb la pilota. | «Play with the ball»: jolastu pilotarekin. | «Play with the ball» é xoga coa pelota.
+«Go to bed» es vete a la cama. | «Go to bed» és ves al llit. | «Go to bed»: zoaz ohera. | «Go to bed» é vai para a cama.
+«Go to school» es ve al colegio. | «Go to school» és ves a l'escola. | «Go to school»: zoaz eskolara. | «Go to school» é vai ao colexio.
+«Put on your shoes» es ponte los zapatos. | «Put on your shoes» és posa't les sabates. | «Put on your shoes»: jantzi zapatak. | «Put on your shoes» é pon os zapatos.
+«Put on your hat» es ponte el gorro. | «Put on your hat» és posa't el gorro. | «Put on your hat»: jantzi txanoa. | «Put on your hat» é pon o gorro.
+«Touch your nose» es tócate la nariz. | «Touch your nose» és toca't el nas. | «Touch your nose»: ukitu sudurra. | «Touch your nose» é toca o nariz.
+«Touch your ear» es tócate la oreja. | «Touch your ear» és toca't l'orella. | «Touch your ear»: ukitu belarria. | «Touch your ear» é toca a orella.
+«In the box» es dentro de la caja. | «In the box» és dins de la caixa. | «In the box» kaxaren barruan da. | «In the box» é dentro da caixa.
+«On the table» es encima de la mesa. | «On the table» és sobre la taula. | «On the table» mahai gainean da. | «On the table» é enriba da mesa.
+«Under the table» es debajo de la mesa. | «Under the table» és sota la taula. | «Under the table» mahai azpian da. | «Under the table» é debaixo da mesa.
+«Big» es grande. | «Big» és gran. | «Big» handia da. | «Big» é grande.
+«Small» es pequeño. | «Small» és petit. | «Small» txikia da. | «Small» é pequeno.
+«Up» es arriba. | «Up» és a dalt. | «Up» gora da. | «Up» é arriba.
+«Down» es abajo. | «Down» és a baix. | «Down» behera da. | «Down» é abaixo.
+«Left» es izquierda. | «Left» és esquerra. | «Left» ezkerra da. | «Left» é esquerda.
+«Right» es derecha. | «Right» és dreta. | «Right» eskuina da. | «Right» é dereita.
+«Rectangle» es rectángulo. | «Rectangle» és rectangle. | «Rectangle» laukizuzena da. | «Rectangle» é rectángulo.
+«Star» es estrella. | «Star» és estrella. | «Star» izarra da. | «Star» é estrela.
+«Tortoise» es tortuga de tierra. | «Tortoise» és tortuga de terra. | «Tortoise» lehorreko dortoka da. | «Tortoise» é tartaruga de terra.
+«Mountain» es montaña. | «Mountain» és muntanya. | «Mountain» mendia da. | «Mountain» é montaña.
+«City» es ciudad. | «City» és ciutat. | «City» hiria da. | «City» é cidade.
+«Fire» es fuego. | «Fire» és foc. | «Fire» sua da. | «Fire» é lume.
+«Ice» es hielo. | «Ice» és gel. | «Ice» izotza da. | «Ice» é xeo.
+«Clock» es reloj. | «Clock» és rellotge. | «Clock» erlojua da. | «Clock» é reloxo.
+«Phone» es teléfono. | «Phone» és telèfon. | «Phone» telefonoa da. | «Phone» é teléfono.
+«Letter» es carta, y también letra. | «Letter» és carta, i també lletra. | «Letter» gutuna, eta baita letra ere da. | «Letter» é carta, e tamén letra.
+«Crown» es corona. | «Crown» és corona. | «Crown» koroa da. | «Crown» é coroa.
+«Candle» es vela. | «Candle» és espelma. | «Candle» kandela da. | «Candle» é vela.
+«Soap» es jabón. | «Soap» és sabó. | «Soap» xaboia da. | «Soap» é xabón.
+«Toothbrush» es cepillo de dientes. | «Toothbrush» és raspall de dents. | «Toothbrush» hortzetako eskuila da. | «Toothbrush» é cepillo de dentes.
+«Heart» es corazón. | «Heart» és cor. | «Heart» bihotza da. | «Heart» é corazón.
+«Mushroom» es seta. | «Mushroom» és bolet. | «Mushroom» perretxikoa da. | «Mushroom» é cogomelo.
+«Plant» es planta. | «Plant» és planta. | «Plant» landarea da. | «Plant» é planta.
+«Autumn» es otoño. | «Autumn» és tardor. | «Autumn» udazkena da. | «Autumn» é outono.
+«Winter» es invierno. | «Winter» és hivern. | «Winter» negua da. | «Winter» é inverno.
+«Summer» es verano. | «Summer» és estiu. | «Summer» uda da. | «Summer» é verán.
+«Spring» es primavera. | «Spring» és primavera. | «Spring» udaberria da. | «Spring» é primavera.

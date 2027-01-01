@@ -1,4 +1,32 @@
 // Generado con herramientas/empaquetar.js. No lo edites: cambia los archivos originales.
+const IDIOMA = (() => {
+  const TODOS = { es: 'Castellano', ca: 'Català', eu: 'Euskara', gl: 'Galego' }, VOZ = { ca: 'ca-ES', eu: 'eu-ES', gl: 'gl-ES' }, D = {};
+  let k = 'es', vigia = null; const hecho = new WeakMap(), faltan = new Set();
+  const llenar = (l, t) => { D[l] = { t, p: Object.keys(t).filter(x => x.includes('{')).map(x => [new RegExp('^' + x.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/#/g, '(\\d[\\d.,]*)').replace(/\{=?\}/g, '(.+?)') + '$'), t[x], x.match(/\{=?\}|#/g)]) }; };
+  const buscar = t => {
+    const d = D[k]; if (!d || !t) return null; if (d.t[t]) return d.t[t];
+    const n = [], h = d.t[t.replace(/\d+(?:[.,]\d+)*/g, x => { n.push(x); return '#'; })]; if (h && n.length) return h.replace(/#/g, () => n.shift());
+    for (const [r, s, c] of d.p) { const m = t.match(r); if (!m) continue; const v = m.slice(1).map((x, i) => c[i] === '{}' ? buscar(x) : x); if (v.some(x => x === null)) continue; return s.replace(/\{=?\}|#/g, () => v.shift()); }
+    return null;
+  };
+  const tr = t => { if (k === 'es') return t; const m = String(t).match(/^(\s*)([\s\S]*?)(\s*)$/), x = buscar(m[2].replace(/\u00a0/g, ' ')); if (x === null) { if (/[a-záéíóú]{2}/i.test(t)) faltan.add(m[2]); return t; } return m[1] + x + m[3]; };
+  const FIJO = '[lang]:not(html),.castellano .carta,.juego:not(.mini) :is(h2,.op>span:not(.marca-r),.tablero,.expl p,.recuerda),.letras,#tiza,.yo span,script,style', ATR = ['aria-label', 'title', 'placeholder', 'alt'];
+  const texto = n => { if (hecho.get(n) === n.data || !n.data.trim() || n.parentElement?.closest(FIJO)) return; const x = tr(n.data); hecho.set(n, x); if (x !== n.data) n.data = x; };
+  const atributos = e => { for (const a of ATR) { const v = e.getAttribute(a); if (!v || e.localName === 'svg' || e['_' + a] === v) continue; const x = tr(v); e['_' + a] = x; if (x !== v) e.setAttribute(a, x); } };
+  const pasar = e => {
+    if (e.nodeType === 3) return texto(e); if (e.nodeType !== 1) return;
+    atributos(e); e.querySelectorAll(ATR.map(a => `[${a}]`).join()).forEach(atributos);
+    const w = document.createTreeWalker(e, 4), l = []; while (w.nextNode()) l.push(w.currentNode); l.forEach(texto);
+  };
+  const poner = l => {
+    k = D[l] ? l : 'es'; document.documentElement.lang = k; vigia?.disconnect(); vigia = null; if (k === 'es') return;
+    vigia = new MutationObserver(c => c.forEach(m => m.type === 'childList' ? m.addedNodes.forEach(pasar) : m.type === 'attributes' ? atributos(m.target) : texto(m.target)));
+    vigia.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATR }); pasar(document.body);
+  };
+  const voz = (t, l) => { if (k === 'es' || l !== 'es-ES') return [t, l]; const x = tr(t); return x === t ? [t, l] : [x, VOZ[k]]; };
+  return { TODOS, llenar, tr, poner, voz, faltan, get k() { return k; } };
+})();
+
 const T = '#10214a';
 const svg = (w, h, c, alt) => `<svg viewBox="0 0 ${w} ${h}" ${alt ? `role="img" aria-label="${alt}"` : 'aria-hidden="true"'}>${c}</svg>`;
 const ojos = (x1, x2, y, r = 6) => [x1, x2].map(x => `<circle cx="${x}" cy="${y}" r="${r}" fill="${T}"/><circle cx="${x + r / 3}" cy="${y - r / 3}" r="${r / 3}" fill="#fff"/>`).join('');
@@ -63,15 +91,18 @@ const ESCENA = `<svg viewBox="0 0 900 400" preserveAspectRatio="xMidYMid slice" 
   const cop = (x, y, r) => `<g transform="translate(${x} ${y}) scale(${r})"><path d="M-7 0h14v66H-7z" fill="#7a4b32"/><circle cy="-24" r="40" fill="#2f9e4f"/><circle cx="-28" cy="2" r="27" fill="#2f9e4f"/><circle cx="28" cy="2" r="27" fill="#238243"/><circle cx="-12" cy="-34" r="16" fill="#5cc46f"/></g>`;
   const vent = (x, y) => `<path d="M${x} ${y}h38v44h-38z" fill="#fff"/><path d="M${x + 4} ${y + 4}h13v16h-13zM${x + 21} ${y + 4}h13v16h-13zM${x + 4} ${y + 24}h13v16h-13zM${x + 21} ${y + 24}h13v16h-13z" fill="#7fd6f7"/>`;
   const px = (u, y) => 300 + u * (y - 180) / 260, cas = (u1, u2, y1, y2, c) => `<path d="M${px(u1, y1)} ${y1}L${px(u2, y1)} ${y1} ${px(u2, y2)} ${y2} ${px(u1, y2)} ${y2}z" fill="${c}"/>`;
-  globalThis.PATIO = `<svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="460" fill="#8fd5f3"/><circle cx="508" cy="78" r="42" fill="#ffd034"/><circle cx="508" cy="78" r="60" fill="#ffd034" opacity=".25"/>${nube(96, 84, 1.2)}${nube(396, 52, .9)}
+  let n = 7; const azar = m => (n = n * 16807 % 2147483647) % m;
+  const grano = Array.from({ length: 150 }, () => `<circle cx="${azar(600) / 10}" cy="${azar(600) / 10}" r="${.5 + azar(11) / 10}"/>`).join('');
+  globalThis.TIZA = (nombre, largo) => `<g id="tiza"><defs><mask id="grano" maskUnits="userSpaceOnUse" x="0" y="425" width="600" height="75"><path d="M0 425h600v75H0z" fill="url(#trama)"/></mask><pattern id="trama" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M0 0h60v60H0z" fill="#fff"/><g fill="#000" opacity=".75">${grano}</g></pattern></defs><g mask="url(#grano)" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="700" font-size="${Math.min(68, Math.round(900 / Math.max(largo, 1)))}" stroke-linejoin="round"><text x="300" y="483" fill="#fff" fill-opacity=".8" stroke="#fff" stroke-width="2.500">${nombre}</text><text x="302" y="481.500" fill="none" stroke="#ffe9a3" stroke-width="1.500" opacity=".7">${nombre}</text></g></g>`;
+  globalThis.PATIO = `<svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="300" fill="#8fd5f3"/><circle cx="508" cy="78" r="42" fill="#ffd034"/><circle cx="508" cy="78" r="60" fill="#ffd034" opacity=".25"/>${nube(96, 84, 1.2)}${nube(396, 52, .9)}
     <path d="M0 230Q120 150 300 206T600 176v110H0z" fill="#8fd07a"/><path d="M0 256Q200 206 600 248v50H0z" fill="#5fb35a"/>
     <path d="M128 142h344v132H128z" fill="#f7bd5b"/><path d="M128 142h344v14H128z" fill="#e39b34"/><path d="M116 144l22-34h324l22 34z" fill="#d6503a"/><path d="M236 104h128v170H236z" fill="#ffd68a"/><path d="M222 108l78-62 78 62z" fill="#f2643d"/><path d="M300 46V16h38l-10 10 10 10h-38" fill="#ffd034" stroke="#7a4b32" stroke-width="4" stroke-linejoin="round"/>
-    <circle cx="300" cy="92" r="19" fill="#fff" stroke="#1847aa" stroke-width="5"/><path d="M300 92V80M300 92l8 5" stroke="${T}" stroke-width="4" stroke-linecap="round"/><path d="M248 128h104v28H248z" fill="#1847aa" /><text x="300" y="149" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="21" fill="#fff">RECREO</text>
+    <circle cx="300" cy="92" r="19" fill="#fff" stroke="#1847aa" stroke-width="5"/><path d="M300 92V80M300 92l8 5" stroke="${T}" stroke-width="4" stroke-linecap="round"/><rect x="203" y="115" width="194" height="46" rx="12" fill="#1847aa" stroke="#fff" stroke-width="4"/><g class="letras" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="37">${[...'RECREO'].map((l, i) => `<text class="l" style="--i:${i}" x="${227 + i * 29.2}" y="151">${l}</text>`).join('')}</g>
     <path d="M272 274v-68a28 28 0 0156 0v68z" fill="#7a4b32"/><path d="M300 178v96" stroke="#5a2f1c" stroke-width="4"/>${vent(144, 182)}${vent(188, 182)}${vent(374, 182)}${vent(418, 182)}
     ${cop(64, 208, 1)}${cop(540, 204, 1.08)}
-    <path d="M0 270h600v190H0z" fill="#1f56c9"/><path d="M0 270h600v10H0z" fill="#1847aa"/><path d="M-20 452L118 280M620 452L482 280" stroke="#fff" stroke-width="6" opacity=".75"/>
+    <path d="M0 270h600v230H0z" fill="#1f56c9"/><path d="M0 270h600v10H0z" fill="#1847aa"/><path d="M-58 500L118 280M658 500L482 280" stroke="#fff" stroke-width="6" opacity=".75"/>
     <g stroke="#fff" stroke-width="5" stroke-linejoin="round">${cas(-72, 72, 286, 300, '#1847aa')}${cas(-144, 0, 300, 318, '#ff8fc0')}${cas(0, 144, 300, 318, '#38b35a')}${cas(-72, 72, 318, 340, '#ffd034')}${cas(-144, 0, 340, 370, '#7fd6f7')}${cas(0, 144, 340, 370, '#f2643d')}${cas(-72, 72, 370, 420, '#1847aa')}</g>
-    <ellipse cx="300" cy="402" rx="38" ry="9" fill="${T}" opacity=".45"/><g class="bote"><g transform="translate(250 302) scale(1)"><!--ficha--></g></g></svg>`;
+    <ellipse cx="300" cy="402" rx="38" ry="9" fill="${T}" opacity=".45"/><g class="bote"><g id="ficha" transform="translate(250 302) scale(1)"><!--ficha--></g></g><!--tiza--></svg>`;
 }
 
 const NOMBRES = (() => {
@@ -90,7 +121,7 @@ const NOMBRES = (() => {
     plato: v => +v ? 'el plato con ' + NUM[v].replace(/^uno$/, 'una') + (+v === 1 ? ' manzana' : ' manzanas') : 'el plato vacío', num: v => 'el ' + NUM[v], globo: v => 'el globo ' + COLOR[v], torre: v => 'la torre de ' + (+v === 1 ? 'un bloque' : NUM[v] + ' bloques'),
     billete: v => 'el billete de ' + v + ' euros', moneda: v => 'la moneda de ' + v + (+v === 1 ? ' euro' : ' euros'), contenedor: v => 'el contenedor ' + v.replace('marron', 'marrón'),
     cuerpo: v => ({ esfera: 'la esfera', cubo: 'el cubo', cono: 'el cono', cilindro: 'el cilindro', piramide: 'la pirámide' })[v],
-    flecha: v => 'la flecha hacia ' + (/a$/.test(v) ? 'la ' : '') + v, letra: v => 'la letra ' + v, palabra: v => 'la palabra «' + v.toLowerCase() + '»',
+    flecha: v => 'la flecha hacia ' + (/(ch|d)a$/.test(v) ? 'la ' : '') + v, letra: v => 'la letra ' + v, palabra: v => 'la palabra «' + v.toLowerCase() + '»',
     vagon: v => 'el ' + ['', 'primer', 'segundo', 'tercer', 'cuarto', 'quinto'][v] + ' vagón', tam: v => 'la pelota ' + ({ 84: 'grande', 50: 'mediana', 26: 'pequeña' })[v],
     reloj: v => { const [h, min] = v.split(':').map(Number); return 'el reloj que marca ' + (h === 1 ? 'la 1' : 'las ' + h) + (min === 30 ? ' y media' : min ? ' y ' + min : ' en punto'); },
     frac: v => ({ '1:2': 'la mitad', '1:4': 'un cuarto', '2:3': 'dos tercios', '3:4': 'tres cuartos' })[v],
@@ -267,8 +298,9 @@ const HABLA = (() => {
   };
   const conMaquina = (t, l, quien, volumen) => {
     if (!puede) return;
-    const u = new SpeechSynthesisUtterance(t), v = elegir(l, quien), suya = v && NOMBRES[quien].test(v.name);
-    u.lang = l; if (v) u.voice = v; u.volume = volumen; u.rate = .92;
+    const u = new SpeechSynthesisUtterance(t), v = elegir(l, quien) || (/^(ca|eu|gl)/.test(l) ? elegir('es-ES', quien) : null), suya = v && NOMBRES[quien].test(v.name);
+    u.lang = v ? v.lang.replace('_', '-') : l; if (v) u.voice = v; // sin voz en catalán, euskera o gallego, lo lee la de castellano
+    u.volume = volumen; u.rate = .92;
     u.pitch = quien === 'mujer' ? 1.12 : suya ? 1 : .75; // si no hay voz de hombre, se hace más grave la que haya
     speechSynthesis.speak(u);
   };
@@ -649,7 +681,9 @@ const JUEGOS = ({ pintar, esc, yo, sonar, guardar, decir, ayuda }) => {
     const linea = (a, b) => { const df = b[0] - a[0], dc = b[1] - a[1], n = Math.max(Math.abs(df), Math.abs(dc)); if (df && dc && Math.abs(df) !== Math.abs(dc)) return [a]; return Array.from({ length: n + 1 }, (_, i) => [a[0] + Math.sign(df) * i, a[1] + Math.sign(dc) * i]); };
     const marca = l => { todos('.rejilla .en').forEach(x => x.classList.remove('en')); l.forEach(c => celda(c).classList.add('en')); };
     const acaba = (a, b) => {
-      const igual = (x, y) => x[0] === y[0] && x[1] === y[1], i = P.findIndex(p => !p.ya && (igual(p.a, a) && igual(p.b, b) || igual(p.a, b) && igual(p.b, a))); marca([]);
+      const igual = (x, y) => x[0] === y[0] && x[1] === y[1]; let i = P.findIndex(p => !p.ya && (igual(p.a, a) && igual(p.b, b) || igual(p.a, b) && igual(p.b, a)));
+      if (i < 0) { const s = linea(a, b).map(([f, c]) => G[f][c]), d = s.join(''), v = s.reverse().join(''); i = P.findIndex(p => !p.ya && [d, v].includes(limpia(p.t))); if (i >= 0) Object.assign(P[i], { a, b }); }
+      marca([]);
       if (i < 0) return nota(false); const p = P[i]; p.ya = true; quedan--; nota(true); linea(p.a, p.b).forEach(c => { const x = celda(c); x.classList.add('hallada'); x.style.setProperty('--c', ['#ffd034', '#8fdcb0', '#ffb8a3', '#a9d8ff', '#dcc2f5', '#ffc6da'][i]); });
       const li = $(`[data-p="${i}"]`); li.classList.add('ya'); li.querySelector('b').textContent = p.t;
       if (!quedan) fin('sopa', '¡Las has encontrado todas!', '', P.filter(p => p.def).map(p => [p.t, p.def]));
@@ -747,6 +781,7 @@ if (!CURSOS[yo.etapa]) yo.etapa = '';
 const fallosDe = e => yo.fallos.filter(f => esDe(f.split('/'), e));
 yo.vol = { musica: yo.musica ? 60 : 0, efectos: 80, voz: 100, ...yo.vol };
 if (yo.voz !== 'hombre') yo.voz = 'mujer';
+yo.idioma ||= !yo.nombre && /^(ca|eu|gl)/.exec(navigator.language)?.[0] || 'es';
 const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(yo)); } catch {} };
 const nivelDe = (k, n) => yo.niveles[k + '-' + n] || { mejor: 0, veces: 0 };
 const superados = (e, a) => Array.from({ length: cuantos(e) }, (_, n) => nivelDe(clave(e, a), n).mejor >= MINIMO).filter(Boolean).length;
@@ -791,13 +826,15 @@ volumenes();
 const hayVoz = HABLA.puede;
 const hablaSola = () => yo.sonido && hayVoz && yo.vol.voz > 0;
 const callar = () => HABLA.callar();
-const decir = (t, l) => HABLA.decir(t, l, yo.voz, (yo.vol.voz || 100) / 100);
+const decir = (t, l) => HABLA.decir(...(enCastellano() ? [t, l] : IDIOMA.voz(t, l)), yo.voz, (yo.vol.voz || 100) / 100);
+const enCastellano = () => /^[ij]-palabras$/.test(partida?.items[partida.i]?.id[0]);
 const oirTexto = t => { let quien = yo.voz; (t.match(/[^.!?…:]+[.!?…:]+[»"]?/g) || [t]).forEach(f => { const h = f.trim().match(/^(Man|Woman|Interviewer|Guest):$/); if (h) { quien = /^(Man|Guest)$/.test(h[1]) ? 'hombre' : 'mujer'; return; } HABLA.decir(f.trim(), 'en-GB', quien, (yo.vol.voz || 100) / 100); }); };
 const leerPregunta = () => {
   const it = partida.items[partida.i], q = leer(...it.id), mini = esMini(it.id[0]), d = partida.dada, si = { mini, ingles: deClave(it.id[0])[1] === 'ingles', nuevo: it.id[0].startsWith('x') && (esIngles(yo.etapa) || deClave(it.id[0])[1] === 'ingles') ? yo.etapa : '', orden: it.orden }; callar();
   (d === null ? LECTURA.antes(q, si) : LECTURA.despues(q, { ...si, acierto: d === q.bien, nombre: tocado(q) })).forEach(f => decir(...f));
 };
 const prepararVoz = () => {
+  if (yo.idioma !== 'es' && !enCastellano()) return; // solo hay grabaciones en castellano
   const it = partida.items[partida.i], sig = partida.items[partida.i + 1], q = leer(...it.id), s = sig && leer(...sig.id);
   HABLA.preparar([...LECTURA.despues(q, { mini: true, acierto: true }), ...(q.imgs || []).map((k, i) => i === q.bien ? ['', ''] : [LECTURA.casi(nombrar(k)), 'es-ES']), ...(s ? LECTURA.antes(s, { mini: true }) : [])], yo.voz);
 };
@@ -829,9 +866,14 @@ const verMesa = () => {
 };
 const tres = n => `<span class="tres" role="img" aria-label="${n} de 3 estrellas">${[1, 2, 3].map(i => estrella(i <= n)).join('')}</span>`;
 const tiempo = s => s < 60 ? s + ' s' : s < 3600 ? Math.floor(s / 60) + ' min' : Math.floor(s / 3600) + ' h ' + Math.floor(s % 3600 / 60) + ' min';
+const letras = t => `<span class="letras" aria-hidden="true">${[...t].map((l, i) => `<b style="--i:${i}">${l}</b>`).join('')}</span>`;
+const I_CASA = svg(24, 24, '<path d="M12 3L2.500 11.500H5V21h5v-6h4v6h5v-9.500h2.500z" fill="#fff" stroke="#fff" stroke-width="1.500" stroke-linejoin="round"/>');
+const I_MUNDO = svg(24, 24, '<g fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9.500"/><path d="M2.500 12h19M12 2.500q-8 9.500 0 19M12 2.500q8 9.500 0 19"/></g>');
+const lenguas = () => `<div class="lenguas" role="group" aria-label="Idioma">${Object.entries(IDIOMA.TODOS).map(([k, n]) => `<button type="button" data-idioma="${k}" lang="${k}" aria-pressed="${k === yo.idioma}">${n}</button>`).join('')}</div>`;
+const portada = (avatar, nombre) => `<div class="portada">${PATIO.replace('<!--ficha-->', CARAS[avatar] || CARAS.zorro).replace('<!--tiza-->', TIZA(esc(nombre), [...nombre].length))}</div>`;
 const cabecera = () => {
   const c = $('#cabecera'); c.hidden = !yo.nombre || ruta === 'entrada'; if (c.hidden) return;
-  if (!$('.mesa')) c.innerHTML = `<div class="in"><button class="marca" data-ir="menu" aria-label="Recreo, ir al menú principal">Recreo</button>${MESA}<span class="est" role="img"></span><button class="yo" data-ir="perfil" aria-label="Mi progreso"></button></div>`;
+  if (!$('.mesa')) c.innerHTML = `<div class="in"><button class="marca" data-ir="menu" title="Ir al menú principal" aria-label="Recreo, ir al menú principal">${I_CASA}${letras('Recreo')}</button>${MESA}<span class="est" role="img"></span><button class="yo" data-ir="perfil" aria-label="Mi progreso"></button></div>`;
   const e = c.querySelector('.in>.est'), y = c.querySelector('.yo'), n = estrellas();
   e.setAttribute('aria-label', n + ' estrellas'); e.innerHTML = estrella(true) + n; y.innerHTML = `${cara(yo.avatar)}<span>${esc(yo.nombre)}</span>`; verMesa();
 };
@@ -854,24 +896,27 @@ const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 const SALA = '<svg viewBox="0 0 128 80" aria-hidden="true"><rect width="128" height="80" fill="#36b37e"/><path d="M0 52q32-16 64 0t64 0v28H0z" fill="#2a9a69"/><g transform="rotate(-8 40 40)"><rect x="18" y="18" width="42" height="42" rx="9" fill="#fff"/><g fill="#1847aa"><circle cx="29" cy="29" r="4.500"/><circle cx="49" cy="29" r="4.500"/><circle cx="39" cy="39" r="4.500"/><circle cx="29" cy="49" r="4.500"/><circle cx="49" cy="49" r="4.500"/></g></g><path d="M72 24h14a7 7 0 1 1 13 0h13v14a7 7 0 1 0 0 13v13H72V51a7 7 0 1 1 0-13z" fill="#ffd034"/></svg>';
 const PANTALLAS = {
   entrada() {
-    pintar(`<form class="entrada" id="alta"><h1>${yo.nombre ? 'Cambia tu personaje' : 'Recreo'}</h1>${yo.nombre ? '' : '<p>Salta por la rayuela acertando preguntas de clase. Elige quién vas a ser.</p>'}
+    pintar(`<div class="menu alta">${portada(yo.avatar, yo.nombre)}<form class="entrada" id="alta"><h1>${yo.nombre ? 'Cambia tu personaje' : letras('Recreo') + '<span class="solo-voz">Recreo</span>'}</h1>${yo.nombre ? '' : '<p>Salta por la rayuela acertando preguntas de clase. Elige quién vas a ser.</p>' + lenguas()}
       <div class="avatares" role="group" aria-label="Personaje">${Object.keys(CARAS).map(k => `<button type="button" data-avatar="${k}" aria-pressed="${k === yo.avatar}" aria-label="${NOMBRES_CARA[k]}">${cara(k)}</button>`).join('')}</div>
-      <div><label for="apodo">Tu apodo</label><input id="apodo" maxlength="14" autocomplete="off" value="${esc(yo.nombre)}" placeholder="No pongas tu nombre real"></div>
-      <div><button class="boton" type="submit">${yo.nombre ? 'Guardar' : 'Elegir mi curso'}</button></div></form>`);
+      <div><label for="apodo">Tu apodo o nombre</label><input id="apodo" maxlength="14" autocomplete="off" value="${esc(yo.nombre)}" placeholder="Saldrá escrito con tiza en el patio"></div>
+      <div><button class="boton" type="submit">${yo.nombre ? 'Guardar' : 'Elegir mi curso'}</button></div></form></div>`);
   },
   menu() {
     if (hayVersion) return location.reload(); // hay una versión nueva ya descargada
     const e = yo.etapa, f = e ? fallosDe(e).length : 0, d = dominadas();
     if (e) cargar(e).catch(() => {});
     const op = (clase, datos, ic, t, sub) => `<button class="menu-op ${clase}" ${datos}><span class="ic">${ICONOS[ic]}</span><span><b>${t}</b><small>${sub}</small></span></button>`;
-    pintar(`<div class="menu"><div class="portada">${PATIO.replace('<!--ficha-->', CARAS[yo.avatar] || CARAS.zorro)}</div><div><h1>¡Hola, ${esc(yo.nombre)}!</h1><div class="menu-ops">
-      ${op('principal', `data-ir="${e ? 'patio' : 'cursos'}"`, 'jugar', 'Jugar', e ? CURSOS[e][2] : 'Elige primero tu curso')}
+    pintar(`<div class="menu">${portada(yo.avatar, yo.nombre)}<div><div class="saludo"><h1>¡Hola, ${esc(yo.nombre)}!</h1><button class="salir lengua" data-ir="idioma" title="Cambiar de idioma" aria-label="Cambiar de idioma">${I_MUNDO}<span lang="${yo.idioma}">${IDIOMA.TODOS[yo.idioma]}</span></button></div><div class="menu-ops">
+      <div class="duo">${op('principal', `data-ir="${e ? 'patio' : 'cursos'}"`, 'jugar', 'Jugar', e ? 'A por las estrellas' : 'Elige primero tu curso')}
+      ${op('principal naranja', 'data-ir="cursos"', 'cursos', 'Curso', e ? `<strong>${CURSOS[e][2]}</strong><i>Cambiar</i>` : '<i>Elegir</i>')}</div>
       ${op('', `data-ir="${e ? 'estudio' : 'cursos-estudio'}"`, 'estudiar', 'Estudiar', 'Apuntes, tarjetas y mapas, sin puntos')}
-      ${op('', 'data-ir="cursos"', 'cursos', 'Cursos', 'De Infantil a 2º de Bachillerato')}
       ${op('', 'data-ir="perfil"', 'progreso', 'Mi progreso', `${plural(estrellas(), 'estrella', 'estrellas')} y ${plural(d, 'materia dominada', 'materias dominadas')}`)}
       ${f ? op('', 'data-repaso="1"', 'repaso', 'Repasar fallos', plural(f, 'pregunta pendiente', 'preguntas pendientes')) : ''}
-      ${op('', 'data-ir="entrada"', 'personaje', 'Mi personaje', 'Cambia la cara o el apodo')}
+      ${op('', 'data-ir="entrada"', 'personaje', 'Mi personaje', 'Cambia la cara o el nombre')}
       ${esApp() ? '' : op('', aviso ? 'id="instalar"' : 'data-ir="app"', 'app', 'Descargar la app', 'En el móvil, la tableta o el ordenador')}</div></div></div>`);
+  },
+  idioma() {
+    pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>Elige el idioma</h1></div>${lenguas()}<p class="nota-lengua">En catalán, euskera y gallego están los menús y las preguntas de Infantil. Las preguntas de los demás cursos siguen en castellano.</p>`);
   },
   app() {
     const PASOS = {
@@ -887,7 +932,7 @@ const PANTALLAS = {
   },
   cursos(estudio) {
     if (!estudio) trasCurso = 'patio';
-    pintar(`<div class="tope">${volver(estudio && yo.etapa ? 'estudio' : 'menu')}<h1>Elige tu curso</h1></div>${Object.entries(ETAPAS).filter(([et]) => Object.values(CURSOS).some(c => c[0] === et)).map(([et, sub]) => `<section class="etapa ${et.toLowerCase()}"><h2>${et}</h2><p>${sub}</p><div class="cursos">${Object.entries(CURSOS).filter(c => c[1][0] === et).map(([k, c]) => { const r = resumen(k); return `<button class="curso" data-etapa="${k}" aria-pressed="${k === yo.etapa}" aria-label="${c[2]}, ${c[3]}. ${r.est} de ${r.max} estrellas"><span class="num">${c[1]}${et === 'Infantil' ? '<i>años</i>' : ''}</span><small>${c[3]}</small><span class="est">${estrella(true)}${r.est}<em>/${r.max}</em></span></button>`; }).join('')}</div></section>`).join('')}`);
+    pintar(`<div class="tope">${volver(estudio && yo.etapa ? 'estudio' : 'menu')}<h1>Elige tu curso</h1></div>${Object.entries(ETAPAS).filter(([et]) => Object.values(CURSOS).some(c => c[0] === et)).map(([et, sub]) => `<section class="etapa ${et.toLowerCase()}"><h2>${et}</h2><p>${sub}</p><div class="cursos">${Object.entries(CURSOS).filter(c => c[1][0] === et).map(([k, c]) => { const r = resumen(k); return `<button class="curso" data-etapa="${k}" aria-pressed="${k === yo.etapa}" aria-label="${c[2]}. ${c[3]}. ${r.est} de ${r.max} estrellas"><span class="num">${c[1]}${et === 'Infantil' ? '<i>años</i>' : ''}</span><small>${c[3]}</small><span class="est">${estrella(true)}${r.est}<em>/${r.max}</em></span></button>`; }).join('')}</div></section>`).join('')}`);
   },
   patio() {
     if (!yo.etapa) return ir('cursos');
@@ -937,7 +982,7 @@ const PANTALLAS = {
       cursos: () => `<div class="filas">${Object.entries(CURSOS).map(([k, c]) => { const r = resumen(k); return `<button class="fila-curso" data-ver="${k}"><b>${c[2]}</b>${barra(r.est, r.max, 'estrellas')}<span class="est">${estrella(true)}${r.est}/${r.max}</span><small>${r.dom} de ${r.materias} materias dominadas</small></button>`; }).join('')}</div>`,
       logros: () => `<h2>${yo.logros.length} de ${LOGROS.length} logros</h2><ul class="logros">${LOGROS.map(l => { const si = yo.logros.includes(l[0]); return `<li class="${si ? 'si' : ''}">${medalla(si)}<div><b>${l[1]}</b><span>${l[2]}${si ? '. ¡Conseguido!' : ''}</span></div></li>`; }).join('')}</ul>`
     };
-    pintar(`${volver('menu', 'Menú')}<div class="quien">${cara(yo.avatar)}<div><h1>${esc(yo.nombre)}</h1><button class="salir" data-ir="entrada">Cambiar personaje o apodo</button></div></div>
+    pintar(`${volver('menu', 'Menú')}<div class="quien">${cara(yo.avatar)}<div><h1>${esc(yo.nombre)}</h1><button class="salir" data-ir="entrada">Cambiar personaje o nombre</button></div></div>
       <div class="cifras"><div><b>${estrellas()}</b>${estrellas() === 1 ? 'estrella' : 'estrellas'}</div><div><b>${dominadas()}</b>${dominadas() === 1 ? 'materia dominada' : 'materias dominadas'}</div><div><b>${hechos()}</b>${hechos() === 1 ? 'nivel superado' : 'niveles superados'}</div><div><b>${yo.respuestas ? pc + '\u00a0%' : '–'}</b>de aciertos</div><div><b>${yo.mejorRacha}</b>mejor racha</div><div><b>${tiempo(yo.segundos)}</b>jugando</div></div>
       <div class="etapas" role="group" aria-label="Qué ver">${tab('materias', 'Materias')}${tab('cursos', 'Cursos')}${tab('logros', 'Logros')}</div>
       <div class="vista">${VISTAS[vista]()}</div>
@@ -972,7 +1017,7 @@ const conEstudio = f => {
 };
 const practicar = (a, n) => { actual = a; const { nombre, ids } = nivelesDe(yo.etapa, a)[n], l = barajar([...ids]); conMapas(l, () => nueva(nombreDe(yo.etapa, a) + (sinLeer(yo.etapa) || /^Nivel/.test(nombre) ? '' : ': ' + nombre), l, { estudio: true, bien: 0, total: l.length })); };
 const conMapas = (ids, f) => typeof MAPAS === 'undefined' && ids.some(conMapa) ? esperar(bajar('mapas'), f) : f();
-let laminas = false; const LIGERAS = ['menu', 'entrada', 'cursos', 'cursos-estudio', 'app'], conLaminas = () => bajar('laminas').then(() => { laminas = true; });
+let laminas = false; const LIGERAS = ['menu', 'idioma', 'entrada', 'cursos', 'cursos-estudio', 'app'], conLaminas = () => bajar('laminas').then(() => { laminas = true; });
 const ir = (r, apuntar = true) => { if (!laminas && !LIGERAS.includes(r)) return esperar(conLaminas(), () => ir(r, apuntar)); callar(); if (apuntar) try { history[ruta === r && r !== 'jugar' ? 'replaceState' : 'pushState']({ r }, ''); } catch {} if (r !== 'jugar') partida = null; ruta = r; PANTALLAS[r](); };
 addEventListener('popstate', e => { let r = e.state?.r; if (r === 'jugar') r = partida?.estudio ? 'estudio' : 'asignatura'; if (!PANTALLAS[r]) r = 'menu'; if (r === 'asignatura' && (!listas[yo.etapa] || sinLeer(yo.etapa))) r = 'patio'; ir(yo.nombre ? r : 'entrada', false); });
 const CASILLAS = [[0, .5], [1, .5], [2, .5], [3, 0], [3, 1], [4, .5], [5, 0], [5, 1], [6, .5], [7, .5]];
@@ -1014,7 +1059,7 @@ const pregunta = () => {
   const marca = k => d === null ? '' : k === bien ? '<span class="marca-r">Correcta</span>' : k === d ? '<span class="marca-r">Tu respuesta</span>' : '';
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
-  pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.estudio ? mini ? 'estudio' : 'tema' : partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${partida.estudio ? `<div class="sin-prisa">${mini ? '' : `${partida.bien} de ${partida.total} aprendidas`}</div>` : rayuela()}
+  pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${enCastellano() ? ' castellano' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.estudio ? mini ? 'estudio' : 'tema' : partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><span>${partida.titulo}</span></div>${partida.estudio ? `<div class="sin-prisa">${mini ? '' : `${partida.bien} de ${partida.total} aprendidas`}</div>` : rayuela()}
     <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2><button type="button" class="dibuja" id="pizarra" aria-label="Dibujar en la pizarra" title="Dibujar en la pizarra">${I_PINTAR}<span>Dibujar</span></button>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
     ${q.t ? PIEZAS.pintar(q) : `<div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>`}
     ${d === null ? partida.estudio && !mini ? '<button type="button" class="salir ensena" id="ensena">No lo sé, enséñamelo</button>' : '' : explicacion(q)}</div></div>`); ajustar();
@@ -1119,22 +1164,31 @@ document.addEventListener('click', e => {
   else if (d.cuadro) { const l = cuadrosDe(yo.etapa); l.push({ a: d.cuadro, c: {} }); guardar(); PANTALLAS.cuadro(); }
   else if (b.id === 'sonido') { yo.sonido = !yo.sonido; guardar(); if (!yo.sonido) callar(); EFECTOS.musica(hayMusica()); verMesa(); sonar([[523, 0, .14]]); }
   else if (d.voz) { yo.voz = d.voz; if (!yo.vol.voz) yo.vol.voz = 100; yo.sonido = true; guardar(); verMesa(); EFECTOS.musica(hayMusica()); probarVoz(); }
+  else if (d.idioma) hablarEn(d.idioma);
   else if (b.id === 'instalar') instalar();
   else if (d.etapa) { yo.etapa = d.etapa; guardar(); ir(trasCurso); }
   else if (d.vista) { vista = d.vista; const y = scrollY; PANTALLAS.perfil(); scrollTo(0, y); $(`[data-vista=${vista}]`).focus({ preventScroll: true }); }
   else if (d.ver) { visto = d.ver; vista = 'materias'; PANTALLAS.perfil(); $('.vista').scrollIntoView({ block: 'nearest' }); }
-  else if (d.avatar) document.querySelectorAll('[data-avatar]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  else if (d.avatar) { document.querySelectorAll('[data-avatar]').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#ficha').innerHTML = CARAS[d.avatar]; }
 });
 document.addEventListener('input', e => {
+  if (e.target.id === 'apodo') return $('#tiza').outerHTML = TIZA(esc(e.target.value.trim()), [...e.target.value.trim()].length);
   const k = e.target.dataset?.vol; if (!k) return;
   yo.vol[k] = +e.target.value; yo.sonido = true; verMesa();
   volumenes(); EFECTOS.musica(hayMusica());
 });
+const ponerIdioma = async k => { if (k !== 'es') await bajar('datos/' + k); IDIOMA.poner(k); };
+const hablarEn = async k => {
+  const n = $('#apodo')?.value; try { await ponerIdioma(k); } catch { return esperar(ponerIdioma(k), () => hablarEn(k)); }
+  yo.idioma = k; guardar(); $('#cabecera').innerHTML = ''; ir(ruta === 'entrada' ? 'entrada' : 'menu'); if (n) $('#apodo').value = n;
+};
 const probarVoz = () => { callar(); if (hayVoz && yo.vol.voz) decir(LECTURA.SALUDO, 'es-ES'); };
 document.addEventListener('change', e => { const k = e.target.dataset?.vol; if (!k) return; guardar(); if (k === 'efectos') sonar([[523, 0, .14], [784, .1, .24]]); if (k === 'voz') probarVoz(); });
 document.addEventListener('submit', e => { e.preventDefault(); if (e.target.id !== 'alta') return; yo.avatar = $('.avatares [aria-pressed=true]').dataset.avatar; yo.nombre = $('#apodo').value.trim() || NOMBRES_CARA[yo.avatar]; guardar(); ir(yo.etapa ? 'menu' : 'cursos'); });
 addEventListener('keydown', e => { if (ruta === 'jugar' && /^[1-4]$/.test(e.key) && !e.repeat) document.querySelectorAll('.op')[e.key - 1]?.click(); });
 const arrancar = async d => {
+  if (d?.partida) $('#intro')?.remove(); else presentar();
+  if (yo.idioma !== 'es') try { await ponerIdioma(yo.idioma); } catch {}
   if (d?.partida) try { await conLaminas(); } catch { d = null; }
   if (yo.nombre && d?.partida && yo.etapa) try { await cargar(yo.etapa); if (d.partida.items.some(i => conMapa(i.id))) await bajar('mapas'); } catch { d = null; }
   if (yo.nombre && d?.partida?.items?.every(i => leer(...i.id))) { partida = d.partida; actual = d.actual || actual; ruta = 'jugar'; pregunta(); } else { ruta = yo.nombre ? 'menu' : 'entrada'; ir(ruta); }
@@ -1144,13 +1198,33 @@ let hayVersion = false;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; if (ruta === 'app' || ruta === 'menu') PANTALLAS[ruta](); });
 addEventListener('appinstalled', () => { aviso = null; bajarTodo(); if (ruta === 'app') ir('menu'); });
 const ATLAS_TODOS = 'fondo-espana fondo-europa fondo-mundo comunidades provincias capitales rios-espana relieve-espana lagos-espana costas-espana europa capitales-europa rios-europa relieve-europa continentes rios-mundo lagos-mundo relieve-mundo mares norteamerica centroamerica sudamerica africa asia oceania'.split(' ');
-const bajarTodo = async () => { try { await navigator.serviceWorker.ready; for (const f of [...new Set(Object.keys(CURSOS).map(c => 'datos/' + bancoDe(c).slice(1))), 'mapas', 'estudio', 'datos/mentales', ...ATLAS_TODOS.map(m => 'atlas/' + m)]) await fetch(f + '.js'); } catch {} };
+const bajarTodo = async () => { try { await navigator.serviceWorker.ready; for (const f of ['datos/ca', 'datos/eu', 'datos/gl', ...new Set(Object.keys(CURSOS).map(c => 'datos/' + bancoDe(c).slice(1))), 'mapas', 'estudio', 'datos/mentales', ...ATLAS_TODOS.map(m => 'atlas/' + m)]) await fetch(f + '.js'); } catch {} };
 if (!esTienda && esApp() && 'serviceWorker' in navigator) addEventListener('load', () => setTimeout(bajarTodo, 3000));
 if (!esTienda && 'serviceWorker' in navigator && self === top && /^https?:$/.test(location.protocol)) {
   const habia = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (!habia) return; if (ruta === 'menu') location.reload(); else hayVersion = true; });
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
+const presentar = () => {
+  const cortina = $('#intro'); if (!cortina) return;
+  const quitar = () => { try { sessionStorage.recreoIntro = 1; } catch {} cortina.classList.add('fuera'); pantalla.inert = $('#cabecera').inert = false; setTimeout(() => cortina.remove(), 450); };
+  pantalla.inert = $('#cabecera').inert = true;
+  const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches, LOGO = quieto ? 900 : 2100, CARGA = quieto ? 900 : 2600, FRASES = ['Pintando la rayuela…', 'Sacando punta a los lápices…', 'Abriendo la puerta del cole…', '¡Todo listo!'];
+  const pasos = [conLaminas(), document.fonts?.ready, document.fonts?.load?.('700 20px Nunito'), yo.etapa && conLaminas().then(() => cargar(yo.etapa)), new Promise(r => document.readyState === 'complete' ? r() : addEventListener('load', r))];
+  let listos = 0, inicio = performance.now(), logo = true, prisa = false; pasos.forEach(p => Promise.resolve(p).catch(() => {}).then(() => listos++));
+  cortina.querySelector('.via svg').innerHTML = CARAS[yo.avatar] || CARAS.zorro;
+  cortina.addEventListener('pointerdown', () => { if (logo) inicio = -1e9; else prisa = true; });
+  const paso = () => {
+    const t = performance.now() - inicio;
+    if (logo) { if (t >= LOGO) { logo = false; inicio = performance.now(); cortina.classList.add('carga'); } return requestAnimationFrame(paso); }
+    const tarde = t > 9000, v = Math.min(prisa ? 1 : t / CARGA, tarde ? 1 : .15 + .85 * listos / pasos.length, 1), n = Math.round(v * 100);
+    cortina.style.setProperty('--c', v); cortina.setAttribute('aria-valuenow', n);
+    const f = FRASES[Math.min(3, Math.floor(v * 3.01))], e = cortina.querySelector('.frase'); if (e.dataset.f !== f) e.textContent = e.dataset.f = f;
+    if (v >= 1) return setTimeout(quitar, 350);
+    requestAnimationFrame(paso);
+  };
+  requestAnimationFrame(paso);
+};
 const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ partida, actual }));
 hot?.ready ? hot.ready(arrancar) : arrancar(hot?.data);

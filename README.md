@@ -27,3 +27,9 @@ Juego educativo desde los 4 años hasta 2º de Bachillerato, con un modo de ingl
 ## Apps para las tiendas
 
 `tienda/` tiene los proyectos de Android y de iPhone/iPad, los textos y las capturas. Los pasos están en `tienda/GUIA.md`. GitHub Actions (`.github/workflows/apps.yml`) compila las dos apps y comprueba que arrancan; no publica nada.
+
+## Idiomas
+`idiomas/menus.txt`, `infantil.txt` y `nombres.txt`: una línea por frase, `castellano | català | euskara | galego`. `empaquetar.js` los convierte en `datos/ca.js`, `eu.js` y `gl.js`; `idioma.js` los aplica. Lo que no está traducido sale en castellano. Las traducciones están sin revisar por hablantes nativos.
+
+## Iconos y capturas
+`node herramientas/iconos.js` genera todos los iconos y las pantallas de inicio. `node herramientas/capturas.js <dirección>` genera las capturas de la web y de las tiendas. Los dos necesitan Playwright.

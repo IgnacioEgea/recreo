@@ -14,8 +14,9 @@ const HABLA = (() => {
   };
   const conMaquina = (t, l, quien, volumen) => {
     if (!puede) return;
-    const u = new SpeechSynthesisUtterance(t), v = elegir(l, quien), suya = v && NOMBRES[quien].test(v.name);
-    u.lang = l; if (v) u.voice = v; u.volume = volumen; u.rate = .92;
+    const u = new SpeechSynthesisUtterance(t), v = elegir(l, quien) || (/^(ca|eu|gl)/.test(l) ? elegir('es-ES', quien) : null), suya = v && NOMBRES[quien].test(v.name);
+    u.lang = v ? v.lang.replace('_', '-') : l; if (v) u.voice = v; // sin voz en catalán, euskera o gallego, lo lee la de castellano
+    u.volume = volumen; u.rate = .92;
     u.pitch = quien === 'mujer' ? 1.12 : suya ? 1 : .75; // si no hay voz de hombre, se hace más grave la que haya
     speechSynthesis.speak(u);
   };

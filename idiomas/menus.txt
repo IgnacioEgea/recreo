@@ -1,0 +1,386 @@
+// Menús, botones y mensajes: castellano | català | euskara | galego. «#» es un número, «{}» un trozo que también se traduce y «{=}» uno que se deja igual.
+Ir al menú principal | Ves al menú principal | Joan menu nagusira | Ir ao menú principal
+Recreo, ir al menú principal | Recreo, ves al menú principal | Recreo, joan menu nagusira | Recreo, ir ao menú principal
+Sonido | So | Soinua | Son
+Música | Música | Musika | Música
+Sonidos | Sons | Soinuak | Sons
+Voz | Veu | Ahotsa | Voz
+Voz que lee | Veu que llegeix | Irakurtzen duen ahotsa | Voz que le
+Voz de mujer | Veu de dona | Emakume ahotsa | Voz de muller
+Voz de hombre | Veu d'home | Gizon ahotsa | Voz de home
+Volumen: {} | Volum: {} | Bolumena: {} | Volume: {}
+Silenciar todo | Silencia-ho tot | Isilarazi dena | Silenciar todo
+Activar el sonido | Activa el so | Aktibatu soinua | Activar o son
+¡Hola, {=}! | Hola, {=}! | Kaixo, {=}! | Ola, {=}!
+Jugar | Juga | Jolastu | Xogar
+A por las estrellas | A per les estrelles | Goazen izarren bila | A polas estrelas
+Elige primero tu curso | Tria primer el teu curs | Aukeratu lehenik zure maila | Elixe primeiro o teu curso
+Curso | Curs | Maila | Curso
+Cambiar | Canvia | Aldatu | Cambiar
+Elegir | Tria | Aukeratu | Elixir
+Estudiar | Estudia | Ikasi | Estudar
+Apuntes, tarjetas y mapas, sin puntos | Apunts, targetes i mapes, sense punts | Apunteak, txartelak eta mapak, punturik gabe | Apuntes, tarxetas e mapas, sen puntos
+Mi progreso | El meu progrés | Nire aurrerapena | O meu progreso
+# estrellas y # materias dominadas | # estrelles i # matèries dominades | # izar eta # gai menderatuta | # estrelas e # materias dominadas
+# estrellas y # materia dominada | # estrelles i # matèria dominada | # izar eta gai # menderatuta | # estrelas e # materia dominada
+# estrella y # materias dominadas | # estrella i # matèries dominades | Izar # eta # gai menderatuta | # estrela e # materias dominadas
+# estrella y # materia dominada | # estrella i # matèria dominada | Izar # eta gai # menderatuta | # estrela e # materia dominada
+Repasar fallos | Repassa els errors | Errepasatu akatsak | Repasar erros
+# preguntas pendientes | # preguntes pendents | # galdera egiteke | # preguntas pendentes
+# pregunta pendiente | # pregunta pendent | Galdera # egiteke | # pregunta pendente
+Mi personaje | El meu personatge | Nire pertsonaia | O meu personaxe
+Cambia la cara o el nombre | Canvia la cara o el nom | Aldatu aurpegia edo izena | Cambia a cara ou o nome
+Descargar la app | Descarrega l'app | Deskargatu aplikazioa | Descargar a app
+En el móvil, la tableta o el ordenador | Al mòbil, la tauleta o l'ordinador | Mugikorrean, tabletan edo ordenagailuan | No móbil, na tableta ou no ordenador
+Cambiar de idioma | Canvia d'idioma | Aldatu hizkuntza | Cambiar de idioma
+Idioma | Idioma | Hizkuntza | Idioma
+Elige el idioma | Tria l'idioma | Aukeratu hizkuntza | Elixe o idioma
+En catalán, euskera y gallego están los menús y las preguntas de Infantil. Las preguntas de los demás cursos siguen en castellano. | Els menús i les preguntes d'Infantil són en català. Les preguntes dels altres cursos encara són en castellà. | Menuak eta Haur Hezkuntzako galderak euskaraz daude. Beste mailetako galderak gaztelaniaz daude oraingoz. | Os menús e as preguntas de Infantil están en galego. As preguntas dos demais cursos seguen en castelán.
+Menú | Menú | Menua | Menú
+Volver | Torna | Itzuli | Volver
+Salir | Surt | Irten | Saír
+Cambia tu personaje | Canvia el teu personatge | Aldatu zure pertsonaia | Cambia o teu personaxe
+Salta por la rayuela acertando preguntas de clase. Elige quién vas a ser. | Salta per la xarranca encertant preguntes de classe. Tria qui seràs. | Egin jauzi txingoan klaseko galderak asmatuz. Aukeratu nor izango zaren. | Salta pola mariola acertando preguntas de clase. Elixe quen vas ser.
+Personaje | Personatge | Pertsonaia | Personaxe
+Zorro | Guineu | Azeria | Raposo
+Búho | Mussol | Hontza | Bufo
+Rana | Granota | Igela | Ra
+Gato | Gat | Katua | Gato
+Pulpo | Pop | Olagarroa | Polbo
+Panda | Panda | Panda | Panda
+Tu apodo o nombre | El teu sobrenom o nom | Zure ezizena edo izena | O teu alcume ou nome
+Saldrá escrito con tiza en el patio | Sortirà escrit amb guix al pati | Klarionez idatzita agertuko da patioan | Sairá escrito con xiz no patio
+Guardar | Desa | Gorde | Gardar
+Elegir mi curso | Tria el meu curs | Aukeratu nire maila | Elixir o meu curso
+Elige tu curso | Tria el teu curs | Aukeratu zure maila | Elixe o teu curso
+Cambiar de curso | Canvia de curs | Aldatu mailaz | Cambiar de curso
+{}. {}. # de # estrellas | {}. {}. # de # estrelles | {}. {}. #/# izar | {}. {}. # de # estrelas
+Infantil | Infantil | Haur Hezkuntza | Infantil
+Primaria | Primària | Lehen Hezkuntza | Primaria
+ESO | ESO | DBH | ESO
+Bachillerato | Batxillerat | Batxilergoa | Bacharelato
+Inglés | Anglès | Ingelesa | Inglés
+Se juega sin leer, tocando dibujos | S'hi juga sense llegir, tocant dibuixos | Irakurri gabe jolasten da, marrazkiak ukituz | Xógase sen ler, tocando debuxos
+De 6 a 12 años | De 6 a 12 anys | 6 urtetik 12ra | De 6 a 12 anos
+De 12 a 16 años. En 4º se separan ciencias y letras | De 12 a 16 anys. A 4t se separen ciències i lletres | 12 urtetik 16ra. 4. mailan zientziak eta letrak bereizten dira | De 12 a 16 anos. En 4º sepáranse ciencias e letras
+De 16 a 18 años, de ciencias o de letras | De 16 a 18 anys, de ciències o de lletres | 16 urtetik 18ra, zientziak edo letrak | De 16 a 18 anos, de ciencias ou de letras
+Un camino aparte, del nivel B1 al C2 y al inglés del trabajo | Un camí a part, del nivell B1 al C2 i a l'anglès de la feina | Aparteko bidea, B1 mailatik C2ra eta laneko ingelesera | Un camiño á parte, do nivel B1 ao C2 e ao inglés do traballo
+años | anys | urte | anos
+# y # años | # i # anys | # eta # urte | # e # anos
+Infantil, 4 años | Infantil, 4 anys | Haur Hezkuntza, 4 urte | Infantil, 4 anos
+Infantil, 5 años | Infantil, 5 anys | Haur Hezkuntza, 5 urte | Infantil, 5 anos
+2º de Infantil | P4 | HH 4 urte | 5º de Infantil
+3º de Infantil | P5 | HH 5 urte | 6º de Infantil
+1º de Primaria | 1r de Primària | LH 1. maila | 1º de Primaria
+2º de Primaria | 2n de Primària | LH 2. maila | 2º de Primaria
+3º de Primaria | 3r de Primària | LH 3. maila | 3º de Primaria
+4º de Primaria | 4t de Primària | LH 4. maila | 4º de Primaria
+5º de Primaria | 5è de Primària | LH 5. maila | 5º de Primaria
+6º de Primaria | 6è de Primària | LH 6. maila | 6º de Primaria
+1º de ESO | 1r d'ESO | DBH 1. maila | 1º de ESO
+2º de ESO | 2n d'ESO | DBH 2. maila | 2º de ESO
+3º de ESO | 3r d'ESO | DBH 3. maila | 3º de ESO
+4º de ESO, ciencias | 4t d'ESO, ciències | DBH 4. maila, zientziak | 4º de ESO, ciencias
+4º de ESO, letras | 4t d'ESO, lletres | DBH 4. maila, letrak | 4º de ESO, letras
+1º de Bachillerato, ciencias | 1r de Batxillerat, ciències | Batxilergoa 1, zientziak | 1º de Bacharelato, ciencias
+1º de Bachillerato, letras | 1r de Batxillerat, lletres | Batxilergoa 1, letrak | 1º de Bacharelato, letras
+2º de Bachillerato, ciencias | 2n de Batxillerat, ciències | Batxilergoa 2, zientziak | 2º de Bacharelato, ciencias
+2º de Bachillerato, letras | 2n de Batxillerat, lletres | Batxilergoa 2, letrak | 2º de Bacharelato, letras
+Ciencias | Ciències | Zientziak | Ciencias
+Letras | Lletres | Letrak | Letras
+Inglés B1 | Anglès B1 | Ingelesa B1 | Inglés B1
+Inglés B2 | Anglès B2 | Ingelesa B2 | Inglés B2
+Inglés C1 | Anglès C1 | Ingelesa C1 | Inglés C1
+Inglés C2 | Anglès C2 | Ingelesa C2 | Inglés C2
+Inglés profesional | Anglès professional | Ingeles profesionala | Inglés profesional
+Intermedio | Intermedi | Ertaina | Intermedio
+Intermedio alto | Intermedi alt | Ertain-goragokoa | Intermedio alto
+Avanzado | Avançat | Aurreratua | Avanzado
+Dominio | Domini | Menderatzea | Dominio
+Para trabajar | Per treballar | Lanerako | Para traballar
+Naturales | Ciències Naturals | Natura Zientziak | Ciencias Naturais
+Biología | Biologia | Biologia | Bioloxía
+Geología | Geologia | Geologia | Xeoloxía
+Geología y Astronomía | Geologia i Astronomia | Geologia eta Astronomia | Xeoloxía e Astronomía
+Física | Física | Fisika | Física
+Química | Química | Kimika | Química
+Matemáticas | Matemàtiques | Matematika | Matemáticas
+Matemáticas A | Matemàtiques A | Matematika A | Matemáticas A
+Matemáticas B | Matemàtiques B | Matematika B | Matemáticas B
+Matemáticas aplicadas | Matemàtiques aplicades | Matematika aplikatuak | Matemáticas aplicadas
+Lengua | Llengua castellana | Gaztelania | Lingua castelá
+Literatura | Literatura castellana | Gaztelaniazko literatura | Literatura castelá
+Geografía | Geografia | Geografia | Xeografía
+Historia | Història | Historia | Historia
+Historia del Arte | Història de l'Art | Artearen Historia | Historia da Arte
+Historia Contemporánea | Història Contemporània | Historia Garaikidea | Historia Contemporánea
+Historia de España | Història d'Espanya | Espainiako Historia | Historia de España
+Filosofía | Filosofia | Filosofia | Filosofía
+Historia de la Filosofía | Història de la Filosofia | Filosofiaren Historia | Historia da Filosofía
+Latín | Llatí | Latina | Latín
+Griego | Grec | Grekoa | Grego
+Economía | Economia | Ekonomia | Economía
+Empresa | Empresa | Enpresa | Empresa
+Animales | Animals | Animaliak | Animais
+Contar | Comptar | Zenbatu | Contar
+Colores y formas | Colors i formes | Koloreak eta formak | Cores e formas
+Palabras | Paraules en castellà | Hitzak gaztelaniaz | Palabras en castelán
+Letras y palabras | Lletres i paraules en castellà | Letrak eta hitzak gaztelaniaz | Letras e palabras en castelán
+Yo y mi día | Jo i el meu dia | Ni eta nire eguna | Eu e o meu día
+Se juega sin leer: el juego dice cada pregunta en voz alta y se responde tocando un dibujo. | S'hi juga sense llegir: el joc diu cada pregunta en veu alta i es respon tocant un dibuix. | Irakurri gabe jolasten da: jokoak galdera bakoitza ozen esaten du eta marrazki bat ukituz erantzuten da. | Xógase sen ler: o xogo di cada pregunta en voz alta e respóndese tocando un debuxo.
+Se juega sin leer: activa el sonido y la voz arriba para que el juego diga las preguntas. | S'hi juga sense llegir: activa el so i la veu a dalt perquè el joc digui les preguntes. | Irakurri gabe jolasten da: aktibatu goian soinua eta ahotsa jokoak galderak esan ditzan. | Xógase sen ler: activa o son e a voz arriba para que o xogo diga as preguntas.
+Se juega sin leer: este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas. | S'hi juga sense llegir: aquest navegador no pot parlar, així que un adult ha de llegir les preguntes. | Irakurri gabe jolasten da: nabigatzaile honek ezin du hitz egin, beraz heldu batek irakurri behar ditu galderak. | Xógase sen ler: este navegador non pode falar, así que un maior ten que ler as preguntas.
+Mi cuadro | El meu quadre | Nire koadroa | O meu cadro
+Cada estrella te da una pincelada | Cada estrella et dona una pinzellada | Izar bakoitzak pintzelkada bat ematen dizu | Cada estrela dáche unha pincelada
+Tienes # pinceladas para pintar | Tens # pinzellades per pintar | # pintzelkada dituzu margotzeko | Tes # pinceladas para pintar
+Tienes # pincelada para pintar | Tens # pinzellada per pintar | Pintzelkada # duzu margotzeko | Tes # pincelada para pintar
+Juegos | Jocs | Jokoak | Xogos
+Rompecabezas y parejas | Trencaclosques i parelles | Puzzleak eta bikoteak | Crebacabezas e parellas
+Ahorcado, sopa de letras, parejas y puzles | Penjat, sopa de lletres, parelles i puzles | Urkatua, letra-zopa, bikoteak eta puzzleak | Aforcado, sopa de letras, parellas e puzzles
+Repasa tus fallos | Repassa els teus errors | Errepasatu zure akatsak | Repasa os teus erros
+Tienes # preguntas para volver a intentar. | Tens # preguntes per tornar a provar. | # galdera dituzu berriro saiatzeko. | Tes # preguntas para volver tentar.
+Tienes 1 pregunta para volver a intentar. | Tens 1 pregunta per tornar a provar. | Galdera 1 duzu berriro saiatzeko. | Tes 1 pregunta para volver tentar.
+Repasar | Repassa | Errepasatu | Repasar
+# de # niveles superados | # de # nivells superats | #/# maila gaindituta | # de # niveis superados
+# de # estrellas | # de # estrelles | #/# izar | # de # estrelas
+# estrellas | # estrelles | # izar | # estrelas
+Nivel # | Nivell # | #. maila | Nivel #
+Acierta 6 de 10 para abrir el siguiente nivel. Con 2 estrellas en los tres, dominas la materia. | Encerta'n 6 de 10 per obrir el nivell següent. Amb 2 estrelles en tots tres, domines la matèria. | Asmatu 10etik 6 hurrengo maila irekitzeko. Hiruretan 2 izarrekin, gaia menderatzen duzu. | Acerta 6 de 10 para abrir o seguinte nivel. Con 2 estrelas nos tres, dominas a materia.
+# preguntas. Sin jugar todavía | # preguntes. Encara sense jugar | # galdera. Oraindik jokatu gabe | # preguntas. Sen xogar aínda
+Tu mejor resultado: # de #. Has visto # de # preguntas | El teu millor resultat: # de #. Has vist # de # preguntes | Zure emaitzarik onena: #/#. # galdera ikusi dituzu #-tik | O teu mellor resultado: # de #. Viches # de # preguntas
+Supera antes el nivel # | Supera abans el nivell # | Gainditu lehenago #. maila | Supera antes o nivel #
+Pregunta # de # | Pregunta # de # | #. galdera, guztira # | Pregunta # de #
+Dibujar | Dibuixa | Marraztu | Debuxar
+Dibujar en la pizarra | Dibuixa a la pissarra | Marraztu arbelean | Debuxar no encerado
+Leer en voz alta | Llegeix en veu alta | Irakurri ozen | Ler en voz alta
+Escuchar en inglés | Escolta en anglès | Entzun ingelesez | Escoitar en inglés
+Escuchar | Escolta | Entzun | Escoitar
+Ver el texto | Mostra el text | Ikusi testua | Ver o texto
+No lo sé, enséñamelo | No ho sé, ensenya-m'ho | Ez dakit, erakutsi | Non o sei, ensínamo
+Correcta | Correcta | Zuzena | Correcta
+Tu respuesta | La teva resposta | Zure erantzuna | A túa resposta
+¡Bien! | Molt bé! | Ondo! | Ben!
+¡Bien! # seguidas | Molt bé! # seguides | Ondo! # jarraian | Ben! # seguidas
+Mira, es este | Mira, és aquest | Begira, hau da | Mira, é este
+Mira, es este. | Mira, és aquest. | Begira, hau da. | Mira, é este.
+Casi. Mira por qué | Gairebé. Mira per què | Ia-ia. Begira zergatik | Case. Mira por que
+Casi. Luego volverá a salir | Gairebé. Després tornarà a sortir | Ia-ia. Gero berriro agertuko da | Case. Logo volverá saír
+Esta es la respuesta | Aquesta és la resposta | Hau da erantzuna | Esta é a resposta
+¡Muy bien! | Molt bé! | Oso ondo! | Moi ben!
+¡Hola! Vamos a aprender jugando. | Hola! Aprendrem jugant. | Kaixo! Jolasean ikasiko dugu. | Ola! Imos aprender xogando.
+Casi. Has tocado {}. Mira, es este. | Gairebé. Has tocat {}. Mira, és aquest. | Ia-ia. Hau ukitu duzu: {}. Begira, hau da. | Case. Tocaches {}. Mira, é este.
+Casi. Mira, es este. | Gairebé. Mira, és aquest. | Ia-ia. Begira, hau da. | Case. Mira, é este.
+Has tocado {}. {} | Has tocat {}. {} | Hau ukitu duzu: {}. {} | Tocaches {}. {}
+Correcto. {} | Correcte. {} | Zuzena. {} | Correcto. {}
+Incorrecto. {} | Incorrecte. {} | Okerra. {} | Incorrecto. {}
+Toca | Toca | Ukitu | Toca
+Toca «{=}» | Toca «{=}» | Ukitu «{=}» | Toca «{=}»
+Siguiente | Següent | Hurrengoa | Seguinte
+Terminar | Acaba | Amaitu | Rematar
+Ver resultado | Mostra el resultat | Ikusi emaitza | Ver resultado
+Se descubre al responder | Es descobreix en respondre | Erantzutean agertzen da | Descóbrese ao responder
+hueco | buit | hutsunea | oco
+META | META | HELMUGA | META
+# de # | # de # | #/# | # de #
+Jugar otra vez | Torna a jugar | Jolastu berriro | Xogar outra vez
+Otro juego | Un altre joc | Beste joko bat | Outro xogo
+Otros juegos | Altres jocs | Beste joko batzuk | Outros xogos
+Otra asignatura | Una altra assignatura | Beste irakasgai bat | Outra materia
+Repasar mis fallos | Repassa els meus errors | Errepasatu nire akatsak | Repasar os meus erros
+Repaso de fallos | Repàs d'errors | Akatsen errepasoa | Repaso de erros
+Seguir repasando | Continua repassant | Jarraitu errepasatzen | Seguir repasando
+Volver al patio | Torna al pati | Itzuli patiora | Volver ao patio
+Te quedan # preguntas por repasar. | Et queden # preguntes per repassar. | # galdera geratzen zaizkizu errepasatzeko. | Quédanche # preguntas por repasar.
+Te queda 1 pregunta por repasar. | Et queda 1 pregunta per repassar. | Galdera 1 geratzen zaizu errepasatzeko. | Quédache 1 pregunta por repasar.
+Ya no te queda ningún fallo por repasar. | Ja no et queda cap error per repassar. | Ez zaizu akatsik geratzen errepasatzeko. | Xa non che queda ningún erro por repasar.
+Tienes las 3 estrellas de este nivel. | Tens les 3 estrelles d'aquest nivell. | Maila honetako 3 izarrak dituzu. | Tes as 3 estrelas deste nivel.
+Nivel superado. Con 8 aciertos tienes 2 estrellas. | Nivell superat. Amb 8 encerts tens 2 estrelles. | Maila gaindituta. 8 asmatuta 2 izar dituzu. | Nivel superado. Con 8 acertos tes 2 estrelas.
+Nivel superado. Con 10 aciertos tienes las 3 estrellas. | Nivell superat. Amb 10 encerts tens les 3 estrelles. | Maila gaindituta. 10 asmatuta 3 izarrak dituzu. | Nivel superado. Con 10 acertos tes as 3 estrelas.
+Te ha faltado 1 acierto para llegar a la meta. | T'ha faltat 1 encert per arribar a la meta. | Asmatze 1 falta izan zaizu helmugara iristeko. | Faltouche 1 acerto para chegar á meta.
+Te han faltado # aciertos para llegar a la meta. | T'han faltat # encerts per arribar a la meta. | # asmatze falta izan zaizkizu helmugara iristeko. | Faltáronche # acertos para chegar á meta.
+Para recordar | Per recordar | Gogoratzeko | Para lembrar
+Pintar mi cuadro (#) | Pinta el meu quadre (#) | Margotu nire koadroa (#) | Pintar o meu cadro (#)
+Logro: {} | Fita: {} | Lorpena: {} | Logro: {}
+¡Dominas {}! | Domines {}! | Menderatuta: {}! | Dominas {}!
+¡A saltar! | A saltar! | Jauzi egitera! | A saltar!
+¡Preparados, listos, ya! | Preparats, llestos, ja! | Prest, adi, hasi! | Preparados, listos, xa!
+¡Vamos allá! | Som-hi! | Goazen! | Imos alá!
+¡Qué salto! | Quin salt! | Hori jauzia! | Que salto!
+¡Genial! | Genial! | Bikain! | Xenial!
+¡Tú puedes! | Tu pots! | Zuk ahal duzu! | Ti podes!
+¡Ánimo! | Ànims! | Animo! | Ánimo!
+¡Una más! | Una més! | Beste bat! | Unha máis!
+¡Sigue así! | Continua així! | Jarraitu horrela! | Segue así!
+¡Vas muy bien! | Vas molt bé! | Oso ondo zoaz! | Vas moi ben!
+¡Una estrella para ti! | Una estrella per a tu! | Izar bat zuretzat! | Unha estrela para ti!
+¡Otra estrella! | Una altra estrella! | Beste izar bat! | Outra estrela!
+¡La tercera estrella! | La tercera estrella! | Hirugarren izarra! | A terceira estrela!
+¡Perfecto! Has llegado a la meta sin un solo fallo. | Perfecte! Has arribat a la meta sense cap error. | Bikain! Akats bakar bat gabe iritsi zara helmugara. | Perfecto! Chegaches á meta sen un só erro.
+¡Increíble! No se te ha escapado ni una. | Increïble! No se t'ha escapat ni una. | Sinestezina! Ez zaizu bat ere ihes egin. | Incrible! Non che escapou nin unha.
+¡Meta! ¡Qué bien lo has hecho! | Meta! Que bé que ho has fet! | Helmuga! Zein ondo egin duzun! | Meta! Que ben o fixeches!
+¡Has llegado volando! Ya casi lo sabes todo. | Has arribat volant! Ja gairebé ho saps tot. | Hegan iritsi zara! Ia dena dakizu. | Chegaches voando! Xa case o sabes todo.
+¡Has llegado a la meta! Lo has conseguido con tu esfuerzo. | Has arribat a la meta! Ho has aconseguit amb el teu esforç. | Helmugara iritsi zara! Zure ahaleginarekin lortu duzu. | Chegaches á meta! Conseguíchelo co teu esforzo.
+¡Meta! Hoy sabes más que ayer. | Meta! Avui saps més que ahir. | Helmuga! Gaur atzo baino gehiago dakizu. | Meta! Hoxe sabes máis ca onte.
+¡Ya estás más cerca! Repasa tus fallos y vuelve a saltar. | Ja hi ets més a prop! Repassa els teus errors i torna a saltar. | Hurbilago zaude! Errepasatu zure akatsak eta egin jauzi berriro. | Xa estás máis preto! Repasa os teus erros e volve saltar.
+¡Buen intento! Cada fallo te enseña algo nuevo. | Bon intent! Cada error t'ensenya una cosa nova. | Saiakera ona! Akats bakoitzak zerbait berria irakasten dizu. | Bo intento! Cada erro ensínache algo novo.
+¡No te rindas! Equivocarse también es aprender. | No et rendeixis! Equivocar-se també és aprendre. | Ez amore eman! Huts egitea ere ikastea da. | Non te rendas! Equivocarse tamén é aprender.
+Cambiar personaje o nombre | Canvia el personatge o el nom | Aldatu pertsonaia edo izena | Cambiar personaxe ou nome
+estrella | estrella | izar | estrela
+estrellas | estrelles | izar | estrelas
+materia dominada | matèria dominada | gai menderatuta | materia dominada
+materias dominadas | matèries dominades | gai menderatuta | materias dominadas
+nivel superado | nivell superat | maila gaindituta | nivel superado
+niveles superados | nivells superats | maila gaindituta | niveis superados
+de aciertos | d'encerts | asmatuta | de acertos
+mejor racha | millor ratxa | boladarik onena | mellor racha
+jugando | jugant | jolasten | xogando
+Qué ver | Què vols veure | Zer ikusi | Que ver
+Materias | Matèries | Gaiak | Materias
+Cursos | Cursos | Mailak | Cursos
+Logros | Fites | Lorpenak | Logros
+# de # materias dominadas | # de # matèries dominades | #/# gai menderatuta | # de # materias dominadas
+# de # logros | # de # fites | #/# lorpen | # de # logros
+Dominada | Dominada | Menderatuta | Dominada
+Superada | Superada | Gaindituta | Superada
+En marcha | En marxa | Abian | En marcha
+Sin empezar | Sense començar | Hasi gabe | Sen empezar
+Dominas una materia con 2 estrellas o más en su juego. | Domines una matèria amb 2 estrelles o més al seu joc. | Gai bat menderatzen duzu bere jokoan 2 izar edo gehiagorekin. | Dominas unha materia con 2 estrelas ou máis no seu xogo.
+Dominas una materia con 2 estrellas o más en sus tres niveles. | Domines una matèria amb 2 estrelles o més als seus tres nivells. | Gai bat menderatzen duzu hiru mailetan 2 izar edo gehiagorekin. | Dominas unha materia con 2 estrelas ou máis nos seus tres niveis.
+Tu progreso se guarda solo en este dispositivo. Los mapas usan datos del | El teu progrés es desa només en aquest dispositiu. Els mapes fan servir dades de l' | Zure aurrerapena gailu honetan bakarrik gordetzen da. Mapen datuen iturria: | O teu progreso gárdase só neste dispositivo. Os mapas usan datos do
+(CC BY 4.0) y de Natural Earth. | (CC BY 4.0) i de Natural Earth. | (CC BY 4.0) eta Natural Earth. | (CC BY 4.0) e de Natural Earth.
+Privacidad | Privacitat | Pribatutasuna | Privacidade
+{}. ¡Conseguido! | {}. Aconseguit! | {}. Lortuta! | {}. Conseguido!
+Primer salto | Primer salt | Lehen jauzia | Primeiro salto
+Supera tu primer nivel | Supera el teu primer nivell | Gainditu zure lehen maila | Supera o teu primeiro nivel
+En racha | En ratxa | Bolada onean | En racha
+Acierta # preguntas seguidas | Encerta # preguntes seguides | Asmatu # galdera jarraian | Acerta # preguntas seguidas
+Imparable | Imparable | Geldiezina | Imparable
+De carrerilla | De carrereta | Etenik gabe | De carreiriña
+Nivel perfecto | Nivell perfecte | Maila perfektua | Nivel perfecto
+Consigue 3 estrellas en un nivel | Aconsegueix 3 estrelles en un nivell | Lortu 3 izar maila batean | Consigue 3 estrelas nun nivel
+A la segunda | A la segona | Bigarrenean | Á segunda
+Repite un nivel y mejora tu resultado | Repeteix un nivell i millora el teu resultat | Errepikatu maila bat eta hobetu zure emaitza | Repite un nivel e mellora o teu resultado
+Borrón y cuenta nueva | Esborra i torna a començar | Ezabatu eta berriz hasi | Borrón e conta nova
+Corrige 10 fallos en el repaso | Corregeix 10 errors al repàs | Zuzendu 10 akats errepasoan | Corrixe 10 erros no repaso
+Mochila llena | Motxilla plena | Motxila beteta | Mochila chea
+Prueba 6 asignaturas | Prova 6 assignatures | Probatu 6 irakasgai | Proba 6 materias
+Asignatura completa | Assignatura completa | Irakasgaia osatuta | Materia completa
+Supera los 3 niveles de una asignatura | Supera els 3 nivells d'una assignatura | Gainditu irakasgai baten 3 mailak | Supera os 3 niveis dunha materia
+Mente científica | Ment científica | Zientzia burua | Mente científica
+Supera los 3 niveles de una materia de ciencias | Supera els 3 nivells d'una matèria de ciències | Gainditu zientzia gai baten 3 mailak | Supera os 3 niveis dunha materia de ciencias
+Materia dominada | Matèria dominada | Gaia menderatuta | Materia dominada
+Consigue 2 estrellas o más en todos los niveles de una materia | Aconsegueix 2 estrelles o més en tots els nivells d'una matèria | Lortu 2 izar edo gehiago gai baten maila guztietan | Consigue 2 estrelas ou máis en todos os niveis dunha materia
+Sabelotodo | Setciències | Jakintsua | Sabichón
+Domina 6 materias | Domina 6 matèries | Menderatu 6 gai | Domina 6 materias
+Fin de curso | Fi de curs | Ikasturte amaiera | Fin de curso
+Supera todos los niveles de un curso | Supera tots els nivells d'un curs | Gainditu maila bateko jolas guztiak | Supera todos os niveis dun curso
+Bolsillo de estrellas | Butxaca d'estrelles | Izar poltsikoa | Peto de estrelas
+Cielo estrellado | Cel estrellat | Zeru izartsua | Ceo estrelado
+Consigue # estrellas | Aconsegueix # estrelles | Lortu # izar | Consigue # estrelas
+Cabeza llena | Cap ple | Burua beteta | Cabeza chea
+Biblioteca andante | Biblioteca ambulant | Liburutegi ibiltaria | Biblioteca andante
+Llega a # aciertos | Arriba a # encerts | Iritsi # asmatzera | Chega a # acertos
+Media hora de recreo | Mitja hora d'esbarjo | Ordu erdi jolasean | Media hora de recreo
+Juega 30 minutos en total | Juga 30 minuts en total | Jolastu 30 minutu guztira | Xoga 30 minutos en total
+Se abre como cualquier otra, con su icono, y funciona sin conexión. | S'obre com qualsevol altra, amb la seva icona, i funciona sense connexió. | Beste edozein bezala irekitzen da, bere ikonoarekin, eta konexiorik gabe dabil. | Ábrese coma calquera outra, coa súa icona, e funciona sen conexión.
+Ya estás usando la app. | Ja estàs fent servir l'app. | Aplikazioa erabiltzen ari zara. | Xa estás a usar a app.
+Instalar ahora | Instal·la-la ara | Instalatu orain | Instalar agora
+iPhone y iPad | iPhone i iPad | iPhone eta iPad | iPhone e iPad
+Ordenador | Ordinador | Ordenagailua | Ordenador
+Abre recreo-tau.vercel.app en Safari. | Obre recreo-tau.vercel.app al Safari. | Ireki recreo-tau.vercel.app Safarin. | Abre recreo-tau.vercel.app en Safari.
+Abre recreo-tau.vercel.app en Chrome. | Obre recreo-tau.vercel.app al Chrome. | Ireki recreo-tau.vercel.app Chromen. | Abre recreo-tau.vercel.app en Chrome.
+Abre recreo-tau.vercel.app en Chrome o Edge. | Obre recreo-tau.vercel.app al Chrome o a l'Edge. | Ireki recreo-tau.vercel.app Chromen edo Edgen. | Abre recreo-tau.vercel.app en Chrome ou Edge.
+Toca el botón Compartir (el cuadrado con una flecha hacia arriba). | Toca el botó Comparteix (el quadrat amb una fletxa cap amunt). | Ukitu Partekatu botoia (gorako gezia duen karratua). | Toca o botón Compartir (o cadrado cunha frecha cara arriba).
+Elige «Añadir a pantalla de inicio» y toca «Añadir». | Tria «Afegeix a la pantalla d'inici» i toca «Afegeix». | Aukeratu hasierako pantailara gehitzeko aukera eta berretsi. | Elixe «Engadir á pantalla de inicio» e toca «Engadir».
+La app puede empezar de cero, sin el progreso que ya tengas en Safari. | L'app pot començar de zero, sense el progrés que ja tinguis al Safari. | Aplikazioa zerotik has daiteke, Safarin duzun aurrerapenik gabe. | A app pode empezar de cero, sen o progreso que xa teñas en Safari.
+Toca el menú de los tres puntos. | Toca el menú dels tres punts. | Ukitu hiru puntuen menua. | Toca o menú dos tres puntos.
+Elige «Instalar aplicación» o «Añadir a pantalla de inicio». | Tria «Instal·la l'aplicació» o «Afegeix a la pantalla d'inici». | Aukeratu aplikazioa instalatzea edo hasierako pantailara gehitzea. | Elixe «Instalar aplicación» ou «Engadir á pantalla de inicio».
+Pulsa el icono de instalar, a la derecha de la barra de direcciones. | Prem la icona d'instal·lar, a la dreta de la barra d'adreces. | Sakatu instalatzeko ikonoa, helbide-barraren eskuinean. | Preme a icona de instalar, á dereita da barra de enderezos.
+Confirma con «Instalar». | Confirma-ho amb «Instal·la». | Berretsi instalazioa. | Confirma con «Instalar».
+En un Mac también puedes usar Safari: menú Archivo, «Añadir al Dock». | En un Mac també pots fer servir el Safari: menú Fitxer, «Afegeix al Dock». | Mac batean Safari ere erabil dezakezu: Fitxategia menua, Dock-era gehitu. | Nun Mac tamén podes usar Safari: menú Ficheiro, «Engadir ao Dock».
+Pintando la rayuela… | Pintant la xarranca… | Txingoa margotzen… | Pintando a mariola…
+Sacando punta a los lápices… | Fent punta als llapis… | Arkatzak zorrozten… | Afiando os lapis…
+Abriendo la puerta del cole… | Obrint la porta de l'escola… | Eskolako atea irekitzen… | Abrindo a porta do cole…
+¡Todo listo! | Tot a punt! | Dena prest! | Todo listo!
+Cargando Recreo | Carregant Recreo | Recreo kargatzen | Cargando Recreo
+Gana estrellas o repasa tus fallos para conseguir pinceladas. | Guanya estrelles o repassa els teus errors per aconseguir pinzellades. | Irabazi izarrak edo errepasatu zure akatsak pintzelkadak lortzeko. | Gaña estrelas ou repasa os teus erros para conseguir pinceladas.
+Color | Color | Kolorea | Cor
+Colores | Colors | Koloreak | Cores
+Color mágico | Color màgic | Kolore magikoa | Cor máxica
+Juega con las palabras y los mapas de tu curso. | Juga amb les paraules i els mapes del teu curs. | Jolastu zure mailako hitzekin eta mapekin. | Xoga coas palabras e os mapas do teu curso.
+Cada dos juegos terminados ganas una pincelada para tu cuadro. | Cada dos jocs acabats guanyes una pinzellada per al teu quadre. | Bi joko amaitzean pintzelkada bat irabazten duzu zure koadrorako. | Cada dous xogos rematados gañas unha pincelada para o teu cadro.
+Ahorcado | Penjat | Urkatua | Aforcado
+Adivina la palabra antes de que se escapen los globos | Endevina la paraula abans que s'escapin els globus | Asmatu hitza globoek ihes egin aurretik | Adiviña a palabra antes de que escapen os globos
+Sopa de letras | Sopa de lletres | Letra-zopa | Sopa de letras
+Busca palabras escondidas | Busca paraules amagades | Bilatu ezkutatutako hitzak | Busca palabras agochadas
+Parejas | Parelles | Bikoteak | Parellas
+Encuentra las cartas que van juntas | Troba les cartes que van juntes | Aurkitu elkarrekin doazen kartak | Atopa as cartas que van xuntas
+Puzle del mapa | Puzle del mapa | Maparen puzzlea | Puzzle do mapa
+Coloca cada territorio en su sitio | Col·loca cada territori al seu lloc | Jarri lurralde bakoitza bere lekuan | Coloca cada territorio no seu sitio
+Rompecabezas | Trencaclosques | Puzzlea | Crebacabezas
+Coloca las piezas del dibujo | Col·loca les peces del dibuix | Jarri marrazkiaren piezak | Coloca as pezas do debuxo
+Toca las letras. Si fallas, se escapa un globo. | Toca les lletres. Si t'equivoques, s'escapa un globus. | Ukitu letrak. Huts egiten baduzu, globo batek ihes egiten du. | Toca as letras. Se fallas, escapa un globo.
+Quedan # globos | Queden # globus | # globo geratzen dira | Quedan # globos
+Arrastra de la primera letra a la última. Toca una pista para ver la palabra. | Arrossega de la primera lletra a l'última. Toca una pista per veure la paraula. | Arrastatu lehen letratik azkenera. Ukitu pista bat hitza ikusteko. | Arrastra da primeira letra á última. Toca unha pista para ver a palabra.
+Arrastra desde la primera letra hasta la última. | Arrossega des de la primera lletra fins a l'última. | Arrastatu lehen letratik azkenera. | Arrastra desde a primeira letra ata a última.
+Da la vuelta a dos cartas que vayan juntas. | Gira dues cartes que vagin juntes. | Eman buelta elkarrekin doazen bi kartari. | Dálles a volta a dúas cartas que vaian xuntas.
+Busca los dibujos iguales. | Busca els dibuixos iguals. | Bilatu marrazki berdinak. | Busca os debuxos iguais.
+Arrastra una pieza sobre otra para cambiarlas de sitio. | Arrossega una peça sobre una altra per canviar-les de lloc. | Arrastatu pieza bat beste baten gainera lekuz aldatzeko. | Arrastra unha peza sobre outra para cambialas de sitio.
+Arrastra las piezas para hacer el dibujo. | Arrossega les peces per fer el dibuix. | Arrastatu piezak marrazkia osatzeko. | Arrastra as pezas para facer o debuxo.
+Coloca las comunidades autónomas en el mapa. | Col·loca les comunitats autònomes al mapa. | Jarri autonomia erkidegoak mapan. | Coloca as comunidades autónomas no mapa.
+Coloca los países en el mapa de Europa. | Col·loca els països al mapa d'Europa. | Jarri herrialdeak Europako mapan. | Coloca os países no mapa de Europa.
+Coloca los continentes en el mapa. | Col·loca els continents al mapa. | Jarri kontinenteak mapan. | Coloca os continentes no mapa.
+Ahí no es. Prueba otra vez. | Aquí no és. Torna-ho a provar. | Hor ez da. Saiatu berriro. | Aí non é. Proba outra vez.
+¡La has adivinado! | L'has endevinada! | Asmatu duzu! | Adiviñáchela!
+Se han escapado los globos | S'han escapat els globus | Globoek ihes egin dute | Escaparon os globos
+No pasa nada: ahora ya conoces la palabra. | No passa res: ara ja coneixes la paraula. | Ez da ezer gertatzen: orain badakizu hitza. | Non pasa nada: agora xa coñeces a palabra.
+¡Las has encontrado todas! | Les has trobat totes! | Guztiak aurkitu dituzu! | Atopáchelas todas!
+¡Todas emparejadas! | Totes aparellades! | Guztiak bikoteka! | Todas emparelladas!
+¡Mapa completado! | Mapa completat! | Mapa osatuta! | Mapa completado!
+¡Rompecabezas terminado! | Trencaclosques acabat! | Puzzlea amaituta! | Crebacabezas rematado!
+{}. Aquí no hay estrellas ni puntos: repasa lo que quieras, en el orden que quieras. | {}. Aquí no hi ha estrelles ni punts: repassa el que vulguis, en l'ordre que vulguis. | {}. Hemen ez dago izarrik ezta punturik ere: errepasatu nahi duzuna, nahi duzun ordenan. | {}. Aquí non hai estrelas nin puntos: repasa o que queiras, na orde que queiras.
+Asignaturas | Assignatures | Irakasgaiak | Materias
+Más cosas | Més coses | Gauza gehiago | Máis cousas
+Apuntes | Apunts | Apunteak | Apuntes
+Tarjetas | Targetes | Txartelak | Tarxetas
+Preguntas sin prisa | Preguntes sense pressa | Galderak presarik gabe | Preguntas sen présa
+Preguntas y respuestas | Preguntes i respostes | Galderak eta erantzunak | Preguntas e respostas
+Lo que va junto | El que va junt | Elkarrekin doana | O que vai xunto
+Para clasificar | Per classificar | Sailkatzeko | Para clasificar
+En orden | En ordre | Ordenan | En orde
+Conceptos | Conceptes | Kontzeptuak | Conceptos
+Mapas mudos | Mapes muts | Mapa mutuak | Mapas mudos
+Mapas mentales | Mapes mentals | Mapa mentalak | Mapas mentais
+Mapas y siluetas | Mapes i siluetes | Mapak eta siluetak | Mapas e siluetas
+Adivina la silueta | Endevina la silueta | Asmatu silueta | Adiviña a silueta
+Ríos, lagos, montañas, provincias y países | Rius, llacs, muntanyes, províncies i països | Ibaiak, lakuak, mendiak, probintziak eta herrialdeak | Ríos, lagos, montañas, provincias e países
+Las ideas de cada tema, de un vistazo | Les idees de cada tema, d'un cop d'ull | Gai bakoitzaren ideiak, begiratu batean | As ideas de cada tema, dunha ollada
+Comunidades, países, animales y cosas | Comunitats, països, animals i coses | Erkidegoak, herrialdeak, animaliak eta gauzak | Comunidades, países, animais e cousas
+Animales y cosas | Animals i coses | Animaliak eta gauzak | Animais e cousas
+Toca un dibujo y escucha cómo se llama | Toca un dibuix i escolta com es diu | Ukitu marrazki bat eta entzun nola deitzen den | Toca un debuxo e escoita como se chama
+Piensa la respuesta y toca la pregunta para comprobarla. | Pensa la resposta i toca la pregunta per comprovar-la. | Pentsatu erantzuna eta ukitu galdera egiaztatzeko. | Pensa a resposta e toca a pregunta para comprobala.
+Toca la tarjeta para darle la vuelta. | Toca la targeta per girar-la. | Ukitu txartela buelta emateko. | Toca a tarxeta para darlle a volta.
+Otra silueta | Una altra silueta | Beste silueta bat | Outra silueta
+¿Qué dibujo es? | Quin dibuix és? | Zein marrazki da? | Que debuxo é?
+¿Qué país es? | Quin país és? | Zein herrialde da? | Que país é?
+Empezar de nuevo | Torna a començar | Hasi berriro | Empezar de novo
+Imprimir en blanco | Imprimeix en blanc | Inprimatu zurian | Imprimir en branco
+Ver los nombres | Mostra els noms | Ikusi izenak | Ver os nomes
+Ocultar los nombres | Amaga els noms | Ezkutatu izenak | Ocultar os nomes
+Ponme a prueba | Posa'm a prova | Proban jarri | Ponme a proba
+Poner nombres | Posa noms | Jarri izenak | Pór nomes
+Colocar las ideas | Col·loca les idees | Jarri ideiak | Colocar as ideas
+¡Mapa completo! | Mapa complet! | Mapa osatuta! | Mapa completo!
+Tema repasado | Tema repassat | Gaia errepasatuta | Tema repasado
+Has contestado bien las # preguntas. Vuelve cuando quieras. | Has contestat bé les # preguntes. Torna quan vulguis. | # galderak ondo erantzun dituzu. Itzuli nahi duzunean. | Contestaches ben as # preguntas. Volve cando queiras.
+Seguir estudiando | Continua estudiant | Jarraitu ikasten | Seguir estudando
+# de # aprendidas | # de # apreses | #/# ikasita | # de # aprendidas
+No se ha podido cargar esta parte. | No s'ha pogut carregar aquesta part. | Ezin izan da zati hau kargatu. | Non se puido cargar esta parte.
+No se ha podido cargar esta parte. Comprueba la conexión y vuelve a tocar. | No s'ha pogut carregar aquesta part. Comprova la connexió i torna a tocar. | Ezin izan da zati hau kargatu. Egiaztatu konexioa eta ukitu berriro. | Non se puido cargar esta parte. Comproba a conexión e volve tocar.
+Carta # | Carta # | #. karta | Carta #
+Pieza # | Peça # | #. pieza | Peza #
+Modelo | Model | Eredua | Modelo
+Parte # | Part # | #. zatia | Parte #
+Anterior | Anterior | Aurrekoa | Anterior
+# letras | # lletres | # letra | # letras
+{}: {} | {}: {} | {}: {} | {}: {}

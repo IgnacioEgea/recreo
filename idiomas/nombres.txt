@@ -1,0 +1,226 @@
+// Cómo se llama cada dibujo (ver nombres.js): castellano | català | euskara | galego
+la pelota | la pilota | pilota | a pelota
+la silla | la cadira | aulkia | a cadeira
+la cama | el llit | ohea | a cama
+la llave | la clau | giltza | a chave
+la mesa | la taula | mahaia | a mesa
+la mochila | la motxilla | motxila | a mochila
+la vela | l'espelma | kandela | a vela
+la leche | la llet | esnea | o leite
+la bici | la bici | bizikleta | a bici
+la guitarra | la guitarra | gitarra | a guitarra
+la bombilla | la bombeta | bonbilla | a lámpada
+la luna llena | la lluna plena | ilargi betea | a lúa chea
+la ola | l'onada | olatua | a onda
+la camiseta | la samarreta | kamiseta | a camiseta
+la zanahoria | la pastanaga | azenarioa | a cenoria
+la carta | la carta | gutuna | a carta
+la casa | la casa | etxea | a casa
+la lluvia | la pluja | euria | a chuvia
+la rueda | la roda | gurpila | a roda
+la nieve | la neu | elurra | a neve
+la playa | la platja | hondartza | a praia
+la corona | la corona | koroa | a coroa
+la montaña | la muntanya | mendia | a montaña
+la ciudad | la ciutat | hiria | a cidade
+la campana | la campana | kanpaia | a campá
+la planta | la planta | landarea | a planta
+la cueva | la cova | kobazuloa | a cova
+la gota | la gota | tanta | a gota
+la luna nueva | la lluna nova | ilargi berria | a lúa nova
+la media luna | la mitja lluna | ilargi erdia | a media lúa
+la luna creciente | la lluna creixent | ilgora | a lúa crecente
+el tren | el tren | trena | o tren
+el coche | el cotxe | autoa | o coche
+el pan | el pa | ogia | o pan
+el zapato | la sabata | zapata | o zapato
+el lápiz | el llapis | arkatza | o lapis
+el sol | el sol | eguzkia | o sol
+el hospital | l'hospital | ospitalea | o hospital
+el dinosaurio | el dinosaure | dinosauroa | o dinosauro
+el libro | el llibre | liburua | o libro
+el gorro | el gorro | txanoa | o gorro
+el velero | el veler | belaontzia | o veleiro
+el avión | l'avió | hegazkina | o avión
+el plátano | el plàtan | platanoa | o plátano
+el helado | el gelat | izozkia | o xeado
+el móvil | el mòbil | mugikorra | o móbil
+el autobús | l'autobús | autobusa | o autobús
+el huevo | l'ou | arrautza | o ovo
+el tractor | el tractor | traktorea | o tractor
+el colegio | l'escola | eskola | o colexio
+el castillo | el castell | gaztelua | o castelo
+el teatro | el teatre | antzokia | o teatro
+el cactus | el cactus | kaktusa | o cacto
+el paraguas | el paraigua | aterkia | o paraugas
+el fuego | el foc | sua | o lume
+el tambor | el tambor | danborra | o tambor
+el casco de bombero | el casc de bomber | suhiltzaile kaskoa | o casco de bombeiro
+el molino | el molí | errota | o muíño
+el corazón | el cor | bihotza | o corazón
+el cepillo | el raspall | eskuila | o cepillo
+el jabón | el sabó | xaboia | o xabón
+el otoño | la tardor | udazkena | o outono
+el cubito de hielo | el glaçó | izotz kuboa | o cubiño de xeo
+el semáforo | el semàfor | semaforoa | o semáforo
+el vaso lleno | el got ple | edalontzi betea | o vaso cheo
+el vaso vacío | el got buit | edalontzi hutsa | o vaso baleiro
+el vaso por la mitad | el got a mitges | edalontzi erdi betea | o vaso pola metade
+el casco de la bici | el casc de la bici | bizikletako kaskoa | o casco da bici
+las tijeras | les tisores | guraizeak | as tesoiras
+las pirámides | les piràmides | piramideak | as pirámides
+la cara alegre | la cara alegre | aurpegi alaia | a cara alegre
+la cara triste | la cara trista | aurpegi tristea | a cara triste
+la cara enfadada | la cara enfadada | aurpegi haserrea | a cara enfadada
+la cara de miedo | la cara de por | beldur aurpegia | a cara de medo
+el plato vacío | el plat buit | plater hutsa | o prato baleiro
+la torre de un bloque | la torre d'un bloc | bloke bateko dorrea | a torre dun bloque
+el contenedor azul | el contenidor blau | edukiontzi urdina | o colector azul
+el contenedor verde | el contenidor verd | edukiontzi berdea | o colector verde
+el contenedor amarillo | el contenidor groc | edukiontzi horia | o colector amarelo
+el contenedor marrón | el contenidor marró | edukiontzi marroia | o colector marrón
+la pelota grande | la pilota gran | pilota handia | a pelota grande
+la pelota mediana | la pilota mitjana | pilota ertaina | a pelota mediana
+la pelota pequeña | la pilota petita | pilota txikia | a pelota pequena
+la pelota dentro | la pilota a dins | pilota barruan | a pelota dentro
+la pelota fuera | la pilota a fora | pilota kanpoan | a pelota fóra
+la pelota encima | la pilota a sobre | pilota gainean | a pelota enriba
+la pelota debajo | la pilota a sota | pilota azpian | a pelota debaixo
+la pelota al lado | la pilota al costat | pilota ondoan | a pelota ao lado
+la moneda de # euro | la moneda de # euro | euro #eko txanpona | a moeda de # euro
+la moneda de # euros | la moneda de # euros | # euroko txanpona | a moeda de # euros
+el reloj que marca las # en punto | el rellotge que marca les # en punt | #ak puntuan markatzen dituen erlojua | o reloxo que marca as # en punto
+el reloj que marca la # en punto | el rellotge que marca la # en punt | ordu #a markatzen duen erlojua | o reloxo que marca a # en punto
+el reloj que marca las # y media | el rellotge que marca dos quarts | # eta erdiak markatzen dituen erlojua | o reloxo que marca as # e media
+la flecha hacia arriba | la fletxa cap amunt | gorako gezia | a frecha cara arriba
+la flecha hacia abajo | la fletxa cap avall | beherako gezia | a frecha cara abaixo
+la flecha hacia la derecha | la fletxa cap a la dreta | eskuinerako gezia | a frecha cara á dereita
+la flecha hacia la izquierda | la fletxa cap a l'esquerra | ezkerrerako gezia | a frecha cara á esquerda
+la mitad | la meitat | erdia | a metade
+un cuarto | un quart | laurdena | un cuarto
+dos tercios | dos terços | bi heren | dous terzos
+tres cuartos | tres quarts | hiru laurden | tres cuartos
+la vaca | la vaca | behia | a vaca
+el perro | el gos | txakurra | o can
+el gato | el gat | katua | o gato
+la oveja | l'ovella | ardia | a ovella
+el pato | l'ànec | ahatea | o parrulo
+el cerdo | el porc | txerria | o porco
+la gallina | la gallina | oiloa | a galiña
+el caballo | el cavall | zaldia | o cabalo
+el pájaro | l'ocell | txoria | o paxaro
+la serpiente | la serp | sugea | a serpe
+la araña | l'aranya | armiarma | a araña
+la tortuga | la tortuga | dortoka | a tartaruga
+el león | el lleó | lehoia | o león
+la rana | la granota | igela | a ra
+el elefante | l'elefant | elefantea | o elefante
+la abeja | l'abella | erlea | a abella
+el pez | el peix | arraina | o peixe
+la mariposa | la papallona | tximeleta | a bolboreta
+el árbol | l'arbre | zuhaitza | a árbore
+la flor | la flor | lorea | a flor
+la seta | el bolet | perretxikoa | o cogomelo
+el ojo | l'ull | begia | o ollo
+la nariz | el nas | sudurra | o nariz
+la mano | la mà | eskua | a man
+la oreja | l'orella | belarria | a orella
+el bebé | el bebè | haurtxoa | o bebé
+la abuela | l'àvia | amona | a avoa
+la niña | la nena | neska | a nena
+el globo rojo | el globus vermell | globo gorria | o globo vermello
+el globo azul | el globus blau | globo urdina | o globo azul
+el globo amarillo | el globus groc | globo horia | o globo amarelo
+el globo verde | el globus verd | globo berdea | o globo verde
+el globo naranja | el globus taronja | globo laranja | o globo laranxa
+el globo morado | el globus lila | globo morea | o globo morado
+el globo rosa | el globus rosa | globo arrosa | o globo rosa
+el globo marrón | el globus marró | globo marroia | o globo marrón
+el globo negro | el globus negre | globo beltza | o globo negro
+el globo blanco | el globus blanc | globo zuria | o globo branco
+el círculo | el cercle | zirkulua | o círculo
+el triángulo | el triangle | triangelua | o triángulo
+el cuadrado | el quadrat | karratua | o cadrado
+el rectángulo | el rectangle | laukizuzena | o rectángulo
+el pentágono | el pentàgon | pentagonoa | o pentágono
+el hexágono | l'hexàgon | hexagonoa | o hexágono
+el cubo | el cub | kuboa | o cubo
+el cilindro | el cilindre | zilindroa | o cilindro
+el cono | el con | konoa | o cono
+la esfera | l'esfera | esfera | a esfera
+la pirámide | la piràmide | piramidea | a pirámide
+el cero | el zero | zeroa | o cero
+el uno | l'u | bata | o un
+el dos | el dos | bia | o dous
+el tres | el tres | hirua | o tres
+el cuatro | el quatre | laua | o catro
+el cinco | el cinc | bosta | o cinco
+el seis | el sis | seia | o seis
+el siete | el set | zazpia | o sete
+el ocho | el vuit | zortzia | o oito
+el nueve | el nou | bederatzia | o nove
+el diez | el deu | hamarra | o dez
+una manzana | una poma | sagar bat | unha mazá
+una estrella | una estrella | izar bat | unha estrela
+un pez | un peix | arrain bat | un peixe
+una flor | una flor | lore bat | unha flor
+el plato con una manzana | el plat amb una poma | sagar bat duen platera | o prato con unha mazá
+dos manzanas | dues pomes | bi sagar | dúas mazás
+dos estrellas | dues estrelles | bi izar | dúas estrelas
+dos peces | dos peixos | bi arrain | dous peixes
+dos flores | dues flors | bi lore | dúas flores
+el plato con dos manzanas | el plat amb dues pomes | bi sagar dituen platera | o prato con dúas mazás
+la torre de dos bloques | la torre de dos blocs | bi blokeko dorrea | a torre de dous bloques
+tres manzanas | tres pomes | hiru sagar | tres mazás
+tres estrellas | tres estrelles | hiru izar | tres estrelas
+tres peces | tres peixos | hiru arrain | tres peixes
+tres flores | tres flors | hiru lore | tres flores
+el plato con tres manzanas | el plat amb tres pomes | hiru sagar dituen platera | o prato con tres mazás
+la torre de tres bloques | la torre de tres blocs | hiru blokeko dorrea | a torre de tres bloques
+cuatro manzanas | quatre pomes | lau sagar | catro mazás
+cuatro estrellas | quatre estrelles | lau izar | catro estrelas
+cuatro peces | quatre peixos | lau arrain | catro peixes
+cuatro flores | quatre flors | lau lore | catro flores
+el plato con cuatro manzanas | el plat amb quatre pomes | lau sagar dituen platera | o prato con catro mazás
+la torre de cuatro bloques | la torre de quatre blocs | lau blokeko dorrea | a torre de catro bloques
+cinco manzanas | cinc pomes | bost sagar | cinco mazás
+cinco estrellas | cinc estrelles | bost izar | cinco estrelas
+cinco peces | cinc peixos | bost arrain | cinco peixes
+cinco flores | cinc flors | bost lore | cinco flores
+el plato con cinco manzanas | el plat amb cinc pomes | bost sagar dituen platera | o prato con cinco mazás
+la torre de cinco bloques | la torre de cinc blocs | bost blokeko dorrea | a torre de cinco bloques
+seis manzanas | sis pomes | sei sagar | seis mazás
+seis estrellas | sis estrelles | sei izar | seis estrelas
+seis peces | sis peixos | sei arrain | seis peixes
+seis flores | sis flors | sei lore | seis flores
+el plato con seis manzanas | el plat amb sis pomes | sei sagar dituen platera | o prato con seis mazás
+la torre de seis bloques | la torre de sis blocs | sei blokeko dorrea | a torre de seis bloques
+siete manzanas | set pomes | zazpi sagar | sete mazás
+siete estrellas | set estrelles | zazpi izar | sete estrelas
+siete peces | set peixos | zazpi arrain | sete peixes
+siete flores | set flors | zazpi lore | sete flores
+el plato con siete manzanas | el plat amb set pomes | zazpi sagar dituen platera | o prato con sete mazás
+la torre de siete bloques | la torre de set blocs | zazpi blokeko dorrea | a torre de sete bloques
+ocho manzanas | vuit pomes | zortzi sagar | oito mazás
+ocho estrellas | vuit estrelles | zortzi izar | oito estrelas
+ocho peces | vuit peixos | zortzi arrain | oito peixes
+ocho flores | vuit flors | zortzi lore | oito flores
+el plato con ocho manzanas | el plat amb vuit pomes | zortzi sagar dituen platera | o prato con oito mazás
+la torre de ocho bloques | la torre de vuit blocs | zortzi blokeko dorrea | a torre de oito bloques
+nueve manzanas | nou pomes | bederatzi sagar | nove mazás
+nueve estrellas | nou estrelles | bederatzi izar | nove estrelas
+nueve peces | nou peixos | bederatzi arrain | nove peixes
+nueve flores | nou flors | bederatzi lore | nove flores
+el plato con nueve manzanas | el plat amb nou pomes | bederatzi sagar dituen platera | o prato con nove mazás
+la torre de nueve bloques | la torre de nou blocs | bederatzi blokeko dorrea | a torre de nove bloques
+diez manzanas | deu pomes | hamar sagar | dez mazás
+diez estrellas | deu estrelles | hamar izar | dez estrelas
+diez peces | deu peixos | hamar arrain | dez peixes
+diez flores | deu flors | hamar lore | dez flores
+el plato con diez manzanas | el plat amb deu pomes | hamar sagar dituen platera | o prato con dez mazás
+la torre de diez bloques | la torre de deu blocs | hamar blokeko dorrea | a torre de dez bloques
+el primer vagón | el primer vagó | lehen bagoia | o primeiro vagón
+el segundo vagón | el segon vagó | bigarren bagoia | o segundo vagón
+el tercer vagón | el tercer vagó | hirugarren bagoia | o terceiro vagón
+el cuarto vagón | el quart vagó | laugarren bagoia | o cuarto vagón
+el quinto vagón | el cinquè vagó | bosgarren bagoia | o quinto vagón

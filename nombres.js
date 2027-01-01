@@ -16,7 +16,7 @@ const NOMBRES = (() => {
     plato: v => +v ? 'el plato con ' + NUM[v].replace(/^uno$/, 'una') + (+v === 1 ? ' manzana' : ' manzanas') : 'el plato vacío', num: v => 'el ' + NUM[v], globo: v => 'el globo ' + COLOR[v], torre: v => 'la torre de ' + (+v === 1 ? 'un bloque' : NUM[v] + ' bloques'),
     billete: v => 'el billete de ' + v + ' euros', moneda: v => 'la moneda de ' + v + (+v === 1 ? ' euro' : ' euros'), contenedor: v => 'el contenedor ' + v.replace('marron', 'marrón'),
     cuerpo: v => ({ esfera: 'la esfera', cubo: 'el cubo', cono: 'el cono', cilindro: 'el cilindro', piramide: 'la pirámide' })[v],
-    flecha: v => 'la flecha hacia ' + (/a$/.test(v) ? 'la ' : '') + v, letra: v => 'la letra ' + v, palabra: v => 'la palabra «' + v.toLowerCase() + '»',
+    flecha: v => 'la flecha hacia ' + (/(ch|d)a$/.test(v) ? 'la ' : '') + v, letra: v => 'la letra ' + v, palabra: v => 'la palabra «' + v.toLowerCase() + '»',
     vagon: v => 'el ' + ['', 'primer', 'segundo', 'tercer', 'cuarto', 'quinto'][v] + ' vagón', tam: v => 'la pelota ' + ({ 84: 'grande', 50: 'mediana', 26: 'pequeña' })[v],
     reloj: v => { const [h, min] = v.split(':').map(Number); return 'el reloj que marca ' + (h === 1 ? 'la 1' : 'las ' + h) + (min === 30 ? ' y media' : min ? ' y ' + min : ' en punto'); },
     frac: v => ({ '1:2': 'la mitad', '1:4': 'un cuarto', '2:3': 'dos tercios', '3:4': 'tres cuartos' })[v],

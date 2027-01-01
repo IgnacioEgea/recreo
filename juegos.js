@@ -76,7 +76,10 @@ const JUEGOS = ({ pintar, esc, yo, sonar, guardar, decir, ayuda }) => {
     const linea = (a, b) => { const df = b[0] - a[0], dc = b[1] - a[1], n = Math.max(Math.abs(df), Math.abs(dc)); if (df && dc && Math.abs(df) !== Math.abs(dc)) return [a]; return Array.from({ length: n + 1 }, (_, i) => [a[0] + Math.sign(df) * i, a[1] + Math.sign(dc) * i]); };
     const marca = l => { todos('.rejilla .en').forEach(x => x.classList.remove('en')); l.forEach(c => celda(c).classList.add('en')); };
     const acaba = (a, b) => {
-      const igual = (x, y) => x[0] === y[0] && x[1] === y[1], i = P.findIndex(p => !p.ya && (igual(p.a, a) && igual(p.b, b) || igual(p.a, b) && igual(p.b, a))); marca([]);
+      const igual = (x, y) => x[0] === y[0] && x[1] === y[1]; let i = P.findIndex(p => !p.ya && (igual(p.a, a) && igual(p.b, b) || igual(p.a, b) && igual(p.b, a)));
+      // La misma palabra puede salir también por casualidad en otro sitio: vale igual.
+      if (i < 0) { const s = linea(a, b).map(([f, c]) => G[f][c]), d = s.join(''), v = s.reverse().join(''); i = P.findIndex(p => !p.ya && [d, v].includes(limpia(p.t))); if (i >= 0) Object.assign(P[i], { a, b }); }
+      marca([]);
       if (i < 0) return nota(false); const p = P[i]; p.ya = true; quedan--; nota(true); linea(p.a, p.b).forEach(c => { const x = celda(c); x.classList.add('hallada'); x.style.setProperty('--c', ['#ffd034', '#8fdcb0', '#ffb8a3', '#a9d8ff', '#dcc2f5', '#ffc6da'][i]); });
       const li = $(`[data-p="${i}"]`); li.classList.add('ya'); li.querySelector('b').textContent = p.t;
       if (!quedan) fin('sopa', '¡Las has encontrado todas!', '', P.filter(p => p.def).map(p => [p.t, p.def]));
