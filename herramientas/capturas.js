@@ -8,7 +8,7 @@ const abre=async(w,h,s,etapa)=>{const p=await b.newPage({viewport:{width:w,heigh
 await p.addInitScript(([etapa,niveles])=>{sessionStorage.recreoIntro=1;localStorage['recreo-v1']=JSON.stringify({nombre:'Vera',avatar:'zorro',etapa,niveles,sonido:true})},[etapa,niveles]);await p.goto(URL);await p.waitForTimeout(900);await p.addStyleTag({content:'[data-ir=app],[data-ir=descargar],#bajar{display:none!important}'});return p};
 const pulsa=async(p,d)=>{await p.evaluate(d=>{const[k,v]=d.split(':'),x=document.createElement('button');x.dataset[k]=v;document.body.append(x);x.click();x.remove()},d);await p.waitForTimeout(700)};
 await Promise.all(Object.entries(TAM).map(async([f,[w,h,s]])=>{for(const[i,[c,ir,...mas]]of PASOS.entries()){const p=await abre(w,h,s,c);
-if(ir=='mudo'){await pulsa(p,'ir:estudio');for(const t of['Mapas mudos','Comunidades']){await p.evaluate(t=>{const b=[...document.querySelectorAll('main button')].find(b=>b.innerText.includes(t));if(b)b.click();else console.log('falta',t)},t);await p.waitForTimeout(900)}}
+if(ir=='mudo'){await pulsa(p,'ir:estudio');for(const t of['Mapas','España','Comunidades']){await p.evaluate(t=>{const b=[...document.querySelectorAll('main button')].find(b=>b.innerText.trim().startsWith(t));if(b)b.click();else console.log('falta',t)},t);await p.waitForTimeout(900)}}
 else if(ir!='menu')await pulsa(p,'ir:'+ir);
 for(const m of mas)await pulsa(p,m);
 await p.screenshot({path:path.join(R,`${f}-${i+1}.png`)});await p.close()}}));
