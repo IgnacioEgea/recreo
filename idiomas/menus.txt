@@ -384,3 +384,147 @@ Parte # | Part # | #. zatia | Parte #
 Anterior | Anterior | Aurrekoa | Anterior
 # letras | # lletres | # letra | # letras
 {}: {} | {}: {} | {}: {} | {}: {}
+// Diseño para mayores, jugadores y edad
+Jugadores | Jugadors | Jokalariak | Xogadores
+¿Quién juega? | Qui juga? | Nork jokatuko du? | Quen xoga?
+Jugando ahora | Jugant ara | Orain jokatzen | Xogando agora
+Nuevo jugador | Nou jugador | Jokalari berria | Novo xogador
+Cada jugador guarda sus estrellas, su curso y su diseño en este dispositivo. | Cada jugador desa les seves estrelles, el seu curs i el seu disseny en aquest dispositiu. | Jokalari bakoitzak bere izarrak, ikasturtea eta diseinua gordetzen ditu gailu honetan. | Cada xogador garda as súas estrelas, o seu curso e o seu deseño neste dispositivo.
+Quitar | Treure | Kendu | Quitar
+Tu edad | La teva edat | Zure adina | A túa idade
+Años | Anys | Urteak | Anos
+Diseño del juego | Disseny del joc | Jokoaren diseinua | Deseño do xogo
+Patio | Pati | Patioa | Patio
+Noche | Nit | Gaua | Noite
+Para peques | Per a petits | Txikientzat | Para pequenos
+Para mayores | Per a grans | Nagusientzat | Para maiores
+Mi perfil | El meu perfil | Nire profila | O meu perfil
+Personaje, nombre, edad y diseño | Personatge, nom, edat i disseny | Pertsonaia, izena, adina eta diseinua | Personaxe, nome, idade e deseño
+Cambiar de jugador | Canviar de jugador | Jokalaria aldatu | Cambiar de xogador
+Cambiar mis datos | Canviar les meves dades | Nire datuak aldatu | Cambiar os meus datos
+Cambiar curso | Canviar de curs | Ikasturtea aldatu | Cambiar curso
+Silenciar: {} | Silenciar: {} | Isilarazi: {} | Silenciar: {}
+Activar: {} | Activar: {} | Aktibatu: {} | Activar: {}
+Empezar | Començar | Hasi | Comezar
+Ver la pregunta anterior | Veure la pregunta anterior | Aurreko galdera ikusi | Ver a pregunta anterior
+Tu respuesta | La teva resposta | Zure erantzuna | A túa resposta
+Correcta | Correcta | Zuzena | Correcta
+Muy buen resultado. | Molt bon resultat. | Oso emaitza ona. | Moi bo resultado.
+Nivel superado. | Nivell superat. | Maila gaindituta. | Nivel superado.
+Pleno: todas correctas. | Ple: totes correctes. | Dena zuzen. | Pleno: todas correctas.
+Aún no. Mira abajo lo que ha fallado y vuelve a intentarlo. | Encara no. Mira a baix què ha fallat i torna-ho a provar. | Oraindik ez. Begiratu behean zer huts egin duzun eta saiatu berriro. | Aínda non. Mira abaixo o que fallou e volve intentalo.
+Apuntes, tarjetas y mapas, sin puntos | Apunts, targetes i mapes, sense punts | Apunteak, txartelak eta mapak, punturik gabe | Apuntamentos, tarxetas e mapas, sen puntos
+León | Lleó | Lehoia | León
+Tigre | Tigre | Tigrea | Tigre
+Perro | Gos | Txakurra | Can
+Pájaro | Ocell | Txoria | Paxaro
+Pingüino | Pingüí | Pinguinoa | Pingüín
+Elefante | Elefant | Elefantea | Elefante
+// Estudiar y juegos
+# de # temas | # de # temes | # / # gai | # de # temas
+Sigue por donde ibas | Continua on eres | Jarraitu utzi zenuen lekutik | Segue por onde ías
+Láminas | Làmines | Irudiak | Láminas
+Mapas | Mapes | Mapak | Mapas
+Países, ríos, montañas y ciudades | Països, rius, muntanyes i ciutats | Herrialdeak, ibaiak, mendiak eta hiriak | Países, ríos, montañas e cidades
+Cuerpo humano | Cos humà | Giza gorputza | Corpo humano
+El cuerpo humano | El cos humà | Giza gorputza | O corpo humano
+El cuerpo | El cos | Gorputza | O corpo
+Cuerpo | Cos | Gorputza | Corpo
+Huesos, órganos y partes | Ossos, òrgans i parts | Hezurrak, organoak eta atalak | Ósos, órganos e partes
+Las partes del cuerpo | Les parts del cos | Gorputzaren atalak | As partes do corpo
+Cabeza, brazos, piernas y cara | Cap, braços, cames i cara | Burua, besoak, hankak eta aurpegia | Cabeza, brazos, pernas e cara
+El esqueleto | L'esquelet | Hezurdura | O esqueleto
+Los huesos, con la mano y el pie ampliados | Els ossos, amb la mà i el peu ampliats | Hezurrak, eskua eta oina handituta | Os ósos, coa man e o pé ampliados
+Los órganos | Els òrgans | Organoak | Os órganos
+Qué hay dentro y para qué sirve | Què hi ha a dins i per a què serveix | Zer dagoen barruan eta zertarako den | Que hai dentro e para que serve
+Mi cuerpo | El meu cos | Nire gorputza | O meu corpo
+Toca cada parte y escucha su nombre | Toca cada part i escolta el seu nom | Ukitu atal bakoitza eta entzun bere izena | Toca cada parte e escoita o seu nome
+Siluetas | Siluetes | Siluetak | Siluetas
+Adivina qué es por su forma | Endevina què és per la forma | Asmatu zer den formagatik | Adiviña que é pola súa forma
+Cada tema, de un vistazo | Cada tema, d'un cop d'ull | Gai bakoitza, begirada batean | Cada tema, dunha ollada
+Lee lo importante | Llegeix l'important | Irakurri garrantzitsuena | Le o importante
+Da la vuelta y comprueba | Gira-la i comprova | Buelta eman eta egiaztatu | Dálle a volta e comproba
+Preguntas | Preguntes | Galderak | Preguntas
+Sin prisa y sin puntos | Sense pressa i sense punts | Presarik eta punturik gabe | Sen présa e sen puntos
+Acercar | Apropar | Hurbildu | Achegar
+Alejar | Allunyar | Urrundu | Afastar
+Explorar | Explorar | Arakatu | Explorar
+Colocar | Col·locar | Kokatu | Colocar
+Encontrar | Trobar | Aurkitu | Atopar
+Poner nombres | Posar noms | Izenak jarri | Poñer nomes
+Ocultar nombres | Amagar noms | Izenak ezkutatu | Ocultar nomes
+Ver nombres | Veure noms | Izenak ikusi | Ver nomes
+Imprimir en blanco | Imprimir en blanc | Zuriz inprimatu | Imprimir en branco
+Mejor ronda: # % | Millor ronda: # % | Txandarik onena: % # | Mellor rolda: # %
+Toca una idea para saber más. | Toca una idea per saber-ne més. | Ukitu ideia bat gehiago jakiteko. | Toca unha idea para saber máis.
+Lleva cada idea a su rama. | Porta cada idea a la seva branca. | Eraman ideia bakoitza bere adarrera. | Leva cada idea á súa rama.
+¡Bien! Quedan #. | Bé! En queden #. | Ondo! # geratzen dira. | Ben! Quedan #.
+¡Mapa completo! | Mapa complet! | Mapa osatuta! | Mapa completo!
+Arrastra cada nombre a su sitio. | Arrossega cada nom al seu lloc. | Arrastatu izen bakoitza bere lekura. | Arrastra cada nome ao seu sitio.
+Toca una parte para saber cómo se llama y qué hace. | Toca una part per saber com es diu i què fa. | Ukitu atal bat izena eta zertarakoa jakiteko. | Toca unha parte para saber como se chama e que fai.
+Busca: {} | Busca: {} | Bilatu: {} | Busca: {}
+¡Bien! Busca: {} | Bé! Busca: {} | Ondo! Bilatu: {} | Ben! Busca: {}
+Eso es «{}». Busca: {}. | Això és «{}». Busca: {}. | Hori «{}» da. Bilatu: {}. | Iso é «{}». Busca: {}.
+Eso es {}. | Això és {}. | Hori {} da. | Iso é {}.
+«{}» no va ahí. | «{}» no va aquí. | «{}» ez doa hor. | «{}» non vai aí.
+¡Ronda terminada! | Ronda acabada! | Txanda amaituta! | Rolda rematada!
+¡Completo! Ya te lo sabes. | Complet! Ja t'ho saps. | Osatuta! Badakizu. | Completo! Xa o sabes.
+¡Perfecto! | Perfecte! | Ezin hobeto! | Perfecto!
+# de # a la primera. | # de # a la primera. | # / # lehenengoan. | # de # á primeira.
+# de # | # de # | # / # | # de #
+a la primera | a la primera | lehenengoan | á primeira
+Otra ronda | Una altra ronda | Beste txanda bat | Outra rolda
+Empezar de nuevo | Tornar a començar | Berriro hasi | Comezar de novo
+Encuentra y coloca cada lugar | Troba i col·loca cada lloc | Aurkitu eta kokatu leku bakoitza | Atopa e coloca cada lugar
+Pon cada nombre en su sitio | Posa cada nom al seu lloc | Jarri izen bakoitza bere lekuan | Pon cada nome no seu sitio
+Un minuto | Un minut | Minutu bat | Un minuto
+¿Verdadero o falso? Responde sin pararte | Cert o fals? Respon sense parar | Egia ala gezurra? Erantzun gelditu gabe | Verdadeiro ou falso? Responde sen parar
+¿Va esta definición con esta palabra? | Va aquesta definició amb aquesta paraula? | Definizio hau hitz honena da? | Vai esta definición con esta palabra?
+Verdadero | Cert | Egia | Verdadeiro
+Falso | Fals | Gezurra | Falso
+# aciertos | # encerts | # asmatu | # acertos
+# acierto | # encert | # asmatu | # acerto
+Tu mejor racha: # seguidos. | La teva millor ratxa: # seguits. | Zure bolada onena: # jarraian. | A túa mellor xeira: # seguidos.
+Cada partida salen palabras distintas. | A cada partida surten paraules diferents. | Partida bakoitzean hitz desberdinak ateratzen dira. | En cada partida saen palabras distintas.
+Pista | Pista | Pista | Pista
+Pista: la palabra lleva la letra {=}. | Pista: la paraula porta la lletra {=}. | Pista: hitzak {=} letra dauka. | Pista: a palabra leva a letra {=}.
+Arrastra por encima de cada palabra. Toca una pista para verla. | Arrossega per sobre de cada paraula. Toca una pista per veure-la. | Arrastatu hatza hitz bakoitzaren gainetik. Ukitu pista bat ikusteko. | Arrastra por riba de cada palabra. Toca unha pista para vela.
+// Partes del cuerpo (también en Infantil)
+Cabeza | Cap | Burua | Cabeza
+Brazo | Braç | Besoa | Brazo
+Mano | Mà | Eskua | Man
+Pierna | Cama | Hanka | Perna
+Pie | Peu | Oina | Pé
+Barriga | Panxa | Tripa | Barriga
+Pecho | Pit | Bularra | Peito
+Hombro | Espatlla | Sorbalda | Ombreiro
+Cuello | Coll | Lepoa | Pescozo
+Rodilla | Genoll | Belauna | Xeonllo
+Codo | Colze | Ukondoa | Cóbado
+Pelo | Cabells | Ilea | Pelo
+Ojos | Ulls | Begiak | Ollos
+Nariz | Nas | Sudurra | Nariz
+Boca | Boca | Ahoa | Boca
+Orejas | Orelles | Belarriak | Orellas
+Cejas | Celles | Bekainak | Cellas
+Mejillas | Galtes | Masailak | Meixelas
+Barbilla | Barbeta | Kokotsa | Queixo
+dentro está el cerebro. | a dins hi ha el cervell. | barruan garuna dago. | dentro está o cerebro.
+va del hombro a la mano. | va de l'espatlla a la mà. | sorbaldatik eskura doa. | vai do ombreiro á man.
+sirve para coger cosas. Tiene cinco dedos. | serveix per agafar coses. Té cinc dits. | gauzak hartzeko balio du. Bost hatz ditu. | serve para coller cousas. Ten cinco dedos.
+sirve para andar, correr y saltar. | serveix per caminar, córrer i saltar. | ibiltzeko, korrika egiteko eta salto egiteko balio du. | serve para andar, correr e saltar.
+nos sostiene cuando estamos de pie. | ens aguanta quan estem drets. | zutik gaudenean eusten digu. | sostennos cando estamos de pé.
+dentro está el estómago. | a dins hi ha l'estómac. | barruan urdaila dago. | dentro está o estómago.
+dentro están el corazón y los pulmones. | a dins hi ha el cor i els pulmons. | barruan bihotza eta birikak daude. | dentro están o corazón e os pulmóns.
+une el brazo con el cuerpo. | uneix el braç amb el cos. | besoa gorputzarekin lotzen du. | une o brazo co corpo.
+une la cabeza con el cuerpo. | uneix el cap amb el cos. | burua gorputzarekin lotzen du. | une a cabeza co corpo.
+sirve para doblar la pierna. | serveix per doblegar la cama. | hanka tolesteko balio du. | serve para dobrar a perna.
+sirve para doblar el brazo. | serveix per doblegar el braç. | besoa tolesteko balio du. | serve para dobrar o brazo.
+protege la cabeza del sol y del frío. | protegeix el cap del sol i del fred. | burua eguzkitik eta hotzetik babesten du. | protexe a cabeza do sol e do frío.
+sirven para ver. | serveixen per veure-hi. | ikusteko balio dute. | serven para ver.
+sirve para oler y respirar. | serveix per olorar i respirar. | usaintzeko eta arnasa hartzeko balio du. | serve para cheirar e respirar.
+sirve para comer y hablar. | serveix per menjar i parlar. | jateko eta hitz egiteko balio du. | serve para comer e falar.
+sirven para oír. | serveixen per sentir-hi. | entzuteko balio dute. | serven para oír.
+evitan que el sudor entre en los ojos. | eviten que la suor entri als ulls. | izerdia begietan sartzea eragozten dute. | evitan que a suor entre nos ollos.
+son los dos lados de la cara. | són els dos costats de la cara. | aurpegiaren bi aldeak dira. | son os dous lados da cara.
+está debajo de la boca. | és sota la boca. | ahoaren azpian dago. | está debaixo da boca.

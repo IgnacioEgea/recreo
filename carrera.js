@@ -66,5 +66,9 @@ const CARRERA = (() => {
     globo.textContent = final; caja.classList.add('hecha', llega ? 'llega' : 'casi');
     decir(final); fin();
   };
-  return { pintar, correr };
+  // Final del diseño de mayores: un marcador que se llena, sin carrera.
+  const marcador = (c, total, avatar) => `<div class="marcador"><svg viewBox="0 0 220 220" role="img" aria-label="${c} de ${total} aciertos"><circle cx="110" cy="110" r="94" class="aro"/><circle cx="110" cy="110" r="94" class="lleno" pathLength="100" style="--p:${100 * c / total}" transform="rotate(-90 110 110)"/><g transform="translate(62 58) scale(.96)">${avatar}</g></svg></div>`;
+  const FINALES = ['Aún no. Mira abajo lo que ha fallado y vuelve a intentarlo.', 'Nivel superado.', 'Muy buen resultado.', 'Pleno: todas correctas.'];
+  const contar = ({ estrellas, decir, fin }) => { const m = document.querySelector('.marcador'); m.insertAdjacentHTML('beforeend', `<p>${FINALES[estrellas]}</p>`); requestAnimationFrame(() => m.classList.add('hecha')); decir(FINALES[estrellas]); setTimeout(fin, EFECTOS.calma.matches ? 0 : 700); };
+  return { pintar, correr, marcador, contar };
 })();

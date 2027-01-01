@@ -10,12 +10,15 @@ const CUADRO = (() => {
     pulpo: [['M236 244q-90 10-92 84 30 24 44-6 20-20 60-10z', '#9440ab'], ['M364 244q90 10 92 84-30 24-44-6-20-20-60-10z', '#9440ab'], ['M238 262q-64 50-36 100 34 8 32-26 10-26 44-30zM362 262q64 50 36 100-34 8-32-26-10-26-44-30z', '#d796e6'], ['M264 250h72q10 70-10 114h-52q-20-44-10-114z', '#b254c9']],
     panda: [['M230 250q-74 20-62 84 34 16 74-30z', '#262b3d'], ['M370 250q74 20 62 84-34 16-74-30z', '#262b3d'], ['M238 240h124q34 62 14 124H224q-20-62 14-124z', '#ffffff'], ['M222 330q-40 4-32 34h86q0-34-54-34zM378 330q40 4 32 34h-86q0-34 54-34z', '#262b3d']]
   };
+  const TIPO = { leon: ['zorro', '#b5541c', '#f7b64a', '#fff1d6', '#a8622a'], tigre: ['gato', '#10214a', '#f79a3a', '#ffffff', '#e57a1f'], perro: ['zorro', '#8a5a3b', '#eec48a', '#fff6ea', '#8a5a3b'], pajaro: ['buho', '#1f6fd0', '#1f6fd0', '#3aa0f0', '#e6f5ff'], pinguino: ['buho', '#1d2642', '#1d2642', '#2b3658', '#ffffff'], elefante: ['panda', '#8297bd', '#8297bd', '#a9bbd8', '#8297bd'] };
+  for (const k in TIPO) { const [de, ...c] = TIPO[k]; CUERPO[k] = CUERPO[de].map(([d], i) => [d, c[i]]); }
   const cop = 'M88 262q-62-6-54-62 2-34 36-40 8-44 54-40 44 2 46 46 34 12 26 52-10 46-60 44z';
   const FONDO = {
     zorro: ['#bfe8fb', '#ffd034', '#ffffff', '#d7e0f2', '#9db6dd', '#8fd07c', '#2f9e4f', '#7a4b32', '#f2643d', '#6bbd62'], buho: ['#31427f', '#fff0a8', '#8794c9', '#a8b2dc', '#46579c', '#2f7a52', '#226844', '#5c3a28', '#ff8fc0', '#3b9a63'],
     rana: ['#c8f0ee', '#ffd034', '#ffffff', '#e1f4f4', '#7cc7a4', '#6cc7ee', '#38b35a', '#8a5a3b', '#ff8fc0', '#4aa9dc'], gato: ['#ffd9a8', '#f2643d', '#fff3e0', '#ffe6c9', '#e59a6c', '#b9d977', '#7fae3d', '#7a4b32', '#d6263b', '#98c456'],
     pulpo: ['#7fd0f0', '#ffe27a', '#d7f3fd', '#c2ebfa', '#4f9fd1', '#f6dfa8', '#ff8f70', '#d76a52', '#ffd034', '#e8c987'], panda: ['#d3f3dc', '#ffd034', '#ffffff', '#eafaee', '#a8d8b4', '#a6dd88', '#37a15b', '#6a8a3b', '#ff8fc0', '#7cc768']
   };
+  Object.assign(FONDO, { leon: ['#ffe3a6', '#f2643d', '#fff6e0', '#ffedc4', '#e0a95e', '#e9c46a', '#8fb04a', '#8a5a3b', '#d6263b', '#d9a94e'], tigre: FONDO.rana, perro: FONDO.zorro, pajaro: FONDO.panda, pinguino: ['#bfe4fb', '#fff0a8', '#ffffff', '#eaf6ff', '#9cc9ea', '#e6f4ff', '#3b9a7a', '#7a4b32', '#ff8fc0', '#ffffff'], elefante: FONDO.gato });
   // Las 18 partes de un cuadro, de atrás adelante. Las cuatro últimas son la cabeza.
   const partes = k => {
     const f = FONDO[k], cab = C[k], fijas = cab.filter(s => /fill="[^"]+"/.test(s) && !/fill="none"/.test(s)).slice(0, 4);

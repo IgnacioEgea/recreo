@@ -62,14 +62,33 @@ const EFECTOS = (() => {
     G5 - E5 - B4 - E5 -  A5 - G5 E5 C5 - - -  D5 - F5 - G5 F5 D5 -  C5 - E5 - C5 - - -`.trim().split(/\s+/);
   const BAJO = 'C3 G2 A2 F2 C3 G2 F2 C3 F2 C3 D3 G2 E3 A2 G2 C3'.split(' ');
   const ACORDE = { C3: 'E4 G4', G2: 'D4 G4', A2: 'E4 A4', F2: 'F4 A4', D3: 'F4 A4', E3: 'E4 G4' };
-  const PASO = 60 / 108 / 2;
+  const PASOS = { nino: 60 / 108 / 2, joven: 60 / 84 / 2 };
+  // Para mayores: base tranquila con acordes, bajo, caja suave y una melodía con eco. También es propia.
+  const J_ACORDES = ['A3 C4 E4 G4', 'F3 A3 C4 E4', 'C4 E4 G4 B4', 'G3 B3 D4 E4', 'D4 F4 A4 C5', 'E3 G3 B3 D4', 'A3 C4 E4 G4', 'G3 B3 D4 A4'].map(a => a.split(' ')), J_BAJO = 'A2 F2 C3 G2 D3 E2 A2 G2'.split(' ');
+  const J_VOZ = `- - E5 - - D5 - C5  - - - - A4 - C5 -  - G4 - - E5 - D5 -  - - - B4 - - - -
+    - - F5 - E5 - D5 -  - - B4 - - D5 - -  C5 - - - E5 - G5 -  - - D5 - - - - -
+    - - E5 - G5 - E5 -  - A5 - - G5 - - -  E5 - - D5 - - C5 -  - - D5 - B4 - - -
+    - - A4 - C5 - F5 -  - E5 - - D5 - B4 -  - - C5 - - A4 - -  - - - - - - - -`.trim().split(/\s+/);
+  let ruido, eco;
+  const golpe = (i, d, v, paso) => { ruido ||= (() => { const b = audio.createBuffer(1, audio.sampleRate * .3, audio.sampleRate), c = b.getChannelData(0); for (let k = 0; k < c.length; k++) c[k] = Math.random() * 2 - 1; return b; })(); const s = audio.createBufferSource(), g = audio.createGain(), f = audio.createBiquadFilter(); s.buffer = ruido; f.type = paso > 5000 ? 'highpass' : 'bandpass'; f.frequency.value = paso; g.gain.setValueAtTime(v, i); g.gain.exponentialRampToValueAtTime(.0001, i + d); s.connect(f).connect(g).connect(volumen); s.start(i); s.stop(i + d); };
+  const bombo = i => { const o = audio.createOscillator(), g = audio.createGain(); o.frequency.setValueAtTime(120, i); o.frequency.exponentialRampToValueAtTime(42, i + .12); g.gain.setValueAtTime(.24, i); g.gain.exponentialRampToValueAtTime(.0001, i + .26); o.connect(g).connect(volumen); o.start(i); o.stop(i + .3); };
+  const compasJoven = (paso, sig) => {
+    const s = paso % 8, c = (paso >> 3) % 8, i = sig + (s % 2 ? .05 : 0), v = J_VOZ[paso]; // las corcheas pares llegan un pelín tarde
+    if (s === 0 || s === 3) J_ACORDES[c].forEach((n, k) => nota(hz(n), i + k * .012, s ? .5 : 1.1, s ? .016 : .026, 'triangle', volumen));
+    if (s === 0 || s === 5) nota(hz(J_BAJO[c]), i, .55, .15, 'sine', volumen);
+    if (s === 0 || s === 5) bombo(i); if (s === 2 || s === 6) golpe(i, .16, .05, 1900); golpe(i, .05, s % 2 ? .012 : .02, 7500);
+    if (v !== '-') { nota(hz(v), i, .6, .05, 'sine', eco); nota(hz(v), i, .5, .028, 'triangle', volumen); }
+  };
+  let estilo = 'nino';
+  const tema = t => { if (t !== estilo) { estilo = t; paso = 0; if (suena) { musica(false); musica(true); } } };
   let vMus = .4, vEf = .16, volumen, reloj, sig = 0, paso = 0, suena = false;
   const programar = () => {
     if (audio.state !== 'running') return;
     // Baja mucho mientras el juego lee en voz alta.
     volumen.gain.setTargetAtTime(vMus * (HABLA.hablando() ? .18 : 1), audio.currentTime, .15);
     if (sig < audio.currentTime) sig = audio.currentTime + .08;
-    for (; sig < audio.currentTime + .5; sig += PASO, paso = (paso + 1) % VOZ.length) {
+    for (; sig < audio.currentTime + .5; sig += PASOS[estilo], paso = (paso + 1) % 128) {
+      if (estilo === 'joven') { compasJoven(paso, sig); continue; }
       const s = paso % 8, b = BAJO[paso >> 3], v = VOZ[paso];
       if (v !== '-') { nota(hz(v), sig, .42, .085, 'triangle', volumen); nota(hz(v) * 2, sig, .16, .018, 'sine', volumen); }
       if (s === 0 || s === 4) nota(hz(b), sig, .5, .13, 'triangle', volumen);
@@ -77,13 +96,15 @@ const EFECTOS = (() => {
     }
   };
   const musica = si => {
-    if (si === suena) return;
-    if (si) { if (!oir()) return; volumen = audio.createGain(); volumen.gain.value = .0001; volumen.connect(audio.destination); sig = 0; suena = true; reloj = setInterval(programar, 150); programar(); }
+    if (si === suena) { if (si) oir(); return; }
+    if (si) { if (!oir()) return; volumen = audio.createGain(); volumen.gain.value = .0001; volumen.connect(audio.destination); eco = audio.createDelay(1); eco.delayTime.value = PASOS.joven * 1.5; { const r = audio.createGain(); r.gain.value = .32; eco.connect(r).connect(eco); eco.connect(volumen); } sig = 0; suena = true; reloj = setInterval(programar, 150); programar(); }
     else { suena = false; clearInterval(reloj); const v = volumen; v.gain.cancelScheduledValues(0); v.gain.setTargetAtTime(0, audio.currentTime, .06); setTimeout(() => v.disconnect(), 700); }
   };
   document.addEventListener('visibilitychange', () => { if (audio) document.hidden ? audio.suspend() : audio.resume(); });
-  const tocar = notas => { if (oir()) notas.forEach(([f, t, d]) => nota(f, audio.currentTime + t, d, vEf, 'triangle', audio.destination)); };
+  const tocar = notas => { if (oir()) notas.forEach(([f, t, d, tipo = 'triangle', v = 1]) => nota(f, audio.currentTime + t, d, vEf * v, tipo, audio.destination)); };
+  // Los navegadores paran el sonido al cambiar de aplicación: se recupera con el siguiente toque.
+  for (const e of ['pointerdown', 'pointerup', 'keydown']) addEventListener(e, () => { if (audio && audio.state !== 'running') audio.resume().catch(() => {}); }, true);
   // De 0 a 1. La curva hace que cada paso del regulador se note igual.
   const volumenes = (m, ef) => { vMus = .86 * m ** 1.5; vEf = Math.max(.0002, .225 * ef ** 1.5); if (suena) volumen.gain.setTargetAtTime(vMus, audio.currentTime, .05); };
-  return { oir, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get audio() { return audio; } };
+  return { oir, tema, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get sonando() { return suena && audio?.state === 'running'; }, get audio() { return audio; } };
 })();
