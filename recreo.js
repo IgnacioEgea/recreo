@@ -234,6 +234,54 @@ const cargar = c => listas[c] ? Promise.resolve() : bajar('datos/' + bancoDe(c).
 const cursoDe = ([k, n, i]) => k.includes('.') ? k.split('.')[0].slice(1) : k.startsWith('p-') ? 'p' + (n * 2 + (REPARTO[k.slice(2)][n].has(+i) ? 2 : 1)) : k.startsWith('i-') ? 'infantil' : k.startsWith('j-') ? 'infantil5' : k.startsWith('s-') ? 'eso2' : 'eso';
 const esDe = (id, e) => { const c = cursoDe(id); return c === e || (bancoDe(e) === 'x' + c && id[0].includes('.') && PLAN[e].includes(id[0].split('.')[1])); };
 
+const DIARIO = (() => {
+  const hoy = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5);
+  const ESPERA = [1, 3, 7], TOPE = 800, DIAS = 70;
+  const fallar = (yo, f) => {
+    const r = yo.rep ||= {}; delete r[f]; r[f] = [0, hoy() + ESPERA[0]];
+    const k = Object.keys(r); if (k.length > TOPE) delete r[k[0]];
+  };
+  const acertar = (yo, f) => {
+    const r = yo.rep?.[f]; if (!r) { if (yo.fallos.includes(f)) fallar(yo, f); return false; }
+    if (r[1] > hoy()) return false;
+    if (r[0] >= 2) { delete yo.rep[f]; return true; }
+    r[0]++; r[1] = hoy() + ESPERA[r[0]]; return false;
+  };
+  const tocan = yo => Object.keys(yo.rep || {}).filter(k => yo.rep[k][1] <= hoy());
+  const dia = yo => {
+    const d = yo.dias ||= {}, h = hoy(); if (!d[h]) { d[h] = { s: 0, m: {} }; for (const k in d) if (+k < h - DIAS) delete d[k]; } return d[h];
+  };
+  const apuntar = (yo, e, a, ok) => { const m = dia(yo).m, c = m[e + '/' + a] ||= [0, 0]; c[1]++; if (ok) c[0]++; };
+  const sumar = (yo, de, a = 0) => {
+    const t = { s: 0, ok: 0, n: 0, dias: 0, m: {} }, h = hoy();
+    for (let i = h - de; i <= h - a; i++) { const d = yo.dias?.[i]; if (!d) continue; let n = 0; t.s += d.s; for (const k in d.m) { const c = t.m[k] ||= [0, 0]; c[0] += d.m[k][0]; c[1] += d.m[k][1]; t.ok += d.m[k][0]; n += d.m[k][1]; } t.n += n; if (n || d.s > 59) t.dias++; }
+    return t;
+  };
+  return { hoy, fallar, acertar, tocan, dia, apuntar, sumar };
+})();
+
+const ROPA = {
+  gorra: ['Gorra', 'cabeza', 'estrellas', 3, '<path d="M22 24Q24-6 50-7q26 1 28 31-28-9-56 0z" fill="#e5484d"/><path d="M50-7q26 1 28 31-10-3-20-4Q60 2 50-7z" fill="#bf3036"/><path d="M58 19q30-4 42 10-22 2-42-2z" fill="#bf3036"/><circle cx="50" cy="-7" r="4" fill="#ffd034"/>'],
+  lazo: ['Lazo', 'cabeza', 'estrellas', 6, '<path d="M50 8Q28-14 24 4t26 10zM50 8Q72-14 76 4T50 14z" fill="#ff6fae"/><path d="M50 8Q36 0 24 4q0 16 26 10zM50 8q14-8 26-4 0 16-26 10z" fill="#e04b8e"/><circle cx="50" cy="10" r="7" fill="#ffa3cc"/>'],
+  fiesta: ['Gorro de fiesta', 'cabeza', 'retos', 3, '<path d="M50-24L74 21Q50 13 26 21z" fill="#4aa8ff"/><path d="M42-9l15 2 5 9-25-3zM33 8l35 4 5 8q-22-6-46 0z" fill="#ffd034"/><circle cx="50" cy="-24" r="7" fill="#ff6fae"/>'],
+  lana: ['Gorro de lana', 'cabeza', 'estrellas', 15, '<path d="M20 20Q20-12 50-12t30 32z" fill="#2fb37c"/><path d="M35-7q-5 12-5 24M50-11v26M65-7q5 12 5 24" stroke="#228c60" stroke-width="3" fill="none"/><rect x="16" y="14" width="68" height="13" rx="6.500" fill="#eafff4"/><circle cx="50" cy="-14" r="8" fill="#eafff4"/>'],
+  mago: ['Sombrero de mago', 'cabeza', 'retos', 10, '<path d="M54-30L76 16H24z" fill="#5b3fc4"/><path d="M54-30L76 16H56z" fill="#4530a0"/><ellipse cx="50" cy="18" rx="44" ry="8" fill="#5b3fc4"/><path d="M26 12q24 8 48 0l2 6q-26 8-52 0z" fill="#ffd034"/><path d="M46-8l2 5 5 .5-4 3.500 1.500 5-4.500-3-4.500 3 1.500-5-4-3.500 5-.5z" fill="#ffd034"/>'],
+  corona: ['Corona', 'cabeza', 'estrellas', 60, '<path d="M22 22L16-12l18 14L50-20 66 2 84-12 78 22q-28-8-56 0z" fill="#ffd034" stroke="#c99500" stroke-width="2.500" stroke-linejoin="round"/><circle cx="50" cy="8" r="5" fill="#e5484d"/><circle cx="33" cy="11" r="3.500" fill="#4aa8ff"/><circle cx="67" cy="11" r="3.500" fill="#4aa8ff"/>'],
+  redondas: ['Gafas redondas', 'cara', 'estrellas', 10, '<g fill="#fff" fill-opacity=".25" stroke="#10214a" stroke-width="4"><circle cx="33" cy="47" r="14"/><circle cx="67" cy="47" r="14"/><path d="M47 46q3-3 6 0M19 45L6 40M81 45l13-5" fill="none"/></g>'],
+  sol: ['Gafas de sol', 'cara', 'duelos', 3, '<path d="M14 38h72v6q-2 18-18 18-12 0-16-15h-4q-4 15-16 15-16 0-18-18z" fill="#1b2140"/><path d="M22 43h14l-8 12q-6-4-6-12zM58 43h14l-8 12q-6-4-6-12z" fill="#5a6cb0"/>'],
+  estrellas: ['Gafas de estrella', 'cara', 'estrellas', 40, '<g fill="#ffd034" stroke="#c99500" stroke-width="3" stroke-linejoin="round"><path d="M32 29l5.500 11 12 2-8.700 8.400 2 12L32 57l-10.800 5.400 2-12L14.500 42l12-2zM68 29l5.500 11 12 2-8.700 8.400 2 12L68 57l-10.800 5.400 2-12L50.500 42l12-2z"/></g><g fill="#1b2140"><circle cx="32" cy="47" r="7"/><circle cx="68" cy="47" r="7"/></g>'],
+  bufanda: ['Bufanda', 'cuello', 'estrellas', 20, '<path d="M18 84q32 16 64 0l3 11q-35 17-70 0z" fill="#e5484d"/><path d="M60 92l14-3 6 22-15 3z" fill="#bf3036"/><path d="M30 89l2 11M46 92v11M62 91l-1 10" stroke="#ffd0d2" stroke-width="4"/>'],
+  pajarita: ['Pajarita', 'cuello', 'duelos', 6, '<path d="M50 93L28 82v22zM50 93l22-11v22z" fill="#4aa8ff"/><path d="M50 93L28 82v11zM50 93l22-11v11z" fill="#7cc2ff"/><circle cx="50" cy="93" r="5.500" fill="#1f6fd0"/>'],
+  medallon: ['Medalla', 'cuello', 'retos', 20, '<path d="M26 82l20 15h8l20-15" fill="none" stroke="#e5484d" stroke-width="6"/><circle cx="50" cy="101" r="11" fill="#ffd034" stroke="#c99500" stroke-width="2.500"/><path d="M50 94l2 4.500 5 .5-3.700 3.300 1.200 5-4.500-2.700-4.500 2.700 1.200-5-3.700-3.300 5-.5z" fill="#fff"/>'],
+  cielo: ['Fondo de cielo', 'fondo', 'estrellas', 8, '<circle cx="50" cy="50" r="58" fill="#8fd6f5"/><path d="M4 74a12 12 0 012-22 16 16 0 0128 4 10 10 0 01-2 18zM72 34a8 8 0 012-15 12 12 0 0121 3 7 7 0 01-1 12z" fill="#fff"/>'],
+  selva: ['Fondo de selva', 'fondo', 'estrellas', 30, '<circle cx="50" cy="50" r="58" fill="#2fa866"/><path d="M-4 30Q24 24 30-4 2-2-4 30zM104 30Q76 24 70-4q28 2 34 34zM-6 62q20 6 20 34-20-8-20-34zM106 62q-20 6-20 34 20-8 20-34z" fill="#1d7a49"/>'],
+  espacio: ['Fondo del espacio', 'fondo', 'retos', 7, '<circle cx="50" cy="50" r="58" fill="#1d1a52"/><g fill="#fff"><circle cx="12" cy="22" r="2"/><circle cx="88" cy="18" r="2.500"/><circle cx="4" cy="58" r="1.800"/><circle cx="97" cy="60" r="2"/><circle cx="30" cy="3" r="1.800"/></g><circle cx="88" cy="88" r="11" fill="#ff8f5c"/><ellipse cx="88" cy="88" rx="18" ry="4" fill="none" stroke="#ffd9a0" stroke-width="3" transform="rotate(-20 88 88)"/>'],
+  arcoiris: ['Fondo de arcoíris', 'fondo', 'estrellas', 100, '<circle cx="50" cy="50" r="58" fill="#dff3ff"/><g fill="none" stroke-width="8"><path d="M-2 66a52 52 0 01104 0" stroke="#f2643d"/><path d="M6 66a44 44 0 0188 0" stroke="#ffd034"/><path d="M14 66a36 36 0 0172 0" stroke="#38b35a"/><path d="M22 66a28 28 0 0156 0" stroke="#4aa8ff"/></g>']
+};
+const SITIOS = { cabeza: 'Cabeza', cara: 'Cara', cuello: 'Cuello', fondo: 'Fondo' };
+const vestido = (a, r = {}, cascos = '') => { const p = s => ROPA[r[s]]?.[1] === s ? ROPA[r[s]][4] : ''; return p('fondo') + (CARAS[a] || CARAS.zorro) + p('cuello') + p('cara') + (p('cabeza') || cascos); };
+const caraDe = d => `<svg viewBox="0 0 100 100" class="con-ropa" aria-hidden="true">${vestido(d.avatar, d.ropa)}</svg>`;
+
 const LECTURA = (() => {
   const ES = 'es-ES', EN = 'en-GB';
   const clave = (t, l) => { let h = 2166136261; for (const c of new TextEncoder().encode(l + t)) h = Math.imul(h ^ c, 16777619) >>> 0; return h.toString(36).padStart(7, '0'); };
@@ -253,7 +301,8 @@ const LECTURA = (() => {
 })();
 
 const EFECTOS = (() => {
-  const calma = matchMedia('(prefers-reduced-motion: reduce)');
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)'); let ahorro = false, sueno = false;
+  const calma = { get matches() { return quieto.matches || ahorro; } }; // sin animaciones: lo pide el sistema o el modo ahorro
   const tiza = (g, d) => `<svg viewBox="-80 -80 160 160" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(${g})">${d}</g></svg>`;
   const IZQ = [
     tiza(0, '<circle r="34"/><path d="M0-52v-18M0 52v18M-52 0h-18M52 0h18M37-37l12-12M-37-37l-12-12M37 37l12 12M-37 37l-12 12"/>'),
@@ -289,7 +338,7 @@ const EFECTOS = (() => {
     if (trozos.length) requestAnimationFrame(cuadro); else { lienzo.remove(); lienzo = null; }
   };
   const echar = l => {
-    if (calma.matches) return;
+    if (calma.matches || sueno) return;
     trozos.push(...l);
     if (!lienzo) { lienzo = document.createElement('canvas'); lienzo.id = 'confeti'; lienzo.k = Math.min(2, devicePixelRatio || 1); lienzo.width = innerWidth * lienzo.k; lienzo.height = innerHeight * lienzo.k; document.body.append(lienzo); antes = 0; requestAnimationFrame(cuadro); }
   };
@@ -300,7 +349,7 @@ const EFECTOS = (() => {
   let audio;
   const oir = () => { try { audio ||= new (window.AudioContext || window.webkitAudioContext)(); if (audio.state !== 'running' && !document.hidden) audio.resume(); } catch {} return audio; };
   const nota = (f, i, d, v, tipo, salida) => { const o = audio.createOscillator(), g = audio.createGain(); o.type = tipo; o.frequency.value = f; g.gain.setValueAtTime(.0001, i); g.gain.exponentialRampToValueAtTime(v, i + .015); g.gain.exponentialRampToValueAtTime(.0001, i + d); o.connect(g).connect(salida); o.start(i); o.stop(i + d + .03); };
-  const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }, hz = n => 440 * 2 ** ((SEMI[n[0]] + 12 * (+n[1] + 1) - 69) / 12);
+  const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }, hz = n => 440 * 2 ** ((SEMI[n[0]] + 12 * (+n[1] + 1) - 69) / 12), notas = t => t.trim().split(/\s+/);
   const VOZ = `E5 - G5 - E5 D5 C5 -  D5 - G4 - B4 - D5 -  C5 - E5 - A5 G5 E5 -  F5 - E5 D5 C5 - - -
     E5 - G5 - C6 B5 G5 -  D5 - E5 D5 B4 - G4 -  A4 C5 - F5 E5 - D5 -  C5 - - G4 C5 - - -
     A5 - F5 - A5 - C6 -  G5 - E5 - C5 - E5 -  F5 E5 D5 - A4 - D5 -  G5 - - F5 D5 - B4 -
@@ -323,20 +372,48 @@ const EFECTOS = (() => {
     if (s === 0 || s === 5) bombo(i); if (s === 2 || s === 6) golpe(i, .16, .05, 1900); golpe(i, .05, s % 2 ? .012 : .02, 7500);
     if (v !== '-') { nota(hz(v), i, .6, .05, 'sine', eco); nota(hz(v), i, .5, .028, 'triangle', volumen); }
   };
-  let estilo = 'nino';
-  const tema = t => { if (t !== estilo) { estilo = t; paso = 0; if (suena) { musica(false); musica(true); } } };
+  const T_VOZ = notas(`E5 - G5 - C6 -  B5 - G5 - E5 -  A5 - C6 - A5 -  G5 - - - - -  D5 - F5 - B5 -  A5 - G5 - F5 -  E5 - G5 - E5 -  D5 - - - - -
+    E5 - G5 - C6 -  B5 - G5 - E5 -  A5 - C6 - A5 -  C6 - B5 - A5 -  F5 - A5 - F5 -  G5 - F5 - D5 -  E5 - D5 - B4 -  C5 - - - - -`), T_BAJO = notas('C3 E3 F2 C3 G2 G2 C3 G2 C3 E3 F2 A2 D3 G2 G2 C3');
+  const compasTiovivo = (p, i) => {
+    const s = p % 6, b = T_BAJO[Math.floor(p / 6)], v = T_VOZ[p];
+    if (s === 0) nota(hz(b), i, .5, .13, 'triangle', volumen); if (s === 2 || s === 4) ACORDE[b].split(' ').forEach(n => nota(hz(n), i, .2, .032, 'triangle', volumen));
+    if (v !== '-') { nota(hz(v), i, .7, .07, 'sine', volumen); nota(hz(v) * 2, i, .35, .022, 'triangle', volumen); nota(hz(v) * 4, i, .12, .006, 'sine', volumen); }
+  };
+  const N_VOZ = notas(`E5 - - - G5 - - -  A5 - G5 - E5 - - -  C5 - - D5 E5 - - -  D5 - - - - - - -  E5 - - - G5 - - -  C6 - A5 - G5 - - -  E5 - D5 - C5 - D5 -  C5 - - - - - - -
+    A5 - - - G5 - E5 -  F5 - - - A5 - - -  G5 - E5 - D5 - C5 -  D5 - - - - - - -  A5 - - - C6 - - -  G5 - - - E5 - - -  F5 - E5 - D5 - B4 -  C5 - - - - - - -`), N_BAJO = notas('C3 A2 F2 G2 C3 F2 G2 C3 F2 D3 C3 G2 F2 C3 G2 C3'), N_ARP = { C3: 'C4 E4 G4 E4', A2: 'A3 C4 E4 C4', F2: 'F3 A3 C4 A3', G2: 'G3 B3 D4 B3', D3: 'D4 F4 A4 F4' };
+  const compasNubes = (p, i) => {
+    const s = p % 8, b = N_BAJO[p >> 3], v = N_VOZ[p]; if (s === 0) nota(hz(b), i, 1.6, .11, 'sine', volumen);
+    nota(hz(N_ARP[b].split(' ')[s % 4]), i, .7, .028, 'sine', volumen); if (v !== '-') { nota(hz(v), i, 1.1, .06, 'sine', eco); nota(hz(v), i, .9, .03, 'triangle', volumen); }
+  };
+  const Z_VOZ = notas(`A4 - C5 - E5 - D5 C5  - - C5 - A4 - - -  G4 - C5 - E5 - G5 E5  - - D5 - B4 - - -  A5 - G5 - E5 - D5 C5  - - F5 - E5 - C5 -  E5 - - D5 C5 - G4 -  B4 - - - D5 - - -
+    E5 - E5 - D5 - C5 -  C5 - - - A4 - C5 -  G5 - G5 - E5 - D5 -  D5 - - - B4 - D5 -  C6 - B5 - A5 - E5 -  F5 - - - E5 D5 C5 -  E5 - - - G5 - - -  D5 - - - - - - -`), Z_BAJO = notas('A2 F2 C3 G2'), Z_AC = { A2: 'A3 C4 E4', F2: 'A3 C4 F4', C3: 'G3 C4 E4', G2: 'G3 B3 D4' };
+  const compasAzotea = (p, i) => {
+    const s = p % 8, b = Z_BAJO[(p >> 3) % 4], v = Z_VOZ[p]; if (s % 2 === 0) bombo(i); else golpe(i, .05, .02, 7500); if (s === 2 || s === 6) golpe(i, .14, .05, 1900);
+    nota(hz(b) * (s % 4 === 3 ? 2 : 1), i, .2, s % 2 ? .1 : .05, 'triangle', volumen); if (s === 0 || s === 3 || s === 6) Z_AC[b].split(' ').forEach(n => nota(hz(n), i, .22, .018, 'sawtooth', volumen));
+    if (v !== '-') { nota(hz(v), i, .28, .018, 'square', eco); nota(hz(v), i, .32, .04, 'triangle', volumen); }
+  };
+  const L_AC = ['A3 C4 E4 G4 B4 G4 E4 C4', 'F3 A3 C4 E4 G4 E4 C4 A3', 'D3 A3 C4 F4 A4 F4 C4 A3', 'E3 G3 B3 D4 G4 D4 B3 G3'].map(notas), L_VOZ = notas(`E5 - - - - - - -  - - - - D5 - C5 -  A4 - - - - - - -  - - - - B4 - - -  C5 - - - E5 - - -  A5 - - - G5 - - -  F5 - - - E5 - C5 -  D5 - - - - - - -`);
+  const compasLluvia = (p, i) => { const s = p % 8, c = (p >> 3) % 4, v = L_VOZ[p]; if (s === 0) { nota(hz(L_AC[c][0]) / 2, i, 2.6, .11, 'sine', volumen); } nota(hz(L_AC[c][s]), i, .9, .03, 'sine', eco); nota(hz(L_AC[c][s]), i, .5, .016, 'triangle', volumen); if (v !== '-') nota(hz(v), i, 1.8, .045, 'sine', eco); };
+  const compasPatio = (p, i) => {
+    const s = p % 8, b = BAJO[p >> 3], v = VOZ[p];
+    if (v !== '-') { nota(hz(v), i, .42, .085, 'triangle', volumen); nota(hz(v) * 2, i, .16, .018, 'sine', volumen); }
+    if (s === 0 || s === 4) nota(hz(b), i, .5, .13, 'triangle', volumen);
+    if (s === 2 || s === 6) ACORDE[b].split(' ').forEach(n => nota(hz(n), i, .2, .035, 'triangle', volumen));
+  };
+  const CANCIONES = {
+    nino: [['Patio', PASOS.nino, 128, compasPatio], ['Tiovivo', 60 / 132 / 2, 96, compasTiovivo], ['Nubes', 60 / 76 / 2, 128, compasNubes]],
+    joven: [['Cancha', PASOS.joven, 128, compasJoven], ['Azotea', 60 / 108 / 2, 128, compasAzotea], ['Lluvia', 60 / 66 / 2, 64, compasLluvia]]
+  };
+  let estilo = 'nino', cual = 0; const suya = () => CANCIONES[estilo][cual] || CANCIONES[estilo][0], titulo = () => suya()[0];
+  const tema = (t, c = cual) => { if (t !== estilo || c !== cual) { estilo = t; cual = c; paso = 0; if (suena) { musica(false); musica(true); } } };
+  const cancion = c => tema(estilo, c);
   let vMus = .4, vEf = .16, volumen, reloj, sig = 0, paso = 0, suena = false;
   const programar = () => {
     if (audio.state !== 'running') return;
-    volumen.gain.setTargetAtTime(vMus * (HABLA.hablando() ? .18 : 1), audio.currentTime, .15);
+    volumen.gain.setTargetAtTime(vMus * (sueno ? .45 : 1) * (HABLA.hablando() ? .18 : 1), audio.currentTime, .15);
     if (sig < audio.currentTime) sig = audio.currentTime + .08;
-    for (; sig < audio.currentTime + .5; sig += PASOS[estilo], paso = (paso + 1) % 128) {
-      if (estilo === 'joven') { compasJoven(paso, sig); continue; }
-      const s = paso % 8, b = BAJO[paso >> 3], v = VOZ[paso];
-      if (v !== '-') { nota(hz(v), sig, .42, .085, 'triangle', volumen); nota(hz(v) * 2, sig, .16, .018, 'sine', volumen); }
-      if (s === 0 || s === 4) nota(hz(b), sig, .5, .13, 'triangle', volumen);
-      if (s === 2 || s === 6) ACORDE[b].split(' ').forEach(n => nota(hz(n), sig, .2, .035, 'triangle', volumen));
-    }
+    const [, dura, largo, toca] = suya();
+    for (; sig < audio.currentTime + .5; sig += dura * (sueno ? 1.3 : 1), paso = (paso + 1) % largo) toca(paso, sig);
   };
   const musica = si => {
     if (si === suena) { if (si) oir(); return; }
@@ -344,10 +421,10 @@ const EFECTOS = (() => {
     else { suena = false; clearInterval(reloj); const v = volumen; v.gain.cancelScheduledValues(0); v.gain.setTargetAtTime(0, audio.currentTime, .06); setTimeout(() => v.disconnect(), 700); }
   };
   document.addEventListener('visibilitychange', () => { if (audio) document.hidden ? audio.suspend() : audio.resume(); });
-  const tocar = notas => { if (oir()) notas.forEach(([f, t, d, tipo = 'triangle', v = 1]) => nota(f, audio.currentTime + t, d, vEf * v, tipo, audio.destination)); };
+  const tocar = notas => { if (oir()) notas.forEach(([f, t, d, tipo = 'triangle', v = 1]) => nota(f, audio.currentTime + t, d, vEf * (sueno ? .4 : 1) * v, tipo, audio.destination)); };
   for (const e of ['pointerdown', 'pointerup', 'keydown']) addEventListener(e, () => { if (audio && audio.state !== 'running') audio.resume().catch(() => {}); }, true);
   const volumenes = (m, ef) => { vMus = .86 * m ** 1.5; vEf = Math.max(.0002, .225 * ef ** 1.5); if (suena) volumen.gain.setTargetAtTime(vMus, audio.currentTime, .05); };
-  return { oir, tema, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get sonando() { return suena && audio?.state === 'running'; }, get audio() { return audio; } };
+  return { oir, tema, cancion, titulo, ahorrar: si => { ahorro = si; }, dormir: si => { sueno = si; }, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get sonando() { return suena && audio?.state === 'running'; }, get audio() { return audio; } };
 })();
 
 const HABLA = (() => {
@@ -852,14 +929,15 @@ for (const a of PLAN.p1) for (const n of [0, 1, 2]) { const k = `p-${a}-${n}`, v
 for (const k in HEREDA) if (yo.niveles[HEREDA[k]] && !yo.niveles[k]) yo.niveles[k] = { ...yo.niveles[HEREDA[k]] };
 for (const k in yo.niveles) if (/^(s-)?naturales-/.test(k)) delete yo.niveles[k]; // ya se han repartido entre las materias nuevas
 if (!CURSOS[yo.etapa]) yo.etapa = '';
-const fallosDe = e => yo.fallos.filter(f => esDe(f.split('/'), e));
+const fallosDe = e => [...new Set([...yo.fallos, ...DIARIO.tocan(yo)])].filter(f => esDe(f.split('/'), e));
+const materiaDe = ([k, n, i]) => { const [e, a] = deClave(k), m = Object.entries(SEPARADAS).find(([c, v]) => c.startsWith(e + '/') && v[0] === a && v.slice(1).some(([x, d, h]) => x === +n && i >= d && i <= h)); return m ? m[0].split('/')[1] : a; };
 yo.vol = { musica: yo.musica ? 60 : 0, efectos: 80, voz: 100, ...yo.vol };
 if (yo.voz !== 'hombre') yo.voz = 'mujer';
 yo.idioma ||= !yo.nombre && /^(ca|eu|gl)/.exec(navigator.language)?.[0] || 'es';
 const conMayuscula = t => t.replace(/(^|[\s-])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase());
 yo.nombre = conMayuscula(yo.nombre);
 const MAYORES = /^(eso|bach|en)/, joven = () => yo.estilo ? yo.estilo === 'joven' : yo.edad ? yo.edad >= 12 : MAYORES.test(yo.etapa);
-const vestir = (si = joven()) => { document.documentElement.classList.toggle('joven', si); $('meta[name=theme-color]').content = si ? '#14132a' : '#1847aa'; EFECTOS.tema(si ? 'joven' : 'nino'); };
+const vestir = (si = joven()) => { document.documentElement.classList.toggle('joven', si); $('meta[name=theme-color]').content = si ? '#14132a' : '#1847aa'; EFECTOS.tema(si ? 'joven' : 'nino', yo.cancion?.[si ? 'joven' : 'nino'] || 0); };
 let guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(yo)); } catch {} };
 const nivelDe = (k, n) => yo.niveles[k + '-' + n] || { mejor: 0, veces: 0 };
 const superados = (e, a) => Array.from({ length: cuantos(e) }, (_, n) => nivelDe(clave(e, a), n).mejor >= MINIMO).filter(Boolean).length;
@@ -897,10 +975,25 @@ const LOGROS = [
 const revisarLogros = () => { const n = LOGROS.filter(l => !yo.logros.includes(l[0]) && l[3]()); yo.logros.push(...n.map(l => l[0])); return n; };
 let partida = null, ruta = 'menu', vista = 'materias', visto = '', actual = 'lengua', ultimoToque = Date.now();
 for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => ultimoToque = Date.now(), true);
-setInterval(() => { if (partida && ruta === 'jugar' && !document.hidden && Date.now() - ultimoToque < 120000) { yo.segundos++; if (yo.segundos % 5 === 0) guardar(); } }, 1000);
+setInterval(() => { if (partida && ruta === 'jugar' && !document.hidden && Date.now() - ultimoToque < 120000) { yo.segundos++; DIARIO.dia(yo).s++; if (yo.segundos % 5 === 0) guardar(); } }, 1000);
 const SI = [[659, 0, .12], [880, .08, .12], [1319, .16, .34]], NO = [[196, 0, .2, 'sawtooth', .5], [139, .16, .38, 'sawtooth', .5]];
 const sonar = notas => { if (yo.sonido && yo.vol.efectos) try { EFECTOS.tocar(notas); } catch {} };
+const V = () => yo.vista ||= {};
+const esNoche = () => { const h = new Date().getHours(); return h >= 21 || h < 7; };
+const aplicarVista = () => {
+  const v = V(), r = document.documentElement, sueno = v.sueno === 'si' || (v.sueno === 'noche' && esNoche());
+  r.classList.toggle('facil', !!v.letra); r.classList.toggle('daltonico', !!v.dalt); r.classList.toggle('ahorro', !!v.ahorro); r.classList.toggle('sueno', sueno);
+  r.style.removeProperty('--z'); if (v.tam) r.style.setProperty('--z', (parseFloat(getComputedStyle(r).getPropertyValue('--z')) || 1) * [1, 1.15, 1.3][v.tam]);
+  let velo = $('#velo'); if (!velo) { velo = document.createElement('div'); velo.id = 'velo'; velo.setAttribute('aria-hidden', 'true'); document.body.append(velo); }
+  velo.style.background = sueno ? '#d29a6c' : ['', '#fff1d8', '#ffe2b8', '#ffd294'][v.filtro || 0]; velo.hidden = !sueno && !v.filtro;
+  EFECTOS.ahorrar(!!v.ahorro); EFECTOS.dormir(sueno);
+};
+addEventListener('resize', aplicarVista); setInterval(() => { if (V().sueno === 'noche') aplicarVista(); }, 60000);
+let finDescanso = 0; const descanso = m => { if (m === undefined) return finDescanso ? Math.max(1, Math.ceil((finDescanso - Date.now()) / 6e4)) : 0; finDescanso = m ? Date.now() + m * 6e4 : 0; };
+setInterval(() => { if (!finDescanso || Date.now() < finDescanso) return; finDescanso = 0; callar(); EFECTOS.musica(false); const d = document.createElement('div'); d.id = 'dormir'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Hora de descansar'); d.innerHTML = `<div><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M64 14a38 38 0 1022 54A32 32 0 0164 14z" fill="#ffe9a8"/><g fill="#fff"><circle cx="80" cy="24" r="3"/><circle cx="92" cy="44" r="2"/><circle cx="70" cy="40" r="2"/></g></svg><h2>Hora de descansar</h2><p>Tu progreso está guardado. Mañana seguimos.</p><button type="button" class="boton" data-despierta="1">Seguir un poco más</button></div>`; document.body.append(d); d.querySelector('button').focus(); }, 1000);
 vestir();
+EFECTOS.cancion(yo.cancion?.[joven() ? 'joven' : 'nino'] || 0); aplicarVista();
+const botonCancion = () => `<button type="button" class="salir lengua" data-cancion="1" title="Cambiar de canción" aria-label="Cambiar de canción">${MANDOS.musica[1]}<span>${EFECTOS.titulo()}</span></button>`;
 const volumenes = () => EFECTOS.volumenes(yo.vol.musica / 100, yo.vol.efectos / 100);
 volumenes();
 const hayVoz = HABLA.puede;
@@ -951,14 +1044,15 @@ const I_CASA = svg(24, 24, '<path d="M12 3L2.500 11.500H5V21h5v-6h4v6h5v-9.500h2
 const I_MUNDO = svg(24, 24, '<g fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9.500"/><path d="M2.500 12h19M12 2.500q-8 9.500 0 19M12 2.500q8 9.500 0 19"/></g>');
 const I_GENTE = trazo('<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20q.5-6.500 6.500-6.500t6.500 6.500M16 4.700a3.500 3.500 0 010 6.600M17.500 14q3.700 1 4 6"/>');
 const lenguas = () => `<div class="lenguas" role="group" aria-label="Idioma">${Object.entries(IDIOMA.TODOS).map(([k, n]) => `<button type="button" data-idioma="${k}" lang="${k}" aria-pressed="${k === yo.idioma}">${n}</button>`).join('')}</div>`;
-const figura = a => (CARAS[a] || CARAS.zorro) + (joven() ? CASCOS : '');
+const figura = a => vestido(a, yo.ropa, joven() ? CASCOS : '');
+const miCara = () => caraDe(yo);
 const escena = a => joven() ? CARTEL(a) : ESCENAS[a];
 const portada = (avatar, nombre) => `<div class="portada">${(joven() ? PATIO_JOVEN : PATIO).replace('<!--ficha-->', figura(avatar)).replace('<!--tiza-->', TIZA(esc(nombre), [...nombre].length))}</div>`;
 const cabecera = () => {
   const c = $('#cabecera'); c.hidden = !yo.nombre || ruta === 'entrada'; if (c.hidden) return;
   if (!$('.mesa')) c.innerHTML = `<div class="in"><button class="marca" data-ir="menu" title="Ir al menú principal" aria-label="Recreo, ir al menú principal">${I_CASA}${letras('Recreo')}</button>${MESA}<span class="est" role="img"></span><button class="yo" data-ir="perfil" aria-label="Mi progreso"></button></div>`;
   const e = c.querySelector('.in>.est'), y = c.querySelector('.yo'), n = estrellas();
-  e.setAttribute('aria-label', n + ' estrellas'); e.innerHTML = estrella(true) + n; y.innerHTML = `${cara(yo.avatar)}<span>${esc(yo.nombre)}</span>`; verMesa();
+  e.setAttribute('aria-label', n + ' estrellas'); e.innerHTML = estrella(true) + n; y.innerHTML = `${miCara()}<span>${esc(yo.nombre)}</span>`; verMesa();
 };
 const pintar = html => { document.body.classList.toggle('jugando', ruta === 'jugar'); cabecera(); pantalla.innerHTML = html; scrollTo(0, 0); pantalla.focus({ preventScroll: true }); };
 const volver = (r, t = 'Volver') => `<button class="salir" data-ir="${r}">${I_ATRAS}${t}</button>`;
@@ -971,12 +1065,19 @@ const ICONOS = {
   progreso: icono('<path d="M5 20v-6M12 20V4M19 20v-9"/>'),
   repaso: icono('<path d="M4 12a8 8 0 118 8M4 12l-2-3M4 12l3-2.500"/>'),
   app: icono('<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>'),
+  reto: icono('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2.500V6M16 2.500V6M8.500 15.500l2.500 2.500 4.500-5"/>'),
   personaje: icono('<circle cx="12" cy="8" r="4"/><path d="M4 20q1-6 8-6t8 6"/>')
+};
+const ATAJOS = {
+  ropa: trazo('<path d="M4 11h16v9H4zM2.500 7.500h19V11h-19zM12 7.500V20M12 7.500Q6 7 7 4t5 3.500Q16 1 17 4t-5 3.500"/>'), duelo: trazo('<circle cx="7" cy="8" r="3.500"/><circle cx="17" cy="8" r="3.500"/><path d="M1.500 20q.5-6 5.500-6 3 0 5 3 2-3 5-3 5 0 5.500 6"/>'),
+  ajustes: trazo('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/>'), familias: trazo('<path d="M12 21Q2 14 3 8q1-4 5-4 3 0 4 3 1-3 4-3 4 0 5 4 1 6-9 13z"/>'), app: trazo('<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>')
 };
 const barra = (n, max, que) => `<span class="medida" role="img" aria-label="${n} de ${max} ${que}"><i style="width:${max ? 100 * n / max : 0}%"></i></span>`;
 const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 
 const SALA = '<svg viewBox="0 0 128 80" aria-hidden="true"><rect width="128" height="80" fill="#36b37e"/><path d="M0 52q32-16 64 0t64 0v28H0z" fill="#2a9a69"/><g transform="rotate(-8 40 40)"><rect x="18" y="18" width="42" height="42" rx="9" fill="#fff"/><g fill="#1847aa"><circle cx="29" cy="29" r="4.500"/><circle cx="49" cy="29" r="4.500"/><circle cx="39" cy="39" r="4.500"/><circle cx="29" cy="49" r="4.500"/><circle cx="49" cy="49" r="4.500"/></g></g><path d="M72 24h14a7 7 0 1 1 13 0h13v14a7 7 0 1 0 0 13v13H72V51a7 7 0 1 1 0-13z" fill="#ffd034"/></svg>';
+const EXAMEN = '<svg viewBox="0 0 128 80" aria-hidden="true"><rect width="128" height="80" fill="#f2703f"/><g transform="rotate(-5 60 40)"><rect x="34" y="10" width="52" height="66" rx="5" fill="#fff"/><path d="M42 24h26M42 36h30M42 48h22M42 60h28" stroke="#9db2e6" stroke-width="4" stroke-linecap="round"/><circle cx="82" cy="22" r="14" fill="#ffd034"/><path d="M75 22l5 5 9-10" fill="none" stroke="#10214a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M98 66l14-34 8 3-14 34-9 6z" fill="#1847aa"/></svg>';
+const PIZARRIN = '<svg viewBox="0 0 128 80" aria-hidden="true"><rect width="128" height="80" fill="#8a6bea"/><path d="M14 68h24V52h24V36h24V20h28" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26" cy="54" r="7" fill="#ffd034"/><circle cx="50" cy="38" r="7" fill="#ffd034"/><circle cx="74" cy="22" r="7" fill="#ffd034"/><path d="M104 20V4l14 5-14 5" fill="#ff8f5c" stroke="#10214a" stroke-width="2.500" stroke-linejoin="round"/></svg>';
 const OTROS = 'recreo-jugadores';
 const perfiles = () => { try { return JSON.parse(localStorage.getItem(OTROS)) || []; } catch { return []; } };
 const cambiarJugador = id => {
@@ -997,21 +1098,22 @@ const PANTALLAS = {
   },
   jugadores() {
     const l = [...(yo.nombre ? [[null, yo]] : []), ...perfiles().map(p => [p.id, p.datos])];
-    pintar(`<div class="tope">${volver(yo.nombre ? 'menu' : 'entrada', yo.nombre ? 'Menú' : 'Volver')}<h1>¿Quién juega?</h1></div><p class="adulto">Cada jugador guarda sus estrellas, su curso y su diseño en este dispositivo.</p><div class="jugadores">${l.map(([id, d]) => `<div class="jugador${id ? '' : ' actual'}"><button type="button" class="elige-j" data-jugador="${id || ''}">${cara(d.avatar)}<span><b>${esc(d.nombre)}</b><small>${[d.edad ? d.edad + ' años' : '', d.etapa && CURSOS[d.etapa] ? CURSOS[d.etapa][2] : ''].filter(Boolean).join(', ') || 'Sin curso'}</small>${id ? '' : '<em>Jugando ahora</em>'}</span></button>${id ? `<button type="button" class="quita-j" data-quita="${id}">Quitar</button>` : ''}</div>`).join('')}<button type="button" class="elige-j nuevo-j" data-jugador="nuevo"><span class="mas-j" aria-hidden="true">+</span><span><b>Nuevo jugador</b></span></button></div>`);
+    pintar(`<div class="tope">${volver(yo.nombre ? 'menu' : 'entrada', yo.nombre ? 'Menú' : 'Volver')}<h1>¿Quién juega?</h1></div><p class="adulto">Cada jugador guarda sus estrellas, su curso y su diseño en este dispositivo.</p><div class="jugadores">${l.map(([id, d]) => `<div class="jugador${id ? '' : ' actual'}"><button type="button" class="elige-j" data-jugador="${id || ''}">${caraDe(d)}<span><b>${esc(d.nombre)}</b><small>${[d.edad ? d.edad + ' años' : '', d.etapa && CURSOS[d.etapa] ? CURSOS[d.etapa][2] : ''].filter(Boolean).join(', ') || 'Sin curso'}</small>${id ? '' : '<em>Jugando ahora</em>'}</span></button>${id ? `<button type="button" class="quita-j" data-quita="${id}">Quitar</button>` : ''}</div>`).join('')}<button type="button" class="elige-j nuevo-j" data-jugador="nuevo"><span class="mas-j" aria-hidden="true">+</span><span><b>Nuevo jugador</b></span></button></div>`);
   },
   menu() {
     if (hayVersion) return location.reload(); // hay una versión nueva ya descargada
-    const e = yo.etapa, f = e ? fallosDe(e).length : 0, d = dominadas();
+    const e = yo.etapa, f = e ? fallosDe(e).length : 0;
     if (e) cargar(e).catch(() => {});
     const op = (clase, datos, ic, t, sub) => `<button class="menu-op ${clase}" ${datos}><span class="ic">${ICONOS[ic]}</span><span><b>${t}</b><small>${sub}</small></span></button>`;
-    pintar(`<div class="menu">${portada(yo.avatar, yo.nombre)}<div><div class="saludo"><h1>¡Hola, ${esc(yo.nombre)}!</h1><div class="saludo-b"><button class="salir lengua" data-ir="jugadores">${I_GENTE}<span>Jugadores</span></button><button class="salir lengua" data-ir="idioma" title="Cambiar de idioma" aria-label="Cambiar de idioma">${I_MUNDO}<span lang="${yo.idioma}">${yo.idioma.toUpperCase()}</span></button></div></div><div class="menu-ops">
+    pintar(`<div class="menu">${portada(yo.avatar, yo.nombre)}<div><div class="saludo"><h1>¡Hola, ${esc(yo.nombre)}!</h1><div class="saludo-b">${botonCancion()}<button class="salir lengua" data-ir="jugadores">${I_GENTE}<span>Jugadores</span></button><button class="salir lengua" data-ir="idioma" title="Cambiar de idioma" aria-label="Cambiar de idioma">${I_MUNDO}<span lang="${yo.idioma}">${yo.idioma.toUpperCase()}</span></button></div></div><div class="menu-ops">
       <div class="duo">${op('principal', `data-ir="${e ? 'patio' : 'cursos'}"`, 'jugar', 'Jugar', e ? 'A por las estrellas' : 'Elige primero tu curso')}
       ${op('principal naranja', 'data-ir="cursos"', 'cursos', 'Curso', e ? `<strong>${CURSOS[e][2]}</strong><i>Cambiar curso</i>` : '<i>Elegir</i>')}</div>
-      ${op('verde', `data-ir="${e ? 'estudio' : 'cursos-estudio'}"`, 'estudiar', 'Estudiar', 'Apuntes, tarjetas y mapas, sin puntos')}
-      ${op('', 'data-ir="perfil"', 'progreso', 'Mi progreso', `${plural(estrellas(), 'estrella', 'estrellas')} y ${plural(d, 'materia dominada', 'materias dominadas')}`)}
-      ${f ? op('', 'data-repaso="1"', 'repaso', 'Repasar fallos', plural(f, 'pregunta pendiente', 'preguntas pendientes')) : ''}
-      ${op('', 'data-ir="entrada"', 'personaje', 'Mi perfil', 'Personaje, nombre, edad y diseño')}
-      ${esApp() ? '' : op('', aviso ? 'id="instalar"' : 'data-ir="app"', 'app', 'Descargar la app', 'En el móvil, la tableta o el ordenador')}</div></div></div>`);
+      <div class="duo">${op('verde', `data-ir="${e ? 'estudio' : 'cursos-estudio'}"`, 'estudiar', 'Estudiar', 'Apuntes y mapas, sin puntos')}
+      ${op('rosa', `data-ir="${e ? 'reto' : 'cursos'}"`, 'reto', 'Reto del día', yo.reto?.d === DIARIO.hoy() ? 'Hecho. Mañana hay otro' : 'Cinco preguntas')}</div>
+      ${f ? op('', 'data-repaso="1"', 'repaso', 'Repaso de hoy', plural(f, 'pregunta para no olvidar', 'preguntas para no olvidar')) : ''}
+      <div class="duo corto">${op('', 'data-ir="perfil"', 'progreso', 'Mi progreso', `${plural(estrellas(), 'estrella', 'estrellas')}`)}
+      ${op('', 'data-ir="entrada"', 'personaje', 'Mi perfil', 'Nombre y edad')}</div>
+      <div class="atajos"><button class="salir" data-ir="ropa">${ATAJOS.ropa}<span>Premios</span></button><button class="salir" data-ir="duelo">${ATAJOS.duelo}<span>Duelo</span></button><button class="salir" data-ir="ajustes">${ATAJOS.ajustes}<span>Ajustes</span></button><button class="salir" data-ir="familias">${ATAJOS.familias}<span>Familias</span></button>${esApp() ? '' : `<button class="salir" ${aviso ? 'id="instalar"' : 'data-ir="app"'}>${ATAJOS.app}<span>App</span></button>`}</div></div></div></div>`);
   },
   idioma() {
     pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>Elige el idioma</h1></div>${lenguas()}<p class="nota-lengua">En catalán, euskera y gallego están los menús y las preguntas de Infantil. Las preguntas de los demás cursos siguen en castellano.</p>`);
@@ -1041,8 +1143,8 @@ const PANTALLAS = {
     pintar(`<div class="tope">${volver('menu', 'Menú')}<h1>${CURSOS[yo.etapa][2]}</h1><button class="salir" data-ir="cursos" >Cambiar curso</button></div>${mini ? `<p class="adulto">Se juega sin leer: ${sinVoz ? 'este navegador no puede hablar en español, así que un mayor tiene que leer las preguntas' : hablaSola() ? 'el juego dice cada pregunta en voz alta y se responde tocando un dibujo' : 'activa el sonido y la voz arriba para que el juego diga las preguntas'}.</p>` : ''}<div class="patio">${mini
       ? Object.entries(ZONAS).map(([a, [n, d]]) => zona(a, verDibujo(d).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"'), nombreDe(yo.etapa, a), tres(estrellasDe(nivelDe(clave(yo.etapa, a), 0).mejor)))).join('')
       : PLAN[yo.etapa].map(a => { const h = superados(yo.etapa, a); return zona(a, escena(a), nombreDe(yo.etapa, a), `<span class="est" role="img" aria-label="${h} de 3 niveles superados">${h}/3</span>`); }).join('')}</div>
-      <div class="extras">${conCuadro(yo.etapa) ? `<button class="mi-cuadro" data-ir="cuadro">${CUADRO.pintar(cuadrosDe(yo.etapa).at(-1))}<span><b>Mi cuadro</b><small>${pinceladas(yo.etapa) ? `Tienes ${plural(pinceladas(yo.etapa), 'pincelada', 'pinceladas')} para pintar` : 'Cada estrella te da una pincelada'}</small></span></button>` : ''}<button class="mi-cuadro" data-ir="juegos">${SALA}<span><b>Juegos</b><small>${sinLeer(yo.etapa) ? 'Rompecabezas y parejas' : 'Ahorcado, sopa de letras, parejas y puzles'}</small></span></button></div>
-      ${f ? `<div class="repaso"><div><h2>Repasa tus fallos</h2><p>${f === 1 ? 'Tienes 1 pregunta' : `Tienes ${f} preguntas`} para volver a intentar.</p></div><button class="boton" data-repaso="1">Repasar</button></div>` : ''}`);
+      <div class="extras">${conCuadro(yo.etapa) ? `<button class="mi-cuadro" data-ir="cuadro">${CUADRO.pintar(cuadrosDe(yo.etapa).at(-1))}<span><b>Mi cuadro</b><small>${pinceladas(yo.etapa) ? `Tienes ${plural(pinceladas(yo.etapa), 'pincelada', 'pinceladas')} para pintar` : 'Cada estrella te da una pincelada'}</small></span></button>` : ''}<button class="mi-cuadro" data-ir="juegos">${SALA}<span><b>Juegos</b><small>${sinLeer(yo.etapa) ? 'Rompecabezas y parejas' : 'Ahorcado, sopa de letras, parejas y puzles'}</small></span></button>${/^(eso|bach)/.test(yo.etapa) ? `<button class="mi-cuadro" data-ir="examen">${EXAMEN}<span><b>Examen</b><small>Elige temas y tiempo, con nota sobre 10</small></span></button>` : ''}${/^(p5|p6|eso|bach)/.test(yo.etapa) ? `<button class="mi-cuadro" data-ir="problemas">${PIZARRIN}<span><b>Problemas paso a paso</b><small>Por partes y con pistas</small></span></button>` : ''}</div>
+      ${f ? `<div class="repaso"><div><h2>Repaso de hoy</h2><p>${f === 1 ? 'Tienes 1 pregunta' : `Tienes ${f} preguntas`} para no olvidar lo aprendido.</p></div><button class="boton" data-repaso="1">Repasar</button></div>` : ''}`);
   },
   asignatura() {
     const k = clave(yo.etapa, actual), niveles = nivelesDe(yo.etapa, actual);
@@ -1066,6 +1168,7 @@ const PANTALLAS = {
   jugar() { pregunta(); },
   'cursos-estudio'() { trasCurso = 'estudio'; PANTALLAS.cursos(true); },
   ...Object.fromEntries('estudio tema apuntes tarjetas fotos mentales mental mudos mudo cuerpo siluetas'.split(' ').map(r => [r, () => conEstudio(E => E.pantallas[r]())])),
+  ...Object.fromEntries('familias copia reto duelo ropa examen problemas problema ajustes'.split(' ').map(r => [r, () => conExtras(E => E.pantallas[r]())])),
   perfil() {
     if (!CURSOS[visto]) visto = yo.etapa || 'p1';
     const pc = yo.respuestas ? Math.round(100 * yo.aciertos / yo.respuestas) : 0, tab = (k, t) => `<button type="button" data-vista="${k}" aria-pressed="${k === vista}">${t}</button>`;
@@ -1080,7 +1183,7 @@ const PANTALLAS = {
       cursos: () => `<div class="filas">${Object.entries(CURSOS).map(([k, c]) => { const r = resumen(k); return `<button class="fila-curso" data-ver="${k}"><b>${c[2]}</b>${barra(r.est, r.max, 'estrellas')}<span class="est">${estrella(true)}${r.est}/${r.max}</span><small>${r.dom} de ${r.materias} materias dominadas</small></button>`; }).join('')}</div>`,
       logros: () => `<h2>${yo.logros.length} de ${LOGROS.length} logros</h2><ul class="logros">${LOGROS.map(l => { const si = yo.logros.includes(l[0]); return `<li class="${si ? 'si' : ''}">${medalla(si)}<div><b>${l[1]}</b><span>${l[2]}${si ? '. ¡Conseguido!' : ''}</span></div></li>`; }).join('')}</ul>`
     };
-    pintar(`${volver('menu', 'Menú')}<div class="quien">${cara(yo.avatar)}<div><h1>${esc(yo.nombre)}</h1><p class="datos-yo">${[yo.edad ? yo.edad + ' años' : '', yo.etapa ? CURSOS[yo.etapa][2] : ''].filter(Boolean).join(', ')}</p><div class="fila"><button class="salir" data-ir="entrada">Cambiar mis datos</button><button class="salir" data-ir="jugadores">Cambiar de jugador</button></div></div>${disenos()}</div>
+    pintar(`${volver('menu', 'Menú')}<div class="quien">${miCara()}<div><h1>${esc(yo.nombre)}</h1><p class="datos-yo">${[yo.edad ? yo.edad + ' años' : '', yo.etapa ? CURSOS[yo.etapa][2] : ''].filter(Boolean).join(', ')}</p><div class="fila"><button class="salir" data-ir="entrada">Cambiar mis datos</button><button class="salir" data-ir="jugadores">Cambiar de jugador</button></div></div>${disenos()}</div>
       <div class="cifras"><div><b>${estrellas()}</b>${estrellas() === 1 ? 'estrella' : 'estrellas'}</div><div><b>${dominadas()}</b>${dominadas() === 1 ? 'materia dominada' : 'materias dominadas'}</div><div><b>${hechos()}</b>${hechos() === 1 ? 'nivel superado' : 'niveles superados'}</div><div><b>${yo.respuestas ? pc + '\u00a0%' : '–'}</b>de aciertos</div><div><b>${yo.mejorRacha}</b>mejor racha</div><div><b>${tiempo(yo.segundos)}</b>jugando</div></div>
       <div class="etapas" role="group" aria-label="Qué ver">${tab('materias', 'Materias')}${tab('cursos', 'Cursos')}${tab('logros', 'Logros')}</div>
       <div class="vista">${VISTAS[vista]()}</div>
@@ -1114,12 +1217,18 @@ const conEstudio = f => {
     materias: () => zonasDe(yo.etapa).map(a => [a, nombreDe(yo.etapa, a), sinLeer(yo.etapa) ? verDibujo(ZONAS[a][1]).replace('<svg', '<svg preserveAspectRatio="xMidYMid slice"') : escena(a)]) }); f(estudio); });
 };
 const practicar = (a, n) => { actual = a; const { nombre, ids } = nivelesDe(yo.etapa, a)[n], l = barajar([...ids]); conMapas(l, () => nueva(nombreDe(yo.etapa, a) + (sinLeer(yo.etapa) || /^Nivel/.test(nombre) ? '' : ': ' + nombre), l, { estudio: true, bien: 0, total: l.length })); };
+let extras = null;
+const conExtras = f => {
+  if (extras && laminas && (!yo.etapa || listas[yo.etapa])) return f(extras);
+  esperar(Promise.all([bajar('extras'), conLaminas(), yo.etapa && cargar(yo.etapa)]), () => { extras ||= EXTRAS({ yo, $, esc, pintar, volver, ir, guardar, sonar, barajar, leer, joven, nueva, conMapas, bajar, cargar, esperar, clave, nivelesDe, nombreDe, sinLeer, esMini, buena, recuerda, estrellas, estrellasDe, resumen, perfiles, cabecera, callar, tiempo, plural, zonasDe, dominada, nivelDe, fallosDe, materia, materiaDe, conMayuscula, miCara, ver: aplicarVista, estrella, esIngles, conMapa, icono, medalla, lograda, premios, revisarLogros, descanso, decir: (t, l) => { if (hablaSola()) { callar(); decir(t, l); } }, CLAVE, OTROS, SI, NO, esTienda, sellar: () => { guardar = () => {}; }, curso: e => CURSOS[e]?.[2] || '' }); f(extras); });
+};
 const conMapas = (ids, f) => typeof MAPAS === 'undefined' && ids.some(conMapa) ? esperar(bajar('mapas'), f) : f();
 let laminas = false; const LIGERAS = ['menu', 'jugadores', 'idioma', 'entrada', 'cursos', 'cursos-estudio', 'app'], conLaminas = () => bajar('laminas').then(() => { laminas = true; });
 const ir = (r, apuntar = true) => { if (!laminas && !LIGERAS.includes(r)) return esperar(conLaminas(), () => ir(r, apuntar)); callar(); if (apuntar) try { history[ruta === r && r !== 'jugar' ? 'replaceState' : 'pushState']({ r }, ''); } catch {} if (r !== 'jugar') partida = null; ruta = r; PANTALLAS[r](); };
-addEventListener('popstate', e => { let r = e.state?.r; if (ruta === 'jugar' && partida?.i > 0) { try { history.pushState({ r: 'jugar' }, ''); } catch {} return moverse(-1); } if (r === 'jugar') r = partida?.estudio ? 'estudio' : 'asignatura'; if (!PANTALLAS[r]) r = 'menu'; if (r === 'asignatura' && (!listas[yo.etapa] || sinLeer(yo.etapa))) r = 'patio'; ir(yo.nombre ? r : 'entrada', false); });
+addEventListener('popstate', e => { let r = e.state?.r; if (ruta === 'jugar' && partida?.i > 0) { try { history.pushState({ r: 'jugar' }, ''); } catch {} return moverse(-1); } if (r === 'jugar') r = partida?.modo || ruta === 'fin' ? 'menu' : partida?.estudio ? 'estudio' : 'asignatura'; if (!PANTALLAS[r]) r = 'menu'; if (r === 'asignatura' && (!listas[yo.etapa] || sinLeer(yo.etapa))) r = 'patio'; ir(yo.nombre ? r : 'entrada', false); });
 const CASILLAS = [[0, .5], [1, .5], [2, .5], [3, 0], [3, 1], [4, .5], [5, 0], [5, 1], [6, .5], [7, .5]];
-const rayuela = () => joven() ? `<div class="rayuela pasos-p" role="img" aria-label="Pregunta ${partida.i + 1} de ${partida.items.length}">${partida.items.map((_, i) => `<i class="${partida.res[i] === true ? 'si' : partida.res[i] === false ? 'no' : ''}${i === partida.i ? ' aqui' : ''}"></i>`).join('')}</div>` : svg(esMini(partida.items[0].id[0]) ? 212 : 412, 104, CASILLAS.slice(0, partida.items.length).map(([c, f], i) => { const r = partida.res[i], x = 6 + c * 50, y = 2 + f * 50; return `<rect x="${x}" y="${y}" width="50" height="50" fill="${r === true ? '#ffd034' : r === false ? '#f2643d' : '#1847aa'}" stroke="#fff" stroke-width="4"/><text x="${x + 25}" y="${y + 34}" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="25" fill="${r === undefined ? '#fff' : T}">${i + 1}</text>`; }).join('') + `<g class="ficha" style="transform:translate(${CASILLAS[partida.i][0] * 50 + 10}px,${CASILLAS[partida.i][1] * 50 + 6}px)"><g class="salto"><g transform="scale(.42)">${CARAS[yo.avatar]}</g></g></g>`, `Pregunta ${partida.i + 1} de ${partida.items.length}`).replace('<svg', '<svg class="rayuela"');
+const rayuela = () => partida.modo === 'duelo' ? marcas() : joven() ? `<div class="rayuela pasos-p" role="img" aria-label="Pregunta ${partida.i + 1} de ${partida.items.length}">${partida.items.map((_, i) => `<i class="${partida.res[i] === true ? 'si' : partida.res[i] === false ? 'no' : ''}${i === partida.i ? ' aqui' : ''}"></i>`).join('')}</div>` : svg(esMini(partida.items[0].id[0]) ? 212 : 412, 104, CASILLAS.slice(0, partida.items.length).map(([c, f], i) => { const r = partida.res[i], x = 6 + c * 50, y = 2 + f * 50; return `<rect x="${x}" y="${y}" width="50" height="50" fill="${r === true ? '#ffd034' : r === false ? '#f2643d' : '#1847aa'}" stroke="#fff" stroke-width="4"/><text x="${x + 25}" y="${y + 34}" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="25" fill="${r === undefined ? '#fff' : T}">${i + 1}</text>`; }).join('') + `<g class="ficha" style="transform:translate(${CASILLAS[partida.i][0] * 50 + 10}px,${CASILLAS[partida.i][1] * 50 + 6}px)"><g class="salto"><g transform="scale(.42)">${vestido(yo.avatar, yo.ropa)}</g></g></g>`, `Pregunta ${partida.i + 1} de ${partida.items.length}`).replace('<svg', '<svg class="rayuela"');
+const marcas = () => `<div class="rayuela marcas">${partida.j.map((j, n) => `<div class="${partida.i % 2 === n ? 'turno' : ''}">${caraDe(j)}<span><b>${esc(j.nombre)}</b><span class="bolas" role="img" aria-label="${partida.res.filter((x, i) => i % 2 === n && x).length} aciertos">${Array.from({ length: partida.items.length / 2 }, (_, i) => { const x = partida.res[i * 2 + n]; return `<i class="${x === true ? 'si' : x === false ? 'no' : ''}"></i>`; }).join('')}</span></span></div>`).join('')}</div>`;
 const item = id => { const q = leer(...id), n = [...(q.o || q.imgs || []).keys()]; return { id, orden: q.orden ? n : barajar(n) }; };
 const nueva = (titulo, ids, extra) => { partida = { titulo, i: 0, res: [], dadas: [], dada: null, items: ids.map(item), ...extra }; ir('jugar'); };
 const vistasDe = (k, n) => yo.vistas[k + '/' + n] ||= nivelDe(k, n).veces ? Array(10).fill(1) : [];
@@ -1132,7 +1241,7 @@ const empezar = n => {
   const ids = barajar([...sale, ...quedan].slice(0, esMini(k) ? 5 : 10));
   conMapas(ids, () => nueva(nombreDe(yo.etapa, actual) + (esMini(k) ? '' : ': ' + nombre), ids, { k, nivel: n }));
 };
-const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, sinLeer(yo.etapa) ? 5 : 10); if (ids.length) conMapas(ids, () => nueva('Repaso de fallos', ids, { repaso: true })); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); guardar(); ir('patio'); } };
+const repasar = () => { const ids = barajar(fallosDe(yo.etapa).map(f => { const p = f.split('/'); return [p[0], +p[1], +p[2]]; }).filter(id => leer(...id))).slice(0, sinLeer(yo.etapa) ? 5 : 10); if (ids.length) conMapas(ids, () => nueva('Repaso de hoy', ids, { repaso: true })); else { const e = fallosDe(yo.etapa); yo.fallos = yo.fallos.filter(f => !e.includes(f)); for (const f of e) delete yo.rep?.[f]; guardar(); ir('patio'); } };
 const TAPADA = svg(320, 200, `<rect width="320" height="200" fill="#dfe8fd"/><path d="M0 0h320L0 200z" fill="#cfdcfb"/><circle cx="160" cy="92" r="56" fill="#1847aa"/><text x="160" y="118" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="76" fill="#ffd034">?</text><text x="160" y="180" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="700" font-size="17" fill="#1847aa">Se descubre al responder</text>`, 'Imagen tapada: se descubre al responder');
 const lamina = (q, d) => !q.tarde || d !== null ? verDibujo(q.img) : /^(ccaa|rio|mundo|eu):/.test(q.img) ? verDibujo(q.img.replace(/:.*/, ':-')) : TAPADA;
 const buena = q => q.t ? PIEZAS.solucion(q) : q.o ? q.o[q.bien] : nombrar(q.imgs[q.bien]);
@@ -1140,12 +1249,13 @@ const tocado = q => q.imgs && partida.dada !== q.bien && partida.dada >= 0 ? nom
 const recuerda = q => q.m ? `<p class="recuerda">${I_IDEA}<span>${esc(q.m)}</span></p>` : '';
 const explicacion = q => {
   const ok = partida.dada === q.bien, mini = esMini(partida.items[partida.i].id[0]), otro = tocado(q);
-  return `<div class="expl${ok ? '' : ' casi-bien'}"><div><b>${ok ? (yo.racha > 2 && !mini && !partida.estudio ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : partida.dada < 0 ? 'Esta es la respuesta' : partida.estudio ? 'Casi. Luego volverá a salir' : 'Casi. Mira por qué'}</b><p>${otro ? `Has tocado ${esc(otro)}. ` : ''}${q.t && !ok && q.t !== 'pares' ? `<strong>${esc(buena(q))}</strong><br>` : ''}${esc(q.x)}</p>${recuerda(q)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : partida.estudio ? 'Terminar' : 'Ver resultado'}</button></div>`;
+  return `<div class="expl${ok ? '' : ' casi-bien'}"><div><b>${ok ? (yo.racha > 2 && !mini && !partida.estudio && partida.modo !== 'duelo' ? `¡Bien! ${yo.racha} seguidas` : '¡Bien!') : mini ? 'Mira, es este' : partida.dada < 0 ? 'Esta es la respuesta' : partida.estudio ? 'Casi. Luego volverá a salir' : 'Casi. Mira por qué'}</b><p>${otro ? `Has tocado ${esc(otro)}. ` : ''}${q.t && !ok && q.t !== 'pares' ? `<strong>${esc(buena(q))}</strong><br>` : ''}${esc(q.x)}</p>${recuerda(q)}</div><button class="boton" id="seguir">${partida.i < partida.items.length - 1 ? 'Siguiente' : partida.estudio ? 'Terminar' : 'Ver resultado'}</button></div>`;
 };
 const sello = si => `<span class="marca-r" role="img" aria-label="${si ? 'Correcta' : 'Tu respuesta'}"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path d="${si ? 'M6.500 12.500l3.800 3.800 7.200-8' : 'M8 8l8 8M16 8l-8 8'}"/></svg></span>`;
 const corregir = q => {
   const d = partida.dada, i = partida.i, casilla = document.querySelectorAll('.rayuela rect')[i];
   document.querySelectorAll('.op').forEach(b => { const k = +b.dataset.op; b.disabled = true; if (k === q.bien || k === d) { b.classList.add(k === q.bien ? 'ok' : 'no'); b.insertAdjacentHTML('beforeend', `${sello(k === q.bien)}`); } });
+  if (partida.modo === 'duelo') $('.marcas').outerHTML = marcas();
   $('.pasos-p .aqui')?.classList.add(partida.res[i] ? 'si' : 'no');
   if (casilla) { casilla.setAttribute('fill', partida.res[i] ? '#ffd034' : '#f2643d'); casilla.nextElementSibling.setAttribute('fill', T); }
   if (q.tarde) { const l = $('.lamina'); l.innerHTML = lamina(q, d); l.classList.add('descubre'); }
@@ -1159,11 +1269,11 @@ const pregunta = () => {
   const marca = k => d === null ? '' : k === bien ? sello(true) : k === d ? sello(false) : '';
   const clase = k => d === null ? '' : k === bien ? ' ok' : k === d ? ' no' : '';
   const titulo = esc(q.p).replace(/ (€|%)/g, '\u00a0$1').replace('___', `<span class="hueco" style="min-width:${Math.min(16, Math.max(3, ...(q.o || ['']).map(o => o.length)) * .62)}em">${d === null ? '<span aria-label="hueco">&nbsp;</span>' : esc(q.o?.[bien] ?? '')}</span>`);
-  pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${enCastellano() ? ' castellano' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.estudio ? mini ? 'estudio' : 'tema' : partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><button class="salir previa" data-previa="1" ${partida.i ? '' : 'disabled'} aria-label="Ver la pregunta anterior" title="Ver la pregunta anterior">${I_ATRAS}<span>Anterior</span></button><span>${partida.titulo}</span></div>${partida.estudio ? `<div class="sin-prisa">${mini ? '' : `${partida.bien} de ${partida.total} aprendidas`}</div>` : rayuela()}
+  pintar(`<div class="juego${peque ? ' peque' : ''}${mini ? ' mini' : ''}${enCastellano() ? ' castellano' : ''}${d === null ? ' nueva' : ''}"><div class="arriba"><button class="salir" data-ir="${partida.modo ? partida.modo : partida.estudio ? mini ? 'estudio' : 'tema' : partida.repaso || mini ? 'patio' : 'asignatura'}">Salir</button><button class="salir previa" data-previa="1" ${partida.i ? '' : 'disabled'} aria-label="Ver la pregunta anterior" title="Ver la pregunta anterior">${I_ATRAS}<span>Anterior</span></button><span>${partida.titulo}</span></div>${partida.estudio ? `<div class="sin-prisa">${mini ? '' : `${partida.bien} de ${partida.total} aprendidas`}</div>` : rayuela()}
     <div class="carta${q.img || q.g ? ' con-lamina' : ''}"><div class="titulo"><h2>${titulo}</h2><button type="button" class="dibuja" id="pizarra" aria-label="Dibujar en la pizarra" title="Dibujar en la pizarra">${I_PINTAR}<span>Dibujar</span></button>${hayVoz ? `<button class="voz" id="voz" aria-label="${q.en ? 'Escuchar en inglés' : 'Leer en voz alta'}">${I_VOZ}</button>` : ''}</div>${q.img ? `<div class="lamina">${lamina(q, d)}</div>` : q.g ? `<div class="lamina">${grafica(q.g)}</div>` : ''}${q.lee ? `<blockquote class="lee" lang="en">${esc(q.lee)}</blockquote>` : q.oye ? `<div class="oye${d !== null || !HABLA.puede ? ' abierto' : ''}"><button type="button" class="boton" id="oir">${I_VOZ}Escuchar</button><button type="button" class="salir" id="ver-texto">Ver el texto</button><blockquote class="lee" lang="en">${esc(q.oye)}</blockquote></div>` : ''}
     ${q.t && d !== null ? `<p class="resuelta">${esc(buena(q))}</p>` : q.t ? PIEZAS.pintar(q) : `<div class="ops${q.imgs ? ' imgs' : cortas ? ' cortas' : ''}">${it.orden.map((k, v) => `<button class="op${q.imgs ? ' img' : ''}${clase(k)}" data-op="${k}" ${d === null ? '' : 'disabled'}><kbd>${v + 1}</kbd>${q.imgs ? verDibujo(q.imgs[k]) : `<span>${esc(q.o[k])}</span>`}${marca(k)}</button>`).join('')}</div>`}
     ${d === null && partida.estudio && !mini ? '<button type="button" class="salir ensena" id="ensena">No lo sé, enséñamelo</button>' : ''}</div>${d === null ? '' : explicacion(q)}</div>`); ajustar(); medirHoja();
-  if (d === null && partida.i && !partida.estudio && !joven() && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
+  if (d === null && partida.i && $('.ficha') && !partida.estudio && !joven() && !EFECTOS.calma.matches) { // la ficha salta desde la casilla anterior
     const g = $('.ficha'), hasta = g.style.transform, [c, f] = CASILLAS[partida.i - 1];
     g.style.transition = 'none'; g.style.transform = `translate(${c * 50 + 10}px,${f * 50 + 6}px)`; g.getBoundingClientRect(); g.style.transition = ''; g.style.transform = hasta; $('.salto').classList.add('ya');
   }
@@ -1198,12 +1308,13 @@ const responder = k => {
   if (!partida || partida.dada !== null) return;
   const { id } = partida.items[partida.i], q = leer(...id), ok = k === q.bien, f = id.join('/');
   partida.dada = (partida.dadas ||= [])[partida.i] = k; partida.res[partida.i] = ok; $('#ensena')?.remove();
-  if (partida.estudio) { if (ok) partida.bien++; else partida.items.push(item(id)); }
+  if (partida.modo === 'duelo') guardar();
+  else if (partida.estudio) { if (ok) partida.bien++; else partida.items.push(item(id)); }
   else {
-  const c = yo.asig[partida.k || clave(yo.etapa, materia(id[0]))] ||= [0, 0]; c[1]++; yo.respuestas++;
+  const c = yo.asig[partida.k || clave(yo.etapa, materiaDe(id))] ||= [0, 0]; DIARIO.apuntar(yo, yo.etapa, partida.k ? materia(partida.k) : materiaDe(id), ok); c[1]++; yo.respuestas++;
   const v = vistasDe(id[0], id[1]); v[id[2]] = (v[id[2]] || 0) + 1;
-  if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) { yo.repasadas++; (yo.reparos ||= {})[yo.etapa] = (yo.reparos[yo.etapa] || 0) + 1; } yo.fallos = yo.fallos.filter(x => x !== f); }
-  else { yo.racha = 0; if (!yo.fallos.includes(f)) yo.fallos.push(f); }
+  if (ok) { c[0]++; yo.aciertos++; yo.racha++; yo.mejorRacha = Math.max(yo.mejorRacha, yo.racha); if (partida.repaso) { yo.repasadas++; (yo.reparos ||= {})[yo.etapa] = (yo.reparos[yo.etapa] || 0) + 1; } DIARIO.acertar(yo, f); yo.fallos = yo.fallos.filter(x => x !== f); }
+  else { yo.racha = 0; DIARIO.fallar(yo, f); if (!yo.fallos.includes(f)) yo.fallos.push(f); }
   guardar(); }
   callar(); sonar(ok ? SI : esMini(id[0]) ? [[294, 0, .16], [220, .13, .26]] : NO); corregir(q);
   if (!(esMini(id[0]) && hablaSola())) $('#aviso').textContent = (ok ? 'Correcto. ' : 'Incorrecto. ') + q.x + (q.m ? ' ' + q.m : '');
@@ -1216,8 +1327,9 @@ const premios = l => l.map(l => `<div class="nuevo">${medalla(true)}<div><b>Logr
 const moverse = n => { const i = partida.i + n; if (i < 0 || (n > 0 && partida.dada === null) || i >= partida.items.length) return; callar(); partida.i = i; partida.dada = partida.dadas?.[i] ?? null; partida.repaso_i = partida.dada !== null; $('#aviso').textContent = ''; pregunta(); };
 const seguir = () => {
   callar();
-  if (partida.i < partida.items.length - 1) return moverse(1);
-  if (partida.estudio) { const n = partida.total, m = esMini(partida.items[0].id[0]); partida = null; ruta = 'fin'; pintar(`<div class="fin calma">${cara(yo.avatar)}<h1>Tema repasado</h1><p>Has contestado bien las ${n} preguntas. Vuelve cuando quieras.</p><div class="fila centro"><button class="boton" data-ir="${m ? 'estudio' : 'tema'}">Seguir estudiando</button></div></div>`); return; }
+  if (partida.i < partida.items.length - 1) return partida.modo === 'duelo' ? conExtras(E => E.pase(partida, () => moverse(1))) : moverse(1);
+  if (partida.modo) { const p = partida; partida = null; ruta = 'fin'; yo.partidas++; return conExtras(E => E.fin(p)); }
+  if (partida.estudio) { const n = partida.total, m = esMini(partida.items[0].id[0]); partida = null; ruta = 'fin'; pintar(`<div class="fin calma">${miCara()}<h1>Tema repasado</h1><p>Has contestado bien las ${n} preguntas. Vuelve cuando quieras.</p><div class="fila centro"><button class="boton" data-ir="${m ? 'estudio' : 'tema'}">Seguir estudiando</button></div></div>`); return; }
   const malas = partida.items.filter((_, i) => !partida.res[i]).map(i => leer(...i.id));
   const c = partida.res.filter(Boolean).length, total = partida.items.length, { k, nivel: n, repaso } = partida, mini = esMini(partida.items[0].id[0]);
   const nota = Math.round(c * 10 / total); // las partidas cortas de Infantil se guardan también sobre 10
@@ -1227,11 +1339,11 @@ const seguir = () => {
   const nuevos = revisarLogros(); guardar(); partida = null; ruta = 'fin'; const gana = lograda(m && !yaDominada && dominada(yo.etapa, m), m);
   const hitos = repaso ? [] : [6, 8, 10].map(x => Array.from({ length: total }, (_, i) => i + 1).find(h => Math.round(h * 10 / total) >= x)), llega = repaso ? c === total : e > 0;
   const lista = mini ? '' : aprender(malas);
-  const cab = `<div class="fin">${joven() ? CARRERA.marcador(c, total, figura(yo.avatar)) : CARRERA.pintar({ total, hitos, avatar: CARAS[yo.avatar] || CARAS.zorro })}<div class="tras"><h1>${c} de ${total}</h1>`;
+  const cab = `<div class="fin">${joven() ? CARRERA.marcador(c, total, figura(yo.avatar)) : CARRERA.pintar({ total, hitos, avatar: vestido(yo.avatar, yo.ropa) })}<div class="tras"><h1>${c} de ${total}</h1>`;
   const queda = fallosDe(yo.etapa).length, falta = Math.max(0, MINIMO - c);
   let texto, botones;
   if (repaso) {
-    texto = `<p>${queda ? `Te ${queda === 1 ? 'queda 1 pregunta' : `quedan ${queda} preguntas`} por repasar.` : 'Ya no te queda ningún fallo por repasar.'}</p>`;
+    texto = `<p>${queda ? `Te ${queda === 1 ? 'queda 1 pregunta' : `quedan ${queda} preguntas`} por repasar.` : 'Ya no te queda nada por repasar hoy.'} Lo que has fallado volverá dentro de unos días para que no se olvide.</p>`;
     botones = `${queda ? '<button class="boton" data-repaso="1">Seguir repasando</button>' : ''}<button class="boton blanco" data-ir="patio">Volver al patio</button>`;
   } else if (mini) { texto = tres(e); botones = '<button class="boton" data-nivel="0">Jugar otra vez</button><button class="boton blanco" data-ir="patio">Otro juego</button>'; }
   else {
@@ -1249,6 +1361,7 @@ const JUGAR = JUEGOS({ SI, NO, pintar, esc, yo, sonar, guardar, decir: (t, l) =>
   conCuadro: () => conCuadro(yo.etapa), cara: () => CARAS[yo.avatar] || CARAS.zorro, caras: CARAS, lamina: (...a) => conEstudio(E => E.jugarLamina(...a)), volver: () => volver('menu', 'Menú'),
   niveles: e => Object.entries(BANCO[bancoDe(e)] || {}).filter(([k]) => k !== 'ingles').flatMap(x => x[1]).filter(Boolean) } });
 document.addEventListener('click', e => {
+  if (e.target.closest('[data-despierta]')) { $('#dormir').remove(); return EFECTOS.musica(hayMusica()); }
   if (hayMusica() && !e.target.closest('.mesa')) EFECTOS.musica(true);
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   const d = b.dataset;
@@ -1256,6 +1369,8 @@ document.addEventListener('click', e => {
   else if (d.asig) { if (d.de) { yo.etapa = d.de; vestir(); guardar(); } conPreguntas(() => { actual = d.asig; if (sinLeer(yo.etapa)) empezar(0); else ir('asignatura'); }); }
   else if (d.nivel) conPreguntas(() => empezar(+d.nivel));
   else if (d.repaso) conPreguntas(repasar);
+  else if (extras?.clic(d, b)) return;
+  else if (d.cancion) { const k = joven() ? 'joven' : 'nino'; (yo.cancion ||= {})[k] = ((yo.cancion[k] || 0) + 1) % 3; yo.sonido = true; if (!yo.vol.musica) yo.vol.musica = yo.antes?.musica || 60; guardar(); volumenes(); EFECTOS.cancion(yo.cancion[k]); EFECTOS.musica(hayMusica()); verMesa(); b.outerHTML = botonCancion(); }
   else if (estudio?.clic(d, b)) return;
   else if (b.id === 'ensena') { if (leer(...partida.items[partida.i].id).t) PIEZAS.rendirse($('.tablero')); responder(-1); }
   else if (d.op) responder(+d.op);
@@ -1312,7 +1427,7 @@ let hayVersion = false;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; if (ruta === 'app' || ruta === 'menu') PANTALLAS[ruta](); });
 addEventListener('appinstalled', () => { aviso = null; bajarTodo(); if (ruta === 'app') ir('menu'); });
 const ATLAS_TODOS = 'fondo-espana fondo-europa fondo-mundo fronteras-mundo mundo comunidades provincias capitales rios-espana relieve-espana lagos-espana costas-espana europa capitales-europa rios-europa relieve-europa continentes rios-mundo lagos-mundo relieve-mundo mares norteamerica centroamerica sudamerica africa asia oceania cuerpo-partes cuerpo-huesos cuerpo-organos'.split(' ');
-const bajarTodo = async () => { try { await navigator.serviceWorker.ready; for (const f of ['datos/ca', 'datos/eu', 'datos/gl', ...new Set(Object.keys(CURSOS).map(c => 'datos/' + bancoDe(c).slice(1))), 'mapas', 'estudio', 'datos/mentales', ...ATLAS_TODOS.map(m => 'atlas/' + m)]) await fetch(f + '.js'); } catch {} };
+const bajarTodo = async () => { try { await navigator.serviceWorker.ready; for (const f of ['datos/ca', 'datos/eu', 'datos/gl', ...new Set(Object.keys(CURSOS).map(c => 'datos/' + bancoDe(c).slice(1))), 'mapas', 'estudio', 'extras', 'problemas', 'datos/mentales', ...ATLAS_TODOS.map(m => 'atlas/' + m)]) await fetch(f + '.js'); } catch {} };
 if (!esTienda && esApp() && 'serviceWorker' in navigator) addEventListener('load', () => setTimeout(bajarTodo, 3000));
 if (!esTienda && 'serviceWorker' in navigator && self === top && /^https?:$/.test(location.protocol)) {
   const habia = !!navigator.serviceWorker.controller;

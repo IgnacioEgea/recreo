@@ -1,0 +1,224 @@
+// Reto, duelo, premios, examen, problemas, ajustes, copia y familias: castellano | català | euskara | galego
+App | App | App | App
+Apuntes y mapas, sin puntos | Apunts i mapes, sense punts | Apunteak eta mapak, punturik gabe | Apuntes e mapas, sen puntos
+Reto del día | Repte del dia | Eguneko erronka | Reto do día
+Cinco preguntas | Cinc preguntes | Bost galdera | Cinco preguntas
+Hecho. Mañana hay otro | Fet. Demà n'hi ha un altre | Eginda. Bihar beste bat | Feito. Mañá hai outro
+Repaso de hoy | Repàs d'avui | Gaurko errepasoa | Repaso de hoxe
+# preguntas para no olvidar | # preguntes per no oblidar | # galdera ez ahazteko | # preguntas para non esquecer
+# pregunta para no olvidar | # pregunta per no oblidar | Galdera # ez ahazteko | # pregunta para non esquecer
+Tienes # preguntas para no olvidar lo aprendido. | Tens # preguntes per no oblidar el que has après. | # galdera dituzu ikasitakoa ez ahazteko. | Tes # preguntas para non esquecer o aprendido.
+Tienes 1 pregunta para no olvidar lo aprendido. | Tens 1 pregunta per no oblidar el que has après. | Galdera 1 duzu ikasitakoa ez ahazteko. | Tes 1 pregunta para non esquecer o aprendido.
+# estrellas | # estrelles | # izar | # estrelas
+# estrella | # estrella | Izar # | # estrela
+Nombre y edad | Nom i edat | Izena eta adina | Nome e idade
+Premios | Premis | Sariak | Premios
+Duelo | Duel | Dueloa | Duelo
+Ajustes | Configuració | Ezarpenak | Axustes
+Familias | Famílies | Familiak | Familias
+Cambiar de canción | Canvia de cançó | Aldatu abestia | Cambiar de canción
+Patio | Pati | Patioa | Patio
+Tiovivo | Cavallets | Zaldikoak | Carrusel
+Nubes | Núvols | Hodeiak | Nubes
+Cancha | Pista | Kantxa | Pista
+Azotea | Terrat | Terraza | Terraza
+Lluvia | Pluja | Euria | Chuvia
+Examen | Examen | Azterketa | Exame
+Elige temas y tiempo, con nota sobre 10 | Tria temes i temps, amb nota sobre 10 | Aukeratu gaiak eta denbora, 10eko notarekin | Elixe temas e tempo, con nota sobre 10
+Problemas paso a paso | Problemes pas a pas | Problemak urratsez urrats | Problemas paso a paso
+Por partes y con pistas | Per parts i amb pistes | Zatika eta pistekin | Por partes e con pistas
+Cinco preguntas mezcladas | Cinc preguntes barrejades | Bost galdera nahasita | Cinco preguntas mesturadas
+Son de {}. Se tarda unos tres minutos. | Són de {}. Es triga uns tres minuts. | Maila: {}. Hiru minutu inguru behar dira. | Son de {}. Tárdase uns tres minutos.
+Hoy has acertado # de # | Avui n'has encertat # de # | Gaurko asmatuak: #/# | Hoxe acertaches # de #
+Mañana tendrás un reto nuevo. | Demà tindràs un repte nou. | Bihar erronka berri bat izango duzu. | Mañá terás un reto novo.
+retos hechos. Si un día no juegas, no pierdes nada. | reptes fets. Si un dia no jugues, no perds res. | erronka eginda. Egun batean jolasten ez baduzu, ez duzu ezer galtzen. | retos feitos. Se un día non xogas, non perdes nada.
+reto hecho. Si un día no juegas, no pierdes nada. | repte fet. Si un dia no jugues, no perds res. | erronka eginda. Egun batean jolasten ez baduzu, ez duzu ezer galtzen. | reto feito. Se un día non xogas, non perdes nada.
+# retos hechos esta semana | # reptes fets aquesta setmana | # erronka eginda aste honetan | # retos feitos esta semana
+# reto hecho esta semana | # repte fet aquesta setmana | Erronka # eginda aste honetan | # reto feito esta semana
+Ver premios | Mira els premis | Ikusi sariak | Ver premios
+Seguir jugando | Continua jugant | Jarraitu jolasten | Seguir xogando
+¡Reto perfecto! | Repte perfecte! | Erronka perfektua! | Reto perfecto!
+¡Reto conseguido! | Repte aconseguit! | Erronka lortuta! | Reto conseguido!
+Reto hecho. Lo que has fallado volverá mañana para que lo aprendas. | Repte fet. El que has fallat tornarà demà perquè ho aprenguis. | Erronka eginda. Huts egindakoa bihar itzuliko da, ikas dezazun. | Reto feito. O que fallaches volverá mañá para que o aprendas.
+Dos jugadores, por turnos, en el mismo dispositivo. Cada uno contesta cinco preguntas de su curso. | Dos jugadors, per torns, en el mateix dispositiu. Cadascú contesta cinc preguntes del seu curs. | Bi jokalari, txandaka, gailu berean. Bakoitzak bere mailako bost galderari erantzuten die. | Dous xogadores, por quendas, no mesmo dispositivo. Cada un contesta cinco preguntas do seu curso.
+Cambiar de personaje | Canvia de personatge | Aldatu pertsonaia | Cambiar de personaxe
+Su nombre | El seu nom | Haren izena | O seu nome
+Su curso | El seu curs | Haren maila | O seu curso
+Invitado | Convidat | Gonbidatua | Convidado
+Con quién juegas | Amb qui jugues | Norekin jolasten duzun | Con quen xogas
+Empezar el duelo | Comença el duel | Hasi dueloa | Comezar o duelo
+El duelo no cambia las estrellas ni los fallos de nadie. | El duel no canvia les estrelles ni els errors de ningú. | Dueloak ez ditu inoren izarrak eta hutsegiteak aldatzen. | O duelo non cambia as estrelas nin os fallos de ninguén.
+Turno de Invitado | Torn del convidat | Gonbidatuaren txanda | Quenda do convidado
+Turno de {=} | Torn de {=} | Txanda: {=} | Quenda de {=}
+¡Empate! | Empat! | Berdinketa! | Empate!
+¡Gana {=}! | Guanya {=}! | Irabazlea: {=}! | Gaña {=}!
+Revancha | Revenja | Errebantxa | Revancha
+Premio nuevo: {} | Premi nou: {} | Sari berria: {} | Premio novo: {}
+Póntelo en «Premios». | Posa-te'l a «Premis». | Jantzi «Sariak» atalean. | Pono en «Premios».
+# de # premios | # de # premis | #/# sari | # de # premios
+# de # estrellas | # de # estrelles | #/# izar | # de # estrelas
+# de # retos | # de # reptes | #/# erronka | # de # retos
+# de # duelos | # de # duels | #/# duelo | # de # duelos
+Puesto | Posat | Jantzita | Posto
+Ponérmelo | Posa-me'l | Jantzi | Poñelo
+Cabeza | Cap | Burua | Cabeza
+Cara | Cara | Aurpegia | Cara
+Cuello | Coll | Lepoa | Pescozo
+Fondo | Fons | Atzealdea | Fondo
+Gorra | Gorra | Bisera | Gorra
+Lazo | Llaç | Begizta | Lazo
+Gorro de fiesta | Barret de festa | Festako txanoa | Gorro de festa
+Gorro de lana | Gorro de llana | Artilezko txanoa | Gorro de la
+Sombrero de mago | Barret de mag | Azti-kapela | Sombreiro de mago
+Corona | Corona | Koroa | Coroa
+Gafas redondas | Ulleres rodones | Betaurreko biribilak | Lentes redondas
+Gafas de sol | Ulleres de sol | Eguzkitako betaurrekoak | Lentes de sol
+Gafas de estrella | Ulleres d'estrella | Izar-betaurrekoak | Lentes de estrela
+Bufanda | Bufanda | Bufanda | Bufanda
+Pajarita | Corbatí | Pajarita | Paxarela
+Medalla | Medalla | Domina | Medalla
+Fondo de cielo | Fons de cel | Zeruko atzealdea | Fondo de ceo
+Fondo de selva | Fons de selva | Oihaneko atzealdea | Fondo de selva
+Fondo del espacio | Fons de l'espai | Espazioko atzealdea | Fondo do espazo
+Fondo de arcoíris | Fons d'arc de Sant Martí | Ortzadarreko atzealdea | Fondo de arco da vella
+Los premios se ganan jugando. Las estrellas no se gastan. | Els premis es guanyen jugant. Les estrelles no es gasten. | Sariak jolasean irabazten dira. Izarrak ez dira gastatzen. | Os premios gáñanse xogando. As estrelas non se gastan.
+Asignatura | Assignatura | Irakasgaia | Materia
+Temas | Temes | Gaiak | Temas
+Preguntas | Preguntes | Galderak | Preguntas
+Tiempo | Temps | Denbora | Tempo
+# minutos | # minuts | # minutu | # minutos
+# min | # min | # min | # min
+Sin límite | Sense límit | Mugarik gabe | Sen límite
+Empezar el examen | Comença l'examen | Hasi azterketa | Comezar o exame
+La corrección sale al entregar, con una nota sobre 10. Los fallos no restan y pasan a tu repaso. | La correcció surt en lliurar-lo, amb una nota sobre 10. Els errors no resten i passen al teu repàs. | Zuzenketa entregatzean agertzen da, 10eko notarekin. Hutsegiteek ez dute punturik kentzen, eta zure errepasora pasatzen dira. | A corrección sae ao entregar, cunha nota sobre 10. Os fallos non restan e pasan ao teu repaso.
+La corrección sale al entregar, con una nota sobre 10. Los fallos no restan y pasan a tu repaso. Te sirve para repasar la teoría antes de la prueba de acceso a la universidad, aunque allí también tendrás que desarrollar las respuestas. | La correcció surt en lliurar-lo, amb una nota sobre 10. Els errors no resten i passen al teu repàs. Et serveix per repassar la teoria abans de la prova d'accés a la universitat, tot i que allà també hauràs de desenvolupar les respostes. | Zuzenketa entregatzean agertzen da, 10eko notarekin. Hutsegiteek ez dute punturik kentzen, eta zure errepasora pasatzen dira. Unibertsitatera sartzeko probaren aurretik teoria errepasatzeko balio dizu, baina han erantzunak garatu ere egin beharko dituzu. | A corrección sae ao entregar, cunha nota sobre 10. Os fallos non restan e pasan ao teu repaso. Sérveche para repasar a teoría antes da proba de acceso á universidade, aínda que alí tamén terás que desenvolver as respostas.
+Tus últimos exámenes | Els teus últims exàmens | Zure azken azterketak | Os teus últimos exames
+Examen: {} | Examen: {} | Azterketa: {} | Exame: {}
+Ir a una pregunta | Ves a una pregunta | Joan galdera batera | Ir a unha pregunta
+Pregunta # | Pregunta # | #. galdera | Pregunta #
+Pregunta #, sin contestar | Pregunta #, sense contestar | #. galdera, erantzun gabe | Pregunta #, sen contestar
+Quedan # sin contestar | En queden # sense contestar | # erantzun gabe daude | Quedan # sen contestar
+Queda 1 sin contestar | En queda 1 sense contestar | 1 erantzun gabe dago | Queda 1 sen contestar
+Todas contestadas | Totes contestades | Denak erantzunda | Todas contestadas
+Entregar | Lliura | Entregatu | Entregar
+¿Entregar ya? | Vols lliurar-lo ja? | Orain entregatu? | Entregar xa?
+¿Dejarlo sin nota? | Vols deixar-lo sense nota? | Notarik gabe utzi? | Deixalo sen nota?
+sobre 10 | sobre 10 | 10etik | sobre 10
+Sobresaliente | Excel·lent | Bikain | Sobresaliente
+Notable | Notable | Oso ongi | Notable
+Bien | Bé | Ongi | Ben
+Aprobado | Aprovat | Nahikoa | Aprobado
+Todavía no | Encara no | Oraindik ez | Aínda non
+# de # correctas en {=}. | # de # correctes en {=}. | Zuzenak: #/#. Denbora: {=}. | # de # correctas en {=}.
+# de # correctas en {=}. Repasa lo de abajo y vuelve a probar: las preguntas cambian. | # de # correctes en {=}. Repassa el que hi ha a sota i torna-ho a provar: les preguntes canvien. | Zuzenak: #/#. Denbora: {=}. Errepasatu behekoa eta saiatu berriro: galderak aldatzen dira. | # de # correctas en {=}. Repasa o de abaixo e volve probar: as preguntas cambian.
+Otro examen | Un altre examen | Beste azterketa bat | Outro exame
+Lo que has fallado | El que has fallat | Huts egindakoa | O que fallaches
+Tu respuesta: {=} | La teva resposta: {=} | Zure erantzuna: {=} | A túa resposta: {=}
+Sin contestar | Sense contestar | Erantzun gabe | Sen contestar
+Problemas | Problemes | Problemak | Problemas
+Se resuelven por partes y con pistas. Los números cambian cada vez. | Es resolen per parts i amb pistes. Els nombres canvien cada vegada. | Zatika eta pistekin ebazten dira. Zenbakiak aldi bakoitzean aldatzen dira. | Resólvense por partes e con pistas. Os números cambian cada vez.
+Sin resolver | Sense resoldre | Ebatzi gabe | Sen resolver
+Resuelto # veces | Resolt # vegades | # aldiz ebatzita | Resolto # veces
+Resuelto # vez | Resolt # vegada | Behin ebatzita | Resolto # vez
+Paso # de # | Pas # de # | #/# urratsa | Paso # de #
+Resuelto | Resolt | Ebatzita | Resolto
+Dame una pista | Dona'm una pista | Eman pista bat | Dáme unha pista
+Esa no es. Mira la pista y prueba otra vez. | No és aquesta. Mira la pista i torna-ho a provar. | Hori ez da. Begiratu pista eta saiatu berriro. | Esa non é. Mira a pista e proba outra vez.
+Problema resuelto | Problema resolt | Problema ebatzita | Problema resolto
+¡Resuelto sin fallos! | Resolt sense errors! | Hutsik gabe ebatzita! | Resolto sen fallos!
+Otro con otros números | Un altre amb altres nombres | Beste bat, beste zenbaki batzuekin | Outro con outros números
+Más problemas | Més problemes | Problema gehiago | Máis problemas
+Leer mejor | Llegir millor | Hobeto irakurri | Ler mellor
+Tamaño | Mida | Tamaina | Tamaño
+Agranda los textos, los botones y los dibujos. | Engrandeix els textos, els botons i els dibuixos. | Testuak, botoiak eta marrazkiak handitzen ditu. | Agranda os textos, os botóns e os debuxos.
+Normal | Normal | Normala | Normal
+Grande | Gran | Handia | Grande
+Muy grande | Molt gran | Oso handia | Moi grande
+Lectura fácil | Lectura fàcil | Irakurketa erraza | Lectura doada
+Letra más clara, con más espacio entre letras, palabras y líneas. Pensada para la dislexia. | Lletra més clara, amb més espai entre lletres, paraules i línies. Pensada per a la dislèxia. | Letra argiagoa, letren, hitzen eta lerroen artean tarte handiagoarekin. Dislexiarako pentsatua. | Letra máis clara, con máis espazo entre letras, palabras e liñas. Pensada para a dislexia.
+Colores para daltónicos | Colors per a daltònics | Koloreak daltonikoentzat | Cores para daltónicos
+Acierto en azul y fallo en naranja, siempre con su símbolo. | Encert en blau i error en taronja, sempre amb el seu símbol. | Asmatzea urdinez eta hutsegitea laranjaz, beti ikurrarekin. | Acerto en azul e fallo en laranxa, sempre co seu símbolo.
+No | No | Ez | Non
+Sí | Sí | Bai | Si
+Cuidar la vista y la batería | Cuidar la vista i la bateria | Begiak eta bateria zaindu | Coidar a vista e a batería
+Filtro para la vista cansada | Filtre per a la vista cansada | Begi nekatuentzako iragazkia | Filtro para a vista cansa
+Da a la pantalla un tono cálido, con menos blanco y menos azul. | Dona a la pantalla un to càlid, amb menys blanc i menys blau. | Pantailari tonu beroa ematen dio, zuri eta urdin gutxiagorekin. | Dálle á pantalla un ton cálido, con menos branco e menos azul.
+Suave | Suau | Leuna | Suave
+Medio | Mitjà | Ertaina | Medio
+Fuerte | Fort | Indartsua | Forte
+Modo sueño | Mode son | Lo modua | Modo sono
+Pantalla tenue, música lenta y sonidos bajitos, sin confeti. | Pantalla tènue, música lenta i sons fluixets, sense confeti. | Pantaila iluna, musika motela eta soinu baxuak, konfetirik gabe. | Pantalla tenue, música lenta e sons baixiños, sen confeti.
+Siempre | Sempre | Beti | Sempre
+De 21:00 a 7:00 | De 21.00 a 7.00 | 21:00etatik 7:00etara | De 21:00 a 7:00
+Aviso de descanso | Avís de descans | Atsedenaren abisua | Aviso de descanso
+Apaga la música y avisa cuando pase el tiempo. | Apaga la música i avisa quan passi el temps. | Musika itzali eta abisatu egiten du denbora pasatzean. | Apaga a música e avisa cando pase o tempo.
+Avisará dentro de # minutos. | Avisarà d'aquí a # minuts. | # minutu barru abisatuko du. | Avisará dentro de # minutos.
+Avisará dentro de # minuto. | Avisarà d'aquí a # minut. | Minutu # barru abisatuko du. | Avisará dentro de # minuto.
+Modo ahorro | Mode estalvi | Aurrezteko modua | Modo aforro
+Quita las animaciones y los efectos y apaga la música, para gastar menos batería. | Treu les animacions i els efectes i apaga la música, per gastar menys bateria. | Animazioak eta efektuak kendu eta musika itzaltzen du, bateria gutxiago gastatzeko. | Quita as animacións e os efectos e apaga a música, para gastar menos batería.
+Tu progreso | El teu progrés | Zure aurrerapena | O teu progreso
+Copia del progreso | Còpia del progrés | Aurrerapenaren kopia | Copia do progreso
+Para no perderlo o llevarlo a otro dispositivo. | Per no perdre'l o portar-lo a un altre dispositiu. | Ez galtzeko edo beste gailu batera eramateko. | Para non perdelo ou levalo a outro dispositivo.
+Abrir | Obre | Ireki | Abrir
+Hora de descansar | Hora de descansar | Atseden hartzeko ordua | Hora de descansar
+Tu progreso está guardado. Mañana seguimos. | El teu progrés està desat. Demà continuem. | Zure aurrerapena gordeta dago. Bihar jarraituko dugu. | O teu progreso está gardado. Mañá seguimos.
+Seguir un poco más | Continua una mica més | Jarraitu pixka bat gehiago | Seguir un pouco máis
+El progreso se guarda solo en este dispositivo. Con una copia puedes recuperarlo o pasarlo a otro. Incluye a todos los jugadores. | El progrés es desa només en aquest dispositiu. Amb una còpia pots recuperar-lo o passar-lo a un altre. Inclou tots els jugadors. | Aurrerapena gailu honetan bakarrik gordetzen da. Kopia batekin berreskuratu edo beste batera pasa dezakezu. Jokalari guztiak sartzen dira. | O progreso gárdase só neste dispositivo. Cunha copia podes recuperalo ou pasalo a outro. Inclúe a todos os xogadores.
+Guardar una copia | Desa una còpia | Gorde kopia bat | Gardar unha copia
+Guarda el archivo en la nube o envíatelo por correo. | Desa el fitxer al núvol o envia-te'l per correu. | Gorde fitxategia hodeian edo bidali zeure buruari postaz. | Garda o ficheiro na nube ou envíao ao teu correo.
+Guardar archivo | Desa el fitxer | Gorde fitxategia | Gardar ficheiro
+Copiar código | Copia el codi | Kopiatu kodea | Copiar código
+Código copiado. Pégalo en un mensaje o en una nota. | Codi copiat. Enganxa'l en un missatge o en una nota. | Kodea kopiatuta. Itsatsi mezu edo ohar batean. | Código copiado. Pégao nunha mensaxe ou nunha nota.
+Copia guardada. | Còpia desada. | Kopia gordeta. | Copia gardada.
+Copia guardada en tus descargas. | Còpia desada a les teves baixades. | Kopia zure deskargetan gordeta. | Copia gardada nas túas descargas.
+Recuperar una copia | Recupera una còpia | Berreskuratu kopia bat | Recuperar unha copia
+Elige el archivo o pega el código. | Tria el fitxer o enganxa el codi. | Aukeratu fitxategia edo itsatsi kodea. | Elixe o ficheiro ou pega o código.
+Elige el archivo. | Tria el fitxer. | Aukeratu fitxategia. | Elixe o ficheiro.
+Elegir archivo | Tria el fitxer | Aukeratu fitxategia | Elixir ficheiro
+Código | Codi | Kodea | Código
+Pega aquí el código | Enganxa aquí el codi | Itsatsi hemen kodea | Pega aquí o código
+Usar código | Usa el codi | Erabili kodea | Usar código
+Esto no es una copia de Recreo, o está incompleta. | Això no és una còpia de Recreo, o està incompleta. | Hau ez da Recreoren kopia bat, edo osatu gabe dago. | Isto non é unha copia de Recreo, ou está incompleta.
+Copia del {=} con # jugadores: | Còpia del {=} amb # jugadors: | Kopia ({=}), # jokalarirekin: | Copia do {=} con # xogadores:
+Copia del {=} con # jugador: | Còpia del {=} amb # jugador: | Kopia ({=}), jokalari #ekin: | Copia do {=} con # xogador:
+Añadir a los de aquí | Afegeix als d'aquí | Gehitu hemengoei | Engadir aos de aquí
+Sustituir lo de aquí | Substitueix el d'aquí | Ordeztu hemengoa | Substituír o de aquí
+¿Borrar lo de aquí? | Vols esborrar el d'aquí? | Hemengoa ezabatu? | Borrar o de aquí?
+Cancelar | Cancel·la | Utzi | Cancelar
+Sin curso | Sense curs | Mailarik gabe | Sen curso
+Solo para adultos | Només per a adults | Helduentzat bakarrik | Só para adultos
+Para entrar, resuelve esta cuenta. | Per entrar, resol aquest càlcul. | Sartzeko, ebatzi eragiketa hau. | Para entrar, resolve esta conta.
+¿Cuánto es # × #? | Quant és # × #? | Zenbat da # × #? | Canto é # × #?
+Entrar | Entra | Sartu | Entrar
+No es correcto. Prueba otra vez. | No és correcte. Torna-ho a provar. | Ez da zuzena. Saiatu berriro. | Non é correcto. Proba outra vez.
+Jugador | Jugador | Jokalaria | Xogador
+La semana de {=} | La setmana de {=} | Astea: {=} | A semana de {=}
+Ha practicado # días y ha contestado # preguntas, con un # % de aciertos. | Ha practicat # dies i ha contestat # preguntes, amb un # % d'encerts. | Egun kopurua: #. Erantzundako galderak: #. Asmatutakoak: % #. | Practicou # días e contestou # preguntas, cun # % de acertos.
+Ha practicado # día y ha contestado # preguntas, con un # % de aciertos. | Ha practicat # dia i ha contestat # preguntes, amb un # % d'encerts. | Egun kopurua: #. Erantzundako galderak: #. Asmatutakoak: % #. | Practicou # día e contestou # preguntas, cun # % de acertos.
+Esta semana aún no ha practicado. Los datos se apuntan desde la versión del 2 de enero de 2027. | Aquesta setmana encara no ha practicat. Les dades s'apunten des de la versió del 2 de gener de 2027. | Aste honetan oraindik ez du praktikatu. Datuak 2027ko urtarrilaren 2ko bertsiotik aurrera gordetzen dira. | Esta semana aínda non practicou. Os datos apúntanse desde a versión do 2 de xaneiro de 2027.
+Minutos por día | Minuts per dia | Minutuak egunean | Minutos por día
+# minutos más que la semana anterior. | # minuts més que la setmana anterior. | Aurreko astean baino # minutu gehiago. | # minutos máis que a semana anterior.
+# minutos menos que la semana anterior. | # minuts menys que la setmana anterior. | Aurreko astean baino # minutu gutxiago. | # minutos menos que a semana anterior.
+Igual que la semana anterior. | Igual que la setmana anterior. | Aurreko astean bezala. | Igual que a semana anterior.
+En total, {=} jugando. | En total, {=} jugant. | Guztira, {=} jolasten. | En total, {=} xogando.
+Consejo | Consell | Aholkua | Consello
+Cuando juegue unas cuantas partidas, aquí aparecerá un consejo. | Quan jugui unes quantes partides, aquí apareixerà un consell. | Partida batzuk jokatu ondoren, hemen aholku bat agertuko da. | Cando xogue unhas cantas partidas, aquí aparecerá un consello.
+Lo que más le cuesta ahora es {}, con un # % de aciertos. Prueba con un nivel corto cada dos días y leed juntos la explicación de cada fallo. | El que més li costa ara és {}, amb un # % d'encerts. Proveu un nivell curt cada dos dies i llegiu junts l'explicació de cada error. | Orain gehien kostatzen zaiona: {}. Asmatutakoak: % #. Saiatu bi egunean behin maila labur batekin eta irakurri elkarrekin hutsegite bakoitzaren azalpena. | O que máis lle custa agora é {}, cun # % de acertos. Probade cun nivel curto cada dous días e lede xuntos a explicación de cada fallo.
+Tiene # preguntas esperando en «Repaso de hoy». Con diez minutos las pone al día. | Té # preguntes esperant a «Repàs d'avui». Amb deu minuts les posa al dia. | # galdera ditu zain «Gaurko errepasoa» atalean. Hamar minutuan egin ditzake. | Ten # preguntas agardando en «Repaso de hoxe». Con dez minutos ponas ao día.
+Va bien. Recuerda mejor quien practica un rato corto varios días que quien lo hace todo en uno. | Va bé. Recorda millor qui practica una estona curta uns quants dies que qui ho fa tot en un. | Ondo doa. Hobeto gogoratzen du egun batzuetan tarte laburrak egiten dituenak, dena egun batean egiten duenak baino. | Vai ben. Lembra mellor quen practica un anaco curto varios días que quen o fai todo nun.
+Va muy bien y es constante. Anímale a abrir el siguiente nivel de su materia favorita. | Va molt bé i és constant. Anima'l a obrir el nivell següent de la seva matèria preferida. | Oso ondo doa eta etengabea da. Animatu gogokoen duen gaiaren hurrengo maila irekitzera. | Vai moi ben e é constante. Anímao a abrir o seguinte nivel da súa materia favorita.
+Por asignaturas, en los últimos 30 días | Per assignatures, en els últims 30 dies | Irakasgaika, azken 30 egunetan | Por materias, nos últimos 30 días
+Muy bien | Molt bé | Oso ondo | Moi ben
+Le cuesta | Li costa | Kosta egiten zaio | Cústalle
+Pocos datos | Poques dades | Datu gutxi | Poucos datos
+# preguntas | # preguntes | # galdera | # preguntas
+# pregunta | # pregunta | Galdera # | # pregunta
+Su punto fuerte: {}. | El seu punt fort: {}. | Bere indargunea: {}. | O seu punto forte: {}.
+Todavía no hay respuestas apuntadas. | Encara no hi ha respostes apuntades. | Oraindik ez dago erantzunik gordeta. | Aínda non hai respostas apuntadas.
+Repaso | Repàs | Errepasoa | Repaso
+No tiene fallos pendientes de repasar. | No té errors pendents de repassar. | Ez du errepasatzeko hutsegiterik. | Non ten fallos pendentes de repasar.
+Hoy le tocan # y otro día, #. Lo fallado se repite al día siguiente, a los # días y a la semana. | Avui li'n toquen # i un altre dia, #. El que ha fallat es repeteix l'endemà, al cap de # dies i al cap d'una setmana. | Gaurkoak: #. Beste egun baterako: #. Huts egindakoa hurrengo egunean, # egunera eta astebetera errepikatzen da. | Hoxe tócanlle # e outro día, #. O fallado repítese ao día seguinte, aos # días e á semana.
+Exámenes | Exàmens | Azterketak | Exames
+Sus últimos fallos | Els seus últims errors | Bere azken hutsegiteak | Os seus últimos fallos
+Ajustes y descanso | Configuració i descans | Ezarpenak eta atsedena | Axustes e descanso
+Estos datos no salen del dispositivo. | Aquestes dades no surten del dispositiu. | Datu hauek ez dira gailutik ateratzen. | Estes datos non saen do dispositivo.

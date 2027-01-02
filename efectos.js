@@ -1,6 +1,7 @@
 // Fondo en capas, confeti y música. No guarda nada: juego.js decide cuándo se usan.
 const EFECTOS = (() => {
-  const calma = matchMedia('(prefers-reduced-motion: reduce)');
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)'); let ahorro = false, sueno = false;
+  const calma = { get matches() { return quieto.matches || ahorro; } }; // sin animaciones: lo pide el sistema o el modo ahorro
 
   // ---------- Fondo: tizas, colinas y colegio, cada capa se mueve a distinta velocidad ----------
   // Cada dibujo es una pieza entera con tamaño propio: nunca se estira ni se recorta, sea cual sea la pantalla.
@@ -41,7 +42,7 @@ const EFECTOS = (() => {
     if (trozos.length) requestAnimationFrame(cuadro); else { lienzo.remove(); lienzo = null; }
   };
   const echar = l => {
-    if (calma.matches) return;
+    if (calma.matches || sueno) return;
     trozos.push(...l);
     if (!lienzo) { lienzo = document.createElement('canvas'); lienzo.id = 'confeti'; lienzo.k = Math.min(2, devicePixelRatio || 1); lienzo.width = innerWidth * lienzo.k; lienzo.height = innerHeight * lienzo.k; document.body.append(lienzo); antes = 0; requestAnimationFrame(cuadro); }
   };
@@ -55,7 +56,7 @@ const EFECTOS = (() => {
   const oir = () => { try { audio ||= new (window.AudioContext || window.webkitAudioContext)(); if (audio.state !== 'running' && !document.hidden) audio.resume(); } catch {} return audio; };
   const nota = (f, i, d, v, tipo, salida) => { const o = audio.createOscillator(), g = audio.createGain(); o.type = tipo; o.frequency.value = f; g.gain.setValueAtTime(.0001, i); g.gain.exponentialRampToValueAtTime(v, i + .015); g.gain.exponentialRampToValueAtTime(.0001, i + d); o.connect(g).connect(salida); o.start(i); o.stop(i + d + .03); };
   // Melodía propia: 16 compases de 8 corcheas. '-' es silencio.
-  const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }, hz = n => 440 * 2 ** ((SEMI[n[0]] + 12 * (+n[1] + 1) - 69) / 12);
+  const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }, hz = n => 440 * 2 ** ((SEMI[n[0]] + 12 * (+n[1] + 1) - 69) / 12), notas = t => t.trim().split(/\s+/);
   const VOZ = `E5 - G5 - E5 D5 C5 -  D5 - G4 - B4 - D5 -  C5 - E5 - A5 G5 E5 -  F5 - E5 D5 C5 - - -
     E5 - G5 - C6 B5 G5 -  D5 - E5 D5 B4 - G4 -  A4 C5 - F5 E5 - D5 -  C5 - - G4 C5 - - -
     A5 - F5 - A5 - C6 -  G5 - E5 - C5 - E5 -  F5 E5 D5 - A4 - D5 -  G5 - - F5 D5 - B4 -
@@ -79,21 +80,54 @@ const EFECTOS = (() => {
     if (s === 0 || s === 5) bombo(i); if (s === 2 || s === 6) golpe(i, .16, .05, 1900); golpe(i, .05, s % 2 ? .012 : .02, 7500);
     if (v !== '-') { nota(hz(v), i, .6, .05, 'sine', eco); nota(hz(v), i, .5, .028, 'triangle', volumen); }
   };
-  let estilo = 'nino';
-  const tema = t => { if (t !== estilo) { estilo = t; paso = 0; if (suena) { musica(false); musica(true); } } };
+  // ---------- Más canciones, también propias. Cada una: título, lo que dura una corchea, corcheas por compás, compases y qué suena en cada paso ----------
+  // «Tiovivo»: un vals de caja de música.
+  const T_VOZ = notas(`E5 - G5 - C6 -  B5 - G5 - E5 -  A5 - C6 - A5 -  G5 - - - - -  D5 - F5 - B5 -  A5 - G5 - F5 -  E5 - G5 - E5 -  D5 - - - - -
+    E5 - G5 - C6 -  B5 - G5 - E5 -  A5 - C6 - A5 -  C6 - B5 - A5 -  F5 - A5 - F5 -  G5 - F5 - D5 -  E5 - D5 - B4 -  C5 - - - - -`), T_BAJO = notas('C3 E3 F2 C3 G2 G2 C3 G2 C3 E3 F2 A2 D3 G2 G2 C3');
+  const compasTiovivo = (p, i) => {
+    const s = p % 6, b = T_BAJO[Math.floor(p / 6)], v = T_VOZ[p];
+    if (s === 0) nota(hz(b), i, .5, .13, 'triangle', volumen); if (s === 2 || s === 4) ACORDE[b].split(' ').forEach(n => nota(hz(n), i, .2, .032, 'triangle', volumen));
+    if (v !== '-') { nota(hz(v), i, .7, .07, 'sine', volumen); nota(hz(v) * 2, i, .35, .022, 'triangle', volumen); nota(hz(v) * 4, i, .12, .006, 'sine', volumen); }
+  };
+  // «Nubes»: lenta y suave, con un arpegio.
+  const N_VOZ = notas(`E5 - - - G5 - - -  A5 - G5 - E5 - - -  C5 - - D5 E5 - - -  D5 - - - - - - -  E5 - - - G5 - - -  C6 - A5 - G5 - - -  E5 - D5 - C5 - D5 -  C5 - - - - - - -
+    A5 - - - G5 - E5 -  F5 - - - A5 - - -  G5 - E5 - D5 - C5 -  D5 - - - - - - -  A5 - - - C6 - - -  G5 - - - E5 - - -  F5 - E5 - D5 - B4 -  C5 - - - - - - -`), N_BAJO = notas('C3 A2 F2 G2 C3 F2 G2 C3 F2 D3 C3 G2 F2 C3 G2 C3'), N_ARP = { C3: 'C4 E4 G4 E4', A2: 'A3 C4 E4 C4', F2: 'F3 A3 C4 A3', G2: 'G3 B3 D4 B3', D3: 'D4 F4 A4 F4' };
+  const compasNubes = (p, i) => {
+    const s = p % 8, b = N_BAJO[p >> 3], v = N_VOZ[p]; if (s === 0) nota(hz(b), i, 1.6, .11, 'sine', volumen);
+    nota(hz(N_ARP[b].split(' ')[s % 4]), i, .7, .028, 'sine', volumen); if (v !== '-') { nota(hz(v), i, 1.1, .06, 'sine', eco); nota(hz(v), i, .9, .03, 'triangle', volumen); }
+  };
+  // «Azotea»: más viva, con bombo marcado y bajo a contratiempo.
+  const Z_VOZ = notas(`A4 - C5 - E5 - D5 C5  - - C5 - A4 - - -  G4 - C5 - E5 - G5 E5  - - D5 - B4 - - -  A5 - G5 - E5 - D5 C5  - - F5 - E5 - C5 -  E5 - - D5 C5 - G4 -  B4 - - - D5 - - -
+    E5 - E5 - D5 - C5 -  C5 - - - A4 - C5 -  G5 - G5 - E5 - D5 -  D5 - - - B4 - D5 -  C6 - B5 - A5 - E5 -  F5 - - - E5 D5 C5 -  E5 - - - G5 - - -  D5 - - - - - - -`), Z_BAJO = notas('A2 F2 C3 G2'), Z_AC = { A2: 'A3 C4 E4', F2: 'A3 C4 F4', C3: 'G3 C4 E4', G2: 'G3 B3 D4' };
+  const compasAzotea = (p, i) => {
+    const s = p % 8, b = Z_BAJO[(p >> 3) % 4], v = Z_VOZ[p]; if (s % 2 === 0) bombo(i); else golpe(i, .05, .02, 7500); if (s === 2 || s === 6) golpe(i, .14, .05, 1900);
+    nota(hz(b) * (s % 4 === 3 ? 2 : 1), i, .2, s % 2 ? .1 : .05, 'triangle', volumen); if (s === 0 || s === 3 || s === 6) Z_AC[b].split(' ').forEach(n => nota(hz(n), i, .22, .018, 'sawtooth', volumen));
+    if (v !== '-') { nota(hz(v), i, .28, .018, 'square', eco); nota(hz(v), i, .32, .04, 'triangle', volumen); }
+  };
+  // «Lluvia»: para concentrarse, sin percusión.
+  const L_AC = ['A3 C4 E4 G4 B4 G4 E4 C4', 'F3 A3 C4 E4 G4 E4 C4 A3', 'D3 A3 C4 F4 A4 F4 C4 A3', 'E3 G3 B3 D4 G4 D4 B3 G3'].map(notas), L_VOZ = notas(`E5 - - - - - - -  - - - - D5 - C5 -  A4 - - - - - - -  - - - - B4 - - -  C5 - - - E5 - - -  A5 - - - G5 - - -  F5 - - - E5 - C5 -  D5 - - - - - - -`);
+  const compasLluvia = (p, i) => { const s = p % 8, c = (p >> 3) % 4, v = L_VOZ[p]; if (s === 0) { nota(hz(L_AC[c][0]) / 2, i, 2.6, .11, 'sine', volumen); } nota(hz(L_AC[c][s]), i, .9, .03, 'sine', eco); nota(hz(L_AC[c][s]), i, .5, .016, 'triangle', volumen); if (v !== '-') nota(hz(v), i, 1.8, .045, 'sine', eco); };
+  const compasPatio = (p, i) => {
+    const s = p % 8, b = BAJO[p >> 3], v = VOZ[p];
+    if (v !== '-') { nota(hz(v), i, .42, .085, 'triangle', volumen); nota(hz(v) * 2, i, .16, .018, 'sine', volumen); }
+    if (s === 0 || s === 4) nota(hz(b), i, .5, .13, 'triangle', volumen);
+    if (s === 2 || s === 6) ACORDE[b].split(' ').forEach(n => nota(hz(n), i, .2, .035, 'triangle', volumen));
+  };
+  const CANCIONES = {
+    nino: [['Patio', PASOS.nino, 128, compasPatio], ['Tiovivo', 60 / 132 / 2, 96, compasTiovivo], ['Nubes', 60 / 76 / 2, 128, compasNubes]],
+    joven: [['Cancha', PASOS.joven, 128, compasJoven], ['Azotea', 60 / 108 / 2, 128, compasAzotea], ['Lluvia', 60 / 66 / 2, 64, compasLluvia]]
+  };
+  let estilo = 'nino', cual = 0; const suya = () => CANCIONES[estilo][cual] || CANCIONES[estilo][0], titulo = () => suya()[0];
+  const tema = (t, c = cual) => { if (t !== estilo || c !== cual) { estilo = t; cual = c; paso = 0; if (suena) { musica(false); musica(true); } } };
+  const cancion = c => tema(estilo, c);
   let vMus = .4, vEf = .16, volumen, reloj, sig = 0, paso = 0, suena = false;
   const programar = () => {
     if (audio.state !== 'running') return;
     // Baja mucho mientras el juego lee en voz alta.
-    volumen.gain.setTargetAtTime(vMus * (HABLA.hablando() ? .18 : 1), audio.currentTime, .15);
+    volumen.gain.setTargetAtTime(vMus * (sueno ? .45 : 1) * (HABLA.hablando() ? .18 : 1), audio.currentTime, .15);
     if (sig < audio.currentTime) sig = audio.currentTime + .08;
-    for (; sig < audio.currentTime + .5; sig += PASOS[estilo], paso = (paso + 1) % 128) {
-      if (estilo === 'joven') { compasJoven(paso, sig); continue; }
-      const s = paso % 8, b = BAJO[paso >> 3], v = VOZ[paso];
-      if (v !== '-') { nota(hz(v), sig, .42, .085, 'triangle', volumen); nota(hz(v) * 2, sig, .16, .018, 'sine', volumen); }
-      if (s === 0 || s === 4) nota(hz(b), sig, .5, .13, 'triangle', volumen);
-      if (s === 2 || s === 6) ACORDE[b].split(' ').forEach(n => nota(hz(n), sig, .2, .035, 'triangle', volumen));
-    }
+    const [, dura, largo, toca] = suya();
+    for (; sig < audio.currentTime + .5; sig += dura * (sueno ? 1.3 : 1), paso = (paso + 1) % largo) toca(paso, sig);
   };
   const musica = si => {
     if (si === suena) { if (si) oir(); return; }
@@ -101,10 +135,10 @@ const EFECTOS = (() => {
     else { suena = false; clearInterval(reloj); const v = volumen; v.gain.cancelScheduledValues(0); v.gain.setTargetAtTime(0, audio.currentTime, .06); setTimeout(() => v.disconnect(), 700); }
   };
   document.addEventListener('visibilitychange', () => { if (audio) document.hidden ? audio.suspend() : audio.resume(); });
-  const tocar = notas => { if (oir()) notas.forEach(([f, t, d, tipo = 'triangle', v = 1]) => nota(f, audio.currentTime + t, d, vEf * v, tipo, audio.destination)); };
+  const tocar = notas => { if (oir()) notas.forEach(([f, t, d, tipo = 'triangle', v = 1]) => nota(f, audio.currentTime + t, d, vEf * (sueno ? .4 : 1) * v, tipo, audio.destination)); };
   // Los navegadores paran el sonido al cambiar de aplicación: se recupera con el siguiente toque.
   for (const e of ['pointerdown', 'pointerup', 'keydown']) addEventListener(e, () => { if (audio && audio.state !== 'running') audio.resume().catch(() => {}); }, true);
   // De 0 a 1. La curva hace que cada paso del regulador se note igual.
   const volumenes = (m, ef) => { vMus = .86 * m ** 1.5; vEf = Math.max(.0002, .225 * ef ** 1.5); if (suena) volumen.gain.setTargetAtTime(vMus, audio.currentTime, .05); };
-  return { oir, tema, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get sonando() { return suena && audio?.state === 'running'; }, get audio() { return audio; } };
+  return { oir, tema, cancion, titulo, ahorrar: si => { ahorro = si; }, dormir: si => { sueno = si; }, volumenes, estallar, fiesta, musica, tocar, calma, get suena() { return suena; }, get sonando() { return suena && audio?.state === 'running'; }, get audio() { return audio; } };
 })();

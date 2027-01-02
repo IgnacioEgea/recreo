@@ -11,7 +11,7 @@ self.addEventListener('fetch', e => {
   e.respondWith(caches.open(CAJA).then(async c => {
     const g = await c.match(clave, { ignoreSearch: true }); if (g) return g;
     const r = await fetch(e.request); // las preguntas y los mapas se guardan la primera vez que se usan
-    if (r.ok && /\/(datos\/\w+|atlas\/[\w-]+|mapas|estudio)\.js$/.test(u.pathname)) c.put(e.request, r.clone());
+    if (r.ok && /\/(datos\/\w+|atlas\/[\w-]+|mapas|estudio|extras|problemas)\.js$/.test(u.pathname)) c.put(e.request, r.clone());
     return r;
   }));
 });

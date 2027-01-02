@@ -1,6 +1,6 @@
 // Modo sin conexión. Generado con herramientas/empaquetar.js a partir de herramientas/sw-modelo.js.
 // Cada versión guarda su propia copia completa, así que nunca se mezclan archivos de versiones distintas.
-const CAJA = 'recreo-f680123817a0', VOCES = 'recreo-voces-2', BASE = ["./","privacidad.html","style.css","recreo.js","laminas.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","icono.svg","icono-192.png","recreo.webmanifest","voces/lista.json"];
+const CAJA = 'recreo-0a04804e4576', VOCES = 'recreo-voces-2', BASE = ["./","privacidad.html","style.css","recreo.js","laminas.js","fuentes/baloo-2.woff2","fuentes/nunito.woff2","fuentes/lexend.woff2","icono.svg","icono-192.png","recreo.webmanifest","voces/lista.json"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CAJA).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'no-cache' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('recreo-') && k !== CAJA && k !== VOCES).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
@@ -11,7 +11,7 @@ self.addEventListener('fetch', e => {
   e.respondWith(caches.open(CAJA).then(async c => {
     const g = await c.match(clave, { ignoreSearch: true }); if (g) return g;
     const r = await fetch(e.request); // las preguntas y los mapas se guardan la primera vez que se usan
-    if (r.ok && /\/(datos\/\w+|atlas\/[\w-]+|mapas|estudio)\.js$/.test(u.pathname)) c.put(e.request, r.clone());
+    if (r.ok && /\/(datos\/\w+|atlas\/[\w-]+|mapas|estudio|extras|problemas)\.js$/.test(u.pathname)) c.put(e.request, r.clone());
     return r;
   }));
 });

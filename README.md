@@ -13,6 +13,9 @@ Juego educativo desde los 4 años hasta 2º de Bachillerato, con un modo de ingl
 - `recreo.js` y `laminas.js` los genera `empaquetar.js` juntando los demás archivos: no los edites. El primero basta para ver el menú y el segundo trae los dibujos.
 - `cuentas.js`: cuentas a mano y la pizarra que se abre junto a cualquier pregunta con el botón «Dibujar».
 - `juegos.js`: ahorcado con pistas, sopa de letras, parejas, mapas, el cuerpo, un minuto y rompecabezas. Usan las definiciones del curso y se ajustan a la edad y a la pantalla.
+- `extras.js`: reto del día, duelo por turnos, premios, examen, problemas, ajustes, copia del progreso y familias. Se descarga la primera vez que se abre una de esas pantallas.
+- `problemas.js`: problemas paso a paso con números que cambian. Tras tocarlos, `node herramientas/probar-problemas.js` (añade `todos` para leerlos).
+- `diario.js`: repaso a 1, 3 y 7 días y registro diario para las familias. `ropa.js`: premios del personaje.
 - `iconos.js`: icono y colores de cada materia (diseño de mayores y mapas mentales).
 - `CURRICULO.md`: de dónde sale el temario.
 - `dibujos.js`, `dibujos2.js`, `dibujos3.js`, `dibujos4.js`, `dibujos5.js`, `dibujos6.js` y `dibujos7.js`: ilustraciones propias en SVG, figuras con parámetros (`reloj:3:30`, `frac:3:4`, `ccaa:Galicia`) y escenas del menú.
